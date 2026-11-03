@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam14-test4",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "de686f249b4b9830360620fce6aa36bb92befdda10e0a1859dd6d018455e8b0e",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam14-t4-p1-g1",
+      "explanation": "Giraldo chia kiến thành bốn khoảng tuổi cụ thể. Điền four hoặc 4; đây là số nhóm chứ không phải tuổi cao nhất 122 ngày.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 71,
+          "end": 179,
+          "quote": "Giraldo focused on ants at four age ranges: 20 to 22 days, 45 to 47 days, 95 to 97 days and 120 to 122 days.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam14-t4-p1-g1",
+      "explanation": "Bà quan sát kiến chăm con non bằng việc đến gần, mang và cho ăn. Đối tượng được chăm là young.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 0,
+          "end": 135,
+          "quote": "Giraldo watched how well the ants took care of the young of the colony, recording how often each ant attended to, carried and fed them.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam14-t4-p1-g1",
+      "explanation": "Đường mùi thường dẫn tới nguồn thức ăn. Câu hỏi về thứ kiến xác định bằng đường mùi cần food.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 136,
+          "end": 272,
+          "quote": "She compared how well 20-day-old and 95-day-old ants followed the telltale scent that the insects usually leave to mark a trail to food.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam14-t4-p1-g1",
+      "explanation": "Một phép thử đo phản ứng của kiến trước ánh sáng. Yếu tố gây tác động cần điền là light.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 273,
+          "end": 415,
+          "quote": "She tested how ants responded to light and also measured how active they were by counting how often ants in a small dish walked across a line.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam14-t4-p1-g1",
+      "explanation": "Kiến già tấn công ruồi dữ dội ngang kiến trẻ. Sau how và trước attacked cần trạng từ aggressively.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 790,
+          "end": 968,
+          "quote": "And when it came to reacting to prey, the older ants attacked the poor fruit fly just as aggressively as the young ones did, flaring their mandibles or pulling at the fly’s legs.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam14-t4-p1-g1",
+      "explanation": "Không thấy khác biệt tuổi liên quan vị trí tế bào sắp chết. Mối so sánh cần điền là location, không phải số lượng tế bào.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para5",
+          "start": 116,
+          "end": 284,
+          "quote": "She saw no major differences with age, nor was there any difference in the location of the dying cells, showing that age didn’t seem to affect specific brain functions.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam14-t4-p1-g1",
+      "explanation": "Synaptic complexes là vùng neuron gặp nhau trong mushroom bodies. Chủ thể số nhiều tại vị trí này là neurons.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para5",
+          "start": 433,
+          "end": 567,
+          "quote": "She also wanted to see if aging affects the density of synaptic complexes within these structures—regions where neurons come together.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam14-t4-p1-g1",
+      "explanation": "Hai chất được đo là serotonin và dopamine, được gọi là hóa chất não. Đề đã có two nên điền danh từ bao quát chemicals.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para5",
+          "start": 594,
+          "end": 752,
+          "quote": "What was more, the old ants didn’t experience any drop in the levels of either serotonin or dopamine—brain chemicals whose decline often coincides with aging.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam14-t4-p1-g2",
+      "explanation": "Chuột chũi trụi lông cũng khỏe gần suốt đời. Có ví dụ loài khác nên kiến không phải động vật duy nhất: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Chuột chũi trụi lông cũng khỏe gần suốt đời. Có ví dụ loài khác nên kiến không phải động vật duy nhất: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Chuột chũi trụi lông cũng khỏe gần suốt đời. Có ví dụ loài khác nên kiến không phải động vật duy nhất: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Chuột chũi trụi lông cũng khỏe gần suốt đời. Có ví dụ loài khác nên kiến không phải động vật duy nhất: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para2",
+          "start": 55,
+          "end": 143,
+          "quote": "Naked mole rats can live for almost 30 years and stay fit for nearly their entire lives.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam14-t4-p1-g2",
+      "explanation": "Nghiên cứu trước chỉ ước tính tuổi; Giraldo theo dõi từ khi thành kiến trưởng thành nên biết tuổi chính xác. Bà là người đầu dùng dữ liệu chính xác như vậy: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Nghiên cứu trước chỉ ước tính tuổi; Giraldo theo dõi từ khi thành kiến trưởng thành nên biết tuổi chính xác. Bà là người đầu dùng dữ liệu chính xác như vậy: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Nghiên cứu trước chỉ ước tính tuổi; Giraldo theo dõi từ khi thành kiến trưởng thành nên biết tuổi chính xác. Bà là người đầu dùng dữ liệu chính xác như vậy: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Nghiên cứu trước chỉ ước tính tuổi; Giraldo theo dõi từ khi thành kiến trưởng thành nên biết tuổi chính xác. Bà là người đầu dùng dữ liệu chính xác như vậy: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 180,
+          "end": 347,
+          "quote": "Unlike all previous studies, which only estimated how old the ants were, her work tracked the ants from the time the pupae became adults, so she knew their exact ages.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam14-t4-p1-g2",
+      "explanation": "Giraldo dự đoán kiến già làm kém, nhưng chúng vẫn chăm con, theo mùi, phản ứng và săn mồi tốt. Kết quả trái dự đoán: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Giraldo dự đoán kiến già làm kém, nhưng chúng vẫn chăm con, theo mùi, phản ứng và săn mồi tốt. Kết quả trái dự đoán: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Giraldo dự đoán kiến già làm kém, nhưng chúng vẫn chăm con, theo mùi, phản ứng và săn mồi tốt. Kết quả trái dự đoán: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Giraldo dự đoán kiến già làm kém, nhưng chúng vẫn chăm con, theo mùi, phản ứng và săn mồi tốt. Kết quả trái dự đoán: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 493,
+          "end": 562,
+          "quote": "Giraldo expected the older ants to perform poorly in all these tasks.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam14-t4-p1-g2",
+      "explanation": "Bài nói các nghiên cứu ong có kết quả khác nhau, không mô tả phương pháp đo của chúng. Không thể suy khác kết quả là do khác phương pháp.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài nói các nghiên cứu ong có kết quả khác nhau, không mô tả phương pháp đo của chúng. Không thể suy khác kết quả là do khác phương pháp.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài nói các nghiên cứu ong có kết quả khác nhau, không mô tả phương pháp đo của chúng. Không thể suy khác kết quả là do khác phương pháp.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài nói các nghiên cứu ong có kết quả khác nhau, không mô tả phương pháp đo của chúng. Không thể suy khác kết quả là do khác phương pháp."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para7",
+          "start": 203,
+          "end": 402,
+          "quote": "Scientists have looked at some similar aspects in bees, but the results of recent bee studies were mixed—some studies showed age-related declines, which biologists call senescence, and others didn’t.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Phương pháp đo suy giảm theo tuổi mà từng nghiên cứu ong sử dụng."
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam14-t4-p1-g2",
+      "explanation": "Ngoài tự nhiên kiến khó sống đủ 140 ngày do thú săn, bệnh và môi trường khắc nghiệt hơn phòng thí nghiệm. Điều kiện phòng thí nghiệm giúp tuổi thọ dài hơn: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Ngoài tự nhiên kiến khó sống đủ 140 ngày do thú săn, bệnh và môi trường khắc nghiệt hơn phòng thí nghiệm. Điều kiện phòng thí nghiệm giúp tuổi thọ dài hơn: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Ngoài tự nhiên kiến khó sống đủ 140 ngày do thú săn, bệnh và môi trường khắc nghiệt hơn phòng thí nghiệm. Điều kiện phòng thí nghiệm giúp tuổi thọ dài hơn: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Ngoài tự nhiên kiến khó sống đủ 140 ngày do thú săn, bệnh và môi trường khắc nghiệt hơn phòng thí nghiệm. Điều kiện phòng thí nghiệm giúp tuổi thọ dài hơn: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p1",
+          "paragraphId": "p1-para8",
+          "start": 70,
+          "end": 247,
+          "quote": "Out in the wild, the ants probably don’t live for a full 140 days thanks to predators, disease and just being in an environment that’s much harsher than the comforts of the lab.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam14-t4-p2-g1",
+      "explanation": "Đoạn B nêu có sự sụp giảm số loài rất đột ngột, mạnh và bất ngờ. Đây là thông tin về tốc độ loài có thể biến mất.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu có sự sụp giảm số loài rất đột ngột, mạnh và bất ngờ. Đây là thông tin về tốc độ loài có thể biến mất.",
+        "B": "Đoạn B nêu có sự sụp giảm số loài rất đột ngột, mạnh và bất ngờ. Đây là thông tin về tốc độ loài có thể biến mất.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu có sự sụp giảm số loài rất đột ngột, mạnh và bất ngờ. Đây là thông tin về tốc độ loài có thể biến mất.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu có sự sụp giảm số loài rất đột ngột, mạnh và bất ngờ. Đây là thông tin về tốc độ loài có thể biến mất.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu có sự sụp giảm số loài rất đột ngột, mạnh và bất ngờ. Đây là thông tin về tốc độ loài có thể biến mất.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu có sự sụp giảm số loài rất đột ngột, mạnh và bất ngờ. Đây là thông tin về tốc độ loài có thể biến mất."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para3",
+          "start": 172,
+          "end": 296,
+          "quote": "Moreover, some of these collapses have been sudden, dramatic and unexpected, or were simply discovered very late in the day.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam14-t4-p2-g1",
+      "explanation": "Đoạn E nói nghiên cứu trong vườn thú có ít rủi ro và biến số hơn, giúp rút kiến thức áp dụng cho quần thể hoang dã. Đây là lý do chọn môi trường nuôi nhốt.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nói nghiên cứu trong vườn thú có ít rủi ro và biến số hơn, giúp rút kiến thức áp dụng cho quần thể hoang dã. Đây là lý do chọn môi trường nuôi nhốt.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nói nghiên cứu trong vườn thú có ít rủi ro và biến số hơn, giúp rút kiến thức áp dụng cho quần thể hoang dã. Đây là lý do chọn môi trường nuôi nhốt.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nói nghiên cứu trong vườn thú có ít rủi ro và biến số hơn, giúp rút kiến thức áp dụng cho quần thể hoang dã. Đây là lý do chọn môi trường nuôi nhốt.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nói nghiên cứu trong vườn thú có ít rủi ro và biến số hơn, giúp rút kiến thức áp dụng cho quần thể hoang dã. Đây là lý do chọn môi trường nuôi nhốt.",
+        "E": "Đoạn E nói nghiên cứu trong vườn thú có ít rủi ro và biến số hơn, giúp rút kiến thức áp dụng cho quần thể hoang dã. Đây là lý do chọn môi trường nuôi nhốt.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nói nghiên cứu trong vườn thú có ít rủi ro và biến số hơn, giúp rút kiến thức áp dụng cho quần thể hoang dã. Đây là lý do chọn môi trường nuôi nhốt."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para6",
+          "start": 163,
+          "end": 315,
+          "quote": "Being able to undertake research on animals in zoos where there is less risk and fewer variables means real changes can be effected on wild populations.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam14-t4-p2-g1",
+      "explanation": "Đoạn C nêu phim tài liệu truyền hình và mẫu vật bảo tàng như hai cách học khác. Tác giả so chúng với trải nghiệm tận mắt thấy động vật sống.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu phim tài liệu truyền hình và mẫu vật bảo tàng như hai cách học khác. Tác giả so chúng với trải nghiệm tận mắt thấy động vật sống.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu phim tài liệu truyền hình và mẫu vật bảo tàng như hai cách học khác. Tác giả so chúng với trải nghiệm tận mắt thấy động vật sống.",
+        "C": "Đoạn C nêu phim tài liệu truyền hình và mẫu vật bảo tàng như hai cách học khác. Tác giả so chúng với trải nghiệm tận mắt thấy động vật sống.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu phim tài liệu truyền hình và mẫu vật bảo tàng như hai cách học khác. Tác giả so chúng với trải nghiệm tận mắt thấy động vật sống.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu phim tài liệu truyền hình và mẫu vật bảo tàng như hai cách học khác. Tác giả so chúng với trải nghiệm tận mắt thấy động vật sống.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu phim tài liệu truyền hình và mẫu vật bảo tàng như hai cách học khác. Tác giả so chúng với trải nghiệm tận mắt thấy động vật sống."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 136,
+          "end": 457,
+          "quote": "While it is true that television documentaries are becoming ever more detailed and impressive, and many natural history specimens are on display in museums, there really is nothing to compare with seeing a living creature in the flesh, hearing it, smelling it, watching what it does and having the time to absorb details.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam14-t4-p2-g1",
+      "explanation": "Đoạn A liệt kê dinh dưỡng, điều trị bệnh, an toàn trước thú săn và ký sinh trùng. Những điều này giải thích sức khỏe tốt hơn trong vườn thú.",
+      "optionExplanations": {
+        "A": "Đoạn A liệt kê dinh dưỡng, điều trị bệnh, an toàn trước thú săn và ký sinh trùng. Những điều này giải thích sức khỏe tốt hơn trong vườn thú.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê dinh dưỡng, điều trị bệnh, an toàn trước thú săn và ký sinh trùng. Những điều này giải thích sức khỏe tốt hơn trong vườn thú.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê dinh dưỡng, điều trị bệnh, an toàn trước thú săn và ký sinh trùng. Những điều này giải thích sức khỏe tốt hơn trong vườn thú.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê dinh dưỡng, điều trị bệnh, an toàn trước thú săn và ký sinh trùng. Những điều này giải thích sức khỏe tốt hơn trong vườn thú.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê dinh dưỡng, điều trị bệnh, an toàn trước thú săn và ký sinh trùng. Những điều này giải thích sức khỏe tốt hơn trong vườn thú.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê dinh dưỡng, điều trị bệnh, an toàn trước thú săn và ký sinh trùng. Những điều này giải thích sức khỏe tốt hơn trong vườn thú."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para2",
+          "start": 165,
+          "end": 306,
+          "quote": "Animals in good zoos get a varied and high-quality diet with all the supplements required, and any illnesses they might have will be treated.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam14-t4-p2-g2",
+      "explanation": "Tác giả nói trực tiếp động vật nuôi nhốt trung bình có tuổi thọ cao hơn đồng loại hoang dã. Nhận định phù hợp: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Tác giả nói trực tiếp động vật nuôi nhốt trung bình có tuổi thọ cao hơn đồng loại hoang dã. Nhận định phù hợp: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Tác giả nói trực tiếp động vật nuôi nhốt trung bình có tuổi thọ cao hơn đồng loại hoang dã. Nhận định phù hợp: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả nói trực tiếp động vật nuôi nhốt trung bình có tuổi thọ cao hơn đồng loại hoang dã. Nhận định phù hợp: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para2",
+          "start": 590,
+          "end": 761,
+          "quote": "The average captive animal will have a greater life expectancy compared with its wild counterpart, and will not die of drought, of starvation or in the jaws of a predator.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam14-t4-p2-g2",
+      "explanation": "Đoạn B nêu khá nhiều loài hiện chỉ tồn tại trong nuôi nhốt, nhiều con ở vườn thú. Vì thế có loài không còn trong tự nhiên: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Đoạn B nêu khá nhiều loài hiện chỉ tồn tại trong nuôi nhốt, nhiều con ở vườn thú. Vì thế có loài không còn trong tự nhiên: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Đoạn B nêu khá nhiều loài hiện chỉ tồn tại trong nuôi nhốt, nhiều con ở vườn thú. Vì thế có loài không còn trong tự nhiên: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Đoạn B nêu khá nhiều loài hiện chỉ tồn tại trong nuôi nhốt, nhiều con ở vườn thú. Vì thế có loài không còn trong tự nhiên: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para3",
+          "start": 433,
+          "end": 517,
+          "quote": "A good number of species only exist in captivity, with many of these living in zoos.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam14-t4-p2-g2",
+      "explanation": "Phim tài liệu ngày càng chi tiết và ấn tượng, nhưng không có số khách vườn thú hoặc quan hệ tăng khách do phim.",
+      "optionExplanations": {
+        "NOT GIVEN": "Phim tài liệu ngày càng chi tiết và ấn tượng, nhưng không có số khách vườn thú hoặc quan hệ tăng khách do phim.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Phim tài liệu ngày càng chi tiết và ấn tượng, nhưng không có số khách vườn thú hoặc quan hệ tăng khách do phim.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Phim tài liệu ngày càng chi tiết và ấn tượng, nhưng không có số khách vườn thú hoặc quan hệ tăng khách do phim."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 136,
+          "end": 457,
+          "quote": "While it is true that television documentaries are becoming ever more detailed and impressive, and many natural history specimens are on display in museums, there really is nothing to compare with seeing a living creature in the flesh, hearing it, smelling it, watching what it does and having the time to absorb details.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Ảnh hưởng việc cải thiện phim tài liệu tới số người thăm vườn thú."
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam14-t4-p2-g2",
+      "explanation": "Truyền đạt thông tin từng là mặt yếu của vườn thú, nay mới tinh vi hơn. Always excelled mâu thuẫn used to be lacking: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Truyền đạt thông tin từng là mặt yếu của vườn thú, nay mới tinh vi hơn. Always excelled mâu thuẫn used to be lacking: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Truyền đạt thông tin từng là mặt yếu của vườn thú, nay mới tinh vi hơn. Always excelled mâu thuẫn used to be lacking: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Truyền đạt thông tin từng là mặt yếu của vườn thú, nay mới tinh vi hơn. Always excelled mâu thuẫn used to be lacking: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 231,
+          "end": 364,
+          "quote": "This was an area where zoos used to be lacking, but they are now increasingly sophisticated in their communication and outreach work.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam14-t4-p2-g2",
+      "explanation": "Ít rủi ro và biến số của nghiên cứu không đồng nghĩa mức căng thẳng thấp hơn cho con vật. Bài không đối chiếu mức stress hai môi trường.",
+      "optionExplanations": {
+        "NOT GIVEN": "Ít rủi ro và biến số của nghiên cứu không đồng nghĩa mức căng thẳng thấp hơn cho con vật. Bài không đối chiếu mức stress hai môi trường.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Ít rủi ro và biến số của nghiên cứu không đồng nghĩa mức căng thẳng thấp hơn cho con vật. Bài không đối chiếu mức stress hai môi trường.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Ít rủi ro và biến số của nghiên cứu không đồng nghĩa mức căng thẳng thấp hơn cho con vật. Bài không đối chiếu mức stress hai môi trường."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para6",
+          "start": 163,
+          "end": 315,
+          "quote": "Being able to undertake research on animals in zoos where there is less risk and fewer variables means real changes can be effected on wild populations.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Mức căng thẳng động vật chịu khi được nghiên cứu ở vườn thú so với ngoài tự nhiên."
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam14-t4-p2-g3",
+      "explanation": "Nhân viên vườn thú dạy người làm bảo tồn và ra nước ngoài chia sẻ kỹ năng với đội sở thú/khu bảo tồn. Cặp 23–24 chọn B và D.",
+      "optionExplanations": {
+        "A": "Phim tài liệu được nhắc như phương tiện học, không có thông tin nhân viên tham gia quay.",
+        "B": "Vườn thú cử người chăm sóc ra nước ngoài đóng góp kiến thức, kỹ năng.",
+        "C": "Không nêu trình tự kinh nghiệm hoang dã trước khi nhận việc vườn thú.",
+        "D": "Họ trực tiếp đào tạo nhân sự làm bảo tồn ở nước khác.",
+        "E": "Có nghiên cứu loài nguy cấp nhưng không nêu nhóm nhân viên chuyên chăm riêng chúng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 365,
+          "end": 639,
+          "quote": "Many zoos also work directly to educate conservation workers in other countries, or send their animal keepers abroad to contribute their knowledge and skills to those working in zoos and reserves, thereby helping to improve conditions and reintroductions all over the world.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 365,
+          "end": 639,
+          "quote": "Many zoos also work directly to educate conservation workers in other countries, or send their animal keepers abroad to contribute their knowledge and skills to those working in zoos and reserves, thereby helping to improve conditions and reintroductions all over the world.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam14-t4-p2-g3",
+      "explanation": "Hai hoạt động nhân viên được nêu rõ là công tác nước ngoài và đào tạo người làm bảo tồn. B/D không xét thứ tự, không suy thêm tiểu sử hoặc chuyên môn từ vai trò chung.",
+      "optionExplanations": {
+        "A": "Không gán việc làm phim tài liệu cho nhân viên vườn thú.",
+        "B": "Animal keepers abroad xác nhận việc đi làm cùng đội ở nước ngoài.",
+        "C": "Không có thông tin kinh nghiệm trước tuyển dụng.",
+        "D": "Educate conservation workers xác nhận nhiệm vụ đào tạo.",
+        "E": "Không nói có nhóm nhân viên chuyên chăm loài bị đe dọa."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 0,
+          "end": 639,
+          "quote": "In addition to this, there is also the education that can take place in zoos through signs, talks and presentations which directly communicate information to visitors about the animals they are seeing and their place in the world. This was an area where zoos used to be lacking, but they are now increasingly sophisticated in their communication and outreach work. Many zoos also work directly to educate conservation workers in other countries, or send their animal keepers abroad to contribute their knowledge and skills to those working in zoos and reserves, thereby helping to improve conditions and reintroductions all over the world.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam14-t4-p2-g4",
+      "explanation": "Vườn thú nuôi sinh sản để tái thả và giúp công chúng ý thức môi trường. Hai niềm tin được tác giả nêu là B và E.",
+      "optionExplanations": {
+        "A": "Bài nói tăng hiểu biết, không nói giúp trẻ vượt nỗi sợ động vật.",
+        "B": "Giáo dục công chúng giúp họ ý thức trách nhiệm môi trường.",
+        "C": "Không dùng tạo việc làm làm lý do bảo vệ vườn thú.",
+        "D": "Không bàn thu nhập vườn thú tài trợ dự án bảo tồn.",
+        "E": "Bài nêu quần thể hoang dã được tái tạo từ động vật sinh sản nuôi nhốt."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para3",
+          "start": 518,
+          "end": 671,
+          "quote": "Still more only exist in the wild because they have been reintroduced from zoos, or have wild populations that have been boosted by captive bred animals.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para7",
+          "start": 189,
+          "end": 498,
+          "quote": "They are vital not just in terms of protecting animals, but as a means of learning about them to aid those still in the wild, as well as educating and informing the general population about these animals and their world so that they can assist or at least accept the need to be more environmentally conscious.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam14-t4-p2-g4",
+      "explanation": "Cặp 25–26 cần B/E: tăng hiểu biết bảo tồn và nuôi động vật để đưa về tự nhiên. Không nhầm mục tiêu bảo tồn với nguồn thu hay tạo việc làm.",
+      "optionExplanations": {
+        "A": "Không có kết quả về chữa nỗi sợ của trẻ.",
+        "B": "Trải nghiệm và thông tin giúp người xem hiểu, trân trọng bảo tồn hơn.",
+        "C": "Tạo nghề nghiệp không được tác giả đề cập trong lập luận.",
+        "D": "Không nêu cơ chế doanh thu hỗ trợ bảo tồn.",
+        "E": "Reintroduced và captive breeding xác nhận nuôi để tái thả."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para3",
+          "start": 736,
+          "end": 955,
+          "quote": "Although reintroduction successes are few and far between, the numbers are increasing, and the very fact that species have been saved or reintroduced as a result of captive breeding proves the value of such initiatives.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam14-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 458,
+          "end": 639,
+          "quote": "That alone will bring a greater understanding and perspective to many, and hopefully give them a greater appreciation for wildlife, conservation efforts and how they can contribute.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam14-t4-p3-g1",
+      "explanation": "Đã có nhiều nghiên cứu cảnh báo rác biển trước bài tổng hợp của Rochman. Nhóm không phải người nghiên cứu vấn đề đầu tiên: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Đã có nhiều nghiên cứu cảnh báo rác biển trước bài tổng hợp của Rochman. Nhóm không phải người nghiên cứu vấn đề đầu tiên: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Đã có nhiều nghiên cứu cảnh báo rác biển trước bài tổng hợp của Rochman. Nhóm không phải người nghiên cứu vấn đề đầu tiên: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Đã có nhiều nghiên cứu cảnh báo rác biển trước bài tổng hợp của Rochman. Nhóm không phải người nghiên cứu vấn đề đầu tiên: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para2",
+          "start": 235,
+          "end": 455,
+          "quote": "Plenty of studies have sounded alarm bells about the state of marine debris; in a recent paper published in the journal Ecology, Rochman and her colleagues set out to determine how many of those perceived risks are real.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam14-t4-p3-g1",
+      "explanation": "Chim biển được dùng làm ví dụ ăn nhựa, nhưng bài không xếp hạng chúng nguy hiểm nhất so với mọi loài khác.",
+      "optionExplanations": {
+        "NOT GIVEN": "Chim biển được dùng làm ví dụ ăn nhựa, nhưng bài không xếp hạng chúng nguy hiểm nhất so với mọi loài khác.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Chim biển được dùng làm ví dụ ăn nhựa, nhưng bài không xếp hạng chúng nguy hiểm nhất so với mọi loài khác.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Chim biển được dùng làm ví dụ ăn nhựa, nhưng bài không xếp hạng chúng nguy hiểm nhất so với mọi loài khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para3",
+          "start": 113,
+          "end": 256,
+          "quote": "For example, a study could show that certain seabirds eat plastic bags, and go on to warn that whole bird populations are at risk of dying out.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "So sánh mức nguy hiểm của rác với chim biển và các nhóm sinh vật khác."
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam14-t4-p3-g1",
+      "explanation": "Tác giả nói chưa ai kiểm nghiệm đe dọa suy ra về cả quần thể chim. Nhận định các nghiên cứu đã chứng minh sắp tuyệt chủng là trái mức bằng chứng: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Tác giả nói chưa ai kiểm nghiệm đe dọa suy ra về cả quần thể chim. Nhận định các nghiên cứu đã chứng minh sắp tuyệt chủng là trái mức bằng chứng: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Tác giả nói chưa ai kiểm nghiệm đe dọa suy ra về cả quần thể chim. Nhận định các nghiên cứu đã chứng minh sắp tuyệt chủng là trái mức bằng chứng: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả nói chưa ai kiểm nghiệm đe dọa suy ra về cả quần thể chim. Nhận định các nghiên cứu đã chứng minh sắp tuyệt chủng là trái mức bằng chứng: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para3",
+          "start": 257,
+          "end": 342,
+          "quote": "‘But the truth was that nobody had yet tested those perceived threats,’ Rochman says.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam14-t4-p3-g1",
+      "explanation": "Rochman đọc hơn trăm bài để xem 366 nguy cơ được nghiên cứu và kết quả thực tế. Đúng là phân tích các loại nguy hại khác nhau: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Rochman đọc hơn trăm bài để xem 366 nguy cơ được nghiên cứu và kết quả thực tế. Đúng là phân tích các loại nguy hại khác nhau: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Rochman đọc hơn trăm bài để xem 366 nguy cơ được nghiên cứu và kết quả thực tế. Đúng là phân tích các loại nguy hại khác nhau: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Rochman đọc hơn trăm bài để xem 366 nguy cơ được nghiên cứu và kết quả thực tế. Đúng là phân tích các loại nguy hại khác nhau: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para4",
+          "start": 129,
+          "end": 259,
+          "quote": "Within each paper, they asked what threats scientists had studied — 366 perceived threats in all — and what they'd actually found.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam14-t4-p3-g1",
+      "explanation": "83% trường hợp xác nhận nguy cơ; lỗi thiết kế/nội dung nằm trong phần còn lại. Nói phần lớn nghiên cứu thiết kế tồi đảo ngược tỷ lệ: FALSE.",
+      "optionExplanations": {
+        "FALSE": "83% trường hợp xác nhận nguy cơ; lỗi thiết kế/nội dung nằm trong phần còn lại. Nói phần lớn nghiên cứu thiết kế tồi đảo ngược tỷ lệ: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. 83% trường hợp xác nhận nguy cơ; lỗi thiết kế/nội dung nằm trong phần còn lại. Nói phần lớn nghiên cứu thiết kế tồi đảo ngược tỷ lệ: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. 83% trường hợp xác nhận nguy cơ; lỗi thiết kế/nội dung nằm trong phần còn lại. Nói phần lớn nghiên cứu thiết kế tồi đảo ngược tỷ lệ: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 78,
+          "quote": "In 83 percent of cases, the perceived dangers of ocean trash were proven true.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam14-t4-p3-g1",
+      "explanation": "Nghiên cứu trai là trường hợp thiết kế tốt nhưng không tìm được tác động mong đợi; nhựa vào máu mà không gây stress thấy được. Đúng là nó từng kỳ vọng phát hiện tổn hại: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Nghiên cứu trai là trường hợp thiết kế tốt nhưng không tìm được tác động mong đợi; nhựa vào máu mà không gây stress thấy được. Đúng là nó từng kỳ vọng phát hiện tổn hại: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Nghiên cứu trai là trường hợp thiết kế tốt nhưng không tìm được tác động mong đợi; nhựa vào máu mà không gây stress thấy được. Đúng là nó từng kỳ vọng phát hiện tổn hại: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Nghiên cứu trai là trường hợp thiết kế tốt nhưng không tìm được tác động mong đợi; nhựa vào máu mà không gây stress thấy được. Đúng là nó từng kỳ vọng phát hiện tổn hại: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para6",
+          "start": 0,
+          "end": 164,
+          "quote": "Strikingly, Rochman says, only one well-designed study failed to find the effect it was looking for, an investigation of mussels ingesting microscopic plastic bits.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam14-t4-p3-g1",
+      "explanation": "Bài chỉ kể trai nuốt vi nhựa và phản ứng sinh lý, không có thí nghiệm cho lựa chọn nhựa hay thức ăn tự nhiên.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài chỉ kể trai nuốt vi nhựa và phản ứng sinh lý, không có thí nghiệm cho lựa chọn nhựa hay thức ăn tự nhiên.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài chỉ kể trai nuốt vi nhựa và phản ứng sinh lý, không có thí nghiệm cho lựa chọn nhựa hay thức ăn tự nhiên.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài chỉ kể trai nuốt vi nhựa và phản ứng sinh lý, không có thí nghiệm cho lựa chọn nhựa hay thức ăn tự nhiên."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para6",
+          "start": 0,
+          "end": 164,
+          "quote": "Strikingly, Rochman says, only one well-designed study failed to find the effect it was looking for, an investigation of mussels ingesting microscopic plastic bits.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Sở thích hoặc việc chủ động chọn nhựa thay thức ăn tự nhiên của trai."
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam14-t4-p3-g2",
+      "explanation": "Phần lớn nguy cơ được chứng minh liên quan mảnh rác lớn làm mắc kẹt hoặc gây thương tích khi nuốt. Sau were cần tính từ large.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para8",
+          "start": 136,
+          "end": 290,
+          "quote": "Most of the dangers also involved large pieces of debris — animals getting entangled in trash, for example, or eating it and severely injuring themselves.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam14-t4-p3-g2",
+      "explanation": "Nghiên cứu về mảnh nhỏ dưới 5 mm, gồm sợi quần áo tổng hợp, còn ít. Tên loại rác cần điền là microplastic.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para9",
+          "start": 0,
+          "end": 85,
+          "quote": "But a lot of ocean debris is ‘microplastic’, or pieces smaller than five millimeters.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam14-t4-p3-g2",
+      "explanation": "Đa số nghiên cứu chỉ xem cá thể, mô hoặc tế bào thay vì toàn quần thể. Từ đối lập individual animals là populations.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para10",
+          "start": 115,
+          "end": 250,
+          "quote": "Many studies have looked at how plastic affects an individual animal, or that animal’s tissues or cells, rather than whole populations.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam14-t4-p3-g2",
+      "explanation": "Phòng thí nghiệm thường dùng nồng độ nhựa cao hơn ngoài biển. Đại lượng không phản ánh thực tế là concentrations, không phải tổng khối lượng rác.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para10",
+          "start": 251,
+          "end": 353,
+          "quote": "And in the lab, scientists often use higher concentrations of plastic than what’s really in the ocean.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam14-t4-p3-g2",
+      "explanation": "Chưa biết giảm số lượng một loài tác động ra sao lên loài săn nó. Nhóm chịu tác động gián tiếp cần điền là predators.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para10",
+          "start": 354,
+          "end": 545,
+          "quote": "None of that tells us how many birds or fish or sea turtles could die from plastic pollution — or how deaths in one species could affect that animal’s predators, or the rest of the ecosystem.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam14-t4-p3-g2",
+      "explanation": "Ví dụ tàu dầu tràn hàng minh họa thảm họa mà tác động thường chỉ biết sau khi xảy ra. Khái niệm bao quát cần điền là disasters.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para11",
+          "start": 75,
+          "end": 285,
+          "quote": "Usually, scientists don’t know exactly how disasters such as a tanker accidentally spilling its whole cargo of oil and polluting huge areas of the ocean will affect the environment until after they’ve happened.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam14-t4-p3-g3",
+      "explanation": "Toàn bài đánh giá nguy cơ rác biển nào được chứng minh, thiếu dữ liệu gì và nên ưu tiên đâu. Tiêu đề A bao quát hoạt động thẩm định đe dọa.",
+      "optionExplanations": {
+        "A": "Assessing the threat khớp mục đích rà soát bằng chứng và mức nguy cơ thực.",
+        "B": "Bài không tập trung quy trách nhiệm cho cá nhân hoặc tổ chức gây rác.",
+        "C": "Thiết bị thu gom chỉ là một ví dụ, không phải trọng tâm một giải pháp mới.",
+        "D": "Không tổ chức lập luận quanh hợp tác hay hành động quốc tế."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para2",
+          "start": 235,
+          "end": 455,
+          "quote": "Plenty of studies have sounded alarm bells about the state of marine debris; in a recent paper published in the journal Ecology, Rochman and her colleagues set out to determine how many of those perceived risks are real.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam14-test4-p3",
+          "paragraphId": "p3-para13",
+          "start": 86,
+          "end": 485,
+          "quote": "Among scientists as well as in the media, she says, ‘A lot of the images about strandings and entanglement and all of that cause the perception that plastic debris is killing everything in the ocean.’ Interrogating the existing scientific literature can help ecologists figure out which problems really need addressing, and which ones they’d be better off— like the mussels — absorbing and ignoring.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

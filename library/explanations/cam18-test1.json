@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam18-test1",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "622535f3149ed367df9c94566fda4bd8ce178c793db1c156b19b92074808a973",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam18-t1-p1-g1",
+      "explanation": "Ngoài dâu và rau thơm, các ống đứng còn trồng hàng rau xà lách. Điền lettuces, không nhầm cà chua mọc khay ngang.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para2",
+          "start": 366,
+          "end": 501,
+          "quote": "From identical vertical tubes nearby burst row upon row of lettuces; near those are aromatic herbs, such as basil, sage and peppermint.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam18-t1-p1-g1",
+      "explanation": "Khi diện tích còn lại vận hành, dự kiến thu tới 1.000 kg mỗi ngày. Cần kèm đơn vị: 1,000 kg hoặc 1000 kg.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para3",
+          "start": 510,
+          "end": 687,
+          "quote": "When the remaining two thirds of the vast open area are in production, 20 staff will harvest up to 1,000 kg of perhaps 35 different varieties of fruit and vegetables, every day.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam18-t1-p1-g1",
+      "explanation": "Nếu tận dụng đủ không gian, Hardy cho rằng có thể nhắm 5–10% lượng tiêu thụ thành phố, không toàn bộ. Khóa chấp nhận consumption hoặc food consumption.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para3",
+          "start": 897,
+          "end": 1047,
+          "quote": "But if enough unused space can be developed like this, there’s no reason why you shouldn’t eventually target maybe between 5% and 10% of consumption.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam18-t1-p1-g2",
+      "explanation": "Nông nghiệp thâm canh bị phê dùng nhiều thuốc trừ sâu. Từ chỉ nhóm chất sử dụng rộng là pesticides.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 318,
+          "end": 566,
+          "quote": "‘First, I don’t much like the fact that most of the fruit and vegetables we eat have been treated with something like 17 different pesticides, or that the intensive farming techniques that produced them are such huge generators of greenhouse gases.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam18-t1-p1-g2",
+      "explanation": "Giống thâm canh chọn để chịu hành trình vận chuyển dài, thay vì chất lượng vị. Danh từ sau long cần journeys.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 567,
+          "end": 903,
+          "quote": "I don’t much like the fact, either, that they’ve travelled an average of 2,000 refrigerated kilometres to my plate, that their quality is so poor, because the varieties are selected for their capacity to withstand such substantial journeys, or that 80% of the price I pay goes to wholesalers and transport companies, not the producers.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam18-t1-p1-g2",
+      "explanation": "80% giá mua tới bán sỉ và vận tải chứ không người sản xuất. Nhóm nhận ít phần tổng thu là producers.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 567,
+          "end": 903,
+          "quote": "I don’t much like the fact, either, that they’ve travelled an average of 2,000 refrigerated kilometres to my plate, that their quality is so poor, because the varieties are selected for their capacity to withstand such substantial journeys, or that 80% of the price I pay goes to wholesalers and transport companies, not the producers.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam18-t1-p1-g2",
+      "explanation": "Bán rất gần nên có thể chọn giống vì hương vị thay vì sức chịu vận tải/lưu trữ. Điền flavour hoặc flavor.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para5",
+          "start": 302,
+          "end": 670,
+          "quote": "“You can select crop varieties for their flavour, not their resistance to the transport and storage chain, and you can pick them when they’re really at their best, and not before.’ No soil is exhausted, and the water that gently showers the plants’ roots every 12 minutes is recycled, so the method uses 90% less water than a classic intensive farm for the same yield.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam18-t1-p1-g3",
+      "explanation": "Bài có trồng trên mái nhà và nấm trong bãi xe ngầm. Có cả trên và dưới mặt đất nên TRUE.",
+      "optionExplanations": {
+        "TRUE": "Bài có trồng trên mái nhà và nấm trong bãi xe ngầm. Có cả trên và dưới mặt đất nên TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Bài có trồng trên mái nhà và nấm trong bãi xe ngầm. Có cả trên và dưới mặt đất nên TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Bài có trồng trên mái nhà và nấm trong bãi xe ngầm. Có cả trên và dưới mặt đất nên TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 132,
+          "end": 227,
+          "quote": "Strawberries are being grown in disused shipping containers, mushrooms in underground carparks.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam18-t1-p1-g3",
+      "explanation": "Thiết bị được mô tả nhẹ, rẻ, dễ lắp trên mặt phẳng, không nói có thể tự chế bằng tay.",
+      "optionExplanations": {
+        "NOT GIVEN": "Thiết bị được mô tả nhẹ, rẻ, dễ lắp trên mặt phẳng, không nói có thể tự chế bằng tay.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Thiết bị được mô tả nhẹ, rẻ, dễ lắp trên mặt phẳng, không nói có thể tự chế bằng tay.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Thiết bị được mô tả nhẹ, rẻ, dễ lắp trên mặt phẳng, không nói có thể tự chế bằng tay."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 271,
+          "end": 403,
+          "quote": "The equipment weighs little, can be installed on almost any flat surface and is cheap to buy: roughly €100 to €150 per square metre.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Khả năng tự làm thủ công một số thiết bị khí canh."
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam18-t1-p1-g3",
+      "explanation": "Khí canh tiêu thụ phần rất nhỏ điện của một số kỹ thuật khác, không dựa điện nhiều hơn chúng. Nhận định đảo so sánh: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Khí canh tiêu thụ phần rất nhỏ điện của một số kỹ thuật khác, không dựa điện nhiều hơn chúng. Nhận định đảo so sánh: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Khí canh tiêu thụ phần rất nhỏ điện của một số kỹ thuật khác, không dựa điện nhiều hơn chúng. Nhận định đảo so sánh: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Khí canh tiêu thụ phần rất nhỏ điện của một số kỹ thuật khác, không dựa điện nhiều hơn chúng. Nhận định đảo so sánh: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 404,
+          "end": 498,
+          "quote": "It is cheap to run, too, consuming a tiny fraction of the electricity used by some techniques.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam18-t1-p1-g3",
+      "explanation": "Giá thường cao hơn thâm canh truyền thống nhưng thấp hơn sản phẩm hữu cơ trồng đất. Câu hỏi so đúng nhóm hữu cơ nên TRUE.",
+      "optionExplanations": {
+        "TRUE": "Giá thường cao hơn thâm canh truyền thống nhưng thấp hơn sản phẩm hữu cơ trồng đất. Câu hỏi so đúng nhóm hữu cơ nên TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Giá thường cao hơn thâm canh truyền thống nhưng thấp hơn sản phẩm hữu cơ trồng đất. Câu hỏi so đúng nhóm hữu cơ nên TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Giá thường cao hơn thâm canh truyền thống nhưng thấp hơn sản phẩm hữu cơ trồng đất. Câu hỏi so đúng nhóm hữu cơ nên TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para7",
+          "start": 0,
+          "end": 165,
+          "quote": "Produce grown this way typically sells at prices that, while generally higher than those of classic intensive agriculture, are lower than soil-based organic growers.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam18-t1-p1-g3",
+      "explanation": "Nhiều sản phẩm hợp mùa hè và có giới hạn loại cây trồng. Không thể suy phần lớn trồng bất kỳ mùa nào: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Nhiều sản phẩm hợp mùa hè và có giới hạn loại cây trồng. Không thể suy phần lớn trồng bất kỳ mùa nào: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Nhiều sản phẩm hợp mùa hè và có giới hạn loại cây trồng. Không thể suy phần lớn trồng bất kỳ mùa nào: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Nhiều sản phẩm hợp mùa hè và có giới hạn loại cây trồng. Không thể suy phần lớn trồng bất kỳ mùa nào: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para7",
+          "start": 166,
+          "end": 284,
+          "quote": "There are limits to what farmers can grow this way, of course, and much of the produce is suited to the summer months.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam18-t1-p1-g3",
+      "explanation": "Đậu tốn chỗ mà lợi thu ít, nhưng bài không so thời gian sinh trưởng với rau khác.",
+      "optionExplanations": {
+        "NOT GIVEN": "Đậu tốn chỗ mà lợi thu ít, nhưng bài không so thời gian sinh trưởng với rau khác.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Đậu tốn chỗ mà lợi thu ít, nhưng bài không so thời gian sinh trưởng với rau khác.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Đậu tốn chỗ mà lợi thu ít, nhưng bài không so thời gian sinh trưởng với rau khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p1",
+          "paragraphId": "p1-para7",
+          "start": 478,
+          "end": 709,
+          "quote": "And beans tend to take up a lot of space for not much return.’ Nevertheless, urban farming of the kind being practised in Paris is one part of a bigger and fast-changing picture that is bringing food production closer to our lives.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Thời gian đậu lớn trên nông trại đô thị so với các rau khác."
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam18-t1-p2-g1",
+      "explanation": "Phần B mô tả high-grading chỉ lấy cây giá trị cao rồi để cây xấu cạnh tranh, che cây non và làm rừng kém khỏe. Đây là hệ quả của chỉ chú trọng lợi tiền.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần B mô tả high-grading chỉ lấy cây giá trị cao rồi để cây xấu cạnh tranh, che cây non và làm rừng kém khỏe. Đây là hệ quả của chỉ chú trọng lợi tiền.",
+        "B": "Phần B mô tả high-grading chỉ lấy cây giá trị cao rồi để cây xấu cạnh tranh, che cây non và làm rừng kém khỏe. Đây là hệ quả của chỉ chú trọng lợi tiền.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần B mô tả high-grading chỉ lấy cây giá trị cao rồi để cây xấu cạnh tranh, che cây non và làm rừng kém khỏe. Đây là hệ quả của chỉ chú trọng lợi tiền.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần B mô tả high-grading chỉ lấy cây giá trị cao rồi để cây xấu cạnh tranh, che cây non và làm rừng kém khỏe. Đây là hệ quả của chỉ chú trọng lợi tiền.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần B mô tả high-grading chỉ lấy cây giá trị cao rồi để cây xấu cạnh tranh, che cây non và làm rừng kém khỏe. Đây là hệ quả của chỉ chú trọng lợi tiền.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần B mô tả high-grading chỉ lấy cây giá trị cao rồi để cây xấu cạnh tranh, che cây non và làm rừng kém khỏe. Đây là hệ quả của chỉ chú trọng lợi tiền.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần B mô tả high-grading chỉ lấy cây giá trị cao rồi để cây xấu cạnh tranh, che cây non và làm rừng kém khỏe. Đây là hệ quả của chỉ chú trọng lợi tiền."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 0,
+          "end": 816,
+          "quote": "In the past, Pennsylvania landowners were solely interested in the value of their trees as high-quality timber. The norm was to remove the stems of highest quality and leave behind poorly formed trees that were not as well suited to the site where they grew. This practice, called ‘high-grading’, has left a legacy of ‘low-use wood’ in the forests. Some people even call these ‘junk trees’, and they are abundant in Pennsylvania. These trees have lower economic value for traditional timber markets, compete for growth with higher-value trees, shade out desirable regeneration and decrease the health of a stand* leaving it more vulnerable to poor weather and disease. Management that specifically targets low-use wood can help landowners manage these forest health issues, and wood energy markets help promote this.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam18-t1-p2-g1",
+      "explanation": "Đoạn A liệt kê loài, kích cỡ, dạng, tình trạng, chức năng, khả năng tiếp cận và mục tiêu quản lý quyết định giá trị cây.",
+      "optionExplanations": {
+        "A": "Đoạn A liệt kê loài, kích cỡ, dạng, tình trạng, chức năng, khả năng tiếp cận và mục tiêu quản lý quyết định giá trị cây.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê loài, kích cỡ, dạng, tình trạng, chức năng, khả năng tiếp cận và mục tiêu quản lý quyết định giá trị cây.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê loài, kích cỡ, dạng, tình trạng, chức năng, khả năng tiếp cận và mục tiêu quản lý quyết định giá trị cây.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê loài, kích cỡ, dạng, tình trạng, chức năng, khả năng tiếp cận và mục tiêu quản lý quyết định giá trị cây.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê loài, kích cỡ, dạng, tình trạng, chức năng, khả năng tiếp cận và mục tiêu quản lý quyết định giá trị cây.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê loài, kích cỡ, dạng, tình trạng, chức năng, khả năng tiếp cận và mục tiêu quản lý quyết định giá trị cây.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A liệt kê loài, kích cỡ, dạng, tình trạng, chức năng, khả năng tiếp cận và mục tiêu quản lý quyết định giá trị cây."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para2",
+          "start": 0,
+          "end": 702,
+          "quote": "A tree’s ‘value’ depends on several factors including its species, size, form, condition, quality, function, and accessibility, and depends on the management goals for a given forest. The same tree can be valued very differently by each person who looks at it. A large, straight black cherry tree has high value as timber to be cut into logs or made into furniture, but for a landowner more interested in wildlife habitat, the real value of that stem (or trunk) may be the food it provides to animals. Likewise, if the tree suffers from black knot disease, its value for timber decreases, but to a woodworker interested in making bowls, it brings an opportunity for a unique and beautiful piece of art.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam18-t1-p2-g1",
+      "explanation": "Phần C nói gỗ có thể thành ethanol/xăng cho xe tải và ô tô. Đây là tiềm năng dùng gỗ chạy phương tiện.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nói gỗ có thể thành ethanol/xăng cho xe tải và ô tô. Đây là tiềm năng dùng gỗ chạy phương tiện.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nói gỗ có thể thành ethanol/xăng cho xe tải và ô tô. Đây là tiềm năng dùng gỗ chạy phương tiện.",
+        "C": "Phần C nói gỗ có thể thành ethanol/xăng cho xe tải và ô tô. Đây là tiềm năng dùng gỗ chạy phương tiện.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nói gỗ có thể thành ethanol/xăng cho xe tải và ô tô. Đây là tiềm năng dùng gỗ chạy phương tiện.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nói gỗ có thể thành ethanol/xăng cho xe tải và ô tô. Đây là tiềm năng dùng gỗ chạy phương tiện.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nói gỗ có thể thành ethanol/xăng cho xe tải và ô tô. Đây là tiềm năng dùng gỗ chạy phương tiện.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nói gỗ có thể thành ethanol/xăng cho xe tải và ô tô. Đây là tiềm năng dùng gỗ chạy phương tiện."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para4",
+          "start": 449,
+          "end": 587,
+          "quote": "Wood can also be gasified for electrical generation and can even be made into liquid fuels like ethanol and gasoline for lorries and cars.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam18-t1-p2-g1",
+      "explanation": "Đoạn E liệt kê adelgid, bọ sừng dài châu Á, emerald ash borer, gypsy moth. Đây là ví dụ sâu hại tấn công cây.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liệt kê adelgid, bọ sừng dài châu Á, emerald ash borer, gypsy moth. Đây là ví dụ sâu hại tấn công cây.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liệt kê adelgid, bọ sừng dài châu Á, emerald ash borer, gypsy moth. Đây là ví dụ sâu hại tấn công cây.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liệt kê adelgid, bọ sừng dài châu Á, emerald ash borer, gypsy moth. Đây là ví dụ sâu hại tấn công cây.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liệt kê adelgid, bọ sừng dài châu Á, emerald ash borer, gypsy moth. Đây là ví dụ sâu hại tấn công cây.",
+        "E": "Đoạn E liệt kê adelgid, bọ sừng dài châu Á, emerald ash borer, gypsy moth. Đây là ví dụ sâu hại tấn công cây.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liệt kê adelgid, bọ sừng dài châu Á, emerald ash borer, gypsy moth. Đây là ví dụ sâu hại tấn công cây.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liệt kê adelgid, bọ sừng dài châu Á, emerald ash borer, gypsy moth. Đây là ví dụ sâu hại tấn công cây."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para7",
+          "start": 82,
+          "end": 362,
+          "quote": "With the many pests and pathogens visiting forests including hemlock wooly adelgid, Asian longhorned beetle, emerald ash borer, and gypsy moth, to name just a few, it is important to remember that those working in the forests can help ease these issues through cutting procedures.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam18-t1-p2-g1",
+      "explanation": "Phần B nói một số người gọi cây tạo low-use wood là junk trees. Đây là tên thay thế được hỏi.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói một số người gọi cây tạo low-use wood là junk trees. Đây là tên thay thế được hỏi.",
+        "B": "Phần B nói một số người gọi cây tạo low-use wood là junk trees. Đây là tên thay thế được hỏi.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói một số người gọi cây tạo low-use wood là junk trees. Đây là tên thay thế được hỏi.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói một số người gọi cây tạo low-use wood là junk trees. Đây là tên thay thế được hỏi.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói một số người gọi cây tạo low-use wood là junk trees. Đây là tên thay thế được hỏi.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói một số người gọi cây tạo low-use wood là junk trees. Đây là tên thay thế được hỏi.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói một số người gọi cây tạo low-use wood là junk trees. Đây là tên thay thế được hỏi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 349,
+          "end": 429,
+          "quote": "Some people even call these ‘junk trees’, and they are abundant in Pennsylvania.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam18-t1-p2-g2",
+      "explanation": "Salvage Cut giảm cây bệnh để hạn chế lan dịch và để lại cây khỏe sống sót. Chọn B cho mục tiêu bỏ cây mắc bệnh.",
+      "optionExplanations": {
+        "A": "Phương án A — a TSI Cut không diễn đạt đúng thông tin cần ghép ở câu này. Salvage Cut giảm cây bệnh để hạn chế lan dịch và để lại cây khỏe sống sót. Chọn B cho mục tiêu bỏ cây mắc bệnh.",
+        "B": "Salvage Cut giảm cây bệnh để hạn chế lan dịch và để lại cây khỏe sống sót. Chọn B cho mục tiêu bỏ cây mắc bệnh.",
+        "C": "Phương án C — a Shelterwood Cut không diễn đạt đúng thông tin cần ghép ở câu này. Salvage Cut giảm cây bệnh để hạn chế lan dịch và để lại cây khỏe sống sót. Chọn B cho mục tiêu bỏ cây mắc bệnh."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para7",
+          "start": 363,
+          "end": 469,
+          "quote": "These types of cut reduce the number of sick trees and seek to manage the future spread of a pest problem.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam18-t1-p2-g2",
+      "explanation": "Shelterwood có thể tạo rừng hai tầng để thu hai lần và giãn tiền về qua một thập kỷ hoặc hơn. Tạo thu nhiều năm là C.",
+      "optionExplanations": {
+        "A": "Phương án A — a TSI Cut không diễn đạt đúng thông tin cần ghép ở câu này. Shelterwood có thể tạo rừng hai tầng để thu hai lần và giãn tiền về qua một thập kỷ hoặc hơn. Tạo thu nhiều năm là C.",
+        "B": "Phương án B — a Salvage Cut không diễn đạt đúng thông tin cần ghép ở câu này. Shelterwood có thể tạo rừng hai tầng để thu hai lần và giãn tiền về qua một thập kỷ hoặc hơn. Tạo thu nhiều năm là C.",
+        "C": "Shelterwood có thể tạo rừng hai tầng để thu hai lần và giãn tiền về qua một thập kỷ hoặc hơn. Tạo thu nhiều năm là C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para8",
+          "start": 348,
+          "end": 492,
+          "quote": "It can also be used to develop a two-tier forest so that there are two harvests and the money that comes in is spread out over a decade or more.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam18-t1-p2-g2",
+      "explanation": "Shelterwood bỏ cây trưởng thành khi cây non đã có, tạo rừng trẻ cùng giai đoạn phát triển. Mục tiêu tuổi gần nhau thuộc C.",
+      "optionExplanations": {
+        "A": "Phương án A — a TSI Cut không diễn đạt đúng thông tin cần ghép ở câu này. Shelterwood bỏ cây trưởng thành khi cây non đã có, tạo rừng trẻ cùng giai đoạn phát triển. Mục tiêu tuổi gần nhau thuộc C.",
+        "B": "Phương án B — a Salvage Cut không diễn đạt đúng thông tin cần ghép ở câu này. Shelterwood bỏ cây trưởng thành khi cây non đã có, tạo rừng trẻ cùng giai đoạn phát triển. Mục tiêu tuổi gần nhau thuộc C.",
+        "C": "Shelterwood bỏ cây trưởng thành khi cây non đã có, tạo rừng trẻ cùng giai đoạn phát triển. Mục tiêu tuổi gần nhau thuộc C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para8",
+          "start": 267,
+          "end": 347,
+          "quote": "It leaves a young forest where all trees are at a similar point in their growth.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam18-t1-p2-g3",
+      "explanation": "Tỉa và bỏ gỗ chết/dày đặc là để phòng cháy. Nguy cơ được tránh cần fire.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para9",
+          "start": 0,
+          "end": 108,
+          "quote": "Thinnings and dense and dead wood removal for fire prevention also center on the production of low-use wood.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam18-t1-p2-g3",
+      "explanation": "Ngọn cây chặt nên giữ tại chỗ để dinh dưỡng quay về đất. Thứ cải thiện đất là nutrients.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para9",
+          "start": 229,
+          "end": 347,
+          "quote": "The tops of trees that have been cut down should be left on the site so that their nutrients cycle back into the soil.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam18-t1-p2-g3",
+      "explanation": "Hốc trong cây là nơi ở quan trọng cho chim gõ kiến, dơi và thú nhỏ. Bộ phận tạo sinh cảnh cần cavities.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para9",
+          "start": 348,
+          "end": 481,
+          "quote": "In addition, trees with many cavities are extremely important habitats for insect predators like woodpeckers, bats and small mammals.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam18-t1-p2-g3",
+      "explanation": "Hawthorn là ví dụ cây nhỏ nhưng vẫn cung cấp thức ăn động vật. Điền tên hawthorn, không coi mọi cây nhỏ đều kém giá trị.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para9",
+          "start": 641,
+          "end": 707,
+          "quote": "For example, many species like hawthorn provide food for wildlife.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam18-t1-p2-g3",
+      "explanation": "Loài cây hiếm nên để lại để tăng đa dạng cấu trúc rừng. Sau trees that are cần tính từ rare.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p2",
+          "paragraphId": "p2-para9",
+          "start": 708,
+          "end": 815,
+          "quote": "Finally, rare species of trees in a forest should also stay behind as they add to its structural diversity.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam18-t1-p3-g1",
+      "explanation": "Đoạn C nêu công ty, chính phủ và các bên không gian hợp tác chống nguy cơ chung, qua nhóm liên cơ quan và hướng dẫn. Đây là hợp tác giảm rủi ro.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu công ty, chính phủ và các bên không gian hợp tác chống nguy cơ chung, qua nhóm liên cơ quan và hướng dẫn. Đây là hợp tác giảm rủi ro.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu công ty, chính phủ và các bên không gian hợp tác chống nguy cơ chung, qua nhóm liên cơ quan và hướng dẫn. Đây là hợp tác giảm rủi ro.",
+        "C": "Đoạn C nêu công ty, chính phủ và các bên không gian hợp tác chống nguy cơ chung, qua nhóm liên cơ quan và hướng dẫn. Đây là hợp tác giảm rủi ro.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu công ty, chính phủ và các bên không gian hợp tác chống nguy cơ chung, qua nhóm liên cơ quan và hướng dẫn. Đây là hợp tác giảm rủi ro.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu công ty, chính phủ và các bên không gian hợp tác chống nguy cơ chung, qua nhóm liên cơ quan và hướng dẫn. Đây là hợp tác giảm rủi ro.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu công ty, chính phủ và các bên không gian hợp tác chống nguy cơ chung, qua nhóm liên cơ quan và hướng dẫn. Đây là hợp tác giảm rủi ro."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 104,
+          "end": 220,
+          "quote": "That means companies, governments and other players in space are collaborating in new ways to avoid a shared threat.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam18-t1-p3-g1",
+      "explanation": "Cuối phần F, Jah muốn không gian an toàn, tự do và hữu ích cho nhiều thế hệ. Đây là lời giải thích mục tiêu cá nhân.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Cuối phần F, Jah muốn không gian an toàn, tự do và hữu ích cho nhiều thế hệ. Đây là lời giải thích mục tiêu cá nhân.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Cuối phần F, Jah muốn không gian an toàn, tự do và hữu ích cho nhiều thế hệ. Đây là lời giải thích mục tiêu cá nhân.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Cuối phần F, Jah muốn không gian an toàn, tự do và hữu ích cho nhiều thế hệ. Đây là lời giải thích mục tiêu cá nhân.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Cuối phần F, Jah muốn không gian an toàn, tự do và hữu ích cho nhiều thế hệ. Đây là lời giải thích mục tiêu cá nhân.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Cuối phần F, Jah muốn không gian an toàn, tự do và hữu ích cho nhiều thế hệ. Đây là lời giải thích mục tiêu cá nhân.",
+        "F": "Cuối phần F, Jah muốn không gian an toàn, tự do và hữu ích cho nhiều thế hệ. Đây là lời giải thích mục tiêu cá nhân."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para10",
+          "start": 0,
+          "end": 313,
+          "quote": "Jah describes himself as a space environmentalist: ‘I want to make space a place that is safe to operate, that is free and useful for generations to come.’ Until that happens, he argues, the space community will continue devolving into a tragedy in which all spaceflight operators are polluting a common resource.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam18-t1-p3-g1",
+      "explanation": "Trong phần A, Iridium va Cosmos-2251 tạo hàng nghìn mảnh mới đe dọa vệ tinh khác. Đó là vụ va lớn cụ thể.",
+      "optionExplanations": {
+        "A": "Trong phần A, Iridium va Cosmos-2251 tạo hàng nghìn mảnh mới đe dọa vệ tinh khác. Đó là vụ va lớn cụ thể.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần A, Iridium va Cosmos-2251 tạo hàng nghìn mảnh mới đe dọa vệ tinh khác. Đó là vụ va lớn cụ thể.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần A, Iridium va Cosmos-2251 tạo hàng nghìn mảnh mới đe dọa vệ tinh khác. Đó là vụ va lớn cụ thể.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần A, Iridium va Cosmos-2251 tạo hàng nghìn mảnh mới đe dọa vệ tinh khác. Đó là vụ va lớn cụ thể.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần A, Iridium va Cosmos-2251 tạo hàng nghìn mảnh mới đe dọa vệ tinh khác. Đó là vụ va lớn cụ thể.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần A, Iridium va Cosmos-2251 tạo hàng nghìn mảnh mới đe dọa vệ tinh khác. Đó là vụ va lớn cụ thể."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para3",
+          "start": 0,
+          "end": 612,
+          "quote": "All that traffic can lead to disaster. Ten years ago, a US commercial Iridium satellite smashed into an inactive Russian communications satellite called Cosmos-2251, creating thousands of new pieces of space shrapnel that now threaten other satellites in low Earth orbit — the zone stretching up to 2,000 kilometres in altitude. Altogether, there are roughly 20,000 human-made objects in orbit, from working satellites to small rocket pieces. And satellite operators can’t steer away from every potential crash, because each move consumes time and fuel that could otherwise be used for the spacecraft’s main job.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam18-t1-p3-g1",
+      "explanation": "Đoạn E so điều phối máy bay biết vị trí tới một mét với rác quỹ đạo chưa được biết/đeo bám nhất quán. Đây là so hệ vận tải hiệu quả với theo dõi không gian.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so điều phối máy bay biết vị trí tới một mét với rác quỹ đạo chưa được biết/đeo bám nhất quán. Đây là so hệ vận tải hiệu quả với theo dõi không gian.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so điều phối máy bay biết vị trí tới một mét với rác quỹ đạo chưa được biết/đeo bám nhất quán. Đây là so hệ vận tải hiệu quả với theo dõi không gian.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so điều phối máy bay biết vị trí tới một mét với rác quỹ đạo chưa được biết/đeo bám nhất quán. Đây là so hệ vận tải hiệu quả với theo dõi không gian.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so điều phối máy bay biết vị trí tới một mét với rác quỹ đạo chưa được biết/đeo bám nhất quán. Đây là so hệ vận tải hiệu quả với theo dõi không gian.",
+        "E": "Đoạn E so điều phối máy bay biết vị trí tới một mét với rác quỹ đạo chưa được biết/đeo bám nhất quán. Đây là so hệ vận tải hiệu quả với theo dõi không gian.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so điều phối máy bay biết vị trí tới một mét với rác quỹ đạo chưa được biết/đeo bám nhất quán. Đây là so hệ vận tải hiệu quả với theo dõi không gian."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 566,
+          "quote": "The field is called space traffic management, because it’s similar to managing traffic on the roads or in the air. Think about a busy day at an airport, says Moriba Jah, an astrodynamicist at the University of Texas at Austin: planes line up in the sky, landing and taking off close to one another in a carefully choreographed routine. Air-traffic controllers know the location of the planes down to one metre in accuracy. The same can’t be said for space debris. Not all objects in orbit are known, and even those included in databases are not tracked consistently.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam18-t1-p3-g1",
+      "explanation": "Phần B nói nhóm đo hình và cỡ để xây hệ phân loại rác, giúp đánh giá đe dọa. Taxonomies là nỗ lực phân loại.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói nhóm đo hình và cỡ để xây hệ phân loại rác, giúp đánh giá đe dọa. Taxonomies là nỗ lực phân loại.",
+        "B": "Phần B nói nhóm đo hình và cỡ để xây hệ phân loại rác, giúp đánh giá đe dọa. Taxonomies là nỗ lực phân loại.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói nhóm đo hình và cỡ để xây hệ phân loại rác, giúp đánh giá đe dọa. Taxonomies là nỗ lực phân loại.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói nhóm đo hình và cỡ để xây hệ phân loại rác, giúp đánh giá đe dọa. Taxonomies là nỗ lực phân loại.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói nhóm đo hình và cỡ để xây hệ phân loại rác, giúp đánh giá đe dọa. Taxonomies là nỗ lực phân loại.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói nhóm đo hình và cỡ để xây hệ phân loại rác, giúp đánh giá đe dọa. Taxonomies là nỗ lực phân loại."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para4",
+          "start": 499,
+          "end": 704,
+          "quote": "Others are developing taxonomies of space debris — working on measuring properties such as the shape and size of an object, so that satellite operators know how much to worry about what's coming their way.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam18-t1-p3-g2",
+      "explanation": "Ủy ban xây hướng dẫn về tính bền vững hoạt động không gian. Danh từ sau the ... of space cần sustainability.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 221,
+          "end": 353,
+          "quote": "International groups such as the Inter-Agency Space Debris Coordination Committee have developed guidelines on space sustainability.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam18-t1-p3-g2",
+      "explanation": "Cuối vòng đời vệ tinh phải xả vật liệu nén hoặc nhiên liệu còn lại. Cạnh pressurised material cần fuel.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 354,
+          "end": 504,
+          "quote": "Those include inactivating satellites at the end of their useful life by venting pressurised materials or leftover fuel that might lead to explosions.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam18-t1-p3-g2",
+      "explanation": "Nhiên liệu/vật liệu chịu áp còn lại có thể dẫn tới nổ nên phải loại bỏ. Hệ quả được ngăn là explosions.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 354,
+          "end": 504,
+          "quote": "Those include inactivating satellites at the end of their useful life by venting pressurised materials or leftover fuel that might lead to explosions.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam18-t1-p3-g2",
+      "explanation": "Krag lo nhà khai thác thất bại/phá sản không ưu tiên chi tiền dọn vệ tinh. Tình trạng sau become cần bankrupt.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 1036,
+          "end": 1094,
+          "quote": "‘What happens to those that fail or go bankrupt?’ he asks.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam18-t1-p3-g3",
+      "explanation": "Sorge nói biết chính xác mọi vật ở đâu sẽ gần như không có vấn đề va chạm. Quan điểm vị trí chính xác tránh nguy thuộc C.",
+      "optionExplanations": {
+        "A": "Phương án A — Carolin Frueh không diễn đạt đúng thông tin cần ghép ở câu này. Sorge nói biết chính xác mọi vật ở đâu sẽ gần như không có vấn đề va chạm. Quan điểm vị trí chính xác tránh nguy thuộc C.",
+        "B": "Phương án B — Holger Krag không diễn đạt đúng thông tin cần ghép ở câu này. Sorge nói biết chính xác mọi vật ở đâu sẽ gần như không có vấn đề va chạm. Quan điểm vị trí chính xác tránh nguy thuộc C.",
+        "C": "Sorge nói biết chính xác mọi vật ở đâu sẽ gần như không có vấn đề va chạm. Quan điểm vị trí chính xác tránh nguy thuộc C.",
+        "D": "Phương án D — Moriba Jah không diễn đạt đúng thông tin cần ghép ở câu này. Sorge nói biết chính xác mọi vật ở đâu sẽ gần như không có vấn đề va chạm. Quan điểm vị trí chính xác tránh nguy thuộc C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 417,
+          "end": 602,
+          "quote": "‘If you knew precisely where everything was, you would almost never have a problem,’ says Marlon Sorge, a space-debris specialist at the Aerospace Corporation in El Segundo, California.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam18-t1-p3-g3",
+      "explanation": "Jah muốn không gian free, safe và useful cho thế hệ sau. Ý dùng chung và bảo tồn tương lai thuộc D.",
+      "optionExplanations": {
+        "A": "Phương án A — Carolin Frueh không diễn đạt đúng thông tin cần ghép ở câu này. Jah muốn không gian free, safe và useful cho thế hệ sau. Ý dùng chung và bảo tồn tương lai thuộc D.",
+        "B": "Phương án B — Holger Krag không diễn đạt đúng thông tin cần ghép ở câu này. Jah muốn không gian free, safe và useful cho thế hệ sau. Ý dùng chung và bảo tồn tương lai thuộc D.",
+        "C": "Phương án C — Marlon Sorge không diễn đạt đúng thông tin cần ghép ở câu này. Jah muốn không gian free, safe và useful cho thế hệ sau. Ý dùng chung và bảo tồn tương lai thuộc D.",
+        "D": "Jah muốn không gian free, safe và useful cho thế hệ sau. Ý dùng chung và bảo tồn tương lai thuộc D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para10",
+          "start": 0,
+          "end": 313,
+          "quote": "Jah describes himself as a space environmentalist: ‘I want to make space a place that is safe to operate, that is free and useful for generations to come.’ Until that happens, he argues, the space community will continue devolving into a tragedy in which all spaceflight operators are polluting a common resource.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam18-t1-p3-g3",
+      "explanation": "Krag cho chỉ khoảng một nửa nhiệm vụ tuân mục tiêu xử lý trong 25 năm. Khuyến nghị bị nhiều bên bỏ qua thuộc B.",
+      "optionExplanations": {
+        "A": "Phương án A — Carolin Frueh không diễn đạt đúng thông tin cần ghép ở câu này. Krag cho chỉ khoảng một nửa nhiệm vụ tuân mục tiêu xử lý trong 25 năm. Khuyến nghị bị nhiều bên bỏ qua thuộc B.",
+        "B": "Krag cho chỉ khoảng một nửa nhiệm vụ tuân mục tiêu xử lý trong 25 năm. Khuyến nghị bị nhiều bên bỏ qua thuộc B.",
+        "C": "Phương án C — Marlon Sorge không diễn đạt đúng thông tin cần ghép ở câu này. Krag cho chỉ khoảng một nửa nhiệm vụ tuân mục tiêu xử lý trong 25 năm. Khuyến nghị bị nhiều bên bỏ qua thuộc B.",
+        "D": "Phương án D — Moriba Jah không diễn đạt đúng thông tin cần ghép ở câu này. Krag cho chỉ khoảng một nửa nhiệm vụ tuân mục tiêu xử lý trong 25 năm. Khuyến nghị bị nhiều bên bỏ qua thuộc B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 654,
+          "end": 828,
+          "quote": "But so far, only about half of all missions have abided by this 25-year goal, says Holger Krag, head of the European Space Agency's space-debris office in Darmstadt, Germany.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam18-t1-p3-g3",
+      "explanation": "Jah nhập cùng mã vật 32280 mà nguồn Mỹ/Nga cho hai quỹ đạo khác; khó biết đúng nếu thiếu nguồn thứ ba. Thông tin mâu thuẫn thuộc D.",
+      "optionExplanations": {
+        "A": "Phương án A — Carolin Frueh không diễn đạt đúng thông tin cần ghép ở câu này. Jah nhập cùng mã vật 32280 mà nguồn Mỹ/Nga cho hai quỹ đạo khác; khó biết đúng nếu thiếu nguồn thứ ba. Thông tin mâu thuẫn thuộc D.",
+        "B": "Phương án B — Holger Krag không diễn đạt đúng thông tin cần ghép ở câu này. Jah nhập cùng mã vật 32280 mà nguồn Mỹ/Nga cho hai quỹ đạo khác; khó biết đúng nếu thiếu nguồn thứ ba. Thông tin mâu thuẫn thuộc D.",
+        "C": "Phương án C — Marlon Sorge không diễn đạt đúng thông tin cần ghép ở câu này. Jah nhập cùng mã vật 32280 mà nguồn Mỹ/Nga cho hai quỹ đạo khác; khó biết đúng nếu thiếu nguồn thứ ba. Thông tin mâu thuẫn thuộc D.",
+        "D": "Jah nhập cùng mã vật 32280 mà nguồn Mỹ/Nga cho hai quỹ đạo khác; khó biết đúng nếu thiếu nguồn thứ ba. Thông tin mâu thuẫn thuộc D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para9",
+          "start": 0,
+          "end": 876,
+          "quote": "An additional problem is that there is no authoritative catalogue that accurately lists the orbits of all known space debris. Jah illustrates this with a web-based database that he has developed. It draws on several sources, such as catalogues maintained by the US and Russian governments, to visualise where objects are in space. When he types in an identifier for a particular space object, the database draws a purple line to designate its orbit. Only this doesn’t quite work for a number of objects, such as a Russian rocket body designated in the database as object number 32280. When Jah enters that number, the database draws two purple lines: the US and Russian sources contain two completely different orbits for the same object. Jah says that it is almost impossible to tell which is correct, unless a third source of information made it possible to cross-correlate.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam18-t1-p3-g3",
+      "explanation": "Frueh cảnh báo tiếp tục sẽ qua điểm không thể quay lại do va chạm dây chuyền. Rủi ro không thể đảo ngược tổn hại thuộc A.",
+      "optionExplanations": {
+        "A": "Frueh cảnh báo tiếp tục sẽ qua điểm không thể quay lại do va chạm dây chuyền. Rủi ro không thể đảo ngược tổn hại thuộc A.",
+        "B": "Phương án B — Holger Krag không diễn đạt đúng thông tin cần ghép ở câu này. Frueh cảnh báo tiếp tục sẽ qua điểm không thể quay lại do va chạm dây chuyền. Rủi ro không thể đảo ngược tổn hại thuộc A.",
+        "C": "Phương án C — Marlon Sorge không diễn đạt đúng thông tin cần ghép ở câu này. Frueh cảnh báo tiếp tục sẽ qua điểm không thể quay lại do va chạm dây chuyền. Rủi ro không thể đảo ngược tổn hại thuộc A.",
+        "D": "Phương án D — Moriba Jah không diễn đạt đúng thông tin cần ghép ở câu này. Frueh cảnh báo tiếp tục sẽ qua điểm không thể quay lại do va chạm dây chuyền. Rủi ro không thể đảo ngược tổn hại thuộc A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam18-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 190,
+          "end": 348,
+          "quote": "‘If we go on like this, we will reach a point of no return,’ says Carolin Frueh, an astrodynamical researcher at Purdue University in West Lafayette, Indiana.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

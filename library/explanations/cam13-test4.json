@@ -1,0 +1,931 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam13-test4",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "e95abf6803731069d1be2ae137d88a6640e38224b987163343cd45de9e77c69e",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam13-t4-p1-g1",
+      "explanation": "Clippers được đóng để vận chuyển hàng hóa; chỉ một số tàu kiêm chở khách. Vì vậy mục đích ban đầu là tàu chở khách trong nhận định bị đảo ngược: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Clippers được đóng để vận chuyển hàng hóa; chỉ một số tàu kiêm chở khách. Vì vậy mục đích ban đầu là tàu chở khách trong nhận định bị đảo ngược: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Clippers được đóng để vận chuyển hàng hóa; chỉ một số tàu kiêm chở khách. Vì vậy mục đích ban đầu là tàu chở khách trong nhận định bị đảo ngược: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Clippers được đóng để vận chuyển hàng hóa; chỉ một số tàu kiêm chở khách. Vì vậy mục đích ban đầu là tàu chở khách trong nhận định bị đảo ngược: FALSE."
+      },
+      "paraphrases": [
+        {
+          "question": "originally intended",
+          "passage": "built to"
+        },
+        {
+          "question": "passenger ships",
+          "passage": "some also took passengers"
+        }
+      ],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para2",
+          "start": 0,
+          "end": 163,
+          "quote": "The fastest commercial sailing vessels of all time were clippers, three-masted ships built to transport goods around the world, although some also took passengers.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam13-t4-p1-g1",
+      "explanation": "Tên Cutty Sark chỉ chiếc váy ngủ ngắn mà nhân vật Nannie mặc, không phải tên nhân vật trong bài thơ. Nhận định nhầm tên đồ vật với tên người nên là FALSE.",
+      "optionExplanations": {
+        "FALSE": "Tên Cutty Sark chỉ chiếc váy ngủ ngắn mà nhân vật Nannie mặc, không phải tên nhân vật trong bài thơ. Nhận định nhầm tên đồ vật với tên người nên là FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Tên Cutty Sark chỉ chiếc váy ngủ ngắn mà nhân vật Nannie mặc, không phải tên nhân vật trong bài thơ. Nhận định nhầm tên đồ vật với tên người nên là FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tên Cutty Sark chỉ chiếc váy ngủ ngắn mà nhân vật Nannie mặc, không phải tên nhân vật trong bài thơ. Nhận định nhầm tên đồ vật với tên người nên là FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 95,
+          "end": 222,
+          "quote": "Tam, a farmer, is chased by a witch called Nannie, who is wearing a ‘cutty sark’ — an old Scottish name for a short nightdress.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam13-t4-p1-g1",
+      "explanation": "Willis bảo đảm hợp đồng đặt ông vào vị thế rất có lợi. Điều này tương đương hợp đồng thiên về phía Willis, nên TRUE.",
+      "optionExplanations": {
+        "TRUE": "Willis bảo đảm hợp đồng đặt ông vào vị thế rất có lợi. Điều này tương đương hợp đồng thiên về phía Willis, nên TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Willis bảo đảm hợp đồng đặt ông vào vị thế rất có lợi. Điều này tương đương hợp đồng thiên về phía Willis, nên TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Willis bảo đảm hợp đồng đặt ông vào vị thế rất có lợi. Điều này tương đương hợp đồng thiên về phía Willis, nên TRUE."
+      },
+      "paraphrases": [
+        {
+          "question": "favoured Willis",
+          "passage": "put him in a very strong position"
+        }
+      ],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 99,
+          "end": 254,
+          "quote": "To carry out construction, Willis chose a new shipbuilding firm, Scott & Linton, and ensured that the contract with them put him in a very strong position.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam13-t4-p1-g1",
+      "explanation": "Chủ tàu kinh doanh trà giữa Trung Quốc và Anh và thiết kế Cutty Sark để đi nhanh hơn mọi tàu khác trên tuyến đó. Nhận định nêu đúng mục tiêu của ông, dù thành tích thực tế không đạt kỳ vọng.",
+      "optionExplanations": {
+        "TRUE": "Chủ tàu kinh doanh trà giữa Trung Quốc và Anh và thiết kế Cutty Sark để đi nhanh hơn mọi tàu khác trên tuyến đó. Nhận định nêu đúng mục tiêu của ông, dù thành tích thực tế không đạt kỳ vọng.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Chủ tàu kinh doanh trà giữa Trung Quốc và Anh và thiết kế Cutty Sark để đi nhanh hơn mọi tàu khác trên tuyến đó. Nhận định nêu đúng mục tiêu của ông, dù thành tích thực tế không đạt kỳ vọng.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Chủ tàu kinh doanh trà giữa Trung Quốc và Anh và thiết kế Cutty Sark để đi nhanh hơn mọi tàu khác trên tuyến đó. Nhận định nêu đúng mục tiêu của ông, dù thành tích thực tế không đạt kỳ vọng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para5",
+          "start": 0,
+          "end": 214,
+          "quote": "Willis’s company was active in the tea trade between China and Britain, where speed could bring shipowners both profits and prestige, so Cutty Sark was designed to make the journey more quickly than any other ship.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam13-t4-p1-g1",
+      "explanation": "Cutty Sark về London muộn hơn Thermopylae một tuần. Nhận định nói tàu thắng cuộc đua về London, trái với thứ tự đến trong bài nên FALSE.",
+      "optionExplanations": {
+        "FALSE": "Cutty Sark về London muộn hơn Thermopylae một tuần. Nhận định nói tàu thắng cuộc đua về London, trái với thứ tự đến trong bài nên FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Cutty Sark về London muộn hơn Thermopylae một tuần. Nhận định nói tàu thắng cuộc đua về London, trái với thứ tự đến trong bài nên FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Cutty Sark về London muộn hơn Thermopylae một tuần. Nhận định nói tàu thắng cuộc đua về London, trái với thứ tự đến trong bài nên FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para5",
+          "start": 894,
+          "end": 945,
+          "quote": "Cutty Sark reached London a week after Thermopylae.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam13-t4-p1-g1",
+      "explanation": "Tàu hơi nước dùng đường tắt qua Suez, còn tàu buồm phải đi xa hơn để có gió đại dương. Thời gian Anh–Trung Quốc của tàu hơi nước giảm khoảng hai tháng, xác nhận lợi thế tốc độ được hỏi.",
+      "optionExplanations": {
+        "TRUE": "Tàu hơi nước dùng đường tắt qua Suez, còn tàu buồm phải đi xa hơn để có gió đại dương. Thời gian Anh–Trung Quốc của tàu hơi nước giảm khoảng hai tháng, xác nhận lợi thế tốc độ được hỏi.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Tàu hơi nước dùng đường tắt qua Suez, còn tàu buồm phải đi xa hơn để có gió đại dương. Thời gian Anh–Trung Quốc của tàu hơi nước giảm khoảng hai tháng, xác nhận lợi thế tốc độ được hỏi.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tàu hơi nước dùng đường tắt qua Suez, còn tàu buồm phải đi xa hơn để có gió đại dương. Thời gian Anh–Trung Quốc của tàu hơi nước giảm khoảng hai tháng, xác nhận lợi thế tốc độ được hỏi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para6",
+          "start": 211,
+          "end": 450,
+          "quote": "While steam ships could make use of the quick, direct route between the Mediterranean and the Red Sea, the canal was of no use to sailing ships, which needed the much stronger winds of the oceans, and so had to sail a far greater distance.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para6",
+          "start": 451,
+          "end": 542,
+          "quote": "Steam ships reduced the journey time between Britain and China by approximately two months.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam13-t4-p1-g1",
+      "explanation": "Bài so sánh tuyến kênh của tàu hơi nước với tuyến đại dương bắt buộc của tàu buồm. Không cho biết tàu hơi nước có đôi khi chọn tuyến đại dương hay không; không được suy từ khả năng sử dụng kênh thành tần suất đi tuyến khác.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài so sánh tuyến kênh của tàu hơi nước với tuyến đại dương bắt buộc của tàu buồm. Không cho biết tàu hơi nước có đôi khi chọn tuyến đại dương hay không; không được suy từ khả năng sử dụng kênh thành tần suất đi tuyến khác.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài so sánh tuyến kênh của tàu hơi nước với tuyến đại dương bắt buộc của tàu buồm. Không cho biết tàu hơi nước có đôi khi chọn tuyến đại dương hay không; không được suy từ khả năng sử dụng kênh thành tần suất đi tuyến khác.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài so sánh tuyến kênh của tàu hơi nước với tuyến đại dương bắt buộc của tàu buồm. Không cho biết tàu hơi nước có đôi khi chọn tuyến đại dương hay không; không được suy từ khả năng sử dụng kênh thành tần suất đi tuyến khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para6",
+          "start": 211,
+          "end": 450,
+          "quote": "While steam ships could make use of the quick, direct route between the Mediterranean and the Red Sea, the canal was of no use to sailing ships, which needed the much stronger winds of the oceans, and so had to sail a far greater distance.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Tàu hơi nước có từng hoặc đôi khi dùng tuyến đại dương London–Trung Quốc hay không."
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam13-t4-p1-g1",
+      "explanation": "Woodget đưa tàu xuống phía nam xa hơn các thuyền trưởng trước, tới rất gần những tảng băng trôi một cách nguy hiểm. Đây chính là nguy cơ va phải băng trôi trong câu hỏi.",
+      "optionExplanations": {
+        "TRUE": "Woodget đưa tàu xuống phía nam xa hơn các thuyền trưởng trước, tới rất gần những tảng băng trôi một cách nguy hiểm. Đây chính là nguy cơ va phải băng trôi trong câu hỏi.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Woodget đưa tàu xuống phía nam xa hơn các thuyền trưởng trước, tới rất gần những tảng băng trôi một cách nguy hiểm. Đây chính là nguy cơ va phải băng trôi trong câu hỏi.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Woodget đưa tàu xuống phía nam xa hơn các thuyền trưởng trước, tới rất gần những tảng băng trôi một cách nguy hiểm. Đây chính là nguy cơ va phải băng trôi trong câu hỏi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para8",
+          "start": 122,
+          "end": 358,
+          "quote": "As a sailing ship, Cutty Sark depended on the strong trade winds of the southern hemisphere, and Woodget took her further south than any previous captain, bringing her dangerously close to icebergs off the southern tip of South America.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam13-t4-p1-g2",
+      "explanation": "Giai đoạn thành công nhất bắt đầu với việc chở len từ Australia sang Anh. Chỗ trống hỏi hàng hóa chính nên điền danh từ wool, đúng một từ.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para7",
+          "start": 369,
+          "end": 516,
+          "quote": "This marked a turnaround and the beginning of the most successful period in Cutty Sark’s working life, transporting wool from Australia to Britain.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam13-t4-p1-g2",
+      "explanation": "Ngoài vai trò thuyền trưởng, Woodget được mô tả là người định hướng hàng hải xuất sắc. Danh từ chỉ vai trò cần điền sau captain and là navigator.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para8",
+          "start": 0,
+          "end": 121,
+          "quote": "The ship’s next captain, Richard Woodget, was an excellent navigator, who got the best out of both his ship and his crew.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam13-t4-p1-g2",
+      "explanation": "Tàu tới Falmouth để sửa hư hại do một trận gió bão năm 1922. Từ chỉ nguyên nhân trong bài là gale, không phải tên cảng hay năm xảy ra.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para10",
+          "start": 0,
+          "end": 101,
+          "quote": "Badly damaged in a gale in 1922, she was put into Falmouth harbour in southwest England, for repairs.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam13-t4-p1-g2",
+      "explanation": "Dowman dùng tàu để huấn luyện và vai trò này tiếp tục sau khi ông mất; đến 1954 tàu mới được trưng bày. Sau used for cần training, không thêm ship vì giới hạn một từ.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para11",
+          "start": 0,
+          "end": 90,
+          "quote": "Dowman used Cutty Sark as a training ship, and she continued in this role after his death.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam13-t4-p1-g2",
+      "explanation": "Tàu bị cháy năm 2007 và lần nữa năm 2014. Cả hai mốc thuộc thế kỷ 21 và cùng nguyên nhân fire; đây là từ cần điền.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p1",
+          "paragraphId": "p1-para11",
+          "start": 203,
+          "end": 343,
+          "quote": "The ship suffered from fire in 2007, and again, less seriously, in 2014, but now Cutty Sark attracts a quarter of a million visitors a year.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam13-t4-p2-g1",
+      "explanation": "Đất khỏe chứa vi khuẩn, các vi sinh vật khác, thực vật phân hủy và nhiều khoáng chất. Thành phần đi cùng plant remains trong tóm tắt là minerals, giữ dạng số nhiều của nguồn.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para3",
+          "start": 254,
+          "end": 431,
+          "quote": "A single gram of healthy soil might contain 100 million bacteria, as well as other microorganisms such as viruses and fungi, living amid decomposing plants and various minerals.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam13-t4-p2-g1",
+      "explanation": "Vi sinh vật giữ carbon khi tiêu hóa xác động thực vật; lượng carbon được giữ trong đất lớn gấp ba khí quyển. Do đó chức năng liên quan khí hậu là lưu trữ carbon.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 182,
+          "end": 395,
+          "quote": "Soil is also an ally against climate change: as microorganisms within soil digest dead animals and plants, they lock in their carbon content, holding three times the amount of carbon as does the entire atmosphere.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam13-t4-p2-g1",
+      "explanation": "Đất còn trữ nước, nhờ đó ngăn thiệt hại do lũ đối với công trình và hạ tầng. Chỗ trống hỏi thứ được giữ lại nên điền water.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 396,
+          "end": 564,
+          "quote": "Soils also store water, preventing flood damage: in the UK, damage to buildings, roads and bridges from floods caused by soil degradation costs £233 million every year.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam13-t4-p2-g1",
+      "explanation": "Tác giả trực tiếp gọi agriculture là vấn đề lớn nhất: con người không hoàn trả phần cây trồng thừa nên đất mất dần dinh dưỡng. Tóm tắt hỏi hoạt động của con người gây suy thoái đất.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para6",
+          "start": 0,
+          "end": 42,
+          "quote": "Agriculture is by far the biggest problem.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam13-t4-p2-g2",
+      "explanation": "Con người thường không đưa phần cây đã thu hoạch nhưng không sử dụng trở lại đất. Dưỡng chất trong những phần đó vì vậy có thể không được hoàn trả: chọn C.",
+      "optionExplanations": {
+        "A": "Phương án A — may improve the number and quality of plants growing there. không diễn đạt đúng thông tin cần ghép ở câu này. Con người thường không đưa phần cây đã thu hoạch nhưng không sử dụng trở lại đất. Dưỡng chất trong những phần đó vì vậy có thể không được hoàn trả: chọn C.",
+        "B": "Phương án B — may contain data from up to nine countries. không diễn đạt đúng thông tin cần ghép ở câu này. Con người thường không đưa phần cây đã thu hoạch nhưng không sử dụng trở lại đất. Dưỡng chất trong những phần đó vì vậy có thể không được hoàn trả: chọn C.",
+        "C": "Con người thường không đưa phần cây đã thu hoạch nhưng không sử dụng trở lại đất. Dưỡng chất trong những phần đó vì vậy có thể không được hoàn trả: chọn C.",
+        "D": "Phương án D — may help governments to be more aware of soil-related issues. không diễn đạt đúng thông tin cần ghép ở câu này. Con người thường không đưa phần cây đã thu hoạch nhưng không sử dụng trở lại đất. Dưỡng chất trong những phần đó vì vậy có thể không được hoàn trả: chọn C.",
+        "E": "Phương án E — may cause damage to different aspects of the environment. không diễn đạt đúng thông tin cần ghép ở câu này. Con người thường không đưa phần cây đã thu hoạch nhưng không sử dụng trở lại đất. Dưỡng chất trong những phần đó vì vậy có thể không được hoàn trả: chọn C.",
+        "F": "Phương án F — may be better for use at a global level. không diễn đạt đúng thông tin cần ghép ở câu này. Con người thường không đưa phần cây đã thu hoạch nhưng không sử dụng trở lại đất. Dưỡng chất trong những phần đó vì vậy có thể không được hoàn trả: chọn C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para6",
+          "start": 200,
+          "end": 346,
+          "quote": "Humans tend not to return unused parts of harvested crops directly to the soil to enrich it, meaning that the soil gradually becomes less fertile.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam13-t4-p2-g2",
+      "explanation": "Phân bón tổng hợp gây ô nhiễm khí quyển và sông, đồng thời làm đất chua và mặn. Hậu quả tác động nhiều bộ phận môi trường, đúng phương án E.",
+      "optionExplanations": {
+        "A": "Phương án A — may improve the number and quality of plants growing there. không diễn đạt đúng thông tin cần ghép ở câu này. Phân bón tổng hợp gây ô nhiễm khí quyển và sông, đồng thời làm đất chua và mặn. Hậu quả tác động nhiều bộ phận môi trường, đúng phương án E.",
+        "B": "Phương án B — may contain data from up to nine countries. không diễn đạt đúng thông tin cần ghép ở câu này. Phân bón tổng hợp gây ô nhiễm khí quyển và sông, đồng thời làm đất chua và mặn. Hậu quả tác động nhiều bộ phận môi trường, đúng phương án E.",
+        "C": "Phương án C — may not be put back into the soil. không diễn đạt đúng thông tin cần ghép ở câu này. Phân bón tổng hợp gây ô nhiễm khí quyển và sông, đồng thời làm đất chua và mặn. Hậu quả tác động nhiều bộ phận môi trường, đúng phương án E.",
+        "D": "Phương án D — may help governments to be more aware of soil-related issues. không diễn đạt đúng thông tin cần ghép ở câu này. Phân bón tổng hợp gây ô nhiễm khí quyển và sông, đồng thời làm đất chua và mặn. Hậu quả tác động nhiều bộ phận môi trường, đúng phương án E.",
+        "E": "Phân bón tổng hợp gây ô nhiễm khí quyển và sông, đồng thời làm đất chua và mặn. Hậu quả tác động nhiều bộ phận môi trường, đúng phương án E.",
+        "F": "Phương án F — may be better for use at a global level. không diễn đạt đúng thông tin cần ghép ở câu này. Phân bón tổng hợp gây ô nhiễm khí quyển và sông, đồng thời làm đất chua và mặn. Hậu quả tác động nhiều bộ phận môi trường, đúng phương án E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para8",
+          "start": 83,
+          "end": 238,
+          "quote": "Chemical fertilisers can release polluting nitrous oxide into the atmosphere and excess is often washed away with the rain, releasing nitrogen into rivers.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para8",
+          "start": 239,
+          "end": 411,
+          "quote": "More recently, we have found that indiscriminate use of fertilisers hurts the soil itself, turning it acidic and salty, and degrading the soil they are supposed to nourish.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam13-t4-p2-g2",
+      "explanation": "Thử nghiệm hỗn hợp Floris tạo cây khỏe và rễ mạnh; các ô đối chứng chỉ có ít cây nhỏ yếu. So sánh này cho thấy cải thiện cả số lượng lẫn chất lượng cây, khớp A.",
+      "optionExplanations": {
+        "A": "Thử nghiệm hỗn hợp Floris tạo cây khỏe và rễ mạnh; các ô đối chứng chỉ có ít cây nhỏ yếu. So sánh này cho thấy cải thiện cả số lượng lẫn chất lượng cây, khớp A.",
+        "B": "Phương án B — may contain data from up to nine countries. không diễn đạt đúng thông tin cần ghép ở câu này. Thử nghiệm hỗn hợp Floris tạo cây khỏe và rễ mạnh; các ô đối chứng chỉ có ít cây nhỏ yếu. So sánh này cho thấy cải thiện cả số lượng lẫn chất lượng cây, khớp A.",
+        "C": "Phương án C — may not be put back into the soil. không diễn đạt đúng thông tin cần ghép ở câu này. Thử nghiệm hỗn hợp Floris tạo cây khỏe và rễ mạnh; các ô đối chứng chỉ có ít cây nhỏ yếu. So sánh này cho thấy cải thiện cả số lượng lẫn chất lượng cây, khớp A.",
+        "D": "Phương án D — may help governments to be more aware of soil-related issues. không diễn đạt đúng thông tin cần ghép ở câu này. Thử nghiệm hỗn hợp Floris tạo cây khỏe và rễ mạnh; các ô đối chứng chỉ có ít cây nhỏ yếu. So sánh này cho thấy cải thiện cả số lượng lẫn chất lượng cây, khớp A.",
+        "E": "Phương án E — may cause damage to different aspects of the environment. không diễn đạt đúng thông tin cần ghép ở câu này. Thử nghiệm hỗn hợp Floris tạo cây khỏe và rễ mạnh; các ô đối chứng chỉ có ít cây nhỏ yếu. So sánh này cho thấy cải thiện cả số lượng lẫn chất lượng cây, khớp A.",
+        "F": "Phương án F — may be better for use at a global level. không diễn đạt đúng thông tin cần ghép ở câu này. Thử nghiệm hỗn hợp Floris tạo cây khỏe và rễ mạnh; các ô đối chứng chỉ có ít cây nhỏ yếu. So sánh này cho thấy cải thiện cả số lượng lẫn chất lượng cây, khớp A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para9",
+          "start": 507,
+          "end": 701,
+          "quote": "When they applied Floris's mix to the desert-like test plots, a good crop of plants emerged that were not just healthy at the surface, but had roots strong enough to pierce dirt as hard as rock.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam13-t4-p2-g2",
+      "explanation": "Mục tiêu không suy thoái đất ròng được đề xuất vì dễ hiểu với nhà hoạch định chính sách và công chúng, giúp định hướng kỳ vọng và hành động. Nó làm chính phủ nhận thức rõ vấn đề đất: D.",
+      "optionExplanations": {
+        "A": "Phương án A — may improve the number and quality of plants growing there. không diễn đạt đúng thông tin cần ghép ở câu này. Mục tiêu không suy thoái đất ròng được đề xuất vì dễ hiểu với nhà hoạch định chính sách và công chúng, giúp định hướng kỳ vọng và hành động. Nó làm chính phủ nhận thức rõ vấn đề đất: D.",
+        "B": "Phương án B — may contain data from up to nine countries. không diễn đạt đúng thông tin cần ghép ở câu này. Mục tiêu không suy thoái đất ròng được đề xuất vì dễ hiểu với nhà hoạch định chính sách và công chúng, giúp định hướng kỳ vọng và hành động. Nó làm chính phủ nhận thức rõ vấn đề đất: D.",
+        "C": "Phương án C — may not be put back into the soil. không diễn đạt đúng thông tin cần ghép ở câu này. Mục tiêu không suy thoái đất ròng được đề xuất vì dễ hiểu với nhà hoạch định chính sách và công chúng, giúp định hướng kỳ vọng và hành động. Nó làm chính phủ nhận thức rõ vấn đề đất: D.",
+        "D": "Mục tiêu không suy thoái đất ròng được đề xuất vì dễ hiểu với nhà hoạch định chính sách và công chúng, giúp định hướng kỳ vọng và hành động. Nó làm chính phủ nhận thức rõ vấn đề đất: D.",
+        "E": "Phương án E — may cause damage to different aspects of the environment. không diễn đạt đúng thông tin cần ghép ở câu này. Mục tiêu không suy thoái đất ròng được đề xuất vì dễ hiểu với nhà hoạch định chính sách và công chúng, giúp định hướng kỳ vọng và hành động. Nó làm chính phủ nhận thức rõ vấn đề đất: D.",
+        "F": "Phương án F — may be better for use at a global level. không diễn đạt đúng thông tin cần ghép ở câu này. Mục tiêu không suy thoái đất ròng được đề xuất vì dễ hiểu với nhà hoạch định chính sách và công chúng, giúp định hướng kỳ vọng và hành động. Nó làm chính phủ nhận thức rõ vấn đề đất: D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para11",
+          "start": 395,
+          "end": 519,
+          "quote": "Like the idea of carbon neutrality, it is an easily understood target that can help shape expectations and encourage action.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam13-t4-p2-g3",
+      "explanation": "Phần E kể Floris làm nghề chăm cây và nhận ra muốn cây phát triển thì phải chăm đất. Mong muốn cây khỏe là động lực cá nhân dẫn tới hỗn hợp cải tạo đất, đúng chi tiết cần tìm.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần E kể Floris làm nghề chăm cây và nhận ra muốn cây phát triển thì phải chăm đất. Mong muốn cây khỏe là động lực cá nhân dẫn tới hỗn hợp cải tạo đất, đúng chi tiết cần tìm.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần E kể Floris làm nghề chăm cây và nhận ra muốn cây phát triển thì phải chăm đất. Mong muốn cây khỏe là động lực cá nhân dẫn tới hỗn hợp cải tạo đất, đúng chi tiết cần tìm.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần E kể Floris làm nghề chăm cây và nhận ra muốn cây phát triển thì phải chăm đất. Mong muốn cây khỏe là động lực cá nhân dẫn tới hỗn hợp cải tạo đất, đúng chi tiết cần tìm.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần E kể Floris làm nghề chăm cây và nhận ra muốn cây phát triển thì phải chăm đất. Mong muốn cây khỏe là động lực cá nhân dẫn tới hỗn hợp cải tạo đất, đúng chi tiết cần tìm.",
+        "E": "Phần E kể Floris làm nghề chăm cây và nhận ra muốn cây phát triển thì phải chăm đất. Mong muốn cây khỏe là động lực cá nhân dẫn tới hỗn hợp cải tạo đất, đúng chi tiết cần tìm.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần E kể Floris làm nghề chăm cây và nhận ra muốn cây phát triển thì phải chăm đất. Mong muốn cây khỏe là động lực cá nhân dẫn tới hỗn hợp cải tạo đất, đúng chi tiết cần tìm.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần E kể Floris làm nghề chăm cây và nhận ra muốn cây phát triển thì phải chăm đất. Mong muốn cây khỏe là động lực cá nhân dẫn tới hỗn hợp cải tạo đất, đúng chi tiết cần tìm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para9",
+          "start": 195,
+          "end": 374,
+          "quote": "He came to realise that the best way to ensure his trees flourished was to take care of the soil, and has developed a cocktail of beneficial bacteria, fungi and humus* to do this.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam13-t4-p2-g3",
+      "explanation": "Phần C giải thích chu trình tự nhiên: cây lấy dinh dưỡng khi lớn, rồi trả lại đất khi chết và phân hủy. Đây là cách đất được duy trì trước khi hoạt động canh tác làm gián đoạn chu trình.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích chu trình tự nhiên: cây lấy dinh dưỡng khi lớn, rồi trả lại đất khi chết và phân hủy. Đây là cách đất được duy trì trước khi hoạt động canh tác làm gián đoạn chu trình.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích chu trình tự nhiên: cây lấy dinh dưỡng khi lớn, rồi trả lại đất khi chết và phân hủy. Đây là cách đất được duy trì trước khi hoạt động canh tác làm gián đoạn chu trình.",
+        "C": "Phần C giải thích chu trình tự nhiên: cây lấy dinh dưỡng khi lớn, rồi trả lại đất khi chết và phân hủy. Đây là cách đất được duy trì trước khi hoạt động canh tác làm gián đoạn chu trình.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích chu trình tự nhiên: cây lấy dinh dưỡng khi lớn, rồi trả lại đất khi chết và phân hủy. Đây là cách đất được duy trì trước khi hoạt động canh tác làm gián đoạn chu trình.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích chu trình tự nhiên: cây lấy dinh dưỡng khi lớn, rồi trả lại đất khi chết và phân hủy. Đây là cách đất được duy trì trước khi hoạt động canh tác làm gián đoạn chu trình.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích chu trình tự nhiên: cây lấy dinh dưỡng khi lớn, rồi trả lại đất khi chết và phân hủy. Đây là cách đất được duy trì trước khi hoạt động canh tác làm gián đoạn chu trình.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích chu trình tự nhiên: cây lấy dinh dưỡng khi lớn, rồi trả lại đất khi chết và phân hủy. Đây là cách đất được duy trì trước khi hoạt động canh tác làm gián đoạn chu trình."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para6",
+          "start": 43,
+          "end": 199,
+          "quote": "In the wild, when plants grow they remove nutrients from the soil, but then when the plants die and decay these nutrients are returned directly to the soil.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam13-t4-p2-g3",
+      "explanation": "Phần F liệt kê khảo sát thực địa, drone, ảnh vệ tinh và phân tích phòng thí nghiệm. Đây là nhiều phương pháp thu thập dữ liệu đất, đúng yêu cầu câu hỏi.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần F liệt kê khảo sát thực địa, drone, ảnh vệ tinh và phân tích phòng thí nghiệm. Đây là nhiều phương pháp thu thập dữ liệu đất, đúng yêu cầu câu hỏi.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần F liệt kê khảo sát thực địa, drone, ảnh vệ tinh và phân tích phòng thí nghiệm. Đây là nhiều phương pháp thu thập dữ liệu đất, đúng yêu cầu câu hỏi.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần F liệt kê khảo sát thực địa, drone, ảnh vệ tinh và phân tích phòng thí nghiệm. Đây là nhiều phương pháp thu thập dữ liệu đất, đúng yêu cầu câu hỏi.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần F liệt kê khảo sát thực địa, drone, ảnh vệ tinh và phân tích phòng thí nghiệm. Đây là nhiều phương pháp thu thập dữ liệu đất, đúng yêu cầu câu hỏi.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần F liệt kê khảo sát thực địa, drone, ảnh vệ tinh và phân tích phòng thí nghiệm. Đây là nhiều phương pháp thu thập dữ liệu đất, đúng yêu cầu câu hỏi.",
+        "F": "Phần F liệt kê khảo sát thực địa, drone, ảnh vệ tinh và phân tích phòng thí nghiệm. Đây là nhiều phương pháp thu thập dữ liệu đất, đúng yêu cầu câu hỏi.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần F liệt kê khảo sát thực địa, drone, ảnh vệ tinh và phân tích phòng thí nghiệm. Đây là nhiều phương pháp thu thập dữ liệu đất, đúng yêu cầu câu hỏi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para10",
+          "start": 419,
+          "end": 666,
+          "quote": "Researchers from nine countries are working together to create a map linked to a database that can be fed measurements from field surveys, drone surveys, satellite imagery, lab analyses and so on to provide real-time data on the state of the soil.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam13-t4-p2-g3",
+      "explanation": "Phần G đề nghị lập ngay những vùng bảo vệ cho đất đang nguy cấp. Đó là biện pháp bảo tồn trong tương lai gần, không phải dự án lập bản đồ toàn cầu ở phần F.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đề nghị lập ngay những vùng bảo vệ cho đất đang nguy cấp. Đó là biện pháp bảo tồn trong tương lai gần, không phải dự án lập bản đồ toàn cầu ở phần F.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đề nghị lập ngay những vùng bảo vệ cho đất đang nguy cấp. Đó là biện pháp bảo tồn trong tương lai gần, không phải dự án lập bản đồ toàn cầu ở phần F.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đề nghị lập ngay những vùng bảo vệ cho đất đang nguy cấp. Đó là biện pháp bảo tồn trong tương lai gần, không phải dự án lập bản đồ toàn cầu ở phần F.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đề nghị lập ngay những vùng bảo vệ cho đất đang nguy cấp. Đó là biện pháp bảo tồn trong tương lai gần, không phải dự án lập bản đồ toàn cầu ở phần F.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đề nghị lập ngay những vùng bảo vệ cho đất đang nguy cấp. Đó là biện pháp bảo tồn trong tương lai gần, không phải dự án lập bản đồ toàn cầu ở phần F.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đề nghị lập ngay những vùng bảo vệ cho đất đang nguy cấp. Đó là biện pháp bảo tồn trong tương lai gần, không phải dự án lập bản đồ toàn cầu ở phần F.",
+        "G": "Phần G đề nghị lập ngay những vùng bảo vệ cho đất đang nguy cấp. Đó là biện pháp bảo tồn trong tương lai gần, không phải dự án lập bản đồ toàn cầu ở phần F."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para12",
+          "start": 46,
+          "end": 147,
+          "quote": "Several researchers are agitating for the immediate creation of protected zones for endangered soils.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam13-t4-p2-g3",
+      "explanation": "Phần F nêu chưa có hệ thống phân loại đất quốc tế được đồng thuận. Thiếu chuẩn chung làm khó việc tạo bức tranh tổng thể về loại đất và vấn đề của chúng.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu chưa có hệ thống phân loại đất quốc tế được đồng thuận. Thiếu chuẩn chung làm khó việc tạo bức tranh tổng thể về loại đất và vấn đề của chúng.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu chưa có hệ thống phân loại đất quốc tế được đồng thuận. Thiếu chuẩn chung làm khó việc tạo bức tranh tổng thể về loại đất và vấn đề của chúng.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu chưa có hệ thống phân loại đất quốc tế được đồng thuận. Thiếu chuẩn chung làm khó việc tạo bức tranh tổng thể về loại đất và vấn đề của chúng.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu chưa có hệ thống phân loại đất quốc tế được đồng thuận. Thiếu chuẩn chung làm khó việc tạo bức tranh tổng thể về loại đất và vấn đề của chúng.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu chưa có hệ thống phân loại đất quốc tế được đồng thuận. Thiếu chuẩn chung làm khó việc tạo bức tranh tổng thể về loại đất và vấn đề của chúng.",
+        "F": "Phần F nêu chưa có hệ thống phân loại đất quốc tế được đồng thuận. Thiếu chuẩn chung làm khó việc tạo bức tranh tổng thể về loại đất và vấn đề của chúng.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu chưa có hệ thống phân loại đất quốc tế được đồng thuận. Thiếu chuẩn chung làm khó việc tạo bức tranh tổng thể về loại đất và vấn đề của chúng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p2",
+          "paragraphId": "p2-para10",
+          "start": 245,
+          "end": 321,
+          "quote": "For one thing, there is no agreed international system for classifying soil.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam13-t4-p3-g1",
+      "explanation": "Người viết phê phán các nhà tâm lý học tích cực bỏ qua nền triết học phong phú và thiếu hiểu biết lịch sử tư tưởng. Vì thế D mô tả đúng thái độ phê bình đối với sự thiếu hiểu biết này.",
+      "optionExplanations": {
+        "A": "Họ theo dấu Bentham, không bác bỏ ông. Đối tượng bị họ gạt đi là truyền thống suy tư đạo đức rộng hơn.",
+        "B": "Bài nói họ biết rất ít về Bentham, không phải nghiên cứu ông quá kỹ rồi bị ảnh hưởng quá mức.",
+        "C": "Những từ crude và simple-minded thể hiện phê phán; người viết không ca ngợi một tiếp cận mới mẻ.",
+        "D": "Oblivious và illiterate in the history of ideas cho thấy họ không hiểu những ý tưởng lẽ ra cần cân nhắc."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para4",
+          "start": 111,
+          "end": 376,
+          "quote": "Those who think in this way are oblivious to the vast philosophical literature in which the meaning and value of happiness have been explored and questioned, and write as if nothing of any importance had been thought on the subject until it came to their attention.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam13-t4-p3-g1",
+      "explanation": "Aristotle gắn hạnh phúc với sự tự hoàn thiện, đối lập cách Bentham thu hẹp nó thành khoái lạc và không đau đớn. Ví dụ nhằm cho thấy hạnh phúc có thể rộng hơn định nghĩa của Bentham: A.",
+      "optionExplanations": {
+        "A": "Sự tự hoàn thiện là cách hiểu khác với chỉ pleasure và absence of pain.",
+        "B": "Đoạn văn so sánh cách hiểu hạnh phúc, không khẳng định nó không nên là mục tiêu chính.",
+        "C": "Không có kết luận con người không nên đấu tranh vì hạnh phúc.",
+        "D": "Trọng tâm ví dụ là nội hàm hạnh phúc, không phải chứng minh khái niệm này cụ thể thay vì trừu tượng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para4",
+          "start": 607,
+          "end": 886,
+          "quote": "The Greek philosopher Aristotle may have identified happiness with self-realisation in the 4th century BC, and thinkers throughout the ages may have struggled to reconcile the pursuit of happiness with other human values, but for Bentham all this was mere metaphysics or fiction.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam13-t4-p3-g1",
+      "explanation": "Davies nói phép quy hạnh phúc ra tiền tạo tiền đề cho sự đan xen nghiên cứu tâm lý và chủ nghĩa tư bản, định hình kinh doanh thế kỷ 20. Ý nghĩa nằm ở liên hệ tâm lý với hoạt động kinh tế: B.",
+      "optionExplanations": {
+        "A": "Bài không gọi đây là phép đo hạnh phúc thành công đầu tiên; điều được nhấn mạnh là hệ quả đối với kinh doanh.",
+        "B": "Đoạn kết nối psychological research với capitalism và business practices, khớp liên hệ công việc/kinh tế với tâm lý.",
+        "C": "Không nói đây là nghiên cứu tâm lý thành công đầu tiên.",
+        "D": "Người tiêu dùng xuất hiện trong ví dụ về giá, nhưng tác giả không bàn quyền của họ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para8",
+          "start": 568,
+          "end": 785,
+          "quote": "By associating money so closely to inner experience, Davies writes, Bentham 'set the stage for the entangling of psychological research and capitalism that would shape the business practices of the twentieth century'.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam13-t4-p3-g2",
+      "explanation": "Hệ thống conversation tubes nối các cơ quan chính phủ để trao đổi thông tin. Chức năng cần cải thiện là giao tiếp, nên chọn F. communication.",
+      "optionExplanations": {
+        "A": "Phương án A — measurement không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống conversation tubes nối các cơ quan chính phủ để trao đổi thông tin. Chức năng cần cải thiện là giao tiếp, nên chọn F. communication.",
+        "B": "Phương án B — security không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống conversation tubes nối các cơ quan chính phủ để trao đổi thông tin. Chức năng cần cải thiện là giao tiếp, nên chọn F. communication.",
+        "C": "Phương án C — implementation không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống conversation tubes nối các cơ quan chính phủ để trao đổi thông tin. Chức năng cần cải thiện là giao tiếp, nên chọn F. communication.",
+        "D": "Phương án D — profits không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống conversation tubes nối các cơ quan chính phủ để trao đổi thông tin. Chức năng cần cải thiện là giao tiếp, nên chọn F. communication.",
+        "E": "Phương án E — observation không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống conversation tubes nối các cơ quan chính phủ để trao đổi thông tin. Chức năng cần cải thiện là giao tiếp, nên chọn F. communication.",
+        "F": "Hệ thống conversation tubes nối các cơ quan chính phủ để trao đổi thông tin. Chức năng cần cải thiện là giao tiếp, nên chọn F. communication.",
+        "G": "Phương án G — preservation không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống conversation tubes nối các cơ quan chính phủ để trao đổi thông tin. Chức năng cần cải thiện là giao tiếp, nên chọn F. communication."
+      },
+      "paraphrases": [
+        {
+          "question": "improve communication",
+          "passage": "departments ... linked together through ... conversation tubes"
+        }
+      ],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para5",
+          "start": 533,
+          "end": 783,
+          "quote": "In the 1790s, he wrote to the Home Office suggesting that the departments of government be linked together through a set of 'conversation tubes', and to the Bank of England with a design for a printing device that could produce unforgeable banknotes.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam13-t4-p3-g2",
+      "explanation": "Thiết bị in tạo banknotes không thể làm giả. Đặc tính chống giả cải thiện tính bảo mật tiền giấy, nên chọn B. security; không phải tăng lợi nhuận hay triển khai một kế hoạch.",
+      "optionExplanations": {
+        "A": "Phương án A — measurement không diễn đạt đúng thông tin cần ghép ở câu này. Thiết bị in tạo banknotes không thể làm giả. Đặc tính chống giả cải thiện tính bảo mật tiền giấy, nên chọn B. security; không phải tăng lợi nhuận hay triển khai một kế hoạch.",
+        "B": "Thiết bị in tạo banknotes không thể làm giả. Đặc tính chống giả cải thiện tính bảo mật tiền giấy, nên chọn B. security; không phải tăng lợi nhuận hay triển khai một kế hoạch.",
+        "C": "Phương án C — implementation không diễn đạt đúng thông tin cần ghép ở câu này. Thiết bị in tạo banknotes không thể làm giả. Đặc tính chống giả cải thiện tính bảo mật tiền giấy, nên chọn B. security; không phải tăng lợi nhuận hay triển khai một kế hoạch.",
+        "D": "Phương án D — profits không diễn đạt đúng thông tin cần ghép ở câu này. Thiết bị in tạo banknotes không thể làm giả. Đặc tính chống giả cải thiện tính bảo mật tiền giấy, nên chọn B. security; không phải tăng lợi nhuận hay triển khai một kế hoạch.",
+        "E": "Phương án E — observation không diễn đạt đúng thông tin cần ghép ở câu này. Thiết bị in tạo banknotes không thể làm giả. Đặc tính chống giả cải thiện tính bảo mật tiền giấy, nên chọn B. security; không phải tăng lợi nhuận hay triển khai một kế hoạch.",
+        "F": "Phương án F — communication không diễn đạt đúng thông tin cần ghép ở câu này. Thiết bị in tạo banknotes không thể làm giả. Đặc tính chống giả cải thiện tính bảo mật tiền giấy, nên chọn B. security; không phải tăng lợi nhuận hay triển khai một kế hoạch.",
+        "G": "Phương án G — preservation không diễn đạt đúng thông tin cần ghép ở câu này. Thiết bị in tạo banknotes không thể làm giả. Đặc tính chống giả cải thiện tính bảo mật tiền giấy, nên chọn B. security; không phải tăng lợi nhuận hay triển khai một kế hoạch."
+      },
+      "paraphrases": [
+        {
+          "question": "increase security",
+          "passage": "produce unforgeable banknotes"
+        }
+      ],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para5",
+          "start": 533,
+          "end": 783,
+          "quote": "In the 1790s, he wrote to the Home Office suggesting that the departments of government be linked together through a set of 'conversation tubes', and to the Bank of England with a design for a printing device that could produce unforgeable banknotes.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam13-t4-p3-g2",
+      "explanation": "Frigidarium giữ thịt, cá, rau quả tươi. Đó là bảo quản thực phẩm, tương ứng G. preservation, không phải quan sát hoặc đo lường.",
+      "optionExplanations": {
+        "A": "Phương án A — measurement không diễn đạt đúng thông tin cần ghép ở câu này. Frigidarium giữ thịt, cá, rau quả tươi. Đó là bảo quản thực phẩm, tương ứng G. preservation, không phải quan sát hoặc đo lường.",
+        "B": "Phương án B — security không diễn đạt đúng thông tin cần ghép ở câu này. Frigidarium giữ thịt, cá, rau quả tươi. Đó là bảo quản thực phẩm, tương ứng G. preservation, không phải quan sát hoặc đo lường.",
+        "C": "Phương án C — implementation không diễn đạt đúng thông tin cần ghép ở câu này. Frigidarium giữ thịt, cá, rau quả tươi. Đó là bảo quản thực phẩm, tương ứng G. preservation, không phải quan sát hoặc đo lường.",
+        "D": "Phương án D — profits không diễn đạt đúng thông tin cần ghép ở câu này. Frigidarium giữ thịt, cá, rau quả tươi. Đó là bảo quản thực phẩm, tương ứng G. preservation, không phải quan sát hoặc đo lường.",
+        "E": "Phương án E — observation không diễn đạt đúng thông tin cần ghép ở câu này. Frigidarium giữ thịt, cá, rau quả tươi. Đó là bảo quản thực phẩm, tương ứng G. preservation, không phải quan sát hoặc đo lường.",
+        "F": "Phương án F — communication không diễn đạt đúng thông tin cần ghép ở câu này. Frigidarium giữ thịt, cá, rau quả tươi. Đó là bảo quản thực phẩm, tương ứng G. preservation, không phải quan sát hoặc đo lường.",
+        "G": "Frigidarium giữ thịt, cá, rau quả tươi. Đó là bảo quản thực phẩm, tương ứng G. preservation, không phải quan sát hoặc đo lường."
+      },
+      "paraphrases": [
+        {
+          "question": "preservation of food",
+          "passage": "keep provisions ... fresh"
+        }
+      ],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para5",
+          "start": 784,
+          "end": 887,
+          "quote": "He drew up plans for a 'frigidarium' to keep provisions such as meat, fish, fruit and vegetables fresh.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam13-t4-p3-g2",
+      "explanation": "Thiết kế Panopticon khiến tù nhân luôn trong tầm nhìn của lính gác. Cho phép nhìn thấy liên tục tương đương observation, nên chọn E.",
+      "optionExplanations": {
+        "A": "Phương án A — measurement không diễn đạt đúng thông tin cần ghép ở câu này. Thiết kế Panopticon khiến tù nhân luôn trong tầm nhìn của lính gác. Cho phép nhìn thấy liên tục tương đương observation, nên chọn E.",
+        "B": "Phương án B — security không diễn đạt đúng thông tin cần ghép ở câu này. Thiết kế Panopticon khiến tù nhân luôn trong tầm nhìn của lính gác. Cho phép nhìn thấy liên tục tương đương observation, nên chọn E.",
+        "C": "Phương án C — implementation không diễn đạt đúng thông tin cần ghép ở câu này. Thiết kế Panopticon khiến tù nhân luôn trong tầm nhìn của lính gác. Cho phép nhìn thấy liên tục tương đương observation, nên chọn E.",
+        "D": "Phương án D — profits không diễn đạt đúng thông tin cần ghép ở câu này. Thiết kế Panopticon khiến tù nhân luôn trong tầm nhìn của lính gác. Cho phép nhìn thấy liên tục tương đương observation, nên chọn E.",
+        "E": "Thiết kế Panopticon khiến tù nhân luôn trong tầm nhìn của lính gác. Cho phép nhìn thấy liên tục tương đương observation, nên chọn E.",
+        "F": "Phương án F — communication không diễn đạt đúng thông tin cần ghép ở câu này. Thiết kế Panopticon khiến tù nhân luôn trong tầm nhìn của lính gác. Cho phép nhìn thấy liên tục tương đương observation, nên chọn E.",
+        "G": "Phương án G — preservation không diễn đạt đúng thông tin cần ghép ở câu này. Thiết kế Panopticon khiến tù nhân luôn trong tầm nhìn của lính gác. Cho phép nhìn thấy liên tục tương đương observation, nên chọn E."
+      },
+      "paraphrases": [
+        {
+          "question": "observation of prisoners",
+          "passage": "visible at all times to the guards"
+        }
+      ],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para5",
+          "start": 888,
+          "end": 1083,
+          "quote": "His celebrated design for a prison to be known as a 'Panopticon', in which prisoners would be kept in solitary confinement while being visible at all times to the guards, was very nearly adopted.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam13-t4-p3-g2",
+      "explanation": "Bentham đề xuất đo mạch hoặc dùng tiền làm chuẩn để định lượng hạnh phúc. Hai cách này là phương pháp measurement, nên chọn A, không phải mục đích lợi nhuận.",
+      "optionExplanations": {
+        "A": "Bentham đề xuất đo mạch hoặc dùng tiền làm chuẩn để định lượng hạnh phúc. Hai cách này là phương pháp measurement, nên chọn A, không phải mục đích lợi nhuận.",
+        "B": "Phương án B — security không diễn đạt đúng thông tin cần ghép ở câu này. Bentham đề xuất đo mạch hoặc dùng tiền làm chuẩn để định lượng hạnh phúc. Hai cách này là phương pháp measurement, nên chọn A, không phải mục đích lợi nhuận.",
+        "C": "Phương án C — implementation không diễn đạt đúng thông tin cần ghép ở câu này. Bentham đề xuất đo mạch hoặc dùng tiền làm chuẩn để định lượng hạnh phúc. Hai cách này là phương pháp measurement, nên chọn A, không phải mục đích lợi nhuận.",
+        "D": "Phương án D — profits không diễn đạt đúng thông tin cần ghép ở câu này. Bentham đề xuất đo mạch hoặc dùng tiền làm chuẩn để định lượng hạnh phúc. Hai cách này là phương pháp measurement, nên chọn A, không phải mục đích lợi nhuận.",
+        "E": "Phương án E — observation không diễn đạt đúng thông tin cần ghép ở câu này. Bentham đề xuất đo mạch hoặc dùng tiền làm chuẩn để định lượng hạnh phúc. Hai cách này là phương pháp measurement, nên chọn A, không phải mục đích lợi nhuận.",
+        "F": "Phương án F — communication không diễn đạt đúng thông tin cần ghép ở câu này. Bentham đề xuất đo mạch hoặc dùng tiền làm chuẩn để định lượng hạnh phúc. Hai cách này là phương pháp measurement, nên chọn A, không phải mục đích lợi nhuận.",
+        "G": "Phương án G — preservation không diễn đạt đúng thông tin cần ghép ở câu này. Bentham đề xuất đo mạch hoặc dùng tiền làm chuẩn để định lượng hạnh phúc. Hai cách này là phương pháp measurement, nên chọn A, không phải mục đích lợi nhuận."
+      },
+      "paraphrases": [
+        {
+          "question": "measurement",
+          "passage": "quantified / quantification"
+        }
+      ],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para8",
+          "start": 58,
+          "end": 185,
+          "quote": "If happiness is to be regarded as a science, it has to be measured, and Bentham suggested two ways in which this might be done.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam13-t4-p3-g3",
+      "explanation": "Người viết đánh giá cuốn sách đem lại nhiều điều thú vị về vấn đề kinh tế được diễn giải như vấn đề tâm lý, đồng thời nêu ảnh hưởng lên quản trị và quảng cáo. Đây là lời khen về mối liên hệ tâm lý–kinh tế, nên YES.",
+      "optionExplanations": {
+        "YES": "Người viết đánh giá cuốn sách đem lại nhiều điều thú vị về vấn đề kinh tế được diễn giải như vấn đề tâm lý, đồng thời nêu ảnh hưởng lên quản trị và quảng cáo. Đây là lời khen về mối liên hệ tâm lý–kinh tế, nên YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Người viết đánh giá cuốn sách đem lại nhiều điều thú vị về vấn đề kinh tế được diễn giải như vấn đề tâm lý, đồng thời nêu ảnh hưởng lên quản trị và quảng cáo. Đây là lời khen về mối liên hệ tâm lý–kinh tế, nên YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Người viết đánh giá cuốn sách đem lại nhiều điều thú vị về vấn đề kinh tế được diễn giải như vấn đề tâm lý, đồng thời nêu ảnh hưởng lên quản trị và quảng cáo. Đây là lời khen về mối liên hệ tâm lý–kinh tế, nên YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para9",
+          "start": 110,
+          "end": 230,
+          "quote": "We learn much that is interesting about how economic problems are being redefined and treated as psychological maladies.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam13-t4-p3-g3",
+      "explanation": "Đoạn văn bàn các cách định lượng hạnh phúc, nhưng không so sánh độ khó đo các cảm xúc khác nhau. Từ việc có phép đo không thể suy ra cảm xúc nào dễ hoặc khó đo hơn.",
+      "optionExplanations": {
+        "NOT GIVEN": "Đoạn văn bàn các cách định lượng hạnh phúc, nhưng không so sánh độ khó đo các cảm xúc khác nhau. Từ việc có phép đo không thể suy ra cảm xúc nào dễ hoặc khó đo hơn.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Đoạn văn bàn các cách định lượng hạnh phúc, nhưng không so sánh độ khó đo các cảm xúc khác nhau. Từ việc có phép đo không thể suy ra cảm xúc nào dễ hoặc khó đo hơn.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Đoạn văn bàn các cách định lượng hạnh phúc, nhưng không so sánh độ khó đo các cảm xúc khác nhau. Từ việc có phép đo không thể suy ra cảm xúc nào dễ hoặc khó đo hơn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para8",
+          "start": 58,
+          "end": 185,
+          "quote": "If happiness is to be regarded as a science, it has to be measured, and Bentham suggested two ways in which this might be done.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "So sánh mức độ khó đo giữa các loại cảm xúc."
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam13-t4-p3-g3",
+      "explanation": "Đến năm 1915 Watson chưa nghiên cứu một người nào; thí nghiệm của ông chỉ giới hạn ở chuột trắng. Điều này mâu thuẫn trực tiếp với nhận định đã có nghiên cứu trên người hỗ trợ ý tưởng trước 1915: NO.",
+      "optionExplanations": {
+        "NO": "Đến năm 1915 Watson chưa nghiên cứu một người nào; thí nghiệm của ông chỉ giới hạn ở chuột trắng. Điều này mâu thuẫn trực tiếp với nhận định đã có nghiên cứu trên người hỗ trợ ý tưởng trước 1915: NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Đến năm 1915 Watson chưa nghiên cứu một người nào; thí nghiệm của ông chỉ giới hạn ở chuột trắng. Điều này mâu thuẫn trực tiếp với nhận định đã có nghiên cứu trên người hỗ trợ ý tưởng trước 1915: NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Đến năm 1915 Watson chưa nghiên cứu một người nào; thí nghiệm của ông chỉ giới hạn ở chuột trắng. Điều này mâu thuẫn trực tiếp với nhận định đã có nghiên cứu trên người hỗ trợ ý tưởng trước 1915: NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para9",
+          "start": 613,
+          "end": 799,
+          "quote": "When he became president of the American Psychological Association in 1915, he 'had never even studied a single human being': his research had been confined to experiments on white rats.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam13-t4-p3-g3",
+      "explanation": "Bài đưa ví dụ áp dụng ở Anh nhưng không xếp hạng mức ảnh hưởng giữa Mỹ và các nước khác. Một ví dụ ngoài Mỹ không đủ để kết luận ảnh hưởng lớn nhất nằm ngoài Mỹ.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài đưa ví dụ áp dụng ở Anh nhưng không xếp hạng mức ảnh hưởng giữa Mỹ và các nước khác. Một ví dụ ngoài Mỹ không đủ để kết luận ảnh hưởng lớn nhất nằm ngoài Mỹ.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Bài đưa ví dụ áp dụng ở Anh nhưng không xếp hạng mức ảnh hưởng giữa Mỹ và các nước khác. Một ví dụ ngoài Mỹ không đủ để kết luận ảnh hưởng lớn nhất nằm ngoài Mỹ.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Bài đưa ví dụ áp dụng ở Anh nhưng không xếp hạng mức ảnh hưởng giữa Mỹ và các nước khác. Một ví dụ ngoài Mỹ không đủ để kết luận ảnh hưởng lớn nhất nằm ngoài Mỹ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para9",
+          "start": 800,
+          "end": 1126,
+          "quote": "Yet Watson's reductive model is now widely applied, with 'behaviour change' becoming the goal of governments: in Britain, a 'Behaviour Insights Team' has been established by the government to study how people can be encouraged, at minimum cost to the public purse, to live in what are considered to be socially desirable ways.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "So sánh mức ảnh hưởng của Watson đối với chính phủ Mỹ và chính phủ các nước khác."
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam13-t4-p3-g3",
+      "explanation": "Câu kết nêu xã hội công nghiệp cần khả năng hạnh phúc ngày càng tăng để thúc đẩy lao động. Như vậy nhu cầu hạnh phúc được liên hệ trực tiếp với công nghiệp hóa: YES.",
+      "optionExplanations": {
+        "YES": "Câu kết nêu xã hội công nghiệp cần khả năng hạnh phúc ngày càng tăng để thúc đẩy lao động. Như vậy nhu cầu hạnh phúc được liên hệ trực tiếp với công nghiệp hóa: YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Câu kết nêu xã hội công nghiệp cần khả năng hạnh phúc ngày càng tăng để thúc đẩy lao động. Như vậy nhu cầu hạnh phúc được liên hệ trực tiếp với công nghiệp hóa: YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Câu kết nêu xã hội công nghiệp cần khả năng hạnh phúc ngày càng tăng để thúc đẩy lao động. Như vậy nhu cầu hạnh phúc được liên hệ trực tiếp với công nghiệp hóa: YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para10",
+          "start": 0,
+          "end": 122,
+          "quote": "Modern industrial societies appear to need the possibility of ever-increasing happiness to motivate them in their labours.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam13-t4-p3-g3",
+      "explanation": "Người viết kết luận giao trách nhiệm thúc đẩy hạnh phúc cho chính phủ luôn đe dọa tự do con người. Đây là quan điểm phản đối, không phải đề xuất coi tăng hạnh phúc dân chúng là mục tiêu chính: NO.",
+      "optionExplanations": {
+        "NO": "Người viết kết luận giao trách nhiệm thúc đẩy hạnh phúc cho chính phủ luôn đe dọa tự do con người. Đây là quan điểm phản đối, không phải đề xuất coi tăng hạnh phúc dân chúng là mục tiêu chính: NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Người viết kết luận giao trách nhiệm thúc đẩy hạnh phúc cho chính phủ luôn đe dọa tự do con người. Đây là quan điểm phản đối, không phải đề xuất coi tăng hạnh phúc dân chúng là mục tiêu chính: NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Người viết kết luận giao trách nhiệm thúc đẩy hạnh phúc cho chính phủ luôn đe dọa tự do con người. Đây là quan điểm phản đối, không phải đề xuất coi tăng hạnh phúc dân chúng là mục tiêu chính: NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test4-p3",
+          "paragraphId": "p3-para10",
+          "start": 123,
+          "end": 271,
+          "quote": "But whatever its intellectual pedigree, the idea that governments should be responsible for promoting happiness is always a threat to human freedom.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

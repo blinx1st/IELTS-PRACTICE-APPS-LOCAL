@@ -25,6 +25,7 @@ from backend.scoring import grade, question_map
 from backend.presentation import present, part_counts
 from backend.listening import units, initial_player, control, stale, duration
 from backend import backups
+from backend.reviews import pin_review, review_payload, has_review
 from scripts.build_state import runtime_fingerprint, build_info
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,6 +46,7 @@ def connect():
     db.row_factory = sqlite3.Row
     db.execute("PRAGMA journal_mode=WAL")
     db.execute("CREATE TABLE IF NOT EXISTS attempts (id TEXT PRIMARY KEY, updated REAL NOT NULL, payload TEXT NOT NULL)")
+    db.execute("CREATE TABLE IF NOT EXISTS attempt_reviews (attempt_id TEXT PRIMARY KEY, payload TEXT NOT NULL)")
     try:
         with db:
             yield db
@@ -164,6 +166,7 @@ def library(skill: Literal['reading', 'listening'] = 'reading'):
             try:
                 t, k = load_test(tid)
                 tests.append({"id": tid, "book": book, "test": n, "title": t["title"], "ready": ready(t, k),
+                              "hasReview": has_review(t,k,LIBRARY),
                               "verification": t.get("verification", {}),
                               "skill": skill, "passages": [{"number": p["number"], "title": p["title"], "questions": len([q for g in p["groups"] for q in g["questions"]])} for p in units(t)]})
             except HTTPException:
@@ -347,6 +350,7 @@ def mark(attempt_id: str):
             result = grade(a["testSnapshot"], a["keySnapshot"], a["answers"], a["numbers"])
             a.update(status="graded", gradedAt=time.time(), result=result, revision=a["revision"] + 1)
             save(db, a)
+        pin_review(db, a, LIBRARY)
         return public(a)
 
 
@@ -361,6 +365,15 @@ def statistics(skill: Literal['reading', 'listening'] | None = None):
             g["total"] += value["total"]
     return {"attempts": len(rows), "correct": sum(a["result"]["score"] for a in rows),
             "total": sum(a["result"]["total"] for a in rows), "byType": groups}
+
+
+@app.get('/api/attempts/{attempt_id}/review')
+def reading_review(attempt_id: str):
+    with LOCK, connect() as db:
+        a = get_attempt(db, attempt_id)
+        if a.get('skill', 'reading') != 'reading' or a['status'] != 'graded':
+            raise HTTPException(409, 'Chỉ mở lời giải Reading sau khi chấm bài.')
+        return review_payload(a, pin_review(db, a, LIBRARY))
 
 
 class PlayerCommand(BaseModel):
@@ -405,7 +418,8 @@ def audio_asset(name: str):
 def backup():
     with LOCK, connect() as db:
         rows = [json.loads(r[0]) for r in db.execute('SELECT payload FROM attempts').fetchall()]
-    return backups.export(rows, LIBRARY)
+        reviews = {r[0]: json.loads(r[1]) for r in db.execute('SELECT attempt_id,payload FROM attempt_reviews').fetchall()}
+    return backups.export(rows, LIBRARY, reviews)
 
 
 @app.post('/api/restore')

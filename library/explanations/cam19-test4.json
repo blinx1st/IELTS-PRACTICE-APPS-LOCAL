@@ -1,0 +1,841 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam19-test4",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "44967c4a433d2209185f7b657862086d6ae25eed3100adad36ad01f376b8838c",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam19-t4-p1-g1",
+      "explanation": "Quần thể khoảng hai phần ba loài bướm giảm trong 40 năm qua. Câu hỏi nói 40 năm trước ít hơn hiện tại, đảo ngược hướng suy giảm được mô tả.",
+      "optionExplanations": {
+        "FALSE": "Quần thể khoảng hai phần ba loài bướm giảm trong 40 năm qua. Câu hỏi nói 40 năm trước ít hơn hiện tại, đảo ngược hướng suy giảm được mô tả.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Quần thể khoảng hai phần ba loài bướm giảm trong 40 năm qua. Câu hỏi nói 40 năm trước ít hơn hiện tại, đảo ngược hướng suy giảm được mô tả.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Quần thể khoảng hai phần ba loài bướm giảm trong 40 năm qua. Câu hỏi nói 40 năm trước ít hơn hiện tại, đảo ngược hướng suy giảm được mô tả."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para1",
+          "start": 0,
+          "end": 133,
+          "quote": "According to conservationists, populations of around two thirds of butterfly species have declined in Britain over the past 40 years.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam19-t4-p1-g1",
+      "explanation": "Sâu bướm là con mồi của chim, dơi và các thú nhỏ khác. Nhiều nhóm săn mồi được liệt kê trực tiếp, phù hợp với 'a number of different predators'.",
+      "optionExplanations": {
+        "TRUE": "Sâu bướm là con mồi của chim, dơi và các thú nhỏ khác. Nhiều nhóm săn mồi được liệt kê trực tiếp, phù hợp với 'a number of different predators'.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Sâu bướm là con mồi của chim, dơi và các thú nhỏ khác. Nhiều nhóm săn mồi được liệt kê trực tiếp, phù hợp với 'a number of different predators'.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Sâu bướm là con mồi của chim, dơi và các thú nhỏ khác. Nhiều nhóm săn mồi được liệt kê trực tiếp, phù hợp với 'a number of different predators'."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para1",
+          "start": 240,
+          "end": 476,
+          "quote": "Butterfly eggs develop into caterpillars and these insects, which are the second stage in a new butterfly’s lifecycle, consume vast quantities of plant material, and in turn act as prey for birds as well as bats and other small mammals.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam19-t4-p1-g1",
+      "explanation": "Phenology là thời điểm diễn ra sự kiện vòng đời trong năm, không phải vị trí địa lý của sự kiện. Câu hỏi đã đổi timing thành location.",
+      "optionExplanations": {
+        "FALSE": "Phenology là thời điểm diễn ra sự kiện vòng đời trong năm, không phải vị trí địa lý của sự kiện. Câu hỏi đã đổi timing thành location.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Phenology là thời điểm diễn ra sự kiện vòng đời trong năm, không phải vị trí địa lý của sự kiện. Câu hỏi đã đổi timing thành location.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Phenology là thời điểm diễn ra sự kiện vòng đời trong năm, không phải vị trí địa lý của sự kiện. Câu hỏi đã đổi timing thành location."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para2",
+          "start": 422,
+          "end": 629,
+          "quote": "Scientists refer to the timing of such lifecycle events as ‘phenology’, so when an animal or plant starts to do something earlier in the year than it usually does, it is said to be ‘advancing its phenology’.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam19-t4-p1-g1",
+      "explanation": "Bài nói thời điểm hoạt động được đẩy sớm vài ngày đến một tuần, không nói tuổi thọ từng cá thể ngắn đi. Sớm hơn trong năm không đồng nghĩa sống ít ngày hơn.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài nói thời điểm hoạt động được đẩy sớm vài ngày đến một tuần, không nói tuổi thọ từng cá thể ngắn đi. Sớm hơn trong năm không đồng nghĩa sống ít ngày hơn.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài nói thời điểm hoạt động được đẩy sớm vài ngày đến một tuần, không nói tuổi thọ từng cá thể ngắn đi. Sớm hơn trong năm không đồng nghĩa sống ít ngày hơn.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài nói thời điểm hoạt động được đẩy sớm vài ngày đến một tuần, không nói tuổi thọ từng cá thể ngắn đi. Sớm hơn trong năm không đồng nghĩa sống ít ngày hơn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 142,
+          "end": 352,
+          "quote": "In Britain, as the average spring temperature has increased by roughly 0.5 °C over the past 20 years, species have advanced by between three days and a week on average, to keep in line with cooler temperatures.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Việc nhiệt độ mùa xuân tăng có làm giảm tuổi thọ một số loài hay không."
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam19-t4-p1-g1",
+      "explanation": "Tác giả đặt hai khả năng: bướm thích ứng tốt hoặc đang bị stress do biến đổi quá nhanh, rồi nói chưa biết câu trả lời. Vì vậy chưa có lời giải rõ ràng về bản chất các thích ứng.",
+      "optionExplanations": {
+        "FALSE": "Tác giả đặt hai khả năng: bướm thích ứng tốt hoặc đang bị stress do biến đổi quá nhanh, rồi nói chưa biết câu trả lời. Vì vậy chưa có lời giải rõ ràng về bản chất các thích ứng.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Tác giả đặt hai khả năng: bướm thích ứng tốt hoặc đang bị stress do biến đổi quá nhanh, rồi nói chưa biết câu trả lời. Vì vậy chưa có lời giải rõ ràng về bản chất các thích ứng.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả đặt hai khả năng: bướm thích ứng tốt hoặc đang bị stress do biến đổi quá nhanh, rồi nói chưa biết câu trả lời. Vì vậy chưa có lời giải rõ ràng về bản chất các thích ứng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 572,
+          "end": 654,
+          "quote": "The answer is still unknown, but a new study is seeking to answer these questions.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam19-t4-p1-g1",
+      "explanation": "Hàng triệu ghi nhận do người yêu bướm quan sát trong thời gian rảnh cung cấp dữ liệu. Đây là người theo dõi nghiệp dư, không phải toàn bộ dữ liệu do nhóm nghiên cứu tự thu.",
+      "optionExplanations": {
+        "TRUE": "Hàng triệu ghi nhận do người yêu bướm quan sát trong thời gian rảnh cung cấp dữ liệu. Đây là người theo dõi nghiệp dư, không phải toàn bộ dữ liệu do nhóm nghiên cứu tự thu.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Hàng triệu ghi nhận do người yêu bướm quan sát trong thời gian rảnh cung cấp dữ liệu. Đây là người theo dõi nghiệp dư, không phải toàn bộ dữ liệu do nhóm nghiên cứu tự thu.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Hàng triệu ghi nhận do người yêu bướm quan sát trong thời gian rảnh cung cấp dữ liệu. Đây là người theo dõi nghiệp dư, không phải toàn bộ dữ liệu do nhóm nghiên cứu tự thu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 0,
+          "end": 199,
+          "quote": "First, the researchers pulled together data from millions of records that had been submitted by butterfly enthusiasts — people who spend their free time observing the activities of different species.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam19-t4-p1-g2",
+      "explanation": "Small Blue sống thành các quần thể có thể tới khoảng một trăm cá thể. Sau 'lives in ...' cần colonies ở số nhiều.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para6",
+          "start": 218,
+          "end": 508,
+          "quote": "For these species, such as Britain’s tiniest butterfly, the dainty Small Blue, whose colonies are up to a hundred strong, some develop into butterflies early in spring, allowing their summer generations to complete another reproductive cycle by autumn so that more population growth occurs.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam19-t4-p1-g2",
+      "explanation": "Một số cá thể Small Blue thành bướm sớm vào mùa xuân, giúp thế hệ hè tiếp tục sinh sản vào thu. Chỗ trống sau 'start of' cần spring.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para6",
+          "start": 218,
+          "end": 508,
+          "quote": "For these species, such as Britain’s tiniest butterfly, the dainty Small Blue, whose colonies are up to a hundred strong, some develop into butterflies early in spring, allowing their summer generations to complete another reproductive cycle by autumn so that more population growth occurs.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam19-t4-p1-g2",
+      "explanation": "High Brown Fritillary thường được gọi là loài bướm bị đe dọa nhất Anh. Sau 'more ... than' cần endangered, không phải tên môi trường sống.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para7",
+          "start": 399,
+          "end": 509,
+          "quote": "The beautiful High Brown Fritillary, often described as Britain's most endangered butterfly, is in this group.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam19-t4-p1-g2",
+      "explanation": "Nhóm này chuyên sống ở môi trường rất cụ thể, liên quan thức ăn của sâu. High Brown chỉ có ở rừng được quản lý bằng chặt chồi và nền đá vôi. Đáp án habitat hoặc habitats.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para7",
+          "start": 175,
+          "end": 398,
+          "quote": "Indeed, worryingly, it was found that the species in this group that specialise in very specific habitat types, often related to the caterpillar’s preferred diet, actually tended to be most at harm from advancing phenology.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam19-t4-p1-g2",
+      "explanation": "Nhiều loài chỉ có một thế hệ ở Anh có thể có thêm thế hệ trong năm đủ ấm ở châu Âu lục địa. Đề đã cho khu vực ấm, nên điền Europe.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para8",
+          "start": 26,
+          "end": 175,
+          "quote": "Many of Britain’s single-generation species show the capacity, in continental Europe, to add a second generation in years that are sufficiently warm.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam19-t4-p1-g2",
+      "explanation": "White Admiral được xác định ở miền nam nước Anh. Chỗ trống đứng trước areas cần tính từ chỉ vị trí southern.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para9",
+          "start": 136,
+          "end": 325,
+          "quote": "The White Admiral of southern England, a much sought-after butterfly, experienced a significant increase in numbers from the 1920s but has shown a considerable decline in the past 20 years.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam19-t4-p1-g2",
+      "explanation": "Ngoài khí hậu, sâu chỉ ăn honeysuckle có thể là lý do suy giảm. Yếu tố tổng quát được hỏi là diet, không phải bắt buộc tên cây.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p1",
+          "paragraphId": "p1-para9",
+          "start": 326,
+          "end": 416,
+          "quote": "This may be because the caterpillar exists solely on a diet of a plant called honeysuckle.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam19-t4-p2-g1",
+      "explanation": "Đoạn C liệt kê nhu cầu cobalt cho pin ô tô điện cùng các kim loại khác đang tăng nhanh. Đây là nguyên liệu liên quan ngành vận tải.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê nhu cầu cobalt cho pin ô tô điện cùng các kim loại khác đang tăng nhanh. Đây là nguyên liệu liên quan ngành vận tải.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê nhu cầu cobalt cho pin ô tô điện cùng các kim loại khác đang tăng nhanh. Đây là nguyên liệu liên quan ngành vận tải.",
+        "C": "Đoạn C liệt kê nhu cầu cobalt cho pin ô tô điện cùng các kim loại khác đang tăng nhanh. Đây là nguyên liệu liên quan ngành vận tải.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê nhu cầu cobalt cho pin ô tô điện cùng các kim loại khác đang tăng nhanh. Đây là nguyên liệu liên quan ngành vận tải.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê nhu cầu cobalt cho pin ô tô điện cùng các kim loại khác đang tăng nhanh. Đây là nguyên liệu liên quan ngành vận tải.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê nhu cầu cobalt cho pin ô tô điện cùng các kim loại khác đang tăng nhanh. Đây là nguyên liệu liên quan ngành vận tải."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 136,
+          "end": 404,
+          "quote": "Mining corporations argue that deep-sea exploration could help diversify the supply of metals and point to the fact that demand for resources such as copper, aluminium, cobalt for electric car batteries and other metals to power technology and smartphones, is soaring.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam19-t4-p2-g1",
+      "explanation": "Đoạn F ước tính đại dương chiếm khoảng 70% hành tinh. Đây là tỷ lệ diện tích bề mặt được hỏi, không phải độ sâu khai thác.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F ước tính đại dương chiếm khoảng 70% hành tinh. Đây là tỷ lệ diện tích bề mặt được hỏi, không phải độ sâu khai thác.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F ước tính đại dương chiếm khoảng 70% hành tinh. Đây là tỷ lệ diện tích bề mặt được hỏi, không phải độ sâu khai thác.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F ước tính đại dương chiếm khoảng 70% hành tinh. Đây là tỷ lệ diện tích bề mặt được hỏi, không phải độ sâu khai thác.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F ước tính đại dương chiếm khoảng 70% hành tinh. Đây là tỷ lệ diện tích bề mặt được hỏi, không phải độ sâu khai thác.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F ước tính đại dương chiếm khoảng 70% hành tinh. Đây là tỷ lệ diện tích bề mặt được hỏi, không phải độ sâu khai thác.",
+        "F": "Đoạn F ước tính đại dương chiếm khoảng 70% hành tinh. Đây là tỷ lệ diện tích bề mặt được hỏi, không phải độ sâu khai thác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para7",
+          "start": 0,
+          "end": 535,
+          "quote": "The oceans occupy around 70% of the planet and are relatively unexplored, says Mike Johnston, chief executive of Nautilus, a Canadian underwater exploration company: ‘It makes sense to explore this untapped potential in an environmentally sustainable way, instead of continually looking at the fast depleting land resources of the planet to meet society’s rising needs.’ Those leading the global rush to place giant mining machines thousands of metres below the sea surface say the environmental impacts will be far lower than on land.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam19-t4-p2-g1",
+      "explanation": "Đoạn E giải thích miệng phun thủy nhiệt hình thành khi nước biển gặp magma núi lửa; khu vực giàu khoáng cũng có nhiều sinh vật. Hai đặc điểm của câu hỏi cùng có ở E.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E giải thích miệng phun thủy nhiệt hình thành khi nước biển gặp magma núi lửa; khu vực giàu khoáng cũng có nhiều sinh vật. Hai đặc điểm của câu hỏi cùng có ở E.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E giải thích miệng phun thủy nhiệt hình thành khi nước biển gặp magma núi lửa; khu vực giàu khoáng cũng có nhiều sinh vật. Hai đặc điểm của câu hỏi cùng có ở E.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E giải thích miệng phun thủy nhiệt hình thành khi nước biển gặp magma núi lửa; khu vực giàu khoáng cũng có nhiều sinh vật. Hai đặc điểm của câu hỏi cùng có ở E.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E giải thích miệng phun thủy nhiệt hình thành khi nước biển gặp magma núi lửa; khu vực giàu khoáng cũng có nhiều sinh vật. Hai đặc điểm của câu hỏi cùng có ở E.",
+        "E": "Đoạn E giải thích miệng phun thủy nhiệt hình thành khi nước biển gặp magma núi lửa; khu vực giàu khoáng cũng có nhiều sinh vật. Hai đặc điểm của câu hỏi cùng có ở E.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E giải thích miệng phun thủy nhiệt hình thành khi nước biển gặp magma núi lửa; khu vực giàu khoáng cũng có nhiều sinh vật. Hai đặc điểm của câu hỏi cùng có ở E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para6",
+          "start": 0,
+          "end": 245,
+          "quote": "Scientific research — including a recent paper in Marine Policy journal — has suggested the deep seabed, and hydrothermal vents, which are created when seawater meets volcanic magma, have crucial impacts upon biodiversity and the global climate.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam19-t4-p2-g1",
+      "explanation": "Đoạn D nói khung quy định toàn cầu còn chưa được soạn. Đây là chỗ nêu thiếu bộ quy tắc chung cho khai thác đáy biển.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D nói khung quy định toàn cầu còn chưa được soạn. Đây là chỗ nêu thiếu bộ quy tắc chung cho khai thác đáy biển.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D nói khung quy định toàn cầu còn chưa được soạn. Đây là chỗ nêu thiếu bộ quy tắc chung cho khai thác đáy biển.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D nói khung quy định toàn cầu còn chưa được soạn. Đây là chỗ nêu thiếu bộ quy tắc chung cho khai thác đáy biển.",
+        "D": "Đoạn D nói khung quy định toàn cầu còn chưa được soạn. Đây là chỗ nêu thiếu bộ quy tắc chung cho khai thác đáy biển.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D nói khung quy định toàn cầu còn chưa được soạn. Đây là chỗ nêu thiếu bộ quy tắc chung cho khai thác đáy biển.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D nói khung quy định toàn cầu còn chưa được soạn. Đây là chỗ nêu thiếu bộ quy tắc chung cho khai thác đáy biển."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 0,
+          "end": 227,
+          "quote": "But environmental and legal groups have urged caution, arguing there are potentially massive and unknown ramifications for the environment and for nearby communities, and that the global regulatory framework is not yet drafted.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam19-t4-p2-g2",
+      "explanation": "Mike Johnston đề nghị thăm dò tiềm năng biển theo cách bền vững thay vì tiếp tục dựa vào tài nguyên đất liền đang cạn. Ghép D.",
+      "optionExplanations": {
+        "A": "Phương án A — Professor Mat Upton không diễn đạt đúng thông tin cần ghép ở câu này. Mike Johnston đề nghị thăm dò tiềm năng biển theo cách bền vững thay vì tiếp tục dựa vào tài nguyên đất liền đang cạn. Ghép D.",
+        "B": "Phương án B — Julie Hunter, Julian Aguon and Pradeep Singh không diễn đạt đúng thông tin cần ghép ở câu này. Mike Johnston đề nghị thăm dò tiềm năng biển theo cách bền vững thay vì tiếp tục dựa vào tài nguyên đất liền đang cạn. Ghép D.",
+        "C": "Phương án C — Dr Jon Copley không diễn đạt đúng thông tin cần ghép ở câu này. Mike Johnston đề nghị thăm dò tiềm năng biển theo cách bền vững thay vì tiếp tục dựa vào tài nguyên đất liền đang cạn. Ghép D.",
+        "D": "Mike Johnston đề nghị thăm dò tiềm năng biển theo cách bền vững thay vì tiếp tục dựa vào tài nguyên đất liền đang cạn. Ghép D.",
+        "E": "Phương án E — Verena Tunnicliffe không diễn đạt đúng thông tin cần ghép ở câu này. Mike Johnston đề nghị thăm dò tiềm năng biển theo cách bền vững thay vì tiếp tục dựa vào tài nguyên đất liền đang cạn. Ghép D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para7",
+          "start": 0,
+          "end": 535,
+          "quote": "The oceans occupy around 70% of the planet and are relatively unexplored, says Mike Johnston, chief executive of Nautilus, a Canadian underwater exploration company: ‘It makes sense to explore this untapped potential in an environmentally sustainable way, instead of continually looking at the fast depleting land resources of the planet to meet society’s rising needs.’ Those leading the global rush to place giant mining machines thousands of metres below the sea surface say the environmental impacts will be far lower than on land.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam19-t4-p2-g2",
+      "explanation": "Bài báo của Hunter, Aguon và Singh chỉ ra sự phớt lờ tác động môi trường, xã hội và quyền của người bản địa. Quan điểm thuộc nhóm tác giả B.",
+      "optionExplanations": {
+        "A": "Phương án A — Professor Mat Upton không diễn đạt đúng thông tin cần ghép ở câu này. Bài báo của Hunter, Aguon và Singh chỉ ra sự phớt lờ tác động môi trường, xã hội và quyền của người bản địa. Quan điểm thuộc nhóm tác giả B.",
+        "B": "Bài báo của Hunter, Aguon và Singh chỉ ra sự phớt lờ tác động môi trường, xã hội và quyền của người bản địa. Quan điểm thuộc nhóm tác giả B.",
+        "C": "Phương án C — Dr Jon Copley không diễn đạt đúng thông tin cần ghép ở câu này. Bài báo của Hunter, Aguon và Singh chỉ ra sự phớt lờ tác động môi trường, xã hội và quyền của người bản địa. Quan điểm thuộc nhóm tác giả B.",
+        "D": "Phương án D — Mike Johnston không diễn đạt đúng thông tin cần ghép ở câu này. Bài báo của Hunter, Aguon và Singh chỉ ra sự phớt lờ tác động môi trường, xã hội và quyền của người bản địa. Quan điểm thuộc nhóm tác giả B.",
+        "E": "Phương án E — Verena Tunnicliffe không diễn đạt đúng thông tin cần ghép ở câu này. Bài báo của Hunter, Aguon và Singh chỉ ra sự phớt lờ tác động môi trường, xã hội và quyền của người bản địa. Quan điểm thuộc nhóm tác giả B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 228,
+          "end": 659,
+          "quote": "‘Despite arising in the last half century, the “new global gold rush” of deep-sea mining shares many features with past resource scrambles — including a general disregard for environmental and social impacts, and the marginalisation of indigenous peoples and their rights,’ a paper, written by Julie Hunter and Julian Aguon, from Blue Ocean Law, and Pradeep Singh, from the Center for Marine Environmental Sciences, Bremen, argues.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam19-t4-p2-g2",
+      "explanation": "Upton cho rằng tìm thuốc từ sinh vật biển có thể là cách khai thác tiềm năng kinh tế tốt hơn đào khoáng. Đó là giá trị đáng khai thác khác với kim loại, chọn A.",
+      "optionExplanations": {
+        "A": "Upton cho rằng tìm thuốc từ sinh vật biển có thể là cách khai thác tiềm năng kinh tế tốt hơn đào khoáng. Đó là giá trị đáng khai thác khác với kim loại, chọn A.",
+        "B": "Phương án B — Julie Hunter, Julian Aguon and Pradeep Singh không diễn đạt đúng thông tin cần ghép ở câu này. Upton cho rằng tìm thuốc từ sinh vật biển có thể là cách khai thác tiềm năng kinh tế tốt hơn đào khoáng. Đó là giá trị đáng khai thác khác với kim loại, chọn A.",
+        "C": "Phương án C — Dr Jon Copley không diễn đạt đúng thông tin cần ghép ở câu này. Upton cho rằng tìm thuốc từ sinh vật biển có thể là cách khai thác tiềm năng kinh tế tốt hơn đào khoáng. Đó là giá trị đáng khai thác khác với kim loại, chọn A.",
+        "D": "Phương án D — Mike Johnston không diễn đạt đúng thông tin cần ghép ở câu này. Upton cho rằng tìm thuốc từ sinh vật biển có thể là cách khai thác tiềm năng kinh tế tốt hơn đào khoáng. Đó là giá trị đáng khai thác khác với kim loại, chọn A.",
+        "E": "Phương án E — Verena Tunnicliffe không diễn đạt đúng thông tin cần ghép ở câu này. Upton cho rằng tìm thuốc từ sinh vật biển có thể là cách khai thác tiềm năng kinh tế tốt hơn đào khoáng. Đó là giá trị đáng khai thác khác với kim loại, chọn A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para3",
+          "start": 331,
+          "end": 449,
+          "quote": "‘In sustainability terms, this could be a better way of exploiting the economic potential of the deep sea,’ he argues.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam19-t4-p2-g2",
+      "explanation": "Tunnicliffe gọi khai thác là cuộc tấn công lớn nhất con người từng gây lên hệ sinh thái biển sâu. Mức so sánh cao nhất này khớp nhận định, chọn E.",
+      "optionExplanations": {
+        "A": "Phương án A — Professor Mat Upton không diễn đạt đúng thông tin cần ghép ở câu này. Tunnicliffe gọi khai thác là cuộc tấn công lớn nhất con người từng gây lên hệ sinh thái biển sâu. Mức so sánh cao nhất này khớp nhận định, chọn E.",
+        "B": "Phương án B — Julie Hunter, Julian Aguon and Pradeep Singh không diễn đạt đúng thông tin cần ghép ở câu này. Tunnicliffe gọi khai thác là cuộc tấn công lớn nhất con người từng gây lên hệ sinh thái biển sâu. Mức so sánh cao nhất này khớp nhận định, chọn E.",
+        "C": "Phương án C — Dr Jon Copley không diễn đạt đúng thông tin cần ghép ở câu này. Tunnicliffe gọi khai thác là cuộc tấn công lớn nhất con người từng gây lên hệ sinh thái biển sâu. Mức so sánh cao nhất này khớp nhận định, chọn E.",
+        "D": "Phương án D — Mike Johnston không diễn đạt đúng thông tin cần ghép ở câu này. Tunnicliffe gọi khai thác là cuộc tấn công lớn nhất con người từng gây lên hệ sinh thái biển sâu. Mức so sánh cao nhất này khớp nhận định, chọn E.",
+        "E": "Tunnicliffe gọi khai thác là cuộc tấn công lớn nhất con người từng gây lên hệ sinh thái biển sâu. Mức so sánh cao nhất này khớp nhận định, chọn E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para7",
+          "start": 648,
+          "end": 833,
+          "quote": "‘Mining will be the greatest assault on deep-sea ecosystems ever inflicted by humans,’ according to hydrothermal vent expert Verena Tunnicliffe, at the University of Victoria in Canada.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam19-t4-p2-g2",
+      "explanation": "Nhóm Hunter–Aguon–Singh so sánh hiểu biết chi tiết về bề mặt các thiên thể với hiểu biết còn hạn chế về đáy biển. Chọn B, không nhầm với chuyên gia nói về thuốc.",
+      "optionExplanations": {
+        "A": "Phương án A — Professor Mat Upton không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm Hunter–Aguon–Singh so sánh hiểu biết chi tiết về bề mặt các thiên thể với hiểu biết còn hạn chế về đáy biển. Chọn B, không nhầm với chuyên gia nói về thuốc.",
+        "B": "Nhóm Hunter–Aguon–Singh so sánh hiểu biết chi tiết về bề mặt các thiên thể với hiểu biết còn hạn chế về đáy biển. Chọn B, không nhầm với chuyên gia nói về thuốc.",
+        "C": "Phương án C — Dr Jon Copley không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm Hunter–Aguon–Singh so sánh hiểu biết chi tiết về bề mặt các thiên thể với hiểu biết còn hạn chế về đáy biển. Chọn B, không nhầm với chuyên gia nói về thuốc.",
+        "D": "Phương án D — Mike Johnston không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm Hunter–Aguon–Singh so sánh hiểu biết chi tiết về bề mặt các thiên thể với hiểu biết còn hạn chế về đáy biển. Chọn B, không nhầm với chuyên gia nói về thuốc.",
+        "E": "Phương án E — Verena Tunnicliffe không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm Hunter–Aguon–Singh so sánh hiểu biết chi tiết về bề mặt các thiên thể với hiểu biết còn hạn chế về đáy biển. Chọn B, không nhầm với chuyên gia nói về thuốc."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 737,
+          "end": 963,
+          "quote": "‘The surface of the Moon, Mars and even Venus have all been mapped and studied in much greater detail, leading marine scientists to commonly remark that, with respect to the deep sea, “We don’t yet know what we need to know”.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam19-t4-p2-g2",
+      "explanation": "Copley nói về deep sea vents và sự nhất trí của giới khoa học rằng không muốn khai thác tại đó. Tên cần ghép là Dr Jon Copley, C.",
+      "optionExplanations": {
+        "A": "Phương án A — Professor Mat Upton không diễn đạt đúng thông tin cần ghép ở câu này. Copley nói về deep sea vents và sự nhất trí của giới khoa học rằng không muốn khai thác tại đó. Tên cần ghép là Dr Jon Copley, C.",
+        "B": "Phương án B — Julie Hunter, Julian Aguon and Pradeep Singh không diễn đạt đúng thông tin cần ghép ở câu này. Copley nói về deep sea vents và sự nhất trí của giới khoa học rằng không muốn khai thác tại đó. Tên cần ghép là Dr Jon Copley, C.",
+        "C": "Copley nói về deep sea vents và sự nhất trí của giới khoa học rằng không muốn khai thác tại đó. Tên cần ghép là Dr Jon Copley, C.",
+        "D": "Phương án D — Mike Johnston không diễn đạt đúng thông tin cần ghép ở câu này. Copley nói về deep sea vents và sự nhất trí của giới khoa học rằng không muốn khai thác tại đó. Tên cần ghép là Dr Jon Copley, C.",
+        "E": "Phương án E — Verena Tunnicliffe không diễn đạt đúng thông tin cần ghép ở câu này. Copley nói về deep sea vents và sự nhất trí của giới khoa học rằng không muốn khai thác tại đó. Tên cần ghép là Dr Jon Copley, C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para6",
+          "start": 706,
+          "end": 849,
+          "quote": "‘On deep sea vents, scientists are clear,’ says Dr Jon Copley of the National Oceanography Centre, Southampton: ‘we don’t want mining on them.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam19-t4-p2-g3",
+      "explanation": "Các công ty tuyên bố quặng biển tốt hơn quặng đất liền và sinh rất ít, thậm chí không có chất thải. Cần danh từ waste; đây là lời của doanh nghiệp, không phải kết luận môi trường của tác giả.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 405,
+          "end": 506,
+          "quote": "They say that deep-sea mining could yield far superior ore to land mining with little, if any, waste.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam19-t4-p2-g3",
+      "explanation": "Nhiều phương pháp dùng máy đã được chuyển đổi từ thiết bị khai thác trên đất liền. Sau 'adapting the' cần machinery, danh từ không đếm được.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 507,
+          "end": 837,
+          "quote": "Different methods of extraction exist, but most involve employing some form of converted machinery previously used in terrestrial mining to excavate materials from the sea floor, at depths of up to 6,000 metres, then drawing a seawater slurry, containing rock and other solid particles, from the sea floor to ships on the surface.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam19-t4-p2-g3",
+      "explanation": "Nhóm môi trường và pháp lý kêu gọi thận trọng vì hậu quả lớn chưa biết và thiếu quy định. Từ sau '... is necessary' là caution.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 0,
+          "end": 227,
+          "quote": "But environmental and legal groups have urged caution, arguing there are potentially massive and unknown ramifications for the environment and for nearby communities, and that the global regulatory framework is not yet drafted.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam19-t4-p3-g1",
+      "explanation": "Đoạn mở đầu trình bày giả định phổ biến rằng con người ích kỷ, cạnh tranh và chỉ tử tế vì động cơ khác. Đây là niềm tin thông thường tác giả sắp xem xét, chưa phải lời biện hộ cho nó.",
+      "optionExplanations": {
+        "A": "Đoạn chỉ mô tả một cách nhìn; các phản biện xuất hiện sau.",
+        "B": "Tác giả chưa bảo vệ quan điểm cá nhân về tham lam trong đoạn này.",
+        "C": "Đúng: 'a general assumption' giới thiệu niềm tin phổ biến về hành vi người.",
+        "D": "Các câu thể hiện giả định xã hội, không phải lời giải thích được tác giả chấp nhận cho tính ích kỷ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 407,
+          "quote": "There has long been a general assumption that human beings are essentially selfish. We're apparently ruthless, with strong impulses to compete against each other for resources and to accumulate power and possessions. If we are kind to one another, it’s usually because we have ulterior motives. If we are good, it's only because we have managed to control and transcend our innate selfishness and brutality.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam19-t4-p3-g1",
+      "explanation": "The Selfish Gene thành công vì phù hợp và giúp biện minh tinh thần cạnh tranh, cá nhân chủ nghĩa cuối thế kỷ 20. Điểm chính là sự hòa hợp với thái độ thời đại.",
+      "optionExplanations": {
+        "A": "Bài nhấn mạnh phù hợp bối cảnh, không phải tính cấp tiến gây sức hút.",
+        "B": "Không nói thành công đến từ lượng bằng chứng khoa học cuốn sách cung cấp.",
+        "C": "Đúng: cái nhìn của sách khớp tinh thần cá nhân và cạnh tranh đương thời.",
+        "D": "Không đánh giá phương pháp phân tích tâm lý là đổi mới."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para3",
+          "start": 0,
+          "end": 295,
+          "quote": "This bleak view of human nature is closely associated with the science writer Richard Dawkins, whose 1976 book The Selfish Gene became popular because it fitted so well with — and helped to justify — the competitive and individualistic ethos that was so prevalent in late 20th-century societies.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam19-t4-p3-g1",
+      "explanation": "Dân số tiền sử rất thưa nên các nhóm ít phải tranh tài nguyên. Điều này gợi nguồn tài nguyên tương đối dồi dào so với số người cần dùng, không phải một số liệu trực tiếp về trữ lượng.",
+      "optionExplanations": {
+        "A": "Đoạn không phân tích mức phức tạp của tổ chức xã hội.",
+        "B": "Đúng: mật độ thấp khiến cạnh tranh tài nguyên không có vẻ cần thiết.",
+        "C": "Tác giả sử dụng ước tính dân số, không nói phần lớn ước tính sai.",
+        "D": "Không có thông tin mức di chuyển xuyên lục địa."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para5",
+          "start": 371,
+          "end": 592,
+          "quote": "With such small population densities, it seems unlikely that prehistoric hunter-gatherer groups had to compete against each other for resources or had any need to develop ruthlessness and competitiveness, or to go to war.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam19-t4-p3-g1",
+      "explanation": "Nhóm săn bắt hái lượm ngày nay có tính bình đẳng và chia sẻ, được dùng làm bằng chứng phản bác tính ích kỷ bẩm sinh của đời tiền sử. Trong lập luận này, ích kỷ là sự phát triển về sau.",
+      "optionExplanations": {
+        "A": "Đúng: bằng chứng về lối sống bình đẳng hỗ trợ việc không coi ích kỷ là nền tảng tiền sử.",
+        "B": "Không kết luận chỉ cộng đồng biệt lập mới có thể không ích kỷ.",
+        "C": "Đoạn nêu lối sống tương tự tiền sử, không đếm số lối sống còn lại.",
+        "D": "Không nêu tốc độ hoặc quy mô suy giảm văn hóa săn bắt hái lượm hiện nay."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para6",
+          "start": 0,
+          "end": 526,
+          "quote": "There is significant evidence to back this notion from contemporary hunter-gatherer groups, who live in the same way as prehistoric humans did. As the anthropologist Bruce Knauft has remarked, hunter-gatherers are characterised by ‘extreme political and sexual egalitarianism’. Knauft has observed that individuals in such groups don’t accumulate property or possessions and have an ethical obligation to share everything. They also have methods of preserving egalitarianism by ensuring that disparities of status don't arise.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para8",
+          "start": 192,
+          "end": 412,
+          "quote": "In view of the above, there seems little reason to assume that traits such as racism, warfare and male domination should have been selected by evolution — as they would have been of little benefit in the prehistoric era.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam19-t4-p3-g2",
+      "explanation": "Knauft mô tả mức bình đẳng cao về chính trị và giới, cùng nghĩa vụ chia sẻ. Danh từ tương ứng sau 'a high level of' là egalitarianism.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para6",
+          "start": 144,
+          "end": 277,
+          "quote": "As the anthropologist Bruce Knauft has remarked, hunter-gatherers are characterised by ‘extreme political and sexual egalitarianism’.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam19-t4-p3-g2",
+      "explanation": "Các nhóm có phương thức ngăn khác biệt địa vị nảy sinh. Differences diễn đạt disparities, nên từ còn thiếu là status.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para6",
+          "start": 423,
+          "end": 526,
+          "quote": "They also have methods of preserving egalitarianism by ensuring that disparities of status don't arise.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam19-t4-p3-g2",
+      "explanation": "Người !Kung đổi mũi tên trước khi đi săn và công trạng thuộc chủ mũi tên, không phải người bắn. Hoạt động thành công trong câu là hunting.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para7",
+          "start": 0,
+          "end": 211,
+          "quote": "The !Kung people of southern Africa, for example, swap arrows before going hunting and when an animal is killed, the acclaim does not go to the person who fired the arrow, but to the person the arrow belongs to.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam19-t4-p3-g2",
+      "explanation": "Người quá áp chế sẽ bị tẩy chay và trục xuất. Sau 'in a ... manner' cần tính từ domineering, không phải danh từ chỉ địa vị.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para7",
+          "start": 212,
+          "end": 334,
+          "quote": "And if a person becomes too domineering, the other members of the group ostracise them, exiling the offender from society.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam19-t4-p3-g2",
+      "explanation": "Phụ nữ tự chọn người kết hôn, công việc và giờ làm. Quyền tự quyết đó được gọi là autonomy, phù hợp chỗ trống danh từ.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para7",
+          "start": 395,
+          "end": 590,
+          "quote": "Women in hunter-gatherer groups worldwide often benefit from a high level of autonomy, being able to select their own marriage partners, decide what work they do and work whenever they choose to.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam19-t4-p3-g3",
+      "explanation": "Tác giả dẫn quan điểm nhiều nhà nhân học rằng dạng xã hội !Kung phổ biến tới vài nghìn năm trước. Không nói họ nhầm về thời điểm suy giảm.",
+      "optionExplanations": {
+        "NOT GIVEN": "Tác giả dẫn quan điểm nhiều nhà nhân học rằng dạng xã hội !Kung phổ biến tới vài nghìn năm trước. Không nói họ nhầm về thời điểm suy giảm.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Tác giả dẫn quan điểm nhiều nhà nhân học rằng dạng xã hội !Kung phổ biến tới vài nghìn năm trước. Không nói họ nhầm về thời điểm suy giảm.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Tác giả dẫn quan điểm nhiều nhà nhân học rằng dạng xã hội !Kung phổ biến tới vài nghìn năm trước. Không nói họ nhầm về thời điểm suy giảm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 191,
+          "quote": "Many anthropologists believe that societies such as the !Kung were normal until a few thousand years ago, when population growth led to the development of agriculture and a settled lifestyle.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Tác giả có cho rằng các nhà nhân học xác định sai thời điểm những xã hội này giảm đi hay không."
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam19-t4-p3-g3",
+      "explanation": "Tác giả cho rằng tính hiếu chiến ít lợi trong tiền sử; người ích kỷ tàn nhẫn có thể bị trục xuất và khó sống sót hơn. Điều này trái với có lợi thế tiến hóa.",
+      "optionExplanations": {
+        "NO": "Tác giả cho rằng tính hiếu chiến ít lợi trong tiền sử; người ích kỷ tàn nhẫn có thể bị trục xuất và khó sống sót hơn. Điều này trái với có lợi thế tiến hóa.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Tác giả cho rằng tính hiếu chiến ít lợi trong tiền sử; người ích kỷ tàn nhẫn có thể bị trục xuất và khó sống sót hơn. Điều này trái với có lợi thế tiến hóa.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả cho rằng tính hiếu chiến ít lợi trong tiền sử; người ích kỷ tàn nhẫn có thể bị trục xuất và khó sống sót hơn. Điều này trái với có lợi thế tiến hóa."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para8",
+          "start": 192,
+          "end": 412,
+          "quote": "In view of the above, there seems little reason to assume that traits such as racism, warfare and male domination should have been selected by evolution — as they would have been of little benefit in the prehistoric era.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para8",
+          "start": 413,
+          "end": 551,
+          "quote": "Individuals who behaved selfishly and ruthlessly would be less likely to survive, since they would have been ostracised from their groups.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam19-t4-p3-g3",
+      "explanation": "Tác giả đề xuất hợp tác, bình đẳng, vị tha và ôn hòa là đặc điểm bẩm sinh, từng phổ biến hàng chục nghìn năm. Vậy hòa bình và hợp tác là cách hành xử tự nhiên theo quan điểm bài.",
+      "optionExplanations": {
+        "YES": "Tác giả đề xuất hợp tác, bình đẳng, vị tha và ôn hòa là đặc điểm bẩm sinh, từng phổ biến hàng chục nghìn năm. Vậy hòa bình và hợp tác là cách hành xử tự nhiên theo quan điểm bài.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Tác giả đề xuất hợp tác, bình đẳng, vị tha và ôn hòa là đặc điểm bẩm sinh, từng phổ biến hàng chục nghìn năm. Vậy hòa bình và hợp tác là cách hành xử tự nhiên theo quan điểm bài.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả đề xuất hợp tác, bình đẳng, vị tha và ôn hòa là đặc điểm bẩm sinh, từng phổ biến hàng chục nghìn năm. Vậy hòa bình và hợp tác là cách hành xử tự nhiên theo quan điểm bài."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para9",
+          "start": 0,
+          "end": 146,
+          "quote": "It makes more sense, then, to see traits such as cooperation, egalitarianism, altruism and peacefulness as innate characteristics of human beings.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam19-t4-p3-g3",
+      "explanation": "Bài liên hệ sự xuất hiện đặc điểm tiêu cực với thay đổi lối sống trong quá khứ ở một số nhóm. Không so mức biểu hiện tiêu cực giữa các nền văn hóa hiện đại.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài liên hệ sự xuất hiện đặc điểm tiêu cực với thay đổi lối sống trong quá khứ ở một số nhóm. Không so mức biểu hiện tiêu cực giữa các nền văn hóa hiện đại.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Bài liên hệ sự xuất hiện đặc điểm tiêu cực với thay đổi lối sống trong quá khứ ở một số nhóm. Không so mức biểu hiện tiêu cực giữa các nền văn hóa hiện đại.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Bài liên hệ sự xuất hiện đặc điểm tiêu cực với thay đổi lối sống trong quá khứ ở một số nhóm. Không so mức biểu hiện tiêu cực giữa các nền văn hóa hiện đại."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para11",
+          "start": 61,
+          "end": 222,
+          "quote": "I believe that the end of the hunter-gatherer lifestyle and the advent of farming was connected to a psychological change that occurred in some groups of people.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Văn hóa hiện đại nào bộc lộ đặc điểm tiêu cực nhiều hơn văn hóa khác."
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam19-t4-p3-g3",
+      "explanation": "Nghiên cứu nhiều lần cho thấy linh trưởng hung hăng và phân cấp hơn khi môi trường sống bị xáo trộn. Câu 'failed to reveal a link' phủ nhận chính liên hệ đã được nêu.",
+      "optionExplanations": {
+        "NO": "Nghiên cứu nhiều lần cho thấy linh trưởng hung hăng và phân cấp hơn khi môi trường sống bị xáo trộn. Câu 'failed to reveal a link' phủ nhận chính liên hệ đã được nêu.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Nghiên cứu nhiều lần cho thấy linh trưởng hung hăng và phân cấp hơn khi môi trường sống bị xáo trộn. Câu 'failed to reveal a link' phủ nhận chính liên hệ đã được nêu.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Nghiên cứu nhiều lần cho thấy linh trưởng hung hăng và phân cấp hơn khi môi trường sống bị xáo trộn. Câu 'failed to reveal a link' phủ nhận chính liên hệ đã được nêu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test4-p3",
+          "paragraphId": "p3-para10",
+          "start": 256,
+          "end": 420,
+          "quote": "Research has shown repeatedly that when the natural habitats of primates such as apes and gorillas are disrupted, they tend to become more violent and hierarchical.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

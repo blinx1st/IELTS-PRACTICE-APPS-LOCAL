@@ -1,0 +1,909 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam17-test3",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "923d4b77da84697637e56dfaabb7ea56d03a90218fe2316784f7b32f7b293a4d",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam17-t3-p1-g1",
+      "explanation": "Thylacine chỉ ăn thịt; exclusively tương đương entirely. Sau an entirely ... diet cần carnivorous.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para2",
+          "start": 141,
+          "end": 406,
+          "quote": "In terms of feeding, it was exclusively carnivorous, and its stomach was muscular with an ability to distend so that it could eat large amounts of food at one time, probably an adaptation to compensate for long periods when hunting was unsuccessful and food scarce.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam17-t3-p1-g1",
+      "explanation": "Khi truy đuổi xa, nó có lẽ dựa mùi hơn mọi giác quan khác. Thứ depended mainly on là scent.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para2",
+          "start": 512,
+          "end": 614,
+          "quote": "During long-distance chases, thylacines were likely to have relied more on scent than any other sense.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam17-t3-p1-g1",
+      "explanation": "Con mới sinh bò vào túi bụng mẹ và ở tới ba tháng. Không gian những tháng đầu là pouch.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para3",
+          "start": 206,
+          "end": 357,
+          "quote": "Newborns crawled into the pouch on the belly of their mother, and attached themselves to one of the four teats, remaining there for up to three months.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam17-t3-p1-g1",
+      "explanation": "Bằng chứng trên đất liền mới nhất được định tuổi khoảng 3.100 năm là hóa thạch Murray Cave. Điền fossil.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para4",
+          "start": 149,
+          "end": 315,
+          "quote": "The most recent, well-dated occurrence of a thylacine on the mainland is a carbon-dated fossil from Murray Cave in Western Australia, which is around 3,100 years old.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam17-t3-p1-g1",
+      "explanation": "Ngoài bị săn, mất sinh cảnh cùng con mồi góp phần suy giảm tại Tasmania. Sau reduction in cần habitat.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para5",
+          "start": 384,
+          "end": 592,
+          "quote": "These include competition with wild dogs introduced by European settlers, loss of habitat along with the disappearance of prey species, and a distemper-like disease which may also have affected the thylacine.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam17-t3-p1-g2",
+      "explanation": "Từ thập niên 1830, nông dân nuôi cừu và thợ săn tiền thưởng liên tục bắn giết, góp phần lớn vào suy giảm. Nhận định bị người giết đáng kể là TRUE.",
+      "optionExplanations": {
+        "TRUE": "Từ thập niên 1830, nông dân nuôi cừu và thợ săn tiền thưởng liên tục bắn giết, góp phần lớn vào suy giảm. Nhận định bị người giết đáng kể là TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Từ thập niên 1830, nông dân nuôi cừu và thợ săn tiền thưởng liên tục bắn giết, góp phần lớn vào suy giảm. Nhận định bị người giết đáng kể là TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Từ thập niên 1830, nông dân nuôi cừu và thợ săn tiền thưởng liên tục bắn giết, góp phần lớn vào suy giảm. Nhận định bị người giết đáng kể là TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para5",
+          "start": 0,
+          "end": 207,
+          "quote": "The dramatic decline of the thylacine in Tasmania, which began in the 1830s and continued for a century, is generally attributed to the relentless efforts of sheep farmers and bounty hunters** with shotguns.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam17-t3-p1-g2",
+      "explanation": "Chỉ có một lần sinh sản nuôi nhốt thành công ở Melbourne Zoo năm 1899 dù nhiều con vào các vườn thú. Several lần/con sinh được kể không đúng nguồn: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Chỉ có một lần sinh sản nuôi nhốt thành công ở Melbourne Zoo năm 1899 dù nhiều con vào các vườn thú. Several lần/con sinh được kể không đúng nguồn: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Chỉ có một lần sinh sản nuôi nhốt thành công ở Melbourne Zoo năm 1899 dù nhiều con vào các vườn thú. Several lần/con sinh được kể không đúng nguồn: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Chỉ có một lần sinh sản nuôi nhốt thành công ở Melbourne Zoo năm 1899 dù nhiều con vào các vườn thú. Several lần/con sinh được kể không đúng nguồn: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para6",
+          "start": 0,
+          "end": 98,
+          "quote": "There was only one successful attempt to breed a thylacine in captivity, at Melbourne Zoo in 1899.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam17-t3-p1-g2",
+      "explanation": "Bài trích dự báo tuyệt chủng của Gould nhưng không kể phản ứng bất ngờ của các nhà sinh học khác.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài trích dự báo tuyệt chủng của Gould nhưng không kể phản ứng bất ngờ của các nhà sinh học khác.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài trích dự báo tuyệt chủng của Gould nhưng không kể phản ứng bất ngờ của các nhà sinh học khác.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài trích dự báo tuyệt chủng của Gould nhưng không kể phản ứng bất ngờ của các nhà sinh học khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para6",
+          "start": 214,
+          "end": 548,
+          "quote": "The famous naturalist John Gould foresaw the thylacine’s demise when he published his Mammals of Australia between 1848 and 1863, writing, “The numbers of this singular animal will speedily diminish, extermination will have its full sway, and it will then, like the wolf of England and Scotland, be recorded as an animal of the past.’",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Các nhà sinh học có ngạc nhiên trước dự báo của Gould hay không."
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam17-t3-p1-g2",
+      "explanation": "Có ít sức ép công chúng và ít lo lắng từ khoa học; Flynn được gọi ngoại lệ đáng chú ý. Không phải nhiều nhà khoa học cùng lo: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Có ít sức ép công chúng và ít lo lắng từ khoa học; Flynn được gọi ngoại lệ đáng chú ý. Không phải nhiều nhà khoa học cùng lo: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Có ít sức ép công chúng và ít lo lắng từ khoa học; Flynn được gọi ngoại lệ đáng chú ý. Không phải nhiều nhà khoa học cùng lo: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Có ít sức ép công chúng và ít lo lắng từ khoa học; Flynn được gọi ngoại lệ đáng chú ý. Không phải nhiều nhà khoa học cùng lo: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para7",
+          "start": 0,
+          "end": 189,
+          "quote": "However, there seems to have been little public pressure to preserve the thylacine, nor was much concern expressed by scientists at the decline of this species in the decades that followed.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam17-t3-p1-g2",
+      "explanation": "Flynn đề xuất đưa một số cá thể lên đảo nhỏ năm 1914, nhưng không có thông tin thực hiện hoặc kết quả chứng minh bất khả thi.",
+      "optionExplanations": {
+        "NOT GIVEN": "Flynn đề xuất đưa một số cá thể lên đảo nhỏ năm 1914, nhưng không có thông tin thực hiện hoặc kết quả chứng minh bất khả thi.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Flynn đề xuất đưa một số cá thể lên đảo nhỏ năm 1914, nhưng không có thông tin thực hiện hoặc kết quả chứng minh bất khả thi.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Flynn đề xuất đưa một số cá thể lên đảo nhỏ năm 1914, nhưng không có thông tin thực hiện hoặc kết quả chứng minh bất khả thi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para7",
+          "start": 278,
+          "end": 422,
+          "quote": "In 1914, he was sufficiently concerned about the scarcity of the thylacine to suggest that some should be captured and placed on a small island.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Kết quả đánh giá hoặc thử thực hiện đề xuất đưa thylacine lên đảo."
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam17-t3-p1-g2",
+      "explanation": "Khi bảo vệ riêng tháng sinh sản được thông qua năm 1929, loài đã sát tuyệt chủng. Reasonable numbers mâu thuẫn tình trạng đó: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Khi bảo vệ riêng tháng sinh sản được thông qua năm 1929, loài đã sát tuyệt chủng. Reasonable numbers mâu thuẫn tình trạng đó: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Khi bảo vệ riêng tháng sinh sản được thông qua năm 1929, loài đã sát tuyệt chủng. Reasonable numbers mâu thuẫn tình trạng đó: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Khi bảo vệ riêng tháng sinh sản được thông qua năm 1929, loài đã sát tuyệt chủng. Reasonable numbers mâu thuẫn tình trạng đó: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para7",
+          "start": 423,
+          "end": 672,
+          "quote": "But it was not until 1929, with the species on the very edge of extinction, that Tasmania’s Animals and Birds Protection Board passed a motion protecting thylacines only for the month of December, which was thought to be their prime breeding season.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam17-t3-p1-g2",
+      "explanation": "Cá thể hoang cuối được biết bị bắn năm 1930; cá thể cuối nuôi nhốt chết 1936. Trong khoảng này những con sống được biết đều nuôi nhốt: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Cá thể hoang cuối được biết bị bắn năm 1930; cá thể cuối nuôi nhốt chết 1936. Trong khoảng này những con sống được biết đều nuôi nhốt: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Cá thể hoang cuối được biết bị bắn năm 1930; cá thể cuối nuôi nhốt chết 1936. Trong khoảng này những con sống được biết đều nuôi nhốt: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Cá thể hoang cuối được biết bị bắn năm 1930; cá thể cuối nuôi nhốt chết 1936. Trong khoảng này những con sống được biết đều nuôi nhốt: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para7",
+          "start": 673,
+          "end": 807,
+          "quote": "The last known wild thylacine to be killed was shot by a farmer in the north-east of Tasmania in 1930, leaving just captive specimens.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam17-t3-p1-g2",
+      "explanation": "Đã có nhiều cuộc tìm nhưng không bằng chứng tồn tại; bài không cho tần suất tìm hiện nay là hiếm.",
+      "optionExplanations": {
+        "NOT GIVEN": "Đã có nhiều cuộc tìm nhưng không bằng chứng tồn tại; bài không cho tần suất tìm hiện nay là hiếm.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Đã có nhiều cuộc tìm nhưng không bằng chứng tồn tại; bài không cho tần suất tìm hiện nay là hiếm.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Đã có nhiều cuộc tìm nhưng không bằng chứng tồn tại; bài không cho tần suất tìm hiện nay là hiếm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p1",
+          "paragraphId": "cam17-test3-p1-para8",
+          "start": 0,
+          "end": 159,
+          "quote": "There have been numerous expeditions and searches for the thylacine over the years, none of which has produced definitive evidence that thylacines still exist.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Tần suất những cuộc tìm thylacine còn sống ở thời điểm hiện tại."
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam17-t3-p2-g1",
+      "explanation": "Phần F nêu năng suất cao cần ít đất hơn dầu khác và trong vài trường hợp giữ carbon nhiều hơn cây thay thế. Đây là nhiều lợi thế môi trường tiềm năng.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu năng suất cao cần ít đất hơn dầu khác và trong vài trường hợp giữ carbon nhiều hơn cây thay thế. Đây là nhiều lợi thế môi trường tiềm năng.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu năng suất cao cần ít đất hơn dầu khác và trong vài trường hợp giữ carbon nhiều hơn cây thay thế. Đây là nhiều lợi thế môi trường tiềm năng.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu năng suất cao cần ít đất hơn dầu khác và trong vài trường hợp giữ carbon nhiều hơn cây thay thế. Đây là nhiều lợi thế môi trường tiềm năng.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu năng suất cao cần ít đất hơn dầu khác và trong vài trường hợp giữ carbon nhiều hơn cây thay thế. Đây là nhiều lợi thế môi trường tiềm năng.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu năng suất cao cần ít đất hơn dầu khác và trong vài trường hợp giữ carbon nhiều hơn cây thay thế. Đây là nhiều lợi thế môi trường tiềm năng.",
+        "F": "Phần F nêu năng suất cao cần ít đất hơn dầu khác và trong vài trường hợp giữ carbon nhiều hơn cây thay thế. Đây là nhiều lợi thế môi trường tiềm năng.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu năng suất cao cần ít đất hơn dầu khác và trong vài trường hợp giữ carbon nhiều hơn cây thay thế. Đây là nhiều lợi thế môi trường tiềm năng.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Phần F nêu năng suất cao cần ít đất hơn dầu khác và trong vài trường hợp giữ carbon nhiều hơn cây thay thế. Đây là nhiều lợi thế môi trường tiềm năng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para7",
+          "start": 0,
+          "end": 551,
+          "quote": "Even the deforestation argument isn’t as straightforward as it seems. Oil palm plantations produce at least four and potentially up to ten times more oil per hectare than soybean, rapeseed, sunflower or other competing oils. That immensely high yield — which is predominantly what makes it so profitable — is potentially also an ecological benefit. If ten times more palm oil can be produced from a patch of land than any competing oil, then ten times more land would need to be cleared in order to produce the same volume of oil from that competitor.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para8",
+          "start": 0,
+          "end": 701,
+          "quote": "As for the question of carbon emissions, the issue really depends on what oil palm trees are replacing. Crops vary in the degree to which they sequester carbon — in other words, the amount of carbon they capture from the atmosphere and store within the plant. The more carbon a plant sequesters, the more it reduces the effect of climate change. As Shankar explains: ‘[Palm oil production] actually sequesters more carbon in some ways than other alternatives. [...] Of course, if you’re cutting down virgin forest it’s terrible — that’s what’s happening in Indonesia and Malaysia, it’s been allowed to get out of hand. But if it’s replacing rice, for example, it might actually sequester more carbon.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam17-t3-p2-g1",
+      "explanation": "Đoạn G mô tả thành viên RSPO và tiêu chuẩn cấm phá rừng nguyên sinh, minh bạch, kiểm carbon. Đó là tổ chức điều tiết tác động môi trường ngành.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả thành viên RSPO và tiêu chuẩn cấm phá rừng nguyên sinh, minh bạch, kiểm carbon. Đó là tổ chức điều tiết tác động môi trường ngành.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả thành viên RSPO và tiêu chuẩn cấm phá rừng nguyên sinh, minh bạch, kiểm carbon. Đó là tổ chức điều tiết tác động môi trường ngành.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả thành viên RSPO và tiêu chuẩn cấm phá rừng nguyên sinh, minh bạch, kiểm carbon. Đó là tổ chức điều tiết tác động môi trường ngành.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả thành viên RSPO và tiêu chuẩn cấm phá rừng nguyên sinh, minh bạch, kiểm carbon. Đó là tổ chức điều tiết tác động môi trường ngành.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả thành viên RSPO và tiêu chuẩn cấm phá rừng nguyên sinh, minh bạch, kiểm carbon. Đó là tổ chức điều tiết tác động môi trường ngành.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả thành viên RSPO và tiêu chuẩn cấm phá rừng nguyên sinh, minh bạch, kiểm carbon. Đó là tổ chức điều tiết tác động môi trường ngành.",
+        "G": "Đoạn G mô tả thành viên RSPO và tiêu chuẩn cấm phá rừng nguyên sinh, minh bạch, kiểm carbon. Đó là tổ chức điều tiết tác động môi trường ngành.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả thành viên RSPO và tiêu chuẩn cấm phá rừng nguyên sinh, minh bạch, kiểm carbon. Đó là tổ chức điều tiết tác động môi trường ngành."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para9",
+          "start": 0,
+          "end": 801,
+          "quote": "The industry is now regulated by a group called the Roundtable on Sustainable Palm Oil (RSPO), consisting of palm growers, retailers, product manufacturers, and other interested parties. Over the past decade or so, an agreement has gradually been reached regarding standards that producers of palm oil have to meet in order for their product to be regarded as officially ‘sustainable’. The RSPO insists upon no virgin forest clearing, transparency and regular assessment of carbon stocks, among other criteria. Only once these requirements are fully satisfied is the oil allowed to be sold as certified sustainable palm oil (CSPO). Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, equivalent to roughly 21 percent of the world’s total palm oil production.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam17-t3-p2-g1",
+      "explanation": "Đoạn A kể dầu cọ trong xà phòng, sandwich và bánh quy, đồng thời gọi dầu thực vật được dùng nhiều nhất. Ví dụ chỉ sự phổ biến toàn cầu.",
+      "optionExplanations": {
+        "A": "Đoạn A kể dầu cọ trong xà phòng, sandwich và bánh quy, đồng thời gọi dầu thực vật được dùng nhiều nhất. Ví dụ chỉ sự phổ biến toàn cầu.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể dầu cọ trong xà phòng, sandwich và bánh quy, đồng thời gọi dầu thực vật được dùng nhiều nhất. Ví dụ chỉ sự phổ biến toàn cầu.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể dầu cọ trong xà phòng, sandwich và bánh quy, đồng thời gọi dầu thực vật được dùng nhiều nhất. Ví dụ chỉ sự phổ biến toàn cầu.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể dầu cọ trong xà phòng, sandwich và bánh quy, đồng thời gọi dầu thực vật được dùng nhiều nhất. Ví dụ chỉ sự phổ biến toàn cầu.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể dầu cọ trong xà phòng, sandwich và bánh quy, đồng thời gọi dầu thực vật được dùng nhiều nhất. Ví dụ chỉ sự phổ biến toàn cầu.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể dầu cọ trong xà phòng, sandwich và bánh quy, đồng thời gọi dầu thực vật được dùng nhiều nhất. Ví dụ chỉ sự phổ biến toàn cầu.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể dầu cọ trong xà phòng, sandwich và bánh quy, đồng thời gọi dầu thực vật được dùng nhiều nhất. Ví dụ chỉ sự phổ biến toàn cầu.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể dầu cọ trong xà phòng, sandwich và bánh quy, đồng thời gọi dầu thực vật được dùng nhiều nhất. Ví dụ chỉ sự phổ biến toàn cầu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para1",
+          "start": 0,
+          "end": 594,
+          "quote": "Palm oil is an edible oil derived from the fruit of the African oil palm tree, and is currently the most consumed vegetable oil in the world. It’s almost certainly in the soap we wash with in the morning, the sandwich we have for lunch, and the biscuits we snack on during the day. Why is palm oil so attractive for manufacturers? Primarily because its unique properties — such as remaining solid at room temperature — make it an ideal ingredient for long-term preservation, allowing many packaged foods on supermarket shelves to have ‘best before’ dates of months, even years, into the future.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam17-t3-p2-g1",
+      "explanation": "Đoạn H đề xuất dương xỉ tổ chim hỗ trợ các loài khác tái cư trú đồn điền, từ vi khuẩn tới thú. Đây là loài có thể cải thiện hệ sinh thái.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H đề xuất dương xỉ tổ chim hỗ trợ các loài khác tái cư trú đồn điền, từ vi khuẩn tới thú. Đây là loài có thể cải thiện hệ sinh thái.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H đề xuất dương xỉ tổ chim hỗ trợ các loài khác tái cư trú đồn điền, từ vi khuẩn tới thú. Đây là loài có thể cải thiện hệ sinh thái.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H đề xuất dương xỉ tổ chim hỗ trợ các loài khác tái cư trú đồn điền, từ vi khuẩn tới thú. Đây là loài có thể cải thiện hệ sinh thái.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H đề xuất dương xỉ tổ chim hỗ trợ các loài khác tái cư trú đồn điền, từ vi khuẩn tới thú. Đây là loài có thể cải thiện hệ sinh thái.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H đề xuất dương xỉ tổ chim hỗ trợ các loài khác tái cư trú đồn điền, từ vi khuẩn tới thú. Đây là loài có thể cải thiện hệ sinh thái.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H đề xuất dương xỉ tổ chim hỗ trợ các loài khác tái cư trú đồn điền, từ vi khuẩn tới thú. Đây là loài có thể cải thiện hệ sinh thái.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H đề xuất dương xỉ tổ chim hỗ trợ các loài khác tái cư trú đồn điền, từ vi khuẩn tới thú. Đây là loài có thể cải thiện hệ sinh thái.",
+        "H": "Đoạn H đề xuất dương xỉ tổ chim hỗ trợ các loài khác tái cư trú đồn điền, từ vi khuẩn tới thú. Đây là loài có thể cải thiện hệ sinh thái."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para10",
+          "start": 0,
+          "end": 774,
+          "quote": "There is even hope that oil palm plantations might not need to be such sterile monocultures, or ‘green deserts’, as Ellwood describes them. New research at Ellwood’s lab hints at one plant which might make all the difference. The bird’s nest fern (Asplenium nidus) grows on trees in an epiphytic fashion (meaning it’s dependent on the tree only for support, not for nutrients), and is native to many tropical regions, where as a keystone species it performs a vital ecological role. Ellwood believes that reintroducing the bird’s nest fern into oil palm plantations could potentially allow these areas to recover their biodiversity, providing a home for all manner of species, from fungi and bacteria, to invertebrates such as insects, amphibians, reptiles and even mammals.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam17-t3-p2-g1",
+      "explanation": "Đoạn B so diện tích 6 lên 17 triệu ha và sản lượng 2 lên 60 triệu tấn. Các con số minh họa tăng trưởng nhanh.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B so diện tích 6 lên 17 triệu ha và sản lượng 2 lên 60 triệu tấn. Các con số minh họa tăng trưởng nhanh.",
+        "B": "Đoạn B so diện tích 6 lên 17 triệu ha và sản lượng 2 lên 60 triệu tấn. Các con số minh họa tăng trưởng nhanh.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B so diện tích 6 lên 17 triệu ha và sản lượng 2 lên 60 triệu tấn. Các con số minh họa tăng trưởng nhanh.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B so diện tích 6 lên 17 triệu ha và sản lượng 2 lên 60 triệu tấn. Các con số minh họa tăng trưởng nhanh.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B so diện tích 6 lên 17 triệu ha và sản lượng 2 lên 60 triệu tấn. Các con số minh họa tăng trưởng nhanh.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B so diện tích 6 lên 17 triệu ha và sản lượng 2 lên 60 triệu tấn. Các con số minh họa tăng trưởng nhanh.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B so diện tích 6 lên 17 triệu ha và sản lượng 2 lên 60 triệu tấn. Các con số minh họa tăng trưởng nhanh.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B so diện tích 6 lên 17 triệu ha và sản lượng 2 lên 60 triệu tấn. Các con số minh họa tăng trưởng nhanh."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para2",
+          "start": 0,
+          "end": 511,
+          "quote": "Many farmers have seized the opportunity to maximise the planting of oil palm trees. Between 1990 and 2012, the global land area devoted to growing oil palm trees grew from 6 to 17 million hectares, now accounting for around ten percent of total cropland in the entire world. From a mere two million tonnes of palm oil being produced annually globally 50 years ago, there are now around 60 million tonnes produced every single year, a figure looking likely to double or even triple by the middle of the century.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam17-t3-p2-g1",
+      "explanation": "Đoạn E nêu hàng triệu người thoát nghèo và người thu nhập thấp sống nhờ dầu cọ. Đó là lý do kinh tế để không tẩy chay đơn giản.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nêu hàng triệu người thoát nghèo và người thu nhập thấp sống nhờ dầu cọ. Đó là lý do kinh tế để không tẩy chay đơn giản.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nêu hàng triệu người thoát nghèo và người thu nhập thấp sống nhờ dầu cọ. Đó là lý do kinh tế để không tẩy chay đơn giản.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nêu hàng triệu người thoát nghèo và người thu nhập thấp sống nhờ dầu cọ. Đó là lý do kinh tế để không tẩy chay đơn giản.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nêu hàng triệu người thoát nghèo và người thu nhập thấp sống nhờ dầu cọ. Đó là lý do kinh tế để không tẩy chay đơn giản.",
+        "E": "Đoạn E nêu hàng triệu người thoát nghèo và người thu nhập thấp sống nhờ dầu cọ. Đó là lý do kinh tế để không tẩy chay đơn giản.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nêu hàng triệu người thoát nghèo và người thu nhập thấp sống nhờ dầu cọ. Đó là lý do kinh tế để không tẩy chay đơn giản.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nêu hàng triệu người thoát nghèo và người thu nhập thấp sống nhờ dầu cọ. Đó là lý do kinh tế để không tẩy chay đơn giản.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nêu hàng triệu người thoát nghèo và người thu nhập thấp sống nhờ dầu cọ. Đó là lý do kinh tế để không tẩy chay đơn giản."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para6",
+          "start": 0,
+          "end": 469,
+          "quote": "One response to the boycott movement has been the argument for the vital role palm oil plays in lifting many millions of people in the developing world out of poverty. Is it desirable to have palm oil boycotted, replaced, eliminated from the global supply chain, given how many low-income people in developing countries depend on it for their livelihoods? How best to strike a utilitarian balance between these competing factors has become a serious bone of contention.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam17-t3-p2-g1",
+      "explanation": "Đoạn C liệt kê orangutan Sumatra, tê giác, voi, hổ bị mất sinh cảnh vì đồn điền. Đây là động vật chịu tác hại cụ thể.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê orangutan Sumatra, tê giác, voi, hổ bị mất sinh cảnh vì đồn điền. Đây là động vật chịu tác hại cụ thể.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê orangutan Sumatra, tê giác, voi, hổ bị mất sinh cảnh vì đồn điền. Đây là động vật chịu tác hại cụ thể.",
+        "C": "Đoạn C liệt kê orangutan Sumatra, tê giác, voi, hổ bị mất sinh cảnh vì đồn điền. Đây là động vật chịu tác hại cụ thể.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê orangutan Sumatra, tê giác, voi, hổ bị mất sinh cảnh vì đồn điền. Đây là động vật chịu tác hại cụ thể.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê orangutan Sumatra, tê giác, voi, hổ bị mất sinh cảnh vì đồn điền. Đây là động vật chịu tác hại cụ thể.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê orangutan Sumatra, tê giác, voi, hổ bị mất sinh cảnh vì đồn điền. Đây là động vật chịu tác hại cụ thể.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê orangutan Sumatra, tê giác, voi, hổ bị mất sinh cảnh vì đồn điền. Đây là động vật chịu tác hại cụ thể.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C liệt kê orangutan Sumatra, tê giác, voi, hổ bị mất sinh cảnh vì đồn điền. Đây là động vật chịu tác hại cụ thể."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para3",
+          "start": 0,
+          "end": 560,
+          "quote": "However, there are multiple reasons why conservationists cite the rapid spread of oil palm plantations as a major concern. There are countless news stories of deforestation, habitat destruction and dwindling species populations, all as a direct result of land clearing to establish oil palm tree monoculture on an industrial scale, particularly in Malaysia and Indonesia. Endangered species — most famously the Sumatran orangutan, but also rhinos, elephants, tigers, and numerous other fauna — have suffered from the unstoppable spread of oil palm plantations.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam17-t3-p2-g2",
+      "explanation": "RSPO đòi minh bạch và bộ tiêu chuẩn đạt đồng thuận dần qua thập kỷ. Cặp 21–22 chọn B/C.",
+      "optionExplanations": {
+        "A": "Thập kỷ nói quá trình thống nhất tiêu chuẩn, không phải tăng số thành viên.",
+        "B": "Transparency yêu cầu người sản xuất công khai thực hành.",
+        "C": "Gradually ... over the past decade cho thấy mất nhiều năm xác lập tiêu chí.",
+        "D": "Không so độ chặt với ngành khác.",
+        "E": "Không kể RSPO thành lập do yêu cầu riêng của nhà môi trường."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para9",
+          "start": 0,
+          "end": 801,
+          "quote": "The industry is now regulated by a group called the Roundtable on Sustainable Palm Oil (RSPO), consisting of palm growers, retailers, product manufacturers, and other interested parties. Over the past decade or so, an agreement has gradually been reached regarding standards that producers of palm oil have to meet in order for their product to be regarded as officially ‘sustainable’. The RSPO insists upon no virgin forest clearing, transparency and regular assessment of carbon stocks, among other criteria. Only once these requirements are fully satisfied is the oil allowed to be sold as certified sustainable palm oil (CSPO). Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, equivalent to roughly 21 percent of the world’s total palm oil production.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam17-t3-p2-g2",
+      "explanation": "Hai phát biểu được nêu là minh bạch và quá trình nhiều năm hình thành tiêu chí. Chọn B và C, không suy thành số thành viên hoặc lịch sử lập hội.",
+      "optionExplanations": {
+        "A": "Không có số liệu biến động hội viên.",
+        "B": "No virgin clearing, transparency là các điều kiện chứng nhận.",
+        "C": "Agreement reached gradually qua nhiều năm xác nhận thời gian xây chuẩn.",
+        "D": "Không đối chiếu quy định ngành khác.",
+        "E": "Thành phần gồm nhiều bên nhưng không có câu về ai yêu cầu thành lập."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para9",
+          "start": 0,
+          "end": 801,
+          "quote": "The industry is now regulated by a group called the Roundtable on Sustainable Palm Oil (RSPO), consisting of palm growers, retailers, product manufacturers, and other interested parties. Over the past decade or so, an agreement has gradually been reached regarding standards that producers of palm oil have to meet in order for their product to be regarded as officially ‘sustainable’. The RSPO insists upon no virgin forest clearing, transparency and regular assessment of carbon stocks, among other criteria. Only once these requirements are fully satisfied is the oil allowed to be sold as certified sustainable palm oil (CSPO). Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, equivalent to roughly 21 percent of the world’s total palm oil production.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam17-t3-p2-g3",
+      "explanation": "Dầu cọ giữ dạng rắn ở nhiệt độ phòng, giúp bảo quản lâu mà không cần làm lạnh. Tính từ cần điền là solid.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para1",
+          "start": 331,
+          "end": 594,
+          "quote": "Primarily because its unique properties — such as remaining solid at room temperature — make it an ideal ingredient for long-term preservation, allowing many packaged foods on supermarket shelves to have ‘best before’ dates of months, even years, into the future.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam17-t3-p2-g3",
+      "explanation": "Orangutan Sumatra là ví dụ nổi tiếng nhất loài mất sinh cảnh. Khóa chấp nhận orangutan/orang-utan và cụm có Sumatran.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para3",
+          "start": 372,
+          "end": 560,
+          "quote": "Endangered species — most famously the Sumatran orangutan, but also rhinos, elephants, tigers, and numerous other fauna — have suffered from the unstoppable spread of oil palm plantations.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam17-t3-p2-g3",
+      "explanation": "RSPO yêu cầu đánh giá định kỳ trữ lượng carbon bên cạnh cấm phá rừng và minh bạch. Cụm hai từ là carbon stocks.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para9",
+          "start": 386,
+          "end": 510,
+          "quote": "The RSPO insists upon no virgin forest clearing, transparency and regular assessment of carbon stocks, among other criteria.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam17-t3-p2-g3",
+      "explanation": "Dương xỉ có thể tạo nơi sống cho nhiều nhóm loài, phục hồi đa dạng sinh học đồn điền. Thứ khôi phục cần điền là biodiversity.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p2",
+          "paragraphId": "cam17-test3-p2-para10",
+          "start": 483,
+          "end": 774,
+          "quote": "Ellwood believes that reintroducing the bird’s nest fern into oil palm plantations could potentially allow these areas to recover their biodiversity, providing a home for all manner of species, from fungi and bacteria, to invertebrates such as insects, amphibians, reptiles and even mammals.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam17-t3-p3-g1",
+      "explanation": "Mở đầu nói sách kết hợp địa chất, lịch sử, kinh tế và nhiều dữ liệu để giải thích New York. Phạm vi nhiều yếu tố là D.",
+      "optionExplanations": {
+        "A": "Không đánh giá giải thích này độc đáo hơn mọi công trình.",
+        "B": "Yếu tố bài nghiên cứu được gắn phần sau, không throughout toàn sách.",
+        "C": "Không so phương pháp với các sách khác ở đoạn đầu.",
+        "D": "Danh sách geology, history, economics, data nêu rõ nhiều yếu tố."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para2",
+          "start": 0,
+          "end": 777,
+          "quote": "In Building the Skyline, Jason Barr takes the reader through a detailed history of New York City. The book combines geology, history, economics, and a lot of data to explain why business clusters developed where they did and how the early decisions of workers and firms shaped the skyline we see today. Building the Skyline is organized into two distinct parts. The first is primarily historical and addresses New York’s settlement and growth from 1609 to 1900; the second deals primarily with the 20th century and is a compilation of chapters commenting on different aspects of New York’s urban development. The tone and organization of the book changes somewhat between the first and second parts, as the latter chapters incorporate aspects of Barr’s related research papers.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam17-t3-p3-g1",
+      "explanation": "Shester thắc mắc vì sao giải tỏa khu ổ chuột giới hạn xây nhưng móng sâu đắt hơn lại không. Bà chỉ ra điểm phân tích cần giải thích thêm: B.",
+      "optionExplanations": {
+        "A": "Không bàn động cơ Barr quan tâm tenement.",
+        "B": "Câu I would have liked ... và not obvious nêu chỗ chưa thuyết phục.",
+        "C": "Không dẫn kết luận tác giả khác để so.",
+        "D": "Không liệt kê nguồn Barr dùng cho nhận định."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para4",
+          "start": 763,
+          "end": 879,
+          "quote": "At first glance, it is not obvious why slum clearance would be limiting, while more expensive foundations would not.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam17-t3-p3-g1",
+      "explanation": "Chương sáu bớt kỹ thuật so bài gốc nhưng vẫn kỹ thuật hơn độc giả phổ thông thích. Nhận xét quá chuyên biệt cho đa số là C.",
+      "optionExplanations": {
+        "A": "Không nói dữ liệu mâu thuẫn.",
+        "B": "Phương pháp dự đoán được mô tả, không chê quá tập trung xu hướng.",
+        "C": "More technical ... general audience nêu hạn chế tiếp cận.",
+        "D": "Không đánh giá dữ liệu lỗi thời."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para7",
+          "start": 492,
+          "end": 644,
+          "quote": "While less technical than the research paper on which the chapter is based, it is probably more technical than would be preferred by a general audience.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam17-t3-p3-g1",
+      "explanation": "Lý thuyết kinh tế đô thị dài có thể làm người chỉ quan tâm New York xao nhãng dù hữu ích cho sinh viên. Sức hút hạn chế tùy nhóm: D.",
+      "optionExplanations": {
+        "A": "Không đề xuất đổi thứ tự chương.",
+        "B": "Không đòi thêm dữ kiện tài trợ xây dựng.",
+        "C": "Tác giả không bác lý giải cung cầu mà Barr đưa ra.",
+        "D": "Phân biệt người đọc quan tâm thành phố với sinh viên kinh tế chỉ mức phù hợp khác nhau."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para9",
+          "start": 90,
+          "end": 234,
+          "quote": "Chapter eight contains lengthy discussions of urban economic theory that may serve as a distraction to readers primarily interested in New York.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam17-t3-p3-g1",
+      "explanation": "Shester gọi công việc dữ liệu để ước tính giá đất là đặc biệt ấn tượng. Điểm khen nhất là bản chất nghiên cứu: C.",
+      "optionExplanations": {
+        "A": "Khoảng thời gian rộng được kể nhưng không gắn từ impressive.",
+        "B": "Câu hỏi hay không phải chỗ được khen đặc biệt.",
+        "C": "Data work ... particularly impressive chỉ công sức/phương pháp nghiên cứu.",
+        "D": "Khuyến nghị nằm phần kết, không phải điều khen nhất về chương giá đất."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para10",
+          "start": 165,
+          "end": 239,
+          "quote": "The data work that went into these estimations is particularly impressive.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam17-t3-p3-g2",
+      "explanation": "Mô tả New York năm 1609 nhìn trên không được gọi hấp dẫn, không thiếu thú vị. Nhận định ngược đánh giá: NO.",
+      "optionExplanations": {
+        "NO": "Mô tả New York năm 1609 nhìn trên không được gọi hấp dẫn, không thiếu thú vị. Nhận định ngược đánh giá: NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Mô tả New York năm 1609 nhìn trên không được gọi hấp dẫn, không thiếu thú vị. Nhận định ngược đánh giá: NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Mô tả New York năm 1609 nhìn trên không được gọi hấp dẫn, không thiếu thú vị. Nhận định ngược đánh giá: NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para3",
+          "start": 0,
+          "end": 181,
+          "quote": "Barr begins chapter one by taking the reader on a ‘helicopter time-machine’ ride — giving a fascinating account of how the New York landscape in 1609 might have looked from the sky.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam17-t3-p3-g2",
+      "explanation": "Hai chương được khen nhiều thông tin, nghiên cứu kỹ và chuẩn bị nền cho phân tích kinh tế sau. Nhận định chuẩn bị tốt tài liệu tới là YES.",
+      "optionExplanations": {
+        "YES": "Hai chương được khen nhiều thông tin, nghiên cứu kỹ và chuẩn bị nền cho phân tích kinh tế sau. Nhận định chuẩn bị tốt tài liệu tới là YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Hai chương được khen nhiều thông tin, nghiên cứu kỹ và chuẩn bị nền cho phân tích kinh tế sau. Nhận định chuẩn bị tốt tài liệu tới là YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Hai chương được khen nhiều thông tin, nghiên cứu kỹ và chuẩn bị nền cho phân tích kinh tế sau. Nhận định chuẩn bị tốt tài liệu tới là YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para4",
+          "start": 236,
+          "end": 359,
+          "quote": "Both chapters are informative and well researched and set the stage for the economic analysis that comes later in the book.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam17-t3-p3-g2",
+      "explanation": "Barr phân tích vị trí khu nhập cư theo tiện ích có sẵn, nhưng không xếp thiếu tiện ích là vấn đề lớn nhất.",
+      "optionExplanations": {
+        "NOT GIVEN": "Barr phân tích vị trí khu nhập cư theo tiện ích có sẵn, nhưng không xếp thiếu tiện ích là vấn đề lớn nhất.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Barr phân tích vị trí khu nhập cư theo tiện ích có sẵn, nhưng không xếp thiếu tiện ích là vấn đề lớn nhất.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Barr phân tích vị trí khu nhập cư theo tiện ích có sẵn, nhưng không xếp thiếu tiện ích là vấn đề lớn nhất."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para5",
+          "start": 110,
+          "end": 235,
+          "quote": "Barr identifies four primary immigrant enclaves and analyzes their locations in terms of the amenities available in the area.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Vấn đề nào là lớn nhất đối với nhiều khu dân nhập cư thế kỷ 19."
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam17-t3-p3-g2",
+      "explanation": "Các khu nhập cư chủ yếu ở dải đất ít giá trị giữa công nghiệp ven nước và khu giàu gần Central Park, không tập trung tại khu cảng như nhận định. Chọn NO theo đối chiếu vị trí.",
+      "optionExplanations": {
+        "NO": "Các khu nhập cư chủ yếu ở dải đất ít giá trị giữa công nghiệp ven nước và khu giàu gần Central Park, không tập trung tại khu cảng như nhận định. Chọn NO theo đối chiếu vị trí.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Các khu nhập cư chủ yếu ở dải đất ít giá trị giữa công nghiệp ven nước và khu giàu gần Central Park, không tập trung tại khu cảng như nhận định. Chọn NO theo đối chiếu vị trí.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Các khu nhập cư chủ yếu ở dải đất ít giá trị giữa công nghiệp ven nước và khu giàu gần Central Park, không tập trung tại khu cảng như nhận định. Chọn NO theo đối chiếu vị trí."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para5",
+          "start": 236,
+          "end": 402,
+          "quote": "Most of these enclaves were located on the least valuable land, between the industries located on the waterfront and the wealthy neighborhoods bordering Central Park.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam17-t3-p3-g3",
+      "explanation": "Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước.",
+      "optionExplanations": {
+        "A": "Phương án A — development plans không diễn đạt đúng thông tin cần ghép ở câu này. Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước.",
+        "B": "Phương án B — deep excavations không diễn đạt đúng thông tin cần ghép ở câu này. Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước.",
+        "C": "Phương án C — great distance không diễn đạt đúng thông tin cần ghép ở câu này. Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước.",
+        "D": "Phương án D — excessive expense không diễn đạt đúng thông tin cần ghép ở câu này. Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước.",
+        "E": "Phương án E — impossible tasks không diễn đạt đúng thông tin cần ghép ở câu này. Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước.",
+        "F": "Phương án F — associated risks không diễn đạt đúng thông tin cần ghép ở câu này. Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước.",
+        "G": "Phương án G — water level không diễn đạt đúng thông tin cần ghép ở câu này. Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước.",
+        "H": "Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước.",
+        "I": "Phương án I — total expenditure không diễn đạt đúng thông tin cần ghép ở câu này. Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước.",
+        "J": "Phương án J — construction guidelines không diễn đạt đúng thông tin cần ghép ở câu này. Bedrock myth giải thích sai việc vắng cao ốc ở vùng giữa Downtown và Midtown. Đó là H. specific areas, không phải độ cao nước."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para8",
+          "start": 0,
+          "end": 220,
+          "quote": "Chapter seven tackles the ‘bedrock myth’, the assumption that the absence of bedrock close to the surface between Downtown and Midtown New York is the reason for skyscrapers not being built between the two urban centers.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam17-t3-p3-g3",
+      "explanation": "Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense.",
+      "optionExplanations": {
+        "A": "Phương án A — development plans không diễn đạt đúng thông tin cần ghép ở câu này. Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense.",
+        "B": "Phương án B — deep excavations không diễn đạt đúng thông tin cần ghép ở câu này. Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense.",
+        "C": "Phương án C — great distance không diễn đạt đúng thông tin cần ghép ở câu này. Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense.",
+        "D": "Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense.",
+        "E": "Phương án E — impossible tasks không diễn đạt đúng thông tin cần ghép ở câu này. Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense.",
+        "F": "Phương án F — associated risks không diễn đạt đúng thông tin cần ghép ở câu này. Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense.",
+        "G": "Phương án G — water level không diễn đạt đúng thông tin cần ghép ở câu này. Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense.",
+        "H": "Phương án H — specific areas không diễn đạt đúng thông tin cần ghép ở câu này. Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense.",
+        "I": "Phương án I — total expenditure không diễn đạt đúng thông tin cần ghép ở câu này. Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense.",
+        "J": "Phương án J — construction guidelines không diễn đạt đúng thông tin cần ghép ở câu này. Móng sâu tăng chi phí nhưng không cao tới mức cản trở xây. Không thể coi là D. excessive expense."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para8",
+          "start": 221,
+          "end": 417,
+          "quote": "Rather, Barr argues that while deeper bedrock does increase foundation costs, these costs were neither prohibitively high nor were they large compared to the overall cost of building a skyscraper.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam17-t3-p3-g3",
+      "explanation": "Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure.",
+      "optionExplanations": {
+        "A": "Phương án A — development plans không diễn đạt đúng thông tin cần ghép ở câu này. Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure.",
+        "B": "Phương án B — deep excavations không diễn đạt đúng thông tin cần ghép ở câu này. Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure.",
+        "C": "Phương án C — great distance không diễn đạt đúng thông tin cần ghép ở câu này. Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure.",
+        "D": "Phương án D — excessive expense không diễn đạt đúng thông tin cần ghép ở câu này. Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure.",
+        "E": "Phương án E — impossible tasks không diễn đạt đúng thông tin cần ghép ở câu này. Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure.",
+        "F": "Phương án F — associated risks không diễn đạt đúng thông tin cần ghép ở câu này. Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure.",
+        "G": "Phương án G — water level không diễn đạt đúng thông tin cần ghép ở câu này. Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure.",
+        "H": "Phương án H — specific areas không diễn đạt đúng thông tin cần ghép ở câu này. Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure.",
+        "I": "Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure.",
+        "J": "Phương án J — construction guidelines không diễn đạt đúng thông tin cần ghép ở câu này. Chi phí móng nhỏ so tổng tiền dựng cao ốc. Overall cost tương đương I. total expenditure."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para8",
+          "start": 221,
+          "end": 417,
+          "quote": "Rather, Barr argues that while deeper bedrock does increase foundation costs, these costs were neither prohibitively high nor were they large compared to the overall cost of building a skyscraper.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam17-t3-p3-g3",
+      "explanation": "Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations.",
+      "optionExplanations": {
+        "A": "Phương án A — development plans không diễn đạt đúng thông tin cần ghép ở câu này. Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations.",
+        "B": "Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations.",
+        "C": "Phương án C — great distance không diễn đạt đúng thông tin cần ghép ở câu này. Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations.",
+        "D": "Phương án D — excessive expense không diễn đạt đúng thông tin cần ghép ở câu này. Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations.",
+        "E": "Phương án E — impossible tasks không diễn đạt đúng thông tin cần ghép ở câu này. Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations.",
+        "F": "Phương án F — associated risks không diễn đạt đúng thông tin cần ghép ở câu này. Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations.",
+        "G": "Phương án G — water level không diễn đạt đúng thông tin cần ghép ở câu này. Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations.",
+        "H": "Phương án H — specific areas không diễn đạt đúng thông tin cần ghép ở câu này. Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations.",
+        "I": "Phương án I — total expenditure không diễn đạt đúng thông tin cần ghép ở câu này. Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations.",
+        "J": "Phương án J — construction guidelines không diễn đạt đúng thông tin cần ghép ở câu này. Caisson cho phép công nhân đào xuống sâu, thường dưới mực nước, tới đá nền. Hoạt động được tạo khả năng là B. deep excavations."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para8",
+          "start": 522,
+          "end": 671,
+          "quote": "He describes the use of caissons, which enable workers to dig down for considerable distances, often below the water table, until they reach bedrock.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam17-t3-p3-g3",
+      "explanation": "Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks.",
+      "optionExplanations": {
+        "A": "Phương án A — development plans không diễn đạt đúng thông tin cần ghép ở câu này. Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks.",
+        "B": "Phương án B — deep excavations không diễn đạt đúng thông tin cần ghép ở câu này. Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks.",
+        "C": "Phương án C — great distance không diễn đạt đúng thông tin cần ghép ở câu này. Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks.",
+        "D": "Phương án D — excessive expense không diễn đạt đúng thông tin cần ghép ở câu này. Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks.",
+        "E": "Phương án E — impossible tasks không diễn đạt đúng thông tin cần ghép ở câu này. Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks.",
+        "F": "Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks.",
+        "G": "Phương án G — water level không diễn đạt đúng thông tin cần ghép ở câu này. Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks.",
+        "H": "Phương án H — specific areas không diễn đạt đúng thông tin cần ghép ở câu này. Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks.",
+        "I": "Phương án I — total expenditure không diễn đạt đúng thông tin cần ghép ở câu này. Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks.",
+        "J": "Phương án J — construction guidelines không diễn đạt đúng thông tin cần ghép ở câu này. Barr giải thích không chỉ cách caisson vận hành mà cả nguy hiểm đi kèm. Dangers tương đương F. associated risks."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test3-p3",
+          "paragraphId": "cam17-test3-p3-para8",
+          "start": 672,
+          "end": 778,
+          "quote": "Barr’s thorough technological history discusses not only how caissons work, but also the dangers involved.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

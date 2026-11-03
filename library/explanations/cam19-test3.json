@@ -1,0 +1,886 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam19-test3",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "c008d6434a91dde43bf57f5a0d4539bf60415b47cea770753bc9de2636f3ba7b",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam19-t3-p1-g1",
+      "explanation": "Nhóm Shipton là những nhà khảo cổ đầu tiên thám sát Obi. Vì vậy không đúng khi nói đã có nghiên cứu khảo cổ tại đây trước lúc họ đến.",
+      "optionExplanations": {
+        "FALSE": "Nhóm Shipton là những nhà khảo cổ đầu tiên thám sát Obi. Vì vậy không đúng khi nói đã có nghiên cứu khảo cổ tại đây trước lúc họ đến.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Nhóm Shipton là những nhà khảo cổ đầu tiên thám sát Obi. Vì vậy không đúng khi nói đã có nghiên cứu khảo cổ tại đây trước lúc họ đến.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Nhóm Shipton là những nhà khảo cổ đầu tiên thám sát Obi. Vì vậy không đúng khi nói đã có nghiên cứu khảo cổ tại đây trước lúc họ đến."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para1",
+          "start": 0,
+          "end": 206,
+          "quote": "In early April 2019, Dr Ceri Shipton and his colleagues from Australian National University became the first archaeologists to explore Obi, one of many tropical islands in Indonesia's Maluku Utara province.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam19-t3-p1-g1",
+      "explanation": "Rìu vỏ trai cùng thời đã được tìm thấy trước đó ở nơi khác trong vùng, gồm đảo Gebe. Các rìu Kelo không phải phát hiện đầu tiên của cả khu vực.",
+      "optionExplanations": {
+        "FALSE": "Rìu vỏ trai cùng thời đã được tìm thấy trước đó ở nơi khác trong vùng, gồm đảo Gebe. Các rìu Kelo không phải phát hiện đầu tiên của cả khu vực.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Rìu vỏ trai cùng thời đã được tìm thấy trước đó ở nơi khác trong vùng, gồm đảo Gebe. Các rìu Kelo không phải phát hiện đầu tiên của cả khu vực.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Rìu vỏ trai cùng thời đã được tìm thấy trước đó ở nơi khác trong vùng, gồm đảo Gebe. Các rìu Kelo không phải phát hiện đầu tiên của cả khu vực."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para3",
+          "start": 445,
+          "end": 612,
+          "quote": "Axes made from clam shells from roughly the same time had also previously been found elsewhere in this region, including on the nearby island of Gebe to the northeast.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam19-t3-p1-g1",
+      "explanation": "Khoảng 18.000 năm trước mực biển thấp hơn 120 m, Obi bao gồm cả Bisa và một số đảo nhỏ hiện nay. Diện tích Obi khi đó lớn hơn, tức diện tích ngày nay nhỏ hơn.",
+      "optionExplanations": {
+        "TRUE": "Khoảng 18.000 năm trước mực biển thấp hơn 120 m, Obi bao gồm cả Bisa và một số đảo nhỏ hiện nay. Diện tích Obi khi đó lớn hơn, tức diện tích ngày nay nhỏ hơn.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Khoảng 18.000 năm trước mực biển thấp hơn 120 m, Obi bao gồm cả Bisa và một số đảo nhỏ hiện nay. Diện tích Obi khi đó lớn hơn, tức diện tích ngày nay nhỏ hơn.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Khoảng 18.000 năm trước mực biển thấp hơn 120 m, Obi bao gồm cả Bisa và một số đảo nhỏ hiện nay. Diện tích Obi khi đó lớn hơn, tức diện tích ngày nay nhỏ hơn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para4",
+          "start": 309,
+          "end": 489,
+          "quote": "Sea levels were about 120 metres lower, meaning Obi was a much larger island, encompassing what is today the separate island of Bisa, as well as several other small islands nearby.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam19-t3-p1-g1",
+      "explanation": "Bài mô tả khí hậu Obi ấm và ẩm hơn sau kỷ băng hà, nhưng không so mức tác động với các đảo xung quanh.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài mô tả khí hậu Obi ấm và ẩm hơn sau kỷ băng hà, nhưng không so mức tác động với các đảo xung quanh.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài mô tả khí hậu Obi ấm và ẩm hơn sau kỷ băng hà, nhưng không so mức tác động với các đảo xung quanh.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài mô tả khí hậu Obi ấm và ẩm hơn sau kỷ băng hà, nhưng không so mức tác động với các đảo xung quanh."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para5",
+          "start": 0,
+          "end": 154,
+          "quote": "Roughly 11,700 years ago, as the most recent ice age ended, the climate became significantly warmer and wetter, no doubt making Obi’s jungle much thicker.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Tác động lên Obi có lớn hơn tác động lên những đảo lân cận hay không."
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam19-t3-p1-g1",
+      "explanation": "Các nhà nghiên cứu liên hệ rừng dày hơn do khí hậu ấm ẩm với sự xuất hiện rìu đá thay rìu vỏ sò. Đá cứng giữ sắc lâu, phù hợp phát quang rừng dày.",
+      "optionExplanations": {
+        "TRUE": "Các nhà nghiên cứu liên hệ rừng dày hơn do khí hậu ấm ẩm với sự xuất hiện rìu đá thay rìu vỏ sò. Đá cứng giữ sắc lâu, phù hợp phát quang rừng dày.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Các nhà nghiên cứu liên hệ rừng dày hơn do khí hậu ấm ẩm với sự xuất hiện rìu đá thay rìu vỏ sò. Đá cứng giữ sắc lâu, phù hợp phát quang rừng dày.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Các nhà nghiên cứu liên hệ rừng dày hơn do khí hậu ấm ẩm với sự xuất hiện rìu đá thay rìu vỏ sò. Đá cứng giữ sắc lâu, phù hợp phát quang rừng dày."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para5",
+          "start": 155,
+          "end": 403,
+          "quote": "According to the researchers, it is no coincidence that around this time the first axes crafted from stone rather than sea shells appear, likely in response to their heavy-duty use for clearing and modification of the increasingly dense rainforest.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam19-t3-p1-g1",
+      "explanation": "Xương khai quật cho phép suy ra người xưa săn cuscus. Bài không cho biết nhóm Shipton có ngạc nhiên trước phát hiện đó hay không.",
+      "optionExplanations": {
+        "NOT GIVEN": "Xương khai quật cho phép suy ra người xưa săn cuscus. Bài không cho biết nhóm Shipton có ngạc nhiên trước phát hiện đó hay không.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Xương khai quật cho phép suy ra người xưa săn cuscus. Bài không cho biết nhóm Shipton có ngạc nhiên trước phát hiện đó hay không.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Xương khai quật cho phép suy ra người xưa săn cuscus. Bài không cho biết nhóm Shipton có ngạc nhiên trước phát hiện đó hay không."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para6",
+          "start": 0,
+          "end": 184,
+          "quote": "Judging by the bones which the researchers unearthed in the Kelo caves, people living there mainly hunted the Rothschild’s cuscus, a possum-like creature that still lives on Obi today.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Phản ứng ngạc nhiên của nhóm nghiên cứu về bằng chứng săn bắt."
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam19-t3-p1-g1",
+      "explanation": "Hai nơi trú bị bỏ khoảng 8.000 năm trước và chỉ có bằng chứng sử dụng trở lại khoảng 1.000 năm trước. Có khoảng gián đoạn dài, trái với occupied continuously.",
+      "optionExplanations": {
+        "FALSE": "Hai nơi trú bị bỏ khoảng 8.000 năm trước và chỉ có bằng chứng sử dụng trở lại khoảng 1.000 năm trước. Có khoảng gián đoạn dài, trái với occupied continuously.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Hai nơi trú bị bỏ khoảng 8.000 năm trước và chỉ có bằng chứng sử dụng trở lại khoảng 1.000 năm trước. Có khoảng gián đoạn dài, trái với occupied continuously.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Hai nơi trú bị bỏ khoảng 8.000 năm trước và chỉ có bằng chứng sử dụng trở lại khoảng 1.000 năm trước. Có khoảng gián đoạn dài, trái với occupied continuously."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para8",
+          "start": 99,
+          "end": 152,
+          "quote": "But then, about 8,000 years ago, both were abandoned.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para9",
+          "start": 0,
+          "end": 235,
+          "quote": "Whatever the reason for the departure, there is no evidence for use of the Kelo shelters after this time, until about 1,000 years ago, when they were re-occupied by people who owned pottery as well as items made out of gold and silver.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam19-t3-p1-g2",
+      "explanation": "Hai nơi trú thời tiền sử nằm trong hai hang gần làng Kelo. Sau 'inside' cần danh từ địa điểm số nhiều caves.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para3",
+          "start": 0,
+          "end": 176,
+          "quote": "Just inland from the village of Kelo on Obi’s northern coast, Shipton and his colleagues found two caves containing prehistoric rock shelters that were suitable for excavation.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam19-t3-p1-g2",
+      "explanation": "Rìu xuất hiện khoảng 11.700 năm trước được làm bằng đá thay vì vỏ sinh vật biển. Đề đã cho niên đại nên từ vật liệu cần điền là stone.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para5",
+          "start": 155,
+          "end": 403,
+          "quote": "According to the researchers, it is no coincidence that around this time the first axes crafted from stone rather than sea shells appear, likely in response to their heavy-duty use for clearing and modification of the increasingly dense rainforest.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam19-t3-p1-g2",
+      "explanation": "Xương động vật là bằng chứng về con mồi và thức ăn của cư dân. Chỗ trống '... of an animal' cần bones ở số nhiều.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para6",
+          "start": 0,
+          "end": 184,
+          "quote": "Judging by the bones which the researchers unearthed in the Kelo caves, people living there mainly hunted the Rothschild’s cuscus, a possum-like creature that still lives on Obi today.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam19-t3-p1-g2",
+      "explanation": "Ngoài obsidian, các hạt trang sức giống loại ở đảo khác cũng chỉ ra giao lưu liên đảo. Điền beads, không lặp obsidian đã có trong đề.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para7",
+          "start": 206,
+          "end": 316,
+          "quote": "It also revealed particular types of beads, similar to those previously found on islands in southern Wallacea.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam19-t3-p1-g2",
+      "explanation": "Ở giai đoạn tái cư trú, người dân có đồ gốm và đồ vàng bạc. Loại hiện vật đi cùng các món kim loại là pottery, danh từ không đếm được.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para9",
+          "start": 0,
+          "end": 235,
+          "quote": "Whatever the reason for the departure, there is no evidence for use of the Kelo shelters after this time, until about 1,000 years ago, when they were re-occupied by people who owned pottery as well as items made out of gold and silver.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam19-t3-p1-g2",
+      "explanation": "Vị trí Obi gợi khả năng cư dân tham gia buôn bán gia vị giữa Maluku và thế giới. Từ cần điền là spices; văn bản dùng mức suy đoán 'likely', không xác nhận tuyệt đối hoạt động từng cá nhân.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p1",
+          "paragraphId": "p1-para9",
+          "start": 236,
+          "end": 452,
+          "quote": "It seems likely, in view of Obi's location, that this final phase of occupation also saw the Kelo shelters used by people involved in the historic trade in spices between the Maluku islands and the rest of the world.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam19-t3-p2-g1",
+      "explanation": "Đoạn G nhấn mạnh phục hồi sinh học phải đi cùng thu nhập, quyền sử dụng và lợi ích cho cư dân. Đây là yêu cầu bảo đảm người sống ở đất ngập nước tiếp tục hưởng lợi.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G nhấn mạnh phục hồi sinh học phải đi cùng thu nhập, quyền sử dụng và lợi ích cho cư dân. Đây là yêu cầu bảo đảm người sống ở đất ngập nước tiếp tục hưởng lợi.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G nhấn mạnh phục hồi sinh học phải đi cùng thu nhập, quyền sử dụng và lợi ích cho cư dân. Đây là yêu cầu bảo đảm người sống ở đất ngập nước tiếp tục hưởng lợi.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G nhấn mạnh phục hồi sinh học phải đi cùng thu nhập, quyền sử dụng và lợi ích cho cư dân. Đây là yêu cầu bảo đảm người sống ở đất ngập nước tiếp tục hưởng lợi.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G nhấn mạnh phục hồi sinh học phải đi cùng thu nhập, quyền sử dụng và lợi ích cho cư dân. Đây là yêu cầu bảo đảm người sống ở đất ngập nước tiếp tục hưởng lợi.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G nhấn mạnh phục hồi sinh học phải đi cùng thu nhập, quyền sử dụng và lợi ích cho cư dân. Đây là yêu cầu bảo đảm người sống ở đất ngập nước tiếp tục hưởng lợi.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G nhấn mạnh phục hồi sinh học phải đi cùng thu nhập, quyền sử dụng và lợi ích cho cư dân. Đây là yêu cầu bảo đảm người sống ở đất ngập nước tiếp tục hưởng lợi.",
+        "G": "Đoạn G nhấn mạnh phục hồi sinh học phải đi cùng thu nhập, quyền sử dụng và lợi ích cho cư dân. Đây là yêu cầu bảo đảm người sống ở đất ngập nước tiếp tục hưởng lợi.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G nhấn mạnh phục hồi sinh học phải đi cùng thu nhập, quyền sử dụng và lợi ích cho cư dân. Đây là yêu cầu bảo đảm người sống ở đất ngập nước tiếp tục hưởng lợi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para8",
+          "start": 63,
+          "end": 254,
+          "quote": "‘It’s not that we just want to restore the biodiversity of wetlands — which we do — but we recognise there’s a need to provide an income for local people.’ This approach is supported by IWMI.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam19-t3-p2-g1",
+      "explanation": "Đoạn A đưa tỷ lệ một nửa vùng đất ngập nước đã biến mất từ 1990 theo tổ chức được dẫn. Các đoạn khác nói tác dụng hoặc cơ chế thiệt hại, không nêu tỷ lệ mất toàn cầu này.",
+      "optionExplanations": {
+        "A": "Đoạn A đưa tỷ lệ một nửa vùng đất ngập nước đã biến mất từ 1990 theo tổ chức được dẫn. Các đoạn khác nói tác dụng hoặc cơ chế thiệt hại, không nêu tỷ lệ mất toàn cầu này.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A đưa tỷ lệ một nửa vùng đất ngập nước đã biến mất từ 1990 theo tổ chức được dẫn. Các đoạn khác nói tác dụng hoặc cơ chế thiệt hại, không nêu tỷ lệ mất toàn cầu này.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A đưa tỷ lệ một nửa vùng đất ngập nước đã biến mất từ 1990 theo tổ chức được dẫn. Các đoạn khác nói tác dụng hoặc cơ chế thiệt hại, không nêu tỷ lệ mất toàn cầu này.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A đưa tỷ lệ một nửa vùng đất ngập nước đã biến mất từ 1990 theo tổ chức được dẫn. Các đoạn khác nói tác dụng hoặc cơ chế thiệt hại, không nêu tỷ lệ mất toàn cầu này.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A đưa tỷ lệ một nửa vùng đất ngập nước đã biến mất từ 1990 theo tổ chức được dẫn. Các đoạn khác nói tác dụng hoặc cơ chế thiệt hại, không nêu tỷ lệ mất toàn cầu này.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A đưa tỷ lệ một nửa vùng đất ngập nước đã biến mất từ 1990 theo tổ chức được dẫn. Các đoạn khác nói tác dụng hoặc cơ chế thiệt hại, không nêu tỷ lệ mất toàn cầu này.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A đưa tỷ lệ một nửa vùng đất ngập nước đã biến mất từ 1990 theo tổ chức được dẫn. Các đoạn khác nói tác dụng hoặc cơ chế thiệt hại, không nêu tỷ lệ mất toàn cầu này.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A đưa tỷ lệ một nửa vùng đất ngập nước đã biến mất từ 1990 theo tổ chức được dẫn. Các đoạn khác nói tác dụng hoặc cơ chế thiệt hại, không nêu tỷ lệ mất toàn cầu này."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para1",
+          "start": 202,
+          "end": 426,
+          "quote": "But according to the World Wide Fund for Nature (WWFN), half of the world’s wetlands have disappeared since 1990 — converted or destroyed for commercial development, drainage schemes and the extraction of minerals and peat*.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam19-t3-p2-g1",
+      "explanation": "Đoạn H ghi nhận nhận thức về tầm quan trọng đất ngập nước đang tăng, dù suy thoái vẫn nhanh. Đó là dấu hiệu mọi người bắt đầu đánh giá đúng giá trị của chúng.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H ghi nhận nhận thức về tầm quan trọng đất ngập nước đang tăng, dù suy thoái vẫn nhanh. Đó là dấu hiệu mọi người bắt đầu đánh giá đúng giá trị của chúng.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H ghi nhận nhận thức về tầm quan trọng đất ngập nước đang tăng, dù suy thoái vẫn nhanh. Đó là dấu hiệu mọi người bắt đầu đánh giá đúng giá trị của chúng.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H ghi nhận nhận thức về tầm quan trọng đất ngập nước đang tăng, dù suy thoái vẫn nhanh. Đó là dấu hiệu mọi người bắt đầu đánh giá đúng giá trị của chúng.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H ghi nhận nhận thức về tầm quan trọng đất ngập nước đang tăng, dù suy thoái vẫn nhanh. Đó là dấu hiệu mọi người bắt đầu đánh giá đúng giá trị của chúng.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H ghi nhận nhận thức về tầm quan trọng đất ngập nước đang tăng, dù suy thoái vẫn nhanh. Đó là dấu hiệu mọi người bắt đầu đánh giá đúng giá trị của chúng.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H ghi nhận nhận thức về tầm quan trọng đất ngập nước đang tăng, dù suy thoái vẫn nhanh. Đó là dấu hiệu mọi người bắt đầu đánh giá đúng giá trị của chúng.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H ghi nhận nhận thức về tầm quan trọng đất ngập nước đang tăng, dù suy thoái vẫn nhanh. Đó là dấu hiệu mọi người bắt đầu đánh giá đúng giá trị của chúng.",
+        "H": "Đoạn H ghi nhận nhận thức về tầm quan trọng đất ngập nước đang tăng, dù suy thoái vẫn nhanh. Đó là dấu hiệu mọi người bắt đầu đánh giá đúng giá trị của chúng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para9",
+          "start": 343,
+          "end": 405,
+          "quote": "‘Awareness of the importance of wetlands is growing,’ he says.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam19-t3-p2-g1",
+      "explanation": "Đoạn B nêu giá trị tôn giáo, lịch sử và khảo cổ đối với cộng đồng. Ba mặt này thể hiện ý nghĩa văn hóa, không chỉ giá trị kinh tế hay sinh thái.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu giá trị tôn giáo, lịch sử và khảo cổ đối với cộng đồng. Ba mặt này thể hiện ý nghĩa văn hóa, không chỉ giá trị kinh tế hay sinh thái.",
+        "B": "Đoạn B nêu giá trị tôn giáo, lịch sử và khảo cổ đối với cộng đồng. Ba mặt này thể hiện ý nghĩa văn hóa, không chỉ giá trị kinh tế hay sinh thái.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu giá trị tôn giáo, lịch sử và khảo cổ đối với cộng đồng. Ba mặt này thể hiện ý nghĩa văn hóa, không chỉ giá trị kinh tế hay sinh thái.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu giá trị tôn giáo, lịch sử và khảo cổ đối với cộng đồng. Ba mặt này thể hiện ý nghĩa văn hóa, không chỉ giá trị kinh tế hay sinh thái.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu giá trị tôn giáo, lịch sử và khảo cổ đối với cộng đồng. Ba mặt này thể hiện ý nghĩa văn hóa, không chỉ giá trị kinh tế hay sinh thái.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu giá trị tôn giáo, lịch sử và khảo cổ đối với cộng đồng. Ba mặt này thể hiện ý nghĩa văn hóa, không chỉ giá trị kinh tế hay sinh thái.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu giá trị tôn giáo, lịch sử và khảo cổ đối với cộng đồng. Ba mặt này thể hiện ý nghĩa văn hóa, không chỉ giá trị kinh tế hay sinh thái.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu giá trị tôn giáo, lịch sử và khảo cổ đối với cộng đồng. Ba mặt này thể hiện ý nghĩa văn hóa, không chỉ giá trị kinh tế hay sinh thái."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para2",
+          "start": 139,
+          "end": 262,
+          "quote": "Consequently, they are of considerable religious, historical and archaeological value to many communities around the world.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam19-t3-p2-g2",
+      "explanation": "Khi bị rút nước, đất than bùn từ nơi lưu giữ trở thành nguồn phát thải carbon. Đề đối lập release với storing nên điền carbon.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 200,
+          "end": 446,
+          "quote": "When peatlands are drained for cultivation, they become net carbon emitters instead of active carbon stores, and, according to Marcel Silvius, head of Climate-smart Land-use at WI, this practice causes six per cent of all global carbon emissions.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam19-t3-p2-g2",
+      "explanation": "Dọn đất than bùn để trồng trọt làm tăng nguy cơ cháy rừng. Với giới hạn một từ, điền fires, không thêm forest.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 447,
+          "end": 562,
+          "quote": "The clearance of peatlands for planting also increases the risk of forest fires, which release huge amounts of CO₂.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam19-t3-p2-g2",
+      "explanation": "Rừng than bùn có giá trị đa dạng sinh học rất cao nhưng bị mất để lấy vài thập niên thu nhập dầu cọ. Giá trị môi trường bị phá là biodiversity.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 563,
+          "end": 703,
+          "quote": "‘We’re seeing huge peatland forests with extremely high biodiversity value being lost for a few decades of oil palm revenues,’ says Silvius.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam19-t3-p2-g2",
+      "explanation": "Công ty khai thác đào mương để thuyền đi vào và đưa gỗ ra, rồi dùng chính mương đó rút nước. Sau 'through the' cần ditches ở số nhiều.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para6",
+          "start": 68,
+          "end": 159,
+          "quote": "They dig ditches to enter the peat swamps by boat and then float the logs out the same way.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam19-t3-p2-g2",
+      "explanation": "Sau khi nước bị rút, phần vật chất rắn hạ thấp, gọi là subsidence. Đất có thể xuống dưới mực nước gây ngập và mất đất; đáp án là tên quá trình, không phải hậu quả flooding.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para6",
+          "start": 405,
+          "end": 523,
+          "quote": "Meanwhile, the remainder of the solid matter in the peat starts to move downwards, in a process known as subsidence**.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam19-t3-p2-g3",
+      "explanation": "McCartney nói tính bền vững đòi hỏi dân địa phương tham gia lập kế hoạch và quyết định, có quyền sử dụng rõ ràng. Vì thế ghép với Matthew McCartney, A.",
+      "optionExplanations": {
+        "A": "McCartney nói tính bền vững đòi hỏi dân địa phương tham gia lập kế hoạch và quyết định, có quyền sử dụng rõ ràng. Vì thế ghép với Matthew McCartney, A.",
+        "B": "Phương án B — Pieter van Eijk không diễn đạt đúng thông tin cần ghép ở câu này. McCartney nói tính bền vững đòi hỏi dân địa phương tham gia lập kế hoạch và quyết định, có quyền sử dụng rõ ràng. Vì thế ghép với Matthew McCartney, A.",
+        "C": "Phương án C — Marcel Silvius không diễn đạt đúng thông tin cần ghép ở câu này. McCartney nói tính bền vững đòi hỏi dân địa phương tham gia lập kế hoạch và quyết định, có quyền sử dụng rõ ràng. Vì thế ghép với Matthew McCartney, A.",
+        "D": "Phương án D — Dave Tickner không diễn đạt đúng thông tin cần ghép ở câu này. McCartney nói tính bền vững đòi hỏi dân địa phương tham gia lập kế hoạch và quyết định, có quyền sử dụng rõ ràng. Vì thế ghép với Matthew McCartney, A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para8",
+          "start": 255,
+          "end": 383,
+          "quote": "‘The idea is that people in a developing country will only protect wetlands if they value and profit from them,’ says McCartney.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam19-t3-p2-g3",
+      "explanation": "Silvius so sánh nước ưu tiên phục hồi với nước còn phủ nhận vấn đề. Quan điểm chính sách khác nhau theo quốc gia thuộc Marcel Silvius, C.",
+      "optionExplanations": {
+        "A": "Phương án A — Matthew McCartney không diễn đạt đúng thông tin cần ghép ở câu này. Silvius so sánh nước ưu tiên phục hồi với nước còn phủ nhận vấn đề. Quan điểm chính sách khác nhau theo quốc gia thuộc Marcel Silvius, C.",
+        "B": "Phương án B — Pieter van Eijk không diễn đạt đúng thông tin cần ghép ở câu này. Silvius so sánh nước ưu tiên phục hồi với nước còn phủ nhận vấn đề. Quan điểm chính sách khác nhau theo quốc gia thuộc Marcel Silvius, C.",
+        "C": "Silvius so sánh nước ưu tiên phục hồi với nước còn phủ nhận vấn đề. Quan điểm chính sách khác nhau theo quốc gia thuộc Marcel Silvius, C.",
+        "D": "Phương án D — Dave Tickner không diễn đạt đúng thông tin cần ghép ở câu này. Silvius so sánh nước ưu tiên phục hồi với nước còn phủ nhận vấn đề. Quan điểm chính sách khác nhau theo quốc gia thuộc Marcel Silvius, C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para9",
+          "start": 116,
+          "end": 297,
+          "quote": "‘Different governments have different attitudes,’ he says, and goes on to explain that some countries place a high priority on restoring wetlands, while others still deny the issue.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam19-t3-p2-g3",
+      "explanation": "Tickner không quy lỗi cố ý: tác động thường nảy sinh khi người ta kiếm sống. Đây là gây hại không có chủ đích, chọn Dave Tickner, D.",
+      "optionExplanations": {
+        "A": "Phương án A — Matthew McCartney không diễn đạt đúng thông tin cần ghép ở câu này. Tickner không quy lỗi cố ý: tác động thường nảy sinh khi người ta kiếm sống. Đây là gây hại không có chủ đích, chọn Dave Tickner, D.",
+        "B": "Phương án B — Pieter van Eijk không diễn đạt đúng thông tin cần ghép ở câu này. Tickner không quy lỗi cố ý: tác động thường nảy sinh khi người ta kiếm sống. Đây là gây hại không có chủ đích, chọn Dave Tickner, D.",
+        "C": "Phương án C — Marcel Silvius không diễn đạt đúng thông tin cần ghép ở câu này. Tickner không quy lỗi cố ý: tác động thường nảy sinh khi người ta kiếm sống. Đây là gây hại không có chủ đích, chọn Dave Tickner, D.",
+        "D": "Tickner không quy lỗi cố ý: tác động thường nảy sinh khi người ta kiếm sống. Đây là gây hại không có chủ đích, chọn Dave Tickner, D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para7",
+          "start": 496,
+          "end": 608,
+          "quote": "‘I’ve worked on wetland issues for 20 years and have never met anybody who wanted to damage a wetland,’ he says.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam19-t3-p2-g3",
+      "explanation": "Van Eijk đưa ví dụ chỉ trồng vài cây mỗi hecta đã tạo bóng mát và đổi vi khí hậu. Việc phục hồi có thể đơn giản, chọn Pieter van Eijk, B.",
+      "optionExplanations": {
+        "A": "Phương án A — Matthew McCartney không diễn đạt đúng thông tin cần ghép ở câu này. Van Eijk đưa ví dụ chỉ trồng vài cây mỗi hecta đã tạo bóng mát và đổi vi khí hậu. Việc phục hồi có thể đơn giản, chọn Pieter van Eijk, B.",
+        "B": "Van Eijk đưa ví dụ chỉ trồng vài cây mỗi hecta đã tạo bóng mát và đổi vi khí hậu. Việc phục hồi có thể đơn giản, chọn Pieter van Eijk, B.",
+        "C": "Phương án C — Marcel Silvius không diễn đạt đúng thông tin cần ghép ở câu này. Van Eijk đưa ví dụ chỉ trồng vài cây mỗi hecta đã tạo bóng mát và đổi vi khí hậu. Việc phục hồi có thể đơn giản, chọn Pieter van Eijk, B.",
+        "D": "Phương án D — Dave Tickner không diễn đạt đúng thông tin cần ghép ở câu này. Van Eijk đưa ví dụ chỉ trồng vài cây mỗi hecta đã tạo bóng mát và đổi vi khí hậu. Việc phục hồi có thể đơn giản, chọn Pieter van Eijk, B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p2",
+          "paragraphId": "p2-para3",
+          "start": 519,
+          "end": 642,
+          "quote": "‘It can be as simple as planting a few trees per hectare to create shade and substantially change a microclimate,’ he says.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam19-t3-p3-g1",
+      "explanation": "Người viết khó nghe qua đường truyền rè; Waibel đang ở nhà ga có tiếng ồn. Đoạn dùng cuộc trò chuyện để cho thấy cả hai đều gặp trở ngại giao tiếp, dù cùng nói tiếng Anh.",
+      "optionExplanations": {
+        "A": "Nguồn nói rõ họ đang dùng cùng một ngôn ngữ: tiếng Anh.",
+        "B": "Không nói hai người lạ lẫm với nơi họ đang đứng.",
+        "C": "Vấn đề là nghe qua tiếng ồn và đường truyền, không phải độ khó của đề tài.",
+        "D": "Đúng: bối cảnh giao tiếp gây khó khăn dù họ cùng ngôn ngữ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 749,
+          "quote": "Noise, Alex Waibel tells me, is one of the major challenges that artificial speech translation has to meet. A device may be able to recognise speech in a laboratory, or a meeting room, but will struggle to cope with the kind of background noise I can hear in my office surrounding Professor Waibel as he speaks to me from Kyoto station in Japan. I’m struggling to follow him in English, on a scratchy line that reminds me we are nearly 10,000 kilometres apart — and that distance is still an obstacle to communication even if you’re speaking the same language, as we are. We haven’t reached the future yet. If we had, Waibel would have been able to speak more comfortably in his native German and I would have been able to hear his words in English.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam19-t3-p3-g1",
+      "explanation": "Giảng viên nói rõ, ít tiếng nền và nội dung gần như lặp lại qua các năm. Trong các lựa chọn, nội dung bài giảng lặp lại là yếu tố được nêu trực tiếp.",
+      "optionExplanations": {
+        "A": "Đúng: bài giảng có nội dung tương tự mỗi năm hỗ trợ hệ thống.",
+        "B": "Sinh viên đọc bản dịch không có nghĩa kỹ năng đọc của họ làm máy dịch tốt hơn.",
+        "C": "Đức–Anh là cặp ngôn ngữ sử dụng, không được nêu là nguyên nhân hệ thống thuận lợi.",
+        "D": "Không nhắc trình độ kỹ thuật của giảng viên là yếu tố hỗ trợ dịch."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para3",
+          "start": 340,
+          "end": 464,
+          "quote": "It helps that lecturers speak clearly, don’t have to compete with background chatter, and say much the same thing each year.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam19-t3-p3-g1",
+      "explanation": "Babel fish là ví dụ ý tưởng đã được mơ tới từ lâu trước khi có khả năng hiện thực hóa. Vì vậy sự ra đời của dịch giọng nói đã được hình dung trước, không phải phát triển hoàn toàn bất ngờ.",
+      "optionExplanations": {
+        "A": "Bài không nói Babel fish bị xem là không mong muốn.",
+        "B": "Không đánh giá ý định dự đoán tương lai của tác giả cuốn tiểu thuyết.",
+        "C": "Đúng: người đam mê công nghệ đã hình dung thiết bị dịch từ lâu.",
+        "D": "Đoạn không so sánh chất lượng các kỹ thuật dịch khác nhau."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para4",
+          "start": 309,
+          "end": 552,
+          "quote": "It came to represent one of those devices that technology enthusiasts dream of long before they become practically realisable, like TVs flat enough to hang on walls: objects that we once could only dream of having but that are now commonplace.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam19-t3-p3-g1",
+      "explanation": "Khi Ochoa nói có rào cản chia sẻ tai nghe với người lạ, người viết nhận xét điều này không thể hoàn toàn bất ngờ. Nghĩa là sự miễn cưỡng ấy có thể hiểu được.",
+      "optionExplanations": {
+        "A": "Giải pháp được nêu là mỗi người có thiết bị riêng, không phải quen dần với dùng chung.",
+        "B": "Đúng: tác giả xem rào cản dùng chung với người lạ là dễ dự đoán.",
+        "C": "Không nói tai nghe dịch sẽ trở nên không cần thiết.",
+        "D": "Bài coi đây là một rào cản thực sự, không giảm nhẹ thành chuyện ít người cần lo."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para6",
+          "start": 203,
+          "end": 243,
+          "quote": "That can’t have been totally unexpected.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam19-t3-p3-g2",
+      "explanation": "Nhật Bản đã phát triển mạnh dịch giọng nói, nhưng vẫn còn một chặng dài để hoàn thiện. Đuôi phù hợp là C: còn xa mới hoàn hảo, không phải đã giải quyết hết tiếng ồn.",
+      "optionExplanations": {
+        "A": "Phương án A — but there are concerns about this. không diễn đạt đúng thông tin cần ghép ở câu này. Nhật Bản đã phát triển mạnh dịch giọng nói, nhưng vẫn còn một chặng dài để hoàn thiện. Đuôi phù hợp là C: còn xa mới hoàn hảo, không phải đã giải quyết hết tiếng ồn.",
+        "B": "Phương án B — as systems do not need to conform to standard practices. không diễn đạt đúng thông tin cần ghép ở câu này. Nhật Bản đã phát triển mạnh dịch giọng nói, nhưng vẫn còn một chặng dài để hoàn thiện. Đuôi phù hợp là C: còn xa mới hoàn hảo, không phải đã giải quyết hết tiếng ồn.",
+        "C": "Nhật Bản đã phát triển mạnh dịch giọng nói, nhưng vẫn còn một chặng dài để hoàn thiện. Đuôi phù hợp là C: còn xa mới hoàn hảo, không phải đã giải quyết hết tiếng ồn.",
+        "D": "Phương án D — despite the noise issues. không diễn đạt đúng thông tin cần ghép ở câu này. Nhật Bản đã phát triển mạnh dịch giọng nói, nhưng vẫn còn một chặng dài để hoàn thiện. Đuôi phù hợp là C: còn xa mới hoàn hảo, không phải đã giải quyết hết tiếng ồn.",
+        "E": "Phương án E — because translation is immediate. không diễn đạt đúng thông tin cần ghép ở câu này. Nhật Bản đã phát triển mạnh dịch giọng nói, nhưng vẫn còn một chặng dài để hoàn thiện. Đuôi phù hợp là C: còn xa mới hoàn hảo, không phải đã giải quyết hết tiếng ồn.",
+        "F": "Phương án F — and have an awareness of good manners. không diễn đạt đúng thông tin cần ghép ở câu này. Nhật Bản đã phát triển mạnh dịch giọng nói, nhưng vẫn còn một chặng dài để hoàn thiện. Đuôi phù hợp là C: còn xa mới hoàn hảo, không phải đã giải quyết hết tiếng ồn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para7",
+          "start": 0,
+          "end": 163,
+          "quote": "Waibel highlights the significance of certain Asian nations, noting that voice translation has really taken off in countries such as Japan with a range of systems.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para7",
+          "start": 164,
+          "end": 204,
+          "quote": "There is still a long way to go, though.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam19-t3-p3-g2",
+      "explanation": "Phỏng vấn truyền hình được dùng làm mẫu dịch đồng thời, thay vì phải dừng sau vài câu để chờ. Vì thế ghép E: bản dịch được đưa ra ngay.",
+      "optionExplanations": {
+        "A": "Phương án A — but there are concerns about this. không diễn đạt đúng thông tin cần ghép ở câu này. Phỏng vấn truyền hình được dùng làm mẫu dịch đồng thời, thay vì phải dừng sau vài câu để chờ. Vì thế ghép E: bản dịch được đưa ra ngay.",
+        "B": "Phương án B — as systems do not need to conform to standard practices. không diễn đạt đúng thông tin cần ghép ở câu này. Phỏng vấn truyền hình được dùng làm mẫu dịch đồng thời, thay vì phải dừng sau vài câu để chờ. Vì thế ghép E: bản dịch được đưa ra ngay.",
+        "C": "Phương án C — but they are far from perfect. không diễn đạt đúng thông tin cần ghép ở câu này. Phỏng vấn truyền hình được dùng làm mẫu dịch đồng thời, thay vì phải dừng sau vài câu để chờ. Vì thế ghép E: bản dịch được đưa ra ngay.",
+        "D": "Phương án D — despite the noise issues. không diễn đạt đúng thông tin cần ghép ở câu này. Phỏng vấn truyền hình được dùng làm mẫu dịch đồng thời, thay vì phải dừng sau vài câu để chờ. Vì thế ghép E: bản dịch được đưa ra ngay.",
+        "E": "Phỏng vấn truyền hình được dùng làm mẫu dịch đồng thời, thay vì phải dừng sau vài câu để chờ. Vì thế ghép E: bản dịch được đưa ra ngay.",
+        "F": "Phương án F — and have an awareness of good manners. không diễn đạt đúng thông tin cần ghép ở câu này. Phỏng vấn truyền hình được dùng làm mẫu dịch đồng thời, thay vì phải dừng sau vài câu để chờ. Vì thế ghép E: bản dịch được đưa ra ngay."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para7",
+          "start": 205,
+          "end": 469,
+          "quote": "A translation system needs to be simultaneous, like the translator’s voice speaking over the foreign politician being interviewed on the TV, rather than in sections that oblige speakers to pause after every few remarks and wait for the translation to be delivered.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam19-t3-p3-g2",
+      "explanation": "Hệ thống tương lai phải hiểu phép lịch sự và cách xưng hô, chẳng hạn tôn trọng chức danh học thuật. Câu nối F bổ sung nhận thức về cách cư xử phù hợp.",
+      "optionExplanations": {
+        "A": "Phương án A — but there are concerns about this. không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống tương lai phải hiểu phép lịch sự và cách xưng hô, chẳng hạn tôn trọng chức danh học thuật. Câu nối F bổ sung nhận thức về cách cư xử phù hợp.",
+        "B": "Phương án B — as systems do not need to conform to standard practices. không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống tương lai phải hiểu phép lịch sự và cách xưng hô, chẳng hạn tôn trọng chức danh học thuật. Câu nối F bổ sung nhận thức về cách cư xử phù hợp.",
+        "C": "Phương án C — but they are far from perfect. không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống tương lai phải hiểu phép lịch sự và cách xưng hô, chẳng hạn tôn trọng chức danh học thuật. Câu nối F bổ sung nhận thức về cách cư xử phù hợp.",
+        "D": "Phương án D — despite the noise issues. không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống tương lai phải hiểu phép lịch sự và cách xưng hô, chẳng hạn tôn trọng chức danh học thuật. Câu nối F bổ sung nhận thức về cách cư xử phù hợp.",
+        "E": "Phương án E — because translation is immediate. không diễn đạt đúng thông tin cần ghép ở câu này. Hệ thống tương lai phải hiểu phép lịch sự và cách xưng hô, chẳng hạn tôn trọng chức danh học thuật. Câu nối F bổ sung nhận thức về cách cư xử phù hợp.",
+        "F": "Hệ thống tương lai phải hiểu phép lịch sự và cách xưng hô, chẳng hạn tôn trọng chức danh học thuật. Câu nối F bổ sung nhận thức về cách cư xử phù hợp."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 149,
+          "quote": "Systems not only need to cope with physical challenges such as noise, they will also need to be socially aware by addressing people in the right way.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam19-t3-p3-g2",
+      "explanation": "Máy dịch nhạy với phép xã giao có thể tôn trọng quy tắc địa phương, thay vì áp dụng một chuẩn giao tiếp chung như thói quen gọi tên riêng của tiếng Anh quốc tế. Đó là ý của B: hệ thống không buộc mọi nơi theo cùng chuẩn.",
+      "optionExplanations": {
+        "A": "Phương án A — but there are concerns about this. không diễn đạt đúng thông tin cần ghép ở câu này. Máy dịch nhạy với phép xã giao có thể tôn trọng quy tắc địa phương, thay vì áp dụng một chuẩn giao tiếp chung như thói quen gọi tên riêng của tiếng Anh quốc tế. Đó là ý của B: hệ thống không buộc mọi nơi theo cùng chuẩn.",
+        "B": "Máy dịch nhạy với phép xã giao có thể tôn trọng quy tắc địa phương, thay vì áp dụng một chuẩn giao tiếp chung như thói quen gọi tên riêng của tiếng Anh quốc tế. Đó là ý của B: hệ thống không buộc mọi nơi theo cùng chuẩn.",
+        "C": "Phương án C — but they are far from perfect. không diễn đạt đúng thông tin cần ghép ở câu này. Máy dịch nhạy với phép xã giao có thể tôn trọng quy tắc địa phương, thay vì áp dụng một chuẩn giao tiếp chung như thói quen gọi tên riêng của tiếng Anh quốc tế. Đó là ý của B: hệ thống không buộc mọi nơi theo cùng chuẩn.",
+        "D": "Phương án D — despite the noise issues. không diễn đạt đúng thông tin cần ghép ở câu này. Máy dịch nhạy với phép xã giao có thể tôn trọng quy tắc địa phương, thay vì áp dụng một chuẩn giao tiếp chung như thói quen gọi tên riêng của tiếng Anh quốc tế. Đó là ý của B: hệ thống không buộc mọi nơi theo cùng chuẩn.",
+        "E": "Phương án E — because translation is immediate. không diễn đạt đúng thông tin cần ghép ở câu này. Máy dịch nhạy với phép xã giao có thể tôn trọng quy tắc địa phương, thay vì áp dụng một chuẩn giao tiếp chung như thói quen gọi tên riêng của tiếng Anh quốc tế. Đó là ý của B: hệ thống không buộc mọi nơi theo cùng chuẩn.",
+        "F": "Phương án F — and have an awareness of good manners. không diễn đạt đúng thông tin cần ghép ở câu này. Máy dịch nhạy với phép xã giao có thể tôn trọng quy tắc địa phương, thay vì áp dụng một chuẩn giao tiếp chung như thói quen gọi tên riêng của tiếng Anh quốc tế. Đó là ý của B: hệ thống không buộc mọi nơi theo cùng chuẩn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para8",
+          "start": 386,
+          "end": 564,
+          "quote": "At the same time, they might help to preserve local customs, slowing the spread of habits associated with international English, such as its readiness to get on first-name terms.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam19-t3-p3-g3",
+      "explanation": "Tác giả không coi phần mềm là thay thế trọn vẹn cho nhận thức ngôn ngữ của giới học thuật, chuyên môn; phần cuối cũng giới hạn giá trị của phần mềm so với hiểu biết thật. Nhận định đánh giá tính hữu dụng rất cao trên toàn bộ các giới này vượt và trái với sự dè dặt đó.",
+      "optionExplanations": {
+        "NO": "Tác giả không coi phần mềm là thay thế trọn vẹn cho nhận thức ngôn ngữ của giới học thuật, chuyên môn; phần cuối cũng giới hạn giá trị của phần mềm so với hiểu biết thật. Nhận định đánh giá tính hữu dụng rất cao trên toàn bộ các giới này vượt và trái với sự dè dặt đó.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Tác giả không coi phần mềm là thay thế trọn vẹn cho nhận thức ngôn ngữ của giới học thuật, chuyên môn; phần cuối cũng giới hạn giá trị của phần mềm so với hiểu biết thật. Nhận định đánh giá tính hữu dụng rất cao trên toàn bộ các giới này vượt và trái với sự dè dặt đó.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả không coi phần mềm là thay thế trọn vẹn cho nhận thức ngôn ngữ của giới học thuật, chuyên môn; phần cuối cũng giới hạn giá trị của phần mềm so với hiểu biết thật. Nhận định đánh giá tính hữu dụng rất cao trên toàn bộ các giới này vượt và trái với sự dè dặt đó."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para9",
+          "start": 0,
+          "end": 93,
+          "quote": "Professors and other professionals will not outsource language awareness to software, though.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para10",
+          "start": 607,
+          "end": 726,
+          "quote": "And software will never be a substitute for the subtle but vital understanding that comes with knowledge of a language.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam19-t3-p3-g3",
+      "explanation": "Việc công nghệ có giúp đời sống gia đình và quan hệ hay không còn bỏ ngỏ. Điều này phù hợp với kết luận giá trị tổng thể đối với gia đình vẫn chưa được chứng minh.",
+      "optionExplanations": {
+        "YES": "Việc công nghệ có giúp đời sống gia đình và quan hệ hay không còn bỏ ngỏ. Điều này phù hợp với kết luận giá trị tổng thể đối với gia đình vẫn chưa được chứng minh.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Việc công nghệ có giúp đời sống gia đình và quan hệ hay không còn bỏ ngỏ. Điều này phù hợp với kết luận giá trị tổng thể đối với gia đình vẫn chưa được chứng minh.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Việc công nghệ có giúp đời sống gia đình và quan hệ hay không còn bỏ ngỏ. Điều này phù hợp với kết luận giá trị tổng thể đối với gia đình vẫn chưa được chứng minh."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para9",
+          "start": 224,
+          "end": 520,
+          "quote": "Whether it will help people conduct their family lives or relationships is open to question — though one noteworthy possibility is that it could overcome the language barriers that often arise between generations after migration, leaving children and their grandparents without a shared language.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam19-t3-p3-g3",
+      "explanation": "Ví dụ tích cực được nêu là giúp trẻ và ông bà sau di cư vượt rào cản ngôn ngữ. Câu hỏi lại nói làm cuộc sống khó hơn, trái hướng tác động mà tác giả đề xuất.",
+      "optionExplanations": {
+        "NO": "Ví dụ tích cực được nêu là giúp trẻ và ông bà sau di cư vượt rào cản ngôn ngữ. Câu hỏi lại nói làm cuộc sống khó hơn, trái hướng tác động mà tác giả đề xuất.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Ví dụ tích cực được nêu là giúp trẻ và ông bà sau di cư vượt rào cản ngôn ngữ. Câu hỏi lại nói làm cuộc sống khó hơn, trái hướng tác động mà tác giả đề xuất.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Ví dụ tích cực được nêu là giúp trẻ và ông bà sau di cư vượt rào cản ngôn ngữ. Câu hỏi lại nói làm cuộc sống khó hơn, trái hướng tác động mà tác giả đề xuất."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para9",
+          "start": 224,
+          "end": 520,
+          "quote": "Whether it will help people conduct their family lives or relationships is open to question — though one noteworthy possibility is that it could overcome the language barriers that often arise between generations after migration, leaving children and their grandparents without a shared language.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam19-t3-p3-g3",
+      "explanation": "Tác giả dự báo chuyển động môi sẽ không khớp lời dịch, nhưng không cho biết nhà khoa học có đang nghiên cứu khía cạnh hình ảnh hay không.",
+      "optionExplanations": {
+        "NOT GIVEN": "Tác giả dự báo chuyển động môi sẽ không khớp lời dịch, nhưng không cho biết nhà khoa học có đang nghiên cứu khía cạnh hình ảnh hay không.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Tác giả dự báo chuyển động môi sẽ không khớp lời dịch, nhưng không cho biết nhà khoa học có đang nghiên cứu khía cạnh hình ảnh hay không.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Tác giả dự báo chuyển động môi sẽ không khớp lời dịch, nhưng không cho biết nhà khoa học có đang nghiên cứu khía cạnh hình ảnh hay không."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para10",
+          "start": 80,
+          "end": 229,
+          "quote": "Even if voice-morphing technology simulates the speaker’s voice, their lip movements won’t match, and they will look like they are in a dubbed movie.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Việc các nhà khoa học đang xem xét hoặc nghiên cứu yếu tố hình ảnh của dịch ngôn ngữ."
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam19-t3-p3-g3",
+      "explanation": "Tiếng Anh và Latin được so sánh về vai trò ngôn ngữ chung qua các thời kỳ. Không có so sánh độ dễ khi dịch hai ngôn ngữ sang những ngôn ngữ khác.",
+      "optionExplanations": {
+        "NOT GIVEN": "Tiếng Anh và Latin được so sánh về vai trò ngôn ngữ chung qua các thời kỳ. Không có so sánh độ dễ khi dịch hai ngôn ngữ sang những ngôn ngữ khác.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Tiếng Anh và Latin được so sánh về vai trò ngôn ngữ chung qua các thời kỳ. Không có so sánh độ dễ khi dịch hai ngôn ngữ sang những ngôn ngữ khác.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Tiếng Anh và Latin được so sánh về vai trò ngôn ngữ chung qua các thời kỳ. Không có so sánh độ dễ khi dịch hai ngôn ngữ sang những ngôn ngữ khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para10",
+          "start": 321,
+          "end": 497,
+          "quote": "Sharing a language can promote a sense of belonging and community, as with the international scientists who use English as a lingua franca, where their predecessors used Latin.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Các nhà khoa học có thấy tiếng Anh dễ dịch hơn Latin hay không."
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam19-t3-p3-g3",
+      "explanation": "Nhu cầu thực dụng về một ngôn ngữ chung có thể giảm, nhưng giá trị xã hội của việc cùng ngôn ngữ vẫn còn. Tác giả phân biệt rõ hai loại nhu cầu này.",
+      "optionExplanations": {
+        "YES": "Nhu cầu thực dụng về một ngôn ngữ chung có thể giảm, nhưng giá trị xã hội của việc cùng ngôn ngữ vẫn còn. Tác giả phân biệt rõ hai loại nhu cầu này.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Nhu cầu thực dụng về một ngôn ngữ chung có thể giảm, nhưng giá trị xã hội của việc cùng ngôn ngữ vẫn còn. Tác giả phân biệt rõ hai loại nhu cầu này.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Nhu cầu thực dụng về một ngôn ngữ chung có thể giảm, nhưng giá trị xã hội của việc cùng ngôn ngữ vẫn còn. Tác giả phân biệt rõ hai loại nhu cầu này."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para10",
+          "start": 498,
+          "end": 606,
+          "quote": "Though the practical need for a common language will diminish, the social value of sharing one will persist.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test3-p3",
+          "paragraphId": "p3-para10",
+          "start": 498,
+          "end": 606,
+          "quote": "Though the practical need for a common language will diminish, the social value of sharing one will persist.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

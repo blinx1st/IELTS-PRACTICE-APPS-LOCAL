@@ -167,3 +167,12 @@ Sau các importer và công cụ inline/matrix, chạy `scripts/prepare_book_lay
 Field tùy chọn: table có `columnWidths`, `minWidthCh`, `variant` (`grid`, `boxed-notes`, `plain`), `cell.blocks`, `scope`; flow có `variant`, `frame`, `optionsPosition`; block có `role`, `depth`, `marker`, `align`, `labelEnd`, `anchors`, `offsets`; table/flow có `answerWidths`. `cell.content` vẫn được giữ cho importer và bản cũ. Khi tách block, anchor trỏ tới chuỗi cũ và offset cộng vị trí cắt, không đặt lại bằng 0. Không sửa chữ hoặc chèn lại số câu trong metadata mới.
 
 Registry ghi `previousLayoutSha256`: chỉ thêm hash của layout cũ đã đối chiếu, cùng fingerprint nội dung gốc. Không tự đưa mọi snapshot hoặc layout tùy chỉnh vào danh sách. Không sửa snapshot SQLite để áp bố cục. Xem [biên bản](docs/BOOK_LAYOUT_REVIEW.md) và `library/preparation/book-layout-review.json`.
+## Lời giải Reading offline
+
+Nguồn biên soạn: `library/preparation/reading-explanations/`; bộ dữ liệu dùng khi học: `library/explanations/`. Bộ dựng không tìm đáp án rồi tự tuyên bố đã xác minh ý nghĩa. Mỗi câu cần lập luận do người biên soạn viết và vùng dẫn chứng được chọn; câu Not Given cần chỉ rõ thông tin thiếu. Câu trắc nghiệm một đáp án cần phân tích riêng từng phương án.
+
+Chạy `python -X utf8 scripts/build_reading_explanations.py`, sau đó `python -X utf8 scripts/build_reading_explanations.py --check`. Bộ dựng lưu vị trí UTF-16 và manifest hash không phụ thuộc CRLF/LF. Không sửa bài đọc, số câu hoặc khóa để ép lời giải khớp.
+
+Chạy `python -X utf8 scripts/audit_reading_explanations.py --write --require-complete` để báo cáo đủ 1.280 câu. Bản này có đủ 32 bộ/1.280 câu, không thiếu hoặc sai cấu trúc; 1.279 câu đã đối chiếu, một câu có `sourceWarning` do xung đột nguồn. Kiểm tra tự động vị trí/đủ trường không thay thế kiểm tra ý nghĩa. Các bộ thiếu/không khớp không được app dùng để chữa bài.
+
+Cambridge 20 Test 2 câu 30: PDF bản gõ lại, trang đáp án 127 ghi NG, nhưng câu hỏi và đoạn về fastball nêu lối chơi ít hoạt động hơn, trái với “more exciting”. Đã đối chiếu ảnh Source và trang khóa. Lời giải ghi rõ xung đột thay vì dựng lý do giả cho NG; trường `sourceWarning` đi cùng snapshot/ZIP. Không sửa đề, khóa hoặc điểm lịch sử trong đợt này. Báo cáo ghi trạng thái câu này là `sourceConflict`, không cộng vào `verified`.

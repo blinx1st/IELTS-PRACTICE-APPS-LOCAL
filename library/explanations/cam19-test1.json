@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam19-test1",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "e5377b23ced04e4121c3194c1f3bcf3523a6714bd969f3781f886a15325997b5",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam19-t1-p1-g1",
+      "explanation": "Năm năm trước 2016, Murray được xem là người ngoài cuộc có tài, dự giải lớn nhưng chưa thắng. Điều này trái với ý rằng người ta đã kỳ vọng anh đứng đầu thế giới suốt ít nhất năm năm.",
+      "optionExplanations": {
+        "FALSE": "Năm năm trước 2016, Murray được xem là người ngoài cuộc có tài, dự giải lớn nhưng chưa thắng. Điều này trái với ý rằng người ta đã kỳ vọng anh đứng đầu thế giới suốt ít nhất năm năm.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Năm năm trước 2016, Murray được xem là người ngoài cuộc có tài, dự giải lớn nhưng chưa thắng. Điều này trái với ý rằng người ta đã kỳ vọng anh đứng đầu thế giới suốt ít nhất năm năm.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Năm năm trước 2016, Murray được xem là người ngoài cuộc có tài, dự giải lớn nhưng chưa thắng. Điều này trái với ý rằng người ta đã kỳ vọng anh đứng đầu thế giới suốt ít nhất năm năm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para1",
+          "start": 381,
+          "end": 500,
+          "quote": "Yet five years previously, he had been regarded as a talented outsider who entered but never won the major tournaments.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam19-t1-p1-g1",
+      "explanation": "Việc đổi dây vợt gần như không được chú ý. Thay đổi được công bố rộng rãi là mời Lendl làm huấn luyện viên, không phải đổi dây vợt.",
+      "optionExplanations": {
+        "FALSE": "Việc đổi dây vợt gần như không được chú ý. Thay đổi được công bố rộng rãi là mời Lendl làm huấn luyện viên, không phải đổi dây vợt.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Việc đổi dây vợt gần như không được chú ý. Thay đổi được công bố rộng rãi là mời Lendl làm huấn luyện viên, không phải đổi dây vợt.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Việc đổi dây vợt gần như không được chú ý. Thay đổi được công bố rộng rãi là mời Lendl làm huấn luyện viên, không phải đổi dây vợt."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para2",
+          "start": 255,
+          "end": 318,
+          "quote": "Another change was so subtle as to pass more or less unnoticed.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam19-t1-p1-g1",
+      "explanation": "Bài cho biết các tay vợt thi đấu chuyên nghiệp đặt vợt theo nhu cầu và trích lời một thợ căng dây. Không có thông tin về tỷ lệ người mang thợ căng dây đi cùng khi lưu đấu.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài cho biết các tay vợt thi đấu chuyên nghiệp đặt vợt theo nhu cầu và trích lời một thợ căng dây. Không có thông tin về tỷ lệ người mang thợ căng dây đi cùng khi lưu đấu.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài cho biết các tay vợt thi đấu chuyên nghiệp đặt vợt theo nhu cầu và trích lời một thợ căng dây. Không có thông tin về tỷ lệ người mang thợ căng dây đi cùng khi lưu đấu.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài cho biết các tay vợt thi đấu chuyên nghiệp đặt vợt theo nhu cầu và trích lời một thợ căng dây. Không có thông tin về tỷ lệ người mang thợ căng dây đi cùng khi lưu đấu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para3",
+          "start": 154,
+          "end": 293,
+          "quote": "“Touring professionals have their rackets customised to their specific needs,’ says Colin Triplow, a UK-based professional racket stringer.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Có phải đa số tay vợt hàng đầu mang một thợ căng dây chuyên nghiệp theo tour hay không."
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam19-t1-p1-g1",
+      "explanation": "Vợt hiện tại của anh em Bryan nặng hơn mẫu trung bình. Câu hỏi nói nhẹ hơn phần lớn các vợt nên đảo ngược phép so sánh.",
+      "optionExplanations": {
+        "FALSE": "Vợt hiện tại của anh em Bryan nặng hơn mẫu trung bình. Câu hỏi nói nhẹ hơn phần lớn các vợt nên đảo ngược phép so sánh.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Vợt hiện tại của anh em Bryan nặng hơn mẫu trung bình. Câu hỏi nói nhẹ hơn phần lớn các vợt nên đảo ngược phép so sánh.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Vợt hiện tại của anh em Bryan nặng hơn mẫu trung bình. Câu hỏi nói nhẹ hơn phần lớn các vợt nên đảo ngược phép so sánh."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para3",
+          "start": 923,
+          "end": 1050,
+          "quote": "The rackets they use now weigh more than the average model and also have a denser string pattern (i.e. more crosses and mains).",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam19-t1-p1-g1",
+      "explanation": "Bài ghi Fischer bắt đầu dùng vợt spaghetti, nhưng không xác nhận ai thiết kế nó. Người sử dụng không nhất thiết là người thiết kế.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài ghi Fischer bắt đầu dùng vợt spaghetti, nhưng không xác nhận ai thiết kế nó. Người sử dụng không nhất thiết là người thiết kế.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài ghi Fischer bắt đầu dùng vợt spaghetti, nhưng không xác nhận ai thiết kế nó. Người sử dụng không nhất thiết là người thiết kế.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài ghi Fischer bắt đầu dùng vợt spaghetti, nhưng không xác nhận ai thiết kế nó. Người sử dụng không nhất thiết là người thiết kế."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para5",
+          "start": 0,
+          "end": 164,
+          "quote": "Racket modifications mainly date back to the 1970s, when the amateur German tennis player Werner Fischer started playing with the so-called spaghetti-strung racket.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Fischer có tự thiết kế chiếc vợt spaghetti hay không."
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam19-t1-p1-g1",
+      "explanation": "Điều kiện khí hậu được liệt kê cùng mặt sân và lối chơi trong các yếu tố khiến tay vợt đổi dây hoặc độ căng. Vì vậy thời tiết có thể ảnh hưởng việc điều chỉnh.",
+      "optionExplanations": {
+        "TRUE": "Điều kiện khí hậu được liệt kê cùng mặt sân và lối chơi trong các yếu tố khiến tay vợt đổi dây hoặc độ căng. Vì vậy thời tiết có thể ảnh hưởng việc điều chỉnh.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Điều kiện khí hậu được liệt kê cùng mặt sân và lối chơi trong các yếu tố khiến tay vợt đổi dây hoặc độ căng. Vì vậy thời tiết có thể ảnh hưởng việc điều chỉnh.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Điều kiện khí hậu được liệt kê cùng mặt sân và lối chơi trong các yếu tố khiến tay vợt đổi dây hoặc độ căng. Vì vậy thời tiết có thể ảnh hưởng việc điều chỉnh."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 291,
+          "end": 418,
+          "quote": "They will continually change it depending on various factors including the court surface, climatic conditions, and game styles.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam19-t1-p1-g1",
+      "explanation": "Sức mạnh giao bóng của Sampras được cho là phần lớn nhờ thêm các quả nặng bằng chì vào vợt. 'Was attributed to' diễn đạt quan hệ được tin là có đóng góp.",
+      "optionExplanations": {
+        "TRUE": "Sức mạnh giao bóng của Sampras được cho là phần lớn nhờ thêm các quả nặng bằng chì vào vợt. 'Was attributed to' diễn đạt quan hệ được tin là có đóng góp.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Sức mạnh giao bóng của Sampras được cho là phần lớn nhờ thêm các quả nặng bằng chì vào vợt. 'Was attributed to' diễn đạt quan hệ được tin là có đóng góp.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Sức mạnh giao bóng của Sampras được cho là phần lớn nhờ thêm các quả nặng bằng chì vào vợt. 'Was attributed to' diễn đạt quan hệ được tin là có đóng góp."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para9",
+          "start": 116,
+          "end": 360,
+          "quote": "For example, much of the serving power of US professional player Pete Sampras was attributed to the addition of four to five lead weights on to his rackets, and today many professionals have the weight adjusted during the manufacturing process.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam19-t1-p1-g2",
+      "explanation": "Anh em Bryan thử các loại sơn khác nhau, ngoài việc chỉnh chiều dài vợt. Sau 'types of' cần danh từ chỉ vật liệu được dùng trên khung: paint.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para3",
+          "start": 677,
+          "end": 922,
+          "quote": "‘All our rackets are sent from our manufacturer to Tampa, Florida, where our frames go through a... thorough customisation process.’ They explain how they have adjusted not only racket length, but even experimented with different kinds of paint.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam19-t1-p1-g2",
+      "explanation": "Mặt dây spaghetti tạo quá nhiều độ xoáy lên, khiến vợt nhanh chóng bị cấm. Từ chỉ thứ nó tạo ra là topspin, không phải tên loại dây.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para5",
+          "start": 165,
+          "end": 286,
+          "quote": "It created a string bed that generated so much topspin that it was quickly banned by the International Tennis Federation.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam19-t1-p1-g2",
+      "explanation": "Ngày nay chỉnh vợt có tầm quan trọng ngang dinh dưỡng hoặc tập luyện. Đề đã diễn đạt nutrition thành diets, nên chỗ còn lại là training.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para5",
+          "start": 361,
+          "end": 465,
+          "quote": "Today it is, in many ways, an aspect of the game that is equal in significance to nutrition or training.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam19-t1-p1-g2",
+      "explanation": "Dây tự nhiên làm từ lớp ngoài ruột cừu hoặc bò. Intestines chỉ bộ phận động vật; gut cũng là biến thể được khóa chấp nhận, và mỗi đáp án đều là một từ.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para7",
+          "start": 0,
+          "end": 114,
+          "quote": "At one time, all tennis rackets were strung with natural gut made from the outer layer of sheep or cow intestines.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam19-t1-p1-g2",
+      "explanation": "Sampras thêm bốn đến năm quả nặng chì. Đề đã cho 'metal', nên danh từ cần điền là weights ở số nhiều, không phải lead.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para9",
+          "start": 116,
+          "end": 360,
+          "quote": "For example, much of the serving power of US professional player Pete Sampras was attributed to the addition of four to five lead weights on to his rackets, and today many professionals have the weight adjusted during the manufacturing process.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam19-t1-p1-g2",
+      "explanation": "Oliveira thay lớp bọc cầm nguyên bản bằng loại mỏng hơn vì cầm không thoải mái. Thành phần được thay là grips, không phải toàn bộ khung.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p1",
+          "paragraphId": "p1-para10",
+          "start": 240,
+          "end": 413,
+          "quote": "The professional Portuguese player Gonçalo Oliveira replaced the original grips of his rackets with something thinner because they had previously felt uncomfortable to hold.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam19-t1-p2-g1",
+      "explanation": "Đoạn D ghi vua Alashiya bác bỏ cáo buộc của Akhenaten về liên hệ với nhóm Lukka. 'Rejected ... claims of a connection' chính là phủ nhận liên quan đến cướp biển.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D ghi vua Alashiya bác bỏ cáo buộc của Akhenaten về liên hệ với nhóm Lukka. 'Rejected ... claims of a connection' chính là phủ nhận liên quan đến cướp biển.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D ghi vua Alashiya bác bỏ cáo buộc của Akhenaten về liên hệ với nhóm Lukka. 'Rejected ... claims of a connection' chính là phủ nhận liên quan đến cướp biển.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D ghi vua Alashiya bác bỏ cáo buộc của Akhenaten về liên hệ với nhóm Lukka. 'Rejected ... claims of a connection' chính là phủ nhận liên quan đến cướp biển.",
+        "D": "Đoạn D ghi vua Alashiya bác bỏ cáo buộc của Akhenaten về liên hệ với nhóm Lukka. 'Rejected ... claims of a connection' chính là phủ nhận liên quan đến cướp biển.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D ghi vua Alashiya bác bỏ cáo buộc của Akhenaten về liên hệ với nhóm Lukka. 'Rejected ... claims of a connection' chính là phủ nhận liên quan đến cướp biển.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D ghi vua Alashiya bác bỏ cáo buộc của Akhenaten về liên hệ với nhóm Lukka. 'Rejected ... claims of a connection' chính là phủ nhận liên quan đến cướp biển.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D ghi vua Alashiya bác bỏ cáo buộc của Akhenaten về liên hệ với nhóm Lukka. 'Rejected ... claims of a connection' chính là phủ nhận liên quan đến cướp biển."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para6",
+          "start": 519,
+          "end": 660,
+          "quote": "In the letters, the king of Alashiya (modern Cyprus) rejected Akhenaten’s claims of a connection with the Lukka (based in modern-day Turkey).",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam19-t1-p2-g1",
+      "explanation": "Đoạn G mô tả cách Pompey chia Địa Trung Hải thành 13 khu vực, phân hạm đội rồi lần lượt hợp lực sang khu kế tiếp. Đây là chi tiết triển khai chiến dịch xóa nạn cướp biển.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả cách Pompey chia Địa Trung Hải thành 13 khu vực, phân hạm đội rồi lần lượt hợp lực sang khu kế tiếp. Đây là chi tiết triển khai chiến dịch xóa nạn cướp biển.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả cách Pompey chia Địa Trung Hải thành 13 khu vực, phân hạm đội rồi lần lượt hợp lực sang khu kế tiếp. Đây là chi tiết triển khai chiến dịch xóa nạn cướp biển.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả cách Pompey chia Địa Trung Hải thành 13 khu vực, phân hạm đội rồi lần lượt hợp lực sang khu kế tiếp. Đây là chi tiết triển khai chiến dịch xóa nạn cướp biển.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả cách Pompey chia Địa Trung Hải thành 13 khu vực, phân hạm đội rồi lần lượt hợp lực sang khu kế tiếp. Đây là chi tiết triển khai chiến dịch xóa nạn cướp biển.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả cách Pompey chia Địa Trung Hải thành 13 khu vực, phân hạm đội rồi lần lượt hợp lực sang khu kế tiếp. Đây là chi tiết triển khai chiến dịch xóa nạn cướp biển.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G mô tả cách Pompey chia Địa Trung Hải thành 13 khu vực, phân hạm đội rồi lần lượt hợp lực sang khu kế tiếp. Đây là chi tiết triển khai chiến dịch xóa nạn cướp biển.",
+        "G": "Đoạn G mô tả cách Pompey chia Địa Trung Hải thành 13 khu vực, phân hạm đội rồi lần lượt hợp lực sang khu kế tiếp. Đây là chi tiết triển khai chiến dịch xóa nạn cướp biển."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para9",
+          "start": 195,
+          "end": 319,
+          "quote": "Taking personal command, Pompey divided the entire Mediterranean into 13 districts, assigning a fleet and commander to each.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam19-t1-p2-g1",
+      "explanation": "Đoạn C nói chính phủ thuê cướp biển, đặc biệt trong chiến tranh, để đánh đợt đầu trước hải quân. Đây là hoàn cảnh các quốc gia tận dụng họ.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói chính phủ thuê cướp biển, đặc biệt trong chiến tranh, để đánh đợt đầu trước hải quân. Đây là hoàn cảnh các quốc gia tận dụng họ.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói chính phủ thuê cướp biển, đặc biệt trong chiến tranh, để đánh đợt đầu trước hải quân. Đây là hoàn cảnh các quốc gia tận dụng họ.",
+        "C": "Đoạn C nói chính phủ thuê cướp biển, đặc biệt trong chiến tranh, để đánh đợt đầu trước hải quân. Đây là hoàn cảnh các quốc gia tận dụng họ.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói chính phủ thuê cướp biển, đặc biệt trong chiến tranh, để đánh đợt đầu trước hải quân. Đây là hoàn cảnh các quốc gia tận dụng họ.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói chính phủ thuê cướp biển, đặc biệt trong chiến tranh, để đánh đợt đầu trước hải quân. Đây là hoàn cảnh các quốc gia tận dụng họ.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói chính phủ thuê cướp biển, đặc biệt trong chiến tranh, để đánh đợt đầu trước hải quân. Đây là hoàn cảnh các quốc gia tận dụng họ.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói chính phủ thuê cướp biển, đặc biệt trong chiến tranh, để đánh đợt đầu trước hải quân. Đây là hoàn cảnh các quốc gia tận dụng họ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para4",
+          "start": 0,
+          "end": 216,
+          "quote": "One should also add that it was not unknown in the first and second millennia BCE for governments to resort to pirates’ services, especially during wartime, employing their skills and numbers against their opponents.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam19-t1-p2-g1",
+      "explanation": "Đầu đoạn A nhắc hình ảnh thường xuất hiện trong đầu người hiện nay: những kẻ phiêu lưu trên tàu buồm ở Caribbean. Các đoạn sau chuyển sang lịch sử Địa Trung Hải.",
+      "optionExplanations": {
+        "A": "Đầu đoạn A nhắc hình ảnh thường xuất hiện trong đầu người hiện nay: những kẻ phiêu lưu trên tàu buồm ở Caribbean. Các đoạn sau chuyển sang lịch sử Địa Trung Hải.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đầu đoạn A nhắc hình ảnh thường xuất hiện trong đầu người hiện nay: những kẻ phiêu lưu trên tàu buồm ở Caribbean. Các đoạn sau chuyển sang lịch sử Địa Trung Hải.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đầu đoạn A nhắc hình ảnh thường xuất hiện trong đầu người hiện nay: những kẻ phiêu lưu trên tàu buồm ở Caribbean. Các đoạn sau chuyển sang lịch sử Địa Trung Hải.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đầu đoạn A nhắc hình ảnh thường xuất hiện trong đầu người hiện nay: những kẻ phiêu lưu trên tàu buồm ở Caribbean. Các đoạn sau chuyển sang lịch sử Địa Trung Hải.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đầu đoạn A nhắc hình ảnh thường xuất hiện trong đầu người hiện nay: những kẻ phiêu lưu trên tàu buồm ở Caribbean. Các đoạn sau chuyển sang lịch sử Địa Trung Hải.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đầu đoạn A nhắc hình ảnh thường xuất hiện trong đầu người hiện nay: những kẻ phiêu lưu trên tàu buồm ở Caribbean. Các đoạn sau chuyển sang lịch sử Địa Trung Hải.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đầu đoạn A nhắc hình ảnh thường xuất hiện trong đầu người hiện nay: những kẻ phiêu lưu trên tàu buồm ở Caribbean. Các đoạn sau chuyển sang lịch sử Địa Trung Hải."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para2",
+          "start": 0,
+          "end": 171,
+          "quote": "When one mentions pirates, an image springs to most people’s minds of a crew of misfits, daredevils and adventurers in command of a tall sailing ship in the Caribbean Sea.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam19-t1-p2-g1",
+      "explanation": "Đoạn G cho biết nhiều cựu cướp biển được cấp đất màu mỡ xa biển và trở thành nông dân. Sinh kế mới là biện pháp lâu dài để họ không trở lại cướp bóc.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G cho biết nhiều cựu cướp biển được cấp đất màu mỡ xa biển và trở thành nông dân. Sinh kế mới là biện pháp lâu dài để họ không trở lại cướp bóc.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G cho biết nhiều cựu cướp biển được cấp đất màu mỡ xa biển và trở thành nông dân. Sinh kế mới là biện pháp lâu dài để họ không trở lại cướp bóc.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G cho biết nhiều cựu cướp biển được cấp đất màu mỡ xa biển và trở thành nông dân. Sinh kế mới là biện pháp lâu dài để họ không trở lại cướp bóc.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G cho biết nhiều cựu cướp biển được cấp đất màu mỡ xa biển và trở thành nông dân. Sinh kế mới là biện pháp lâu dài để họ không trở lại cướp bóc.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G cho biết nhiều cựu cướp biển được cấp đất màu mỡ xa biển và trở thành nông dân. Sinh kế mới là biện pháp lâu dài để họ không trở lại cướp bóc.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G cho biết nhiều cựu cướp biển được cấp đất màu mỡ xa biển và trở thành nông dân. Sinh kế mới là biện pháp lâu dài để họ không trở lại cướp bóc.",
+        "G": "Đoạn G cho biết nhiều cựu cướp biển được cấp đất màu mỡ xa biển và trở thành nông dân. Sinh kế mới là biện pháp lâu dài để họ không trở lại cướp bóc."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para9",
+          "start": 486,
+          "end": 664,
+          "quote": "Although thousands of pirates died at the hands of Pompey’s troops, as a long-term solution to the problem, many more were offered land in fertile areas located far from the sea.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam19-t1-p2-g1",
+      "explanation": "Đoạn B giải thích tàu thời cổ khó vượt xa trên biển mở nên hầu hết đi các tuyến men bờ. Điều này tương đương phải ở tương đối gần đất liền.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B giải thích tàu thời cổ khó vượt xa trên biển mở nên hầu hết đi các tuyến men bờ. Điều này tương đương phải ở tương đối gần đất liền.",
+        "B": "Đoạn B giải thích tàu thời cổ khó vượt xa trên biển mở nên hầu hết đi các tuyến men bờ. Điều này tương đương phải ở tương đối gần đất liền.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B giải thích tàu thời cổ khó vượt xa trên biển mở nên hầu hết đi các tuyến men bờ. Điều này tương đương phải ở tương đối gần đất liền.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B giải thích tàu thời cổ khó vượt xa trên biển mở nên hầu hết đi các tuyến men bờ. Điều này tương đương phải ở tương đối gần đất liền.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B giải thích tàu thời cổ khó vượt xa trên biển mở nên hầu hết đi các tuyến men bờ. Điều này tương đương phải ở tương đối gần đất liền.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B giải thích tàu thời cổ khó vượt xa trên biển mở nên hầu hết đi các tuyến men bờ. Điều này tương đương phải ở tương đối gần đất liền.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B giải thích tàu thời cổ khó vượt xa trên biển mở nên hầu hết đi các tuyến men bờ. Điều này tương đương phải ở tương đối gần đất liền."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 1026,
+          "end": 1139,
+          "quote": "Thus, in the ancient world most were restricted to a few well-known navigable routes that followed the coastline.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam19-t1-p2-g2",
+      "explanation": "Nhóm 20–21 nhận B và D không xét thứ tự: hiểu địa phương giúp tránh trả đũa; cư dân vùng đồi núi dựa nhiều vào tài nguyên biển để sống.",
+      "optionExplanations": {
+        "A": "Bài nói họ có thuyền riêng, không nói thường dùng thuyền ăn cắp.",
+        "B": "Đúng: hiểu địa phương giúp tránh sự truy đuổi của hạm đội nhà nước.",
+        "C": "Không có việc mua tin về hành trình tàu buôn; hiểu biết đến từ kinh nghiệm địa phương.",
+        "D": "Đúng: những vùng gồ ghề dựa nhiều vào cá, muối và nguồn sống trên biển.",
+        "E": "Các vịnh là nơi giấu thuyền và phục kích, không được mô tả là kho hàng cướp."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 421,
+          "end": 534,
+          "quote": "In the ancient times, the inhabitants of these areas relied heavily on marine resources, including fish and salt.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 1234,
+          "end": 1342,
+          "quote": "In addition, knowledge of the local area helped the pirates to avoid retaliation once a state fleet arrived.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam19-t1-p2-g2",
+      "explanation": "Hai ý đúng của cùng nhóm là B và D. D nói về sinh kế nhờ biển; B nói về lợi thế hiểu vùng biển để thoát nhà chức trách. Mỗi lựa chọn chỉ được tính một lần.",
+      "optionExplanations": {
+        "A": "Có thuyền riêng không có nghĩa dùng thuyền bị đánh cắp.",
+        "B": "Đúng: kiến thức địa phương giúp họ tránh trả đũa khi hạm đội đến.",
+        "C": "Bài không nói họ trả tiền mua thông tin tuyến tàu.",
+        "D": "Đúng: cư dân vùng đất khó canh tác phụ thuộc nhiều vào tài nguyên biển.",
+        "E": "Vịnh được dùng giấu thuyền, không có chi tiết tích trữ chiến lợi phẩm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 421,
+          "end": 534,
+          "quote": "In the ancient times, the inhabitants of these areas relied heavily on marine resources, including fish and salt.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 1234,
+          "end": 1342,
+          "quote": "In addition, knowledge of the local area helped the pirates to avoid retaliation once a state fleet arrived.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam19-t1-p2-g3",
+      "explanation": "Nhóm 22–23 chọn C và E: các sứ thần Athens từng cướp tàu; Homer và Thucydides thể hiện đánh giá tích cực về cướp biển.",
+      "optionExplanations": {
+        "A": "Ngược với cuối đoạn: số lượng cướp biển rất lớn khiến việc ngăn chặn khó khăn.",
+        "B": "Bài nói quan điểm tích cực vẫn không đổi trong những thế kỷ sau.",
+        "C": "Đúng: cả quan chức cấp cao, cụ thể các sứ thần, cũng tham gia.",
+        "D": "Không thể nói mọi công dân phản đối; Thucydides còn ca ngợi các cuộc đánh tàu hoặc thành phố.",
+        "E": "Đúng: tác phẩm Homer và sử gia Thucydides ca ngợi hoạt động cướp biển."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para7",
+          "start": 228,
+          "end": 382,
+          "quote": "Interestingly, in his works the Iliad and the Odyssey, the ancient Greek writer Homer not only condones, but praises the lifestyle and actions of pirates.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para7",
+          "start": 687,
+          "end": 889,
+          "quote": "According to the Greek orator Demosthenes, in 355 BCE, Athenian ambassadors made a detour from their official travel to capture a ship sailing from Egypt, taking the wealth found onboard for themselves!",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam19-t1-p2-g3",
+      "explanation": "C và E đều được đoạn E xác nhận. Việc các văn bản cổ ca ngợi cướp biển không đồng nghĩa mọi người luôn dung túng; bài vẫn nhắc nỗ lực kiềm chế.",
+      "optionExplanations": {
+        "A": "Bài mô tả số lượng lớn, không phải ước tính rất ít người tham gia.",
+        "B": "Thái độ được nói là duy trì qua nhiều thế kỷ, không đổi ngay sau Homer.",
+        "C": "Đúng: các sứ thần đã bắt một tàu từ Ai Cập để lấy của cải.",
+        "D": "Có văn bản ca ngợi tấn công thành phố nên 'every citizen' không phù hợp.",
+        "E": "Đúng: có cái nhìn thuận lợi trong các tác phẩm Hy Lạp được nêu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para7",
+          "start": 228,
+          "end": 382,
+          "quote": "Interestingly, in his works the Iliad and the Odyssey, the ancient Greek writer Homer not only condones, but praises the lifestyle and actions of pirates.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para7",
+          "start": 687,
+          "end": 889,
+          "quote": "According to the Greek orator Demosthenes, in 355 BCE, Athenian ambassadors made a detour from their official travel to capture a ship sailing from Egypt, taking the wealth found onboard for themselves!",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam19-t1-p2-g4",
+      "explanation": "Cướp biển tấn công tàu chở ngũ cốc thiết yếu cho người La Mã. Sau 'transporting' cần vật được chuyên chở: grain.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para8",
+          "start": 384,
+          "end": 527,
+          "quote": "Pirate attacks on grain ships, which were essential to Roman citizens, led to angry voices in the Senate, demanding punishment of the culprits.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam19-t1-p2-g4",
+      "explanation": "Các vụ tấn công tàu lương thực gây tiếng nói giận dữ trong Thượng viện, đòi trừng phạt thủ phạm. Từ sau 'calls for' là danh từ punishment.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para8",
+          "start": 384,
+          "end": 527,
+          "quote": "Pirate attacks on grain ships, which were essential to Roman citizens, led to angry voices in the Senate, demanding punishment of the culprits.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam19-t1-p2-g4",
+      "explanation": "Cướp biển bắt những nhân vật La Mã quan trọng và yêu cầu tiền chuộc để thả họ. 'For the return' tương ứng khoản ransom.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p2",
+          "paragraphId": "p2-para8",
+          "start": 584,
+          "end": 703,
+          "quote": "By the 1st century BCE, emboldened pirates kidnapped prominent Roman dignitaries, asking for a large ransom to be paid.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam19-t1-p3-g1",
+      "explanation": "Tác giả đưa nhiều động cơ truyền tin sai: lợi thế chiến lược, thúc đẩy hành động, bảo vệ quan hệ, hoặc vô tình chia sẻ. Vì thế ý chính là có nhiều lý do cho sự lan truyền.",
+      "optionExplanations": {
+        "A": "Bài khẳng định tin sai có lịch sử lâu như giao tiếp bằng lời, không phải mới xuất hiện.",
+        "B": "Đoạn không đánh giá ai dễ nhận diện thông tin sai.",
+        "C": "Đoạn nói các lý do truyền tin, không mô tả tin biến dạng qua từng người.",
+        "D": "Đúng: cả động cơ có chủ đích lẫn vô tình đều được liệt kê."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para2",
+          "start": 256,
+          "end": 405,
+          "quote": "Deceiving others can offer an apparent opportunity to gain strategic advantage, to motivate others to action, or even to protect interpersonal bonds.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam19-t1-p3-g1",
+      "explanation": "Cùng những mạng lưới truyền thông làm tin sai lan rộng có thể theo thời gian cung cấp phương tiện sửa nó. Đây là khả năng tương lai, không phải khẳng định đã giải quyết được.",
+      "optionExplanations": {
+        "A": "Đúng: chính mô hình truyền thông đại chúng có thể chứa cách sửa thông tin sai về sau.",
+        "B": "Không có dự báo công nghệ sẽ thay đổi căn bản thái độ của con người với thông tin.",
+        "C": "Đoạn không so sánh cách tổ chức dùng tin sai trước và sau công nghệ.",
+        "D": "Không nói hiện nay việc kiểm tra chính xác đã dễ hơn; câu chỉ nêu khả năng sửa tin trong tương lai."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para3",
+          "start": 247,
+          "end": 404,
+          "quote": "Yet the means to correct misinformation might, over time, be found in those same patterns of mass communication and of the facilitated spread of information.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam19-t1-p3-g1",
+      "explanation": "Đoạn bắt đầu 'At least three observations' liệt kê ba vấn đề đáng chú ý hiện nay: tin ngay ban đầu, truyền thông không chặn trước và sửa tin tốn nguồn lực. Tác giả đang phác thảo các vấn đề quan trọng.",
+      "optionExplanations": {
+        "A": "Ba quan sát không phải các ý kiến đối lập của những người khác nhau.",
+        "B": "Không so sánh tác động qua các giai đoạn lịch sử.",
+        "C": "Đúng: đoạn nêu ba vấn đề cần giới nghiên cứu, chính sách và công chúng chú ý.",
+        "D": "Nhà hoạch định chính sách chỉ là một nhóm cần chú ý, không phải đối tượng được mô tả thái độ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 583,
+          "quote": "At least three observations related to misinformation in the contemporary mass-media environment warrant the attention of researchers, policy makers, and really everyone who watches television, listens to the radio, or reads information online. First of all, people who encounter misinformation tend to believe it, at least initially. Secondly, electronic and print media often do not block many types of misinformation before it appears in content available to large audiences. Thirdly, countering misinformation once it has enjoyed wide exposure can be a resource-intensive effort.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam19-t1-p3-g1",
+      "explanation": "Các cơ quan Mỹ chủ yếu phát hiện sau khi tin đã phát. Chương trình báo quảng cáo sai hữu ích nhưng không ngăn quảng cáo đó xuất hiện trên sóng.",
+      "optionExplanations": {
+        "A": "Không có yêu cầu đơn giản hóa hướng dẫn FDA.",
+        "B": "Đoạn không kết luận quy định không ảnh hưởng ý kiến về thuốc mới.",
+        "C": "Không so sánh số cơ quan quản lý của Mỹ với nước khác.",
+        "D": "Đúng: giám sát và xử lý sau không chặn được tin sai trước khi lên truyền thông."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 740,
+          "end": 832,
+          "quote": "Such programs, although laudable and useful, do not keep false advertising off the airwaves.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam19-t1-p3-g2",
+      "explanation": "Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G.",
+      "optionExplanations": {
+        "A": "Phương án A — constant conflict không diễn đạt đúng thông tin cần ghép ở câu này. Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G.",
+        "B": "Phương án B — additional evidence không diễn đạt đúng thông tin cần ghép ở câu này. Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G.",
+        "C": "Phương án C — different locations không diễn đạt đúng thông tin cần ghép ở câu này. Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G.",
+        "D": "Phương án D — experimental subjects không diễn đạt đúng thông tin cần ghép ở câu này. Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G.",
+        "E": "Phương án E — short period không diễn đạt đúng thông tin cần ghép ở câu này. Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G.",
+        "F": "Phương án F — extreme distrust không diễn đạt đúng thông tin cần ghép ở câu này. Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G.",
+        "G": "Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G.",
+        "H": "Phương án H — mental operation không diễn đạt đúng thông tin cần ghép ở câu này. Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G.",
+        "I": "Phương án I — dubious reason không diễn đạt đúng thông tin cần ghép ở câu này. Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G.",
+        "J": "Phương án J — different ideas không diễn đạt đúng thông tin cần ghép ở câu này. Gặp thông tin sai là việc khá thường xuyên, tương ứng frequent exposure. Ô trống sau 'have' cần cụm danh từ chỉ sự tiếp xúc thường xuyên, chọn G."
+      },
+      "paraphrases": [
+        {
+          "question": "frequent exposure",
+          "passage": "fairly routine ... to come across"
+        }
+      ],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 150,
+          "end": 360,
+          "quote": "Although it is fairly routine for individuals to come across information that is false, the question of exactly how — and when — we mentally label information as true or false has garnered philosophical debate.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam19-t1-p3-g2",
+      "explanation": "Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình.",
+      "optionExplanations": {
+        "A": "Phương án A — constant conflict không diễn đạt đúng thông tin cần ghép ở câu này. Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình.",
+        "B": "Phương án B — additional evidence không diễn đạt đúng thông tin cần ghép ở câu này. Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình.",
+        "C": "Phương án C — different locations không diễn đạt đúng thông tin cần ghép ở câu này. Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình.",
+        "D": "Phương án D — experimental subjects không diễn đạt đúng thông tin cần ghép ở câu này. Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình.",
+        "E": "Phương án E — short period không diễn đạt đúng thông tin cần ghép ở câu này. Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình.",
+        "F": "Phương án F — extreme distrust không diễn đạt đúng thông tin cần ghép ở câu này. Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình.",
+        "G": "Phương án G — frequent exposure không diễn đạt đúng thông tin cần ghép ở câu này. Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình.",
+        "H": "Phương án H — mental operation không diễn đạt đúng thông tin cần ghép ở câu này. Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình.",
+        "I": "Phương án I — dubious reason không diễn đạt đúng thông tin cần ghép ở câu này. Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình.",
+        "J": "Descartes cho rằng kiểm tra trước rồi mới chấp nhận; Spinoza cho rằng chấp nhận trước rồi mới kiểm tra. Hai người có different ideas, không phải cùng một quá trình."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 361,
+          "end": 616,
+          "quote": "The dilemma is neatly summarized by a contrast between how the 17th-century philosophers René Descartes and Baruch Spinoza described human information engagement, with conflicting predictions that only recently have been empirically tested in robust ways.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam19-t1-p3-g2",
+      "explanation": "Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H.",
+      "optionExplanations": {
+        "A": "Phương án A — constant conflict không diễn đạt đúng thông tin cần ghép ở câu này. Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H.",
+        "B": "Phương án B — additional evidence không diễn đạt đúng thông tin cần ghép ở câu này. Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H.",
+        "C": "Phương án C — different locations không diễn đạt đúng thông tin cần ghép ở câu này. Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H.",
+        "D": "Phương án D — experimental subjects không diễn đạt đúng thông tin cần ghép ở câu này. Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H.",
+        "E": "Phương án E — short period không diễn đạt đúng thông tin cần ghép ở câu này. Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H.",
+        "F": "Phương án F — extreme distrust không diễn đạt đúng thông tin cần ghép ở câu này. Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H.",
+        "G": "Phương án G — frequent exposure không diễn đạt đúng thông tin cần ghép ở câu này. Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H.",
+        "H": "Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H.",
+        "I": "Phương án I — dubious reason không diễn đạt đúng thông tin cần ghép ở câu này. Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H.",
+        "J": "Phương án J — different ideas không diễn đạt đúng thông tin cần ghép ở câu này. Theo Spinoza, xác minh hoặc bác bỏ diễn ra qua một quá trình nhận thức riêng. Mental operation diễn đạt lại cognitive process, nên chọn H."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 617,
+          "end": 898,
+          "quote": "Descartes argued that a person only accepts or rejects information after considering its truth or falsehood; Spinoza argued that people accept all encountered information (or misinformation) by default and then subsequently verify or reject it through a separate cognitive process.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam19-t1-p3-g2",
+      "explanation": "Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ.",
+      "optionExplanations": {
+        "A": "Phương án A — constant conflict không diễn đạt đúng thông tin cần ghép ở câu này. Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ.",
+        "B": "Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ.",
+        "C": "Phương án C — different locations không diễn đạt đúng thông tin cần ghép ở câu này. Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ.",
+        "D": "Phương án D — experimental subjects không diễn đạt đúng thông tin cần ghép ở câu này. Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ.",
+        "E": "Phương án E — short period không diễn đạt đúng thông tin cần ghép ở câu này. Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ.",
+        "F": "Phương án F — extreme distrust không diễn đạt đúng thông tin cần ghép ở câu này. Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ.",
+        "G": "Phương án G — frequent exposure không diễn đạt đúng thông tin cần ghép ở câu này. Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ.",
+        "H": "Phương án H — mental operation không diễn đạt đúng thông tin cần ghép ở câu này. Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ.",
+        "I": "Phương án I — dubious reason không diễn đạt đúng thông tin cần ghép ở câu này. Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ.",
+        "J": "Phương án J — different ideas không diễn đạt đúng thông tin cần ghép ở câu này. Bằng chứng thực nghiệm gần đây ủng hộ Spinoza. Do đó nghiên cứu cung cấp additional evidence cho lý thuyết, không phải đối tượng thử nghiệm hay lý do đáng ngờ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 899,
+          "end": 1434,
+          "quote": "In recent decades, empirical evidence from the research teams of Erik Asp of the University of Chicago and Daniel Gilbert at Harvard University, among others, has supported Spinoza’s account: people appear to encode all new information as if it were true, even if only momentarily, and later tag the information as being either true or false, a pattern that seems consistent with the observation that mental resources for skepticism physically reside in a different part of the brain than the resources used in perceiving and encoding.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam19-t1-p3-g2",
+      "explanation": "Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E.",
+      "optionExplanations": {
+        "A": "Phương án A — constant conflict không diễn đạt đúng thông tin cần ghép ở câu này. Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E.",
+        "B": "Phương án B — additional evidence không diễn đạt đúng thông tin cần ghép ở câu này. Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E.",
+        "C": "Phương án C — different locations không diễn đạt đúng thông tin cần ghép ở câu này. Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E.",
+        "D": "Phương án D — experimental subjects không diễn đạt đúng thông tin cần ghép ở câu này. Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E.",
+        "E": "Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E.",
+        "F": "Phương án F — extreme distrust không diễn đạt đúng thông tin cần ghép ở câu này. Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E.",
+        "G": "Phương án G — frequent exposure không diễn đạt đúng thông tin cần ghép ở câu này. Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E.",
+        "H": "Phương án H — mental operation không diễn đạt đúng thông tin cần ghép ở câu này. Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E.",
+        "I": "Phương án I — dubious reason không diễn đạt đúng thông tin cần ghép ở câu này. Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E.",
+        "J": "Phương án J — different ideas không diễn đạt đúng thông tin cần ghép ở câu này. Thông tin mới ban đầu được mã hóa như thật dù chỉ trong chốc lát. Momentarily tương ứng một short period; chọn E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 899,
+          "end": 1434,
+          "quote": "In recent decades, empirical evidence from the research teams of Erik Asp of the University of Chicago and Daniel Gilbert at Harvard University, among others, has supported Spinoza’s account: people appear to encode all new information as if it were true, even if only momentarily, and later tag the information as being either true or false, a pattern that seems consistent with the observation that mental resources for skepticism physically reside in a different part of the brain than the resources used in perceiving and encoding.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam19-t1-p3-g2",
+      "explanation": "Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C.",
+      "optionExplanations": {
+        "A": "Phương án A — constant conflict không diễn đạt đúng thông tin cần ghép ở câu này. Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C.",
+        "B": "Phương án B — additional evidence không diễn đạt đúng thông tin cần ghép ở câu này. Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C.",
+        "C": "Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C.",
+        "D": "Phương án D — experimental subjects không diễn đạt đúng thông tin cần ghép ở câu này. Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C.",
+        "E": "Phương án E — short period không diễn đạt đúng thông tin cần ghép ở câu này. Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C.",
+        "F": "Phương án F — extreme distrust không diễn đạt đúng thông tin cần ghép ở câu này. Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C.",
+        "G": "Phương án G — frequent exposure không diễn đạt đúng thông tin cần ghép ở câu này. Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C.",
+        "H": "Phương án H — mental operation không diễn đạt đúng thông tin cần ghép ở câu này. Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C.",
+        "I": "Phương án I — dubious reason không diễn đạt đúng thông tin cần ghép ở câu này. Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C.",
+        "J": "Phương án J — different ideas không diễn đạt đúng thông tin cần ghép ở câu này. Nguồn lực hoài nghi ở phần não khác với nguồn lực tiếp nhận và mã hóa. Chỗ trống 'in ... in the brain' cần different locations, chọn C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 899,
+          "end": 1434,
+          "quote": "In recent decades, empirical evidence from the research teams of Erik Asp of the University of Chicago and Daniel Gilbert at Harvard University, among others, has supported Spinoza’s account: people appear to encode all new information as if it were true, even if only momentarily, and later tag the information as being either true or false, a pattern that seems consistent with the observation that mental resources for skepticism physically reside in a different part of the brain than the resources used in perceiving and encoding.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam19-t1-p3-g3",
+      "explanation": "Muốn chiến dịch sửa tin có sức thuyết phục, người nghe phải hiểu được. Đây là điều kiện cần; không hiểu thì chiến dịch không đạt mục đích như câu hỏi nêu.",
+      "optionExplanations": {
+        "YES": "Muốn chiến dịch sửa tin có sức thuyết phục, người nghe phải hiểu được. Đây là điều kiện cần; không hiểu thì chiến dịch không đạt mục đích như câu hỏi nêu.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Muốn chiến dịch sửa tin có sức thuyết phục, người nghe phải hiểu được. Đây là điều kiện cần; không hiểu thì chiến dịch không đạt mục đích như câu hỏi nêu.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Muốn chiến dịch sửa tin có sức thuyết phục, người nghe phải hiểu được. Đây là điều kiện cần; không hiểu thì chiến dịch không đạt mục đích như câu hỏi nêu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para8",
+          "start": 188,
+          "end": 434,
+          "quote": "For corrective campaigns to be persuasive, audiences need to be able to comprehend them, which requires either effort to frame messages in ways that are accessible or effort to educate and sensitize audiences to the possibility of misinformation.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam19-t1-p3-g3",
+      "explanation": "Tác giả đề xuất giáo dục hiểu biết truyền thông từ tiểu học. Bài không nói có ai phản đối hay các nỗ lực đó đã bị phản đối.",
+      "optionExplanations": {
+        "NOT GIVEN": "Tác giả đề xuất giáo dục hiểu biết truyền thông từ tiểu học. Bài không nói có ai phản đối hay các nỗ lực đó đã bị phản đối.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Tác giả đề xuất giáo dục hiểu biết truyền thông từ tiểu học. Bài không nói có ai phản đối hay các nỗ lực đó đã bị phản đối.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Tác giả đề xuất giáo dục hiểu biết truyền thông từ tiểu học. Bài không nói có ai phản đối hay các nỗ lực đó đã bị phản đối."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para8",
+          "start": 435,
+          "end": 590,
+          "quote": "That some audiences might be unaware of the potential for misinformation also suggests the utility of media literacy efforts as early as elementary school.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Phản ứng phản đối đối với việc dạy học sinh tiểu học về thông tin sai."
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam19-t1-p3-g3",
+      "explanation": "Tác giả dự đoán hành trình dài, gian nan, cần phối hợp liên tục thay vì giải pháp một lần. Nhận định giải quyết trong thời gian tương đối ngắn trái với đánh giá này.",
+      "optionExplanations": {
+        "NO": "Tác giả dự đoán hành trình dài, gian nan, cần phối hợp liên tục thay vì giải pháp một lần. Nhận định giải quyết trong thời gian tương đối ngắn trái với đánh giá này.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Tác giả dự đoán hành trình dài, gian nan, cần phối hợp liên tục thay vì giải pháp một lần. Nhận định giải quyết trong thời gian tương đối ngắn trái với đánh giá này.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả dự đoán hành trình dài, gian nan, cần phối hợp liên tục thay vì giải pháp một lần. Nhận định giải quyết trong thời gian tương đối ngắn trái với đánh giá này."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para9",
+          "start": 156,
+          "end": 219,
+          "quote": "The journey forward undoubtedly will be a long and arduous one.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para9",
+          "start": 643,
+          "end": 801,
+          "quote": "To overcome the worst effects of the phenomenon, we will need coordinated efforts over time, rather than any singular one-time panacea we could hope to offer.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam19-t1-p3-g3",
+      "explanation": "Bài nhắc nhu cầu thông tin của con người là một nguyên nhân, nhưng không đánh giá nhu cầu cập nhật tin mới trong xã hội hiện nay có bị phóng đại hay không.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài nhắc nhu cầu thông tin của con người là một nguyên nhân, nhưng không đánh giá nhu cầu cập nhật tin mới trong xã hội hiện nay có bị phóng đại hay không.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Bài nhắc nhu cầu thông tin của con người là một nguyên nhân, nhưng không đánh giá nhu cầu cập nhật tin mới trong xã hội hiện nay có bị phóng đại hay không.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Bài nhắc nhu cầu thông tin của con người là một nguyên nhân, nhưng không đánh giá nhu cầu cập nhật tin mới trong xã hội hiện nay có bị phóng đại hay không."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test1-p3",
+          "paragraphId": "p3-para9",
+          "start": 559,
+          "end": 642,
+          "quote": "Misinformation arises as a result of human fallibility and human information needs.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Mức độ cần thiết của việc theo kịp tin mới có đang bị phóng đại rất nhiều hay không."
+    }
+  }
+}

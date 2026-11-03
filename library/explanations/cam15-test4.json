@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam15-test4",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "ed34f804bf240e93199d3bb5a11ada8a5a2669a48802374d2bdb5d3f295cb0fc",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam15-t4-p1-g1",
+      "explanation": "Rễ huarango xuống 50–80 m để hút nước quanh năm dưới đất và đưa nước lên tầng cao hơn. Thứ cây tiếp cận sâu là water.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para2",
+          "start": 180,
+          "end": 292,
+          "quote": "It hardly ever rains there, and the only year-round source of water is located tens of metres below the surface.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam15-t4-p1-g1",
+      "explanation": "Huarango là thành phần then chốt khẩu phần của cư dân xưa. Điền diet, không phải một thực phẩm cụ thể lấy từ cây.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 177,
+          "end": 371,
+          "quote": "He believes the huarango was key to the ancient people’s diet and, because it could reach deep water sources, it allowed local people to withstand years of drought when their other crops failed.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam15-t4-p1-g1",
+      "explanation": "Rễ chạm nguồn nước sâu giúp người dân vượt qua nhiều năm hạn khi cây trồng khác thất bại. Giai đoạn thiếu nước là drought.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 177,
+          "end": 371,
+          "quote": "He believes the huarango was key to the ancient people’s diet and, because it could reach deep water sources, it allowed local people to withstand years of drought when their other crops failed.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam15-t4-p1-g1",
+      "explanation": "Chặt rừng bản địa khiến không còn gì giữ đất, dẫn tới xói mòn. Cây ngăn erosion của đất.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 446,
+          "end": 539,
+          "quote": "Cutting down native woodland leads to erosion, as there is nothing to keep the soil in place.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam15-t4-p1-g1",
+      "explanation": "Khi mất huarango, đất thành hoang mạc và không gì mọc. Sau becoming a cần desert.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 540,
+          "end": 595,
+          "quote": "So when the huarangos go, the land turns into a desert.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam15-t4-p1-g2",
+      "explanation": "Cành dùng làm than để nấu và sưởi. Đáp án branches; các biến thể có its/the/huarango cũng được khóa chấp nhận trong giới hạn ngoại lệ đã xác minh.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 171,
+          "end": 328,
+          "quote": "Its leaves and bark were used for herbal remedies, while its branches were used for charcoal for cooking and heating, and its trunk was used to build houses.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam15-t4-p1-g2",
+      "explanation": "Lá và vỏ dùng làm thuốc thảo dược. Hai ô quanh and cần leaves và bark; đây vẫn là một câu, một điểm. Khóa chấp nhận cả thứ tự leaves bark và bark leaves.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 171,
+          "end": 328,
+          "quote": "Its leaves and bark were used for herbal remedies, while its branches were used for charcoal for cooking and heating, and its trunk was used to build houses.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam15-t4-p1-g2",
+      "explanation": "Thân cây dùng xây nhà, nên phần construction cần trunk. Không nhầm branches dùng nhiên liệu hay leaves/bark làm thuốc.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 171,
+          "end": 328,
+          "quote": "Its leaves and bark were used for herbal remedies, while its branches were used for charcoal for cooking and heating, and its trunk was used to build houses.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam15-t4-p1-g3",
+      "explanation": "Whaley làm cùng gia đình địa phương để tạo thu nhập từ sản phẩm cây, nhưng bài không nói ai truyền đạt kiến thức dùng truyền thống cho ông.",
+      "optionExplanations": {
+        "NOT GIVEN": "Whaley làm cùng gia đình địa phương để tạo thu nhập từ sản phẩm cây, nhưng bài không nói ai truyền đạt kiến thức dùng truyền thống cho ông.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Whaley làm cùng gia đình địa phương để tạo thu nhập từ sản phẩm cây, nhưng bài không nói ai truyền đạt kiến thức dùng truyền thống cho ông.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Whaley làm cùng gia đình địa phương để tạo thu nhập từ sản phẩm cây, nhưng bài không nói ai truyền đạt kiến thức dùng truyền thống cho ông."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para6",
+          "start": 122,
+          "end": 269,
+          "quote": "So, he has been working with local families to attempt to create a sustainable income from the huarangos by turning their products into foodstuffs.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Gia đình địa phương có kể cho Whaley các cách dùng huarango truyền thống hay không."
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam15-t4-p1-g3",
+      "explanation": "Nông trại Benevides chưa kiếm đủ để ông sống, ông chỉ hy vọng thị trường sẽ tăng. Nói hiện đang lời tốt trái thực trạng: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Nông trại Benevides chưa kiếm đủ để ông sống, ông chỉ hy vọng thị trường sẽ tăng. Nói hiện đang lời tốt trái thực trạng: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Nông trại Benevides chưa kiếm đủ để ông sống, ông chỉ hy vọng thị trường sẽ tăng. Nói hiện đang lời tốt trái thực trạng: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Nông trại Benevides chưa kiếm đủ để ông sống, ông chỉ hy vọng thị trường sẽ tăng. Nói hiện đang lời tốt trái thực trạng: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para7",
+          "start": 281,
+          "end": 392,
+          "quote": "His farm is relatively small and doesn’t yet provide him with enough to live on, but he hopes this will change.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam15-t4-p1-g3",
+      "explanation": "Whaley cần nông dân cho trồng hành lang rừng trên đất để nối đường đi của thú, chim và phấn hoa. Bảo tồn vì vậy cần hợp tác của họ: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Whaley cần nông dân cho trồng hành lang rừng trên đất để nối đường đi của thú, chim và phấn hoa. Bảo tồn vì vậy cần hợp tác của họ: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Whaley cần nông dân cho trồng hành lang rừng trên đất để nối đường đi của thú, chim và phấn hoa. Bảo tồn vì vậy cần hợp tác của họ: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Whaley cần nông dân cho trồng hành lang rừng trên đất để nối đường đi của thú, chim và phấn hoa. Bảo tồn vì vậy cần hợp tác của họ: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para8",
+          "start": 301,
+          "end": 408,
+          "quote": "In the hope of counteracting this, he’s persuading farmers to let him plant forest corridors on their land.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam15-t4-p1-g3",
+      "explanation": "Hệ sa mạc vốn sống trong hành lang/đảo nhỏ; vài cây còn lại có thể tăng nhanh. Không cần diện tích cực lớn như rừng mưa: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Hệ sa mạc vốn sống trong hành lang/đảo nhỏ; vài cây còn lại có thể tăng nhanh. Không cần diện tích cực lớn như rừng mưa: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Hệ sa mạc vốn sống trong hành lang/đảo nhỏ; vài cây còn lại có thể tăng nhanh. Không cần diện tích cực lớn như rừng mưa: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Hệ sa mạc vốn sống trong hành lang/đảo nhỏ; vài cây còn lại có thể tăng nhanh. Không cần diện tích cực lớn như rừng mưa: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para9",
+          "start": 176,
+          "end": 241,
+          "quote": "‘It’s not like a rainforest that needs to have this huge expanse.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam15-t4-p1-g3",
+      "explanation": "Whaley xem dự án có thể làm mô hình cho vùng khô khác, kể cả châu Phi. Khả năng ứng dụng không phải thông tin ông đã lên kế hoạch đi châu Phi.",
+      "optionExplanations": {
+        "NOT GIVEN": "Whaley xem dự án có thể làm mô hình cho vùng khô khác, kể cả châu Phi. Khả năng ứng dụng không phải thông tin ông đã lên kế hoạch đi châu Phi.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Whaley xem dự án có thể làm mô hình cho vùng khô khác, kể cả châu Phi. Khả năng ứng dụng không phải thông tin ông đã lên kế hoạch đi châu Phi.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Whaley xem dự án có thể làm mô hình cho vùng khô khác, kể cả châu Phi. Khả năng ứng dụng không phải thông tin ông đã lên kế hoạch đi châu Phi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p1",
+          "paragraphId": "p1-para9",
+          "start": 542,
+          "end": 743,
+          "quote": "‘If we can do it here, in the most fragile system on Earth, then that’s a real message of hope for lots of places, including Africa, where there is drought and they just can’t afford to wait for rain.’",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Kế hoạch cá nhân cụ thể của Whaley tới châu Phi lập dự án."
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam15-t4-p2-g1",
+      "explanation": "La Gomera có núi, dốc và khe sâu, nhưng không so mức độ núi với mọi đảo Canary khác.",
+      "optionExplanations": {
+        "NOT GIVEN": "La Gomera có núi, dốc và khe sâu, nhưng không so mức độ núi với mọi đảo Canary khác.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. La Gomera có núi, dốc và khe sâu, nhưng không so mức độ núi với mọi đảo Canary khác.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. La Gomera có núi, dốc và khe sâu, nhưng không so mức độ núi với mọi đảo Canary khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para1",
+          "start": 105,
+          "end": 241,
+          "quote": "This small volcanic island is mountainous, with steep rocky slopes and deep, wooded ravines, rising to 1,487 metres at its highest peak.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Xếp hạng độ nhiều núi của La Gomera so với các đảo Canary còn lại."
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam15-t4-p2-g1",
+      "explanation": "Hàng ngày thường truyền lệnh ngắn nhưng mọi câu tiếng Tây Ban Nha đều có thể huýt sáo. Only short and simple giới hạn sai khả năng ngôn ngữ: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Hàng ngày thường truyền lệnh ngắn nhưng mọi câu tiếng Tây Ban Nha đều có thể huýt sáo. Only short and simple giới hạn sai khả năng ngôn ngữ: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Hàng ngày thường truyền lệnh ngắn nhưng mọi câu tiếng Tây Ban Nha đều có thể huýt sáo. Only short and simple giới hạn sai khả năng ngôn ngữ: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Hàng ngày thường truyền lệnh ngắn nhưng mọi câu tiếng Tây Ban Nha đều có thể huýt sáo. Only short and simple giới hạn sai khả năng ngôn ngữ: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 302,
+          "end": 545,
+          "quote": "‘In daily life they use whistles to communicate short commands, but any Spanish sentence could be whistled.’ Silbo has proved particularly useful when fires have occurred on the island and rapid communication across large areas has been vital.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam15-t4-p2-g1",
+      "explanation": "Người biết Silbo hoạt hóa vùng ngôn ngữ đặc thù; người không biết hoạt hóa nhiều vùng vì không nhận nó là ngôn ngữ. Hai nhóm cho kết quả khác nhau: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Người biết Silbo hoạt hóa vùng ngôn ngữ đặc thù; người không biết hoạt hóa nhiều vùng vì không nhận nó là ngôn ngữ. Hai nhóm cho kết quả khác nhau: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Người biết Silbo hoạt hóa vùng ngôn ngữ đặc thù; người không biết hoạt hóa nhiều vùng vì không nhận nó là ngôn ngữ. Hai nhóm cho kết quả khác nhau: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Người biết Silbo hoạt hóa vùng ngôn ngữ đặc thù; người không biết hoạt hóa nhiều vùng vì không nhận nó là ngôn ngữ. Hai nhóm cho kết quả khác nhau: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para6",
+          "start": 0,
+          "end": 575,
+          "quote": "The study team used neuroimaging equipment to contrast the brain activity of silbadores while listening to whistled and spoken Spanish. Results showed the left temporal lobe of the brain, which is usually associated with spoken language, was engaged during the processing of Silbo. The researchers found that other key regions in the brain’s frontal lobe also responded to the whistles, including those activated in response to sign language among deaf people. When the experiments were repeated with non-whistlers, however, activation was observed in all areas of the brain.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para7",
+          "start": 271,
+          "end": 336,
+          "quote": "The non- Silbo speakers were not recognising Silbo as a language.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam15-t4-p2-g1",
+      "explanation": "Dân bản địa đã có ngôn ngữ huýt sáo khi Tây Ban Nha chinh phục thế kỷ 15. Vì thế người Tây Ban Nha không mang Silbo tới lúc ấy: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Dân bản địa đã có ngôn ngữ huýt sáo khi Tây Ban Nha chinh phục thế kỷ 15. Vì thế người Tây Ban Nha không mang Silbo tới lúc ấy: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Dân bản địa đã có ngôn ngữ huýt sáo khi Tây Ban Nha chinh phục thế kỷ 15. Vì thế người Tây Ban Nha không mang Silbo tới lúc ấy: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Dân bản địa đã có ngôn ngữ huýt sáo khi Tây Ban Nha chinh phục thế kỷ 15. Vì thế người Tây Ban Nha không mang Silbo tới lúc ấy: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para8",
+          "start": 0,
+          "end": 225,
+          "quote": "Carreiras says the origins of Silbo Gomero remain obscure, but that indigenous Canary Islanders, who were of North African origin, already had a whistled language when Spain conquered the volcanic islands in the 15th century.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam15-t4-p2-g1",
+      "explanation": "Có thể còn 70 ngôn ngữ huýt sáo nhưng chỉ 12 được mô tả và nghiên cứu khoa học. Không có dữ liệu chính xác cho tất cả: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Có thể còn 70 ngôn ngữ huýt sáo nhưng chỉ 12 được mô tả và nghiên cứu khoa học. Không có dữ liệu chính xác cho tất cả: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Có thể còn 70 ngôn ngữ huýt sáo nhưng chỉ 12 được mô tả và nghiên cứu khoa học. Không có dữ liệu chính xác cho tất cả: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Có thể còn 70 ngôn ngữ huýt sáo nhưng chỉ 12 được mô tả và nghiên cứu khoa học. Không có dữ liệu chính xác cho tất cả: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para8",
+          "start": 378,
+          "end": 511,
+          "quote": "There are thought to be as many as 70 whistled languages still in use, though only 12 have been described and studied scientifically.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam15-t4-p2-g1",
+      "explanation": "Từ 1999 Silbo được dạy ở mọi trường tiểu học đảo. Do đó trẻ Gomera hiện học Silbo: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Từ 1999 Silbo được dạy ở mọi trường tiểu học đảo. Do đó trẻ Gomera hiện học Silbo: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Từ 1999 Silbo được dạy ở mọi trường tiểu học đảo. Do đó trẻ Gomera hiện học Silbo: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Từ 1999 Silbo được dạy ở mọi trường tiểu học đảo. Do đó trẻ Gomera hiện học Silbo: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para9",
+          "start": 284,
+          "end": 367,
+          "quote": "Since 1999, Silbo Gomero has been taught in all of the island’s elementary schools.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam15-t4-p2-g2",
+      "explanation": "Từng từ tiếng Tây Ban Nha được mã hóa thành âm huýt cao/thấp. Đơn vị gốc cần điền là words.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 0,
+          "end": 120,
+          "quote": "Silbo is a substitute for Spanish, with individual words recoded into whistles which have high- and low-frequency tones.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam15-t4-p2-g2",
+      "explanation": "Người huýt đặt ngón tay trong miệng để tăng cao độ. Bộ phận kiểm soát pitch cần điền là finger.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 121,
+          "end": 287,
+          "quote": "A whistler — or silbador — puts a finger in his or her mouth to increase the whistle’s pitch, while the other hand can be cupped to adjust the direction of the sound.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam15-t4-p2-g2",
+      "explanation": "Bàn tay còn lại khum để chỉnh hướng âm, khác ngón tay chỉnh cao độ. Sau từ changed cần direction.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 121,
+          "end": 287,
+          "quote": "A whistler — or silbador — puts a finger in his or her mouth to increase the whistle’s pitch, while the other hand can be cupped to adjust the direction of the sound.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam15-t4-p2-g2",
+      "explanation": "Dùng hàng ngày chủ yếu truyền mệnh lệnh ngắn. Đề đã có brief nên danh từ cần điền là commands.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 302,
+          "end": 545,
+          "quote": "‘In daily life they use whistles to communicate short commands, but any Spanish sentence could be whistled.’ Silbo has proved particularly useful when fires have occurred on the island and rapid communication across large areas has been vital.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam15-t4-p2-g2",
+      "explanation": "Silbo đặc biệt hữu ích khi có cháy cần báo nhanh trên vùng rộng. Sự kiện thông báo là fires.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 302,
+          "end": 545,
+          "quote": "‘In daily life they use whistles to communicate short commands, but any Spanish sentence could be whistled.’ Silbo has proved particularly useful when fires have occurred on the island and rapid communication across large areas has been vital.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam15-t4-p2-g2",
+      "explanation": "Công nghệ liên lạc hiện đại phổ biến làm ngôn ngữ huýt sáo có nguy cơ mất đi. Nguyên nhân sau new cần technology.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para9",
+          "start": 0,
+          "end": 140,
+          "quote": "But with modern communication technology now widely available, researchers say whistled languages like Silbo are threatened with extinction.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam15-t4-p2-g2",
+      "explanation": "Chính quyền muốn UNESCO trao công nhận để bảo tồn di sản cho nhân loại. Từ nguyên văn cần điền là award.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p2",
+          "paragraphId": "p2-para9",
+          "start": 495,
+          "end": 661,
+          "quote": "‘The local authorities are trying to get an award from the organisation to declare [Silbo Gomero] as something that should be preserved for humanity,’ Carreiras adds.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam15-t4-p3-g1",
+      "explanation": "Bài mô tả kiếm lợi bằng hại môi trường/con người làm trái cảm thức công bằng. Tóm tắt diễn đạt như thiếu moral standards: D.",
+      "optionExplanations": {
+        "A": "Phương án A — funding không diễn đạt đúng thông tin cần ghép ở câu này. Bài mô tả kiếm lợi bằng hại môi trường/con người làm trái cảm thức công bằng. Tóm tắt diễn đạt như thiếu moral standards: D.",
+        "B": "Phương án B — trees không diễn đạt đúng thông tin cần ghép ở câu này. Bài mô tả kiếm lợi bằng hại môi trường/con người làm trái cảm thức công bằng. Tóm tắt diễn đạt như thiếu moral standards: D.",
+        "C": "Phương án C — rare species không diễn đạt đúng thông tin cần ghép ở câu này. Bài mô tả kiếm lợi bằng hại môi trường/con người làm trái cảm thức công bằng. Tóm tắt diễn đạt như thiếu moral standards: D.",
+        "D": "Bài mô tả kiếm lợi bằng hại môi trường/con người làm trái cảm thức công bằng. Tóm tắt diễn đạt như thiếu moral standards: D.",
+        "E": "Phương án E — control không diễn đạt đúng thông tin cần ghép ở câu này. Bài mô tả kiếm lợi bằng hại môi trường/con người làm trái cảm thức công bằng. Tóm tắt diễn đạt như thiếu moral standards: D.",
+        "F": "Phương án F — involvement không diễn đạt đúng thông tin cần ghép ở câu này. Bài mô tả kiếm lợi bằng hại môi trường/con người làm trái cảm thức công bằng. Tóm tắt diễn đạt như thiếu moral standards: D.",
+        "G": "Phương án G — flooding không diễn đạt đúng thông tin cần ghép ở câu này. Bài mô tả kiếm lợi bằng hại môi trường/con người làm trái cảm thức công bằng. Tóm tắt diễn đạt như thiếu moral standards: D.",
+        "H": "Phương án H — overfishing không diễn đạt đúng thông tin cần ghép ở câu này. Bài mô tả kiếm lợi bằng hại môi trường/con người làm trái cảm thức công bằng. Tóm tắt diễn đạt như thiếu moral standards: D.",
+        "I": "Phương án I — worker support không diễn đạt đúng thông tin cần ghép ở câu này. Bài mô tả kiếm lợi bằng hại môi trường/con người làm trái cảm thức công bằng. Tóm tắt diễn đạt như thiếu moral standards: D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para1",
+          "start": 0,
+          "end": 128,
+          "quote": "The environmental practices of big businesses are shaped by a fundamental fact that for many of us offends our sense of justice.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam15-t4-p3-g1",
+      "explanation": "Khi quy định chính phủ không hiệu quả, doanh nghiệp gây hại có thể thắng thế. Thứ thiếu từ chính phủ là control: E.",
+      "optionExplanations": {
+        "A": "Phương án A — funding không diễn đạt đúng thông tin cần ghép ở câu này. Khi quy định chính phủ không hiệu quả, doanh nghiệp gây hại có thể thắng thế. Thứ thiếu từ chính phủ là control: E.",
+        "B": "Phương án B — trees không diễn đạt đúng thông tin cần ghép ở câu này. Khi quy định chính phủ không hiệu quả, doanh nghiệp gây hại có thể thắng thế. Thứ thiếu từ chính phủ là control: E.",
+        "C": "Phương án C — rare species không diễn đạt đúng thông tin cần ghép ở câu này. Khi quy định chính phủ không hiệu quả, doanh nghiệp gây hại có thể thắng thế. Thứ thiếu từ chính phủ là control: E.",
+        "D": "Phương án D — moral standards không diễn đạt đúng thông tin cần ghép ở câu này. Khi quy định chính phủ không hiệu quả, doanh nghiệp gây hại có thể thắng thế. Thứ thiếu từ chính phủ là control: E.",
+        "E": "Khi quy định chính phủ không hiệu quả, doanh nghiệp gây hại có thể thắng thế. Thứ thiếu từ chính phủ là control: E.",
+        "F": "Phương án F — involvement không diễn đạt đúng thông tin cần ghép ở câu này. Khi quy định chính phủ không hiệu quả, doanh nghiệp gây hại có thể thắng thế. Thứ thiếu từ chính phủ là control: E.",
+        "G": "Phương án G — flooding không diễn đạt đúng thông tin cần ghép ở câu này. Khi quy định chính phủ không hiệu quả, doanh nghiệp gây hại có thể thắng thế. Thứ thiếu từ chính phủ là control: E.",
+        "H": "Phương án H — overfishing không diễn đạt đúng thông tin cần ghép ở câu này. Khi quy định chính phủ không hiệu quả, doanh nghiệp gây hại có thể thắng thế. Thứ thiếu từ chính phủ là control: E.",
+        "I": "Phương án I — worker support không diễn đạt đúng thông tin cần ghép ở câu này. Khi quy định chính phủ không hiệu quả, doanh nghiệp gây hại có thể thắng thế. Thứ thiếu từ chính phủ là control: E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para1",
+          "start": 530,
+          "end": 790,
+          "quote": "When government regulation is effective, and when the public is environmentally aware, environmentally clean big businesses may out-compete dirty ones, but the reverse is likely to be true if government regulation is ineffective and if the public doesn’t care.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam15-t4-p3-g1",
+      "explanation": "Công chúng không quan tâm tạo điều kiện chính sách gây hại. Trong ngân hàng, involvement diễn đạt sự tham gia còn thiếu: F.",
+      "optionExplanations": {
+        "A": "Phương án A — funding không diễn đạt đúng thông tin cần ghép ở câu này. Công chúng không quan tâm tạo điều kiện chính sách gây hại. Trong ngân hàng, involvement diễn đạt sự tham gia còn thiếu: F.",
+        "B": "Phương án B — trees không diễn đạt đúng thông tin cần ghép ở câu này. Công chúng không quan tâm tạo điều kiện chính sách gây hại. Trong ngân hàng, involvement diễn đạt sự tham gia còn thiếu: F.",
+        "C": "Phương án C — rare species không diễn đạt đúng thông tin cần ghép ở câu này. Công chúng không quan tâm tạo điều kiện chính sách gây hại. Trong ngân hàng, involvement diễn đạt sự tham gia còn thiếu: F.",
+        "D": "Phương án D — moral standards không diễn đạt đúng thông tin cần ghép ở câu này. Công chúng không quan tâm tạo điều kiện chính sách gây hại. Trong ngân hàng, involvement diễn đạt sự tham gia còn thiếu: F.",
+        "E": "Phương án E — control không diễn đạt đúng thông tin cần ghép ở câu này. Công chúng không quan tâm tạo điều kiện chính sách gây hại. Trong ngân hàng, involvement diễn đạt sự tham gia còn thiếu: F.",
+        "F": "Công chúng không quan tâm tạo điều kiện chính sách gây hại. Trong ngân hàng, involvement diễn đạt sự tham gia còn thiếu: F.",
+        "G": "Phương án G — flooding không diễn đạt đúng thông tin cần ghép ở câu này. Công chúng không quan tâm tạo điều kiện chính sách gây hại. Trong ngân hàng, involvement diễn đạt sự tham gia còn thiếu: F.",
+        "H": "Phương án H — overfishing không diễn đạt đúng thông tin cần ghép ở câu này. Công chúng không quan tâm tạo điều kiện chính sách gây hại. Trong ngân hàng, involvement diễn đạt sự tham gia còn thiếu: F.",
+        "I": "Phương án I — worker support không diễn đạt đúng thông tin cần ghép ở câu này. Công chúng không quan tâm tạo điều kiện chính sách gây hại. Trong ngân hàng, involvement diễn đạt sự tham gia còn thiếu: F."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para1",
+          "start": 530,
+          "end": 790,
+          "quote": "When government regulation is effective, and when the public is environmentally aware, environmentally clean big businesses may out-compete dirty ones, but the reverse is likely to be true if government regulation is ineffective and if the public doesn’t care.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam15-t4-p3-g1",
+      "explanation": "Nghề cá không quản và không hạn ngạch minh họa khai thác cá quá mức. Chọn H. overfishing, không suy thành lũ lụt không được nêu.",
+      "optionExplanations": {
+        "A": "Phương án A — funding không diễn đạt đúng thông tin cần ghép ở câu này. Nghề cá không quản và không hạn ngạch minh họa khai thác cá quá mức. Chọn H. overfishing, không suy thành lũ lụt không được nêu.",
+        "B": "Phương án B — trees không diễn đạt đúng thông tin cần ghép ở câu này. Nghề cá không quản và không hạn ngạch minh họa khai thác cá quá mức. Chọn H. overfishing, không suy thành lũ lụt không được nêu.",
+        "C": "Phương án C — rare species không diễn đạt đúng thông tin cần ghép ở câu này. Nghề cá không quản và không hạn ngạch minh họa khai thác cá quá mức. Chọn H. overfishing, không suy thành lũ lụt không được nêu.",
+        "D": "Phương án D — moral standards không diễn đạt đúng thông tin cần ghép ở câu này. Nghề cá không quản và không hạn ngạch minh họa khai thác cá quá mức. Chọn H. overfishing, không suy thành lũ lụt không được nêu.",
+        "E": "Phương án E — control không diễn đạt đúng thông tin cần ghép ở câu này. Nghề cá không quản và không hạn ngạch minh họa khai thác cá quá mức. Chọn H. overfishing, không suy thành lũ lụt không được nêu.",
+        "F": "Phương án F — involvement không diễn đạt đúng thông tin cần ghép ở câu này. Nghề cá không quản và không hạn ngạch minh họa khai thác cá quá mức. Chọn H. overfishing, không suy thành lũ lụt không được nêu.",
+        "G": "Phương án G — flooding không diễn đạt đúng thông tin cần ghép ở câu này. Nghề cá không quản và không hạn ngạch minh họa khai thác cá quá mức. Chọn H. overfishing, không suy thành lũ lụt không được nêu.",
+        "H": "Nghề cá không quản và không hạn ngạch minh họa khai thác cá quá mức. Chọn H. overfishing, không suy thành lũ lụt không được nêu.",
+        "I": "Phương án I — worker support không diễn đạt đúng thông tin cần ghép ở câu này. Nghề cá không quản và không hạn ngạch minh họa khai thác cá quá mức. Chọn H. overfishing, không suy thành lũ lụt không được nêu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para1",
+          "start": 291,
+          "end": 529,
+          "quote": "That is still the case today for fishermen in an unmanaged fishery without quotas, and for international logging companies with short-term leases on tropical rainforest land in places with corrupt officials and unsophisticated landowners.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam15-t4-p3-g1",
+      "explanation": "Công ty đốn gỗ với thuê đất rừng nhiệt đới ngắn hạn minh họa phá cây. Đối tượng destruction of trong ngân hàng là trees: B.",
+      "optionExplanations": {
+        "A": "Phương án A — funding không diễn đạt đúng thông tin cần ghép ở câu này. Công ty đốn gỗ với thuê đất rừng nhiệt đới ngắn hạn minh họa phá cây. Đối tượng destruction of trong ngân hàng là trees: B.",
+        "B": "Công ty đốn gỗ với thuê đất rừng nhiệt đới ngắn hạn minh họa phá cây. Đối tượng destruction of trong ngân hàng là trees: B.",
+        "C": "Phương án C — rare species không diễn đạt đúng thông tin cần ghép ở câu này. Công ty đốn gỗ với thuê đất rừng nhiệt đới ngắn hạn minh họa phá cây. Đối tượng destruction of trong ngân hàng là trees: B.",
+        "D": "Phương án D — moral standards không diễn đạt đúng thông tin cần ghép ở câu này. Công ty đốn gỗ với thuê đất rừng nhiệt đới ngắn hạn minh họa phá cây. Đối tượng destruction of trong ngân hàng là trees: B.",
+        "E": "Phương án E — control không diễn đạt đúng thông tin cần ghép ở câu này. Công ty đốn gỗ với thuê đất rừng nhiệt đới ngắn hạn minh họa phá cây. Đối tượng destruction of trong ngân hàng là trees: B.",
+        "F": "Phương án F — involvement không diễn đạt đúng thông tin cần ghép ở câu này. Công ty đốn gỗ với thuê đất rừng nhiệt đới ngắn hạn minh họa phá cây. Đối tượng destruction of trong ngân hàng là trees: B.",
+        "G": "Phương án G — flooding không diễn đạt đúng thông tin cần ghép ở câu này. Công ty đốn gỗ với thuê đất rừng nhiệt đới ngắn hạn minh họa phá cây. Đối tượng destruction of trong ngân hàng là trees: B.",
+        "H": "Phương án H — overfishing không diễn đạt đúng thông tin cần ghép ở câu này. Công ty đốn gỗ với thuê đất rừng nhiệt đới ngắn hạn minh họa phá cây. Đối tượng destruction of trong ngân hàng là trees: B.",
+        "I": "Phương án I — worker support không diễn đạt đúng thông tin cần ghép ở câu này. Công ty đốn gỗ với thuê đất rừng nhiệt đới ngắn hạn minh họa phá cây. Đối tượng destruction of trong ngân hàng là trees: B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para1",
+          "start": 291,
+          "end": 529,
+          "quote": "That is still the case today for fishermen in an unmanaged fishery without quotas, and for international logging companies with short-term leases on tropical rainforest land in places with corrupt officials and unsophisticated landowners.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam15-t4-p3-g2",
+      "explanation": "Đoạn 3 trao quyền cuối cùng cho công chúng trực tiếp hoặc qua chính trị gia để biến phá hoại thành bất lợi và trái luật. Hành động người thường có thể ngăn hại: C.",
+      "optionExplanations": {
+        "A": "Tác giả nêu cả hành động trực tiếp lẫn chính trị, không giới hạn chỉ chính trị.",
+        "B": "Trọng tâm quyền và trách nhiệm công chúng, không chẩn đoán sự thiếu hiểu biết.",
+        "C": "Công chúng có thể làm chính sách phá hoại không sinh lời, bất hợp pháp.",
+        "D": "Không nói đào tạo lãnh đạo doanh nghiệp là cách duy nhất."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para3",
+          "start": 0,
+          "end": 396,
+          "quote": "Our blaming of businesses also ignores the ultimate responsibility of the public for creating the conditions that let a business profit through destructive environmental policies. In the long run, it is the public, either directly or through its politicians, that has the power to make such destructive policies unprofitable and illegal, and to make sustainable environmental policies profitable.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam15-t4-p3-g2",
+      "explanation": "Khởi kiện, chọn mua hàng bền vững, gây áp lực và yêu cầu luật đều tác động cách doanh nghiệp/chính phủ hành xử. Ý bao quát là D.",
+      "optionExplanations": {
+        "A": "Các hành động nhắm thay đổi tổ chức chứ không chỉ giảm dấu chân cá nhân.",
+        "B": "Đoạn liệt kê cách gây ảnh hưởng, không hướng dẫn tự tìm hiểu.",
+        "C": "Tràn dầu là một ví dụ kiện tụng, không phải trọng tâm nâng nhận thức thảm họa.",
+        "D": "Các công cụ mua sắm, pháp luật, hợp đồng và áp lực tác động chính sách cả hai bên."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para4",
+          "start": 0,
+          "end": 624,
+          "quote": "The public can do that by suing businesses for harming them, as happened after the Exxon Valdez disaster, in which over 40,000m³ of oil were spilled off the coast of Alaska. The public may also make their opinion felt by preferring to buy sustainably harvested products; by making employees of companies with poor track records feel ashamed of their company and complain to their own management; by preferring their governments to award valuable contracts to businesses with a good environmental track record; and by pressing their governments to pass and enforce laws and regulations requiring good environmental practices.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam15-t4-p3-g2",
+      "explanation": "Ngành thịt phớt lờ quy định FDA năm năm nhưng tuân trong vài tuần khi hãng fast-food lớn yêu cầu. Doanh nghiệp buộc nhà cung cấp làm theo luật: B.",
+      "optionExplanations": {
+        "A": "Không có việc nhà đóng gói thịt ngừng cung cấp hamburger như áp lực.",
+        "B": "Yêu cầu từ khách hàng doanh nghiệp lớn khiến nhà cung cấp tuân quy định đã tồn tại.",
+        "C": "Ngành thịt viện chi phí để không tuân, không thuyết phục chính phủ giảm chi phí thành công.",
+        "D": "Luật có trước sức ép của hãng fast-food, không phải hãng thúc ban hành luật mới."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 905,
+          "quote": "In turn, big businesses can exert powerful pressure on any suppliers that might ignore public or government pressure. For instance, after the US public became concerned about the spread of a disease known as BSE, which was transmitted to humans through infected meat, the US government’s Food and Drug Administration introduced rules demanding that the meat industry abandon practices associated with the risk of the disease spreading. But for five years the meat packers refused to follow these, claiming that they would be too expensive to obey. However, when a major fast-food company then made the same demands after customer purchases of its hamburgers plummeted, the meat industry complied within weeks. The public’s task is therefore to identify which links in the supply chain are sensitive to public pressure: for instance, fast-food chains or jewelry stores, but not meat packers or gold miners.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam15-t4-p3-g3",
+      "explanation": "Tác giả nói công chúng phải chấp nhận giá sản phẩm cao hơn để bù chi phí thực hành môi trường tốt. Tức sẵn sàng tài trợ qua giá mua: YES.",
+      "optionExplanations": {
+        "YES": "Tác giả nói công chúng phải chấp nhận giá sản phẩm cao hơn để bù chi phí thực hành môi trường tốt. Tức sẵn sàng tài trợ qua giá mua: YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Tác giả nói công chúng phải chấp nhận giá sản phẩm cao hơn để bù chi phí thực hành môi trường tốt. Tức sẵn sàng tài trợ qua giá mua: YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả nói công chúng phải chấp nhận giá sản phẩm cao hơn để bù chi phí thực hành môi trường tốt. Tức sẵn sàng tài trợ qua giá mua: YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para6",
+          "start": 150,
+          "end": 305,
+          "quote": "I also believe that the public must accept the necessity for higher prices for products to cover the added costs, if any, of sound environmental practices.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam15-t4-p3-g3",
+      "explanation": "Tác giả bàn nguyên tắc đạo đức nói chung và sự cần thiết thực thi, không so các doanh nghiệp có chuẩn đạo đức khác nhau hay không.",
+      "optionExplanations": {
+        "NOT GIVEN": "Tác giả bàn nguyên tắc đạo đức nói chung và sự cần thiết thực thi, không so các doanh nghiệp có chuẩn đạo đức khác nhau hay không.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Tác giả bàn nguyên tắc đạo đức nói chung và sự cần thiết thực thi, không so các doanh nghiệp có chuẩn đạo đức khác nhau hay không.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Tác giả bàn nguyên tắc đạo đức nói chung và sự cần thiết thực thi, không so các doanh nghiệp có chuẩn đạo đức khác nhau hay không."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para6",
+          "start": 306,
+          "end": 459,
+          "quote": "My views may seem to ignore the belief that businesses should act in accordance with moral principles even if this leads to a reduction in their profits.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "So sánh nguyên tắc đạo đức giữa những doanh nghiệp cụ thể."
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam15-t4-p3-g3",
+      "explanation": "Tác giả nói kết luận không nhằm chia ai đúng/sai, tốt/xấu; điều quan trọng là cơ chế công chúng đổi hành vi doanh nghiệp. Yêu cầu phân biệt đạo đức rạch ròi trái hướng lập luận: NO.",
+      "optionExplanations": {
+        "NO": "Tác giả nói kết luận không nhằm chia ai đúng/sai, tốt/xấu; điều quan trọng là cơ chế công chúng đổi hành vi doanh nghiệp. Yêu cầu phân biệt đạo đức rạch ròi trái hướng lập luận: NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Tác giả nói kết luận không nhằm chia ai đúng/sai, tốt/xấu; điều quan trọng là cơ chế công chúng đổi hành vi doanh nghiệp. Yêu cầu phân biệt đạo đức rạch ròi trái hướng lập luận: NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả nói kết luận không nhằm chia ai đúng/sai, tốt/xấu; điều quan trọng là cơ chế công chúng đổi hành vi doanh nghiệp. Yêu cầu phân biệt đạo đức rạch ròi trái hướng lập luận: NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para7",
+          "start": 172,
+          "end": 285,
+          "quote": "My conclusion is not a moralistic one about who is right or wrong, admirable or selfish, a good guy or a bad guy.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam15-t4-p3-g3",
+      "explanation": "Đoạn cuối khẳng định doanh nghiệp trong quá khứ thay đổi khi công chúng kỳ vọng, thưởng và gây khó cho hành vi tương ứng. Ảnh hưởng thành công trước đây là YES.",
+      "optionExplanations": {
+        "YES": "Đoạn cuối khẳng định doanh nghiệp trong quá khứ thay đổi khi công chúng kỳ vọng, thưởng và gây khó cho hành vi tương ứng. Ảnh hưởng thành công trước đây là YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Đoạn cuối khẳng định doanh nghiệp trong quá khứ thay đổi khi công chúng kỳ vọng, thưởng và gây khó cho hành vi tương ứng. Ảnh hưởng thành công trước đây là YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Đoạn cuối khẳng định doanh nghiệp trong quá khứ thay đổi khi công chúng kỳ vọng, thưởng và gây khó cho hành vi tương ứng. Ảnh hưởng thành công trước đây là YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para7",
+          "start": 286,
+          "end": 537,
+          "quote": "In the past, businesses have changed when the public came to expect and require different behavior, to reward businesses for behavior that the public wanted, and to make things difficult for businesses practicing behaviors that the public didn’t want.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam15-t4-p3-g3",
+      "explanation": "Dự báo chỉ nói thay đổi thái độ công chúng sẽ thiết yếu để doanh nghiệp đổi thực hành. Không dự báo chắc chiều thay đổi là doanh nghiệp quan tâm môi trường hơn.",
+      "optionExplanations": {
+        "NOT GIVEN": "Dự báo chỉ nói thay đổi thái độ công chúng sẽ thiết yếu để doanh nghiệp đổi thực hành. Không dự báo chắc chiều thay đổi là doanh nghiệp quan tâm môi trường hơn.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Dự báo chỉ nói thay đổi thái độ công chúng sẽ thiết yếu để doanh nghiệp đổi thực hành. Không dự báo chắc chiều thay đổi là doanh nghiệp quan tâm môi trường hơn.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Dự báo chỉ nói thay đổi thái độ công chúng sẽ thiết yếu để doanh nghiệp đổi thực hành. Không dự báo chắc chiều thay đổi là doanh nghiệp quan tâm môi trường hơn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para7",
+          "start": 538,
+          "end": 686,
+          "quote": "I predict that in the future, just as in the past, changes in public attitudes will be essential for changes in businesses’ environmental practices.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Chiều hướng quan tâm môi trường của doanh nghiệp tương lai có tăng hay không."
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam15-t4-p3-g4",
+      "explanation": "Toàn bài chất vấn chỉ đổ lỗi doanh nghiệp và lập luận công chúng có trách nhiệm cuối cùng trong tạo điều kiện thay đổi. Tiêu đề D bao quát câu hỏi trách nhiệm.",
+      "optionExplanations": {
+        "A": "Bài không đặt vấn đề khả năng cả thế giới sống sót.",
+        "B": "Không chủ trương bỏ động lực lợi nhuận; muốn làm hành vi bền vững có lợi.",
+        "C": "Tác hại chỉ là ví dụ mở bài, trọng tâm là trách nhiệm và cách thay đổi.",
+        "D": "Câu hỏi liệu nên đổ lỗi doanh nghiệp khớp toàn bộ lập luận về công chúng và cơ chế lợi nhuận."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para2",
+          "start": 94,
+          "end": 142,
+          "quote": "But blaming alone is unlikely to produce change.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam15-test4-p3",
+          "paragraphId": "p3-para7",
+          "start": 0,
+          "end": 686,
+          "quote": "To me, the conclusion that the public has the ultimate responsibility for the behavior of even the biggest businesses is empowering and hopeful, rather than disappointing. My conclusion is not a moralistic one about who is right or wrong, admirable or selfish, a good guy or a bad guy. In the past, businesses have changed when the public came to expect and require different behavior, to reward businesses for behavior that the public wanted, and to make things difficult for businesses practicing behaviors that the public didn’t want. I predict that in the future, just as in the past, changes in public attitudes will be essential for changes in businesses’ environmental practices.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

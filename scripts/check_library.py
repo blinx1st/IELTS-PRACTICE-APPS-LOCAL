@@ -1,5 +1,6 @@
 """Check the run-ready library without PDF, OCR caches, or importing the server."""
 from pathlib import Path
+import hashlib
 import json
 import sys
 
@@ -19,11 +20,23 @@ def missing_resources(root=ROOT):
         elif isinstance(value,list):
             for v in value:refs(v)
     require(library/'presentation.json');require(library/'listening/audio-manifest.json')
+    review_index=library/'explanations/index.json';require(review_index)
+    if review_index.is_file():
+        try:
+            manifest=json.loads(review_index.read_text(encoding='utf-8'))
+            if manifest['schemaVersion']!=1 or not isinstance(manifest['files'],list):raise ValueError('Invalid explanation index')
+            for item in manifest['files']:
+                name=item['name']
+                if not name.startswith('cam') or Path(name).name!=name or '\\' in name or not name.endswith('.json'):raise ValueError('Invalid explanation name')
+                path=library/'explanations'/name;require(path)
+                if path.is_file() and hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest()!=item['sha256']:missing.add(str(path.relative_to(root)))
+        except (ValueError,KeyError,TypeError):missing.add(str(review_index.relative_to(root)))
     for book in range(13,21):
         for test in range(1,5):
             for listening in [False,True]:
                 base=library/'listening' if listening else library
                 name=f'cam{book}-'+('listening-' if listening else '')+f'test{test}.json'
+                if not listening:require(library/'explanations'/name)
                 for folder in (['tests','keys','transcripts'] if listening else ['tests','keys']):
                     path=base/folder/name;require(path)
                     if path.is_file():

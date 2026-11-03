@@ -1,0 +1,896 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam16-test3",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "174bd00db2c730d97cec6000ba2b4383eab7d6e5dd1c4fe8ec98b3104f1d8d8d",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam16-t3-p1-g1",
+      "explanation": "Người La Mã học đóng tàu từ Hy Lạp và Ai Cập, không truyền kỹ năng theo chiều ngược. Nhận định đảo quan hệ nên FALSE.",
+      "optionExplanations": {
+        "FALSE": "Người La Mã học đóng tàu từ Hy Lạp và Ai Cập, không truyền kỹ năng theo chiều ngược. Nhận định đảo quan hệ nên FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Người La Mã học đóng tàu từ Hy Lạp và Ai Cập, không truyền kỹ năng theo chiều ngược. Nhận định đảo quan hệ nên FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Người La Mã học đóng tàu từ Hy Lạp và Ai Cập, không truyền kỹ năng theo chiều ngược. Nhận định đảo quan hệ nên FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para1",
+          "start": 227,
+          "end": 399,
+          "quote": "The Romans were not traditionally sailors but mostly land-based people, who learned to build ships from the people that they conquered, namely the Greeks and the Egyptians.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam16-t3-p1-g1",
+      "explanation": "Bài giải thích cách mộng gỗ khóa ván không cần khâu, không đánh giá tay nghề thợ cần để làm.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài giải thích cách mộng gỗ khóa ván không cần khâu, không đánh giá tay nghề thợ cần để làm.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài giải thích cách mộng gỗ khóa ván không cần khâu, không đánh giá tay nghề thợ cần để làm.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài giải thích cách mộng gỗ khóa ván không cần khâu, không đánh giá tay nghề thợ cần để làm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para2",
+          "start": 439,
+          "end": 600,
+          "quote": "Starting from the 6th century BCE, they were fixed using a method called mortise and tenon, whereby one plank locked into another without the need for stitching.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Mức chuyên môn của thợ thực hiện phương pháp mortise and tenon."
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam16-t3-p1-g1",
+      "explanation": "Phương pháp muộn dựng khung trước rồi vỏ, ngược cách ban đầu. Nhận định phương pháp muộn vỏ trước khung là FALSE.",
+      "optionExplanations": {
+        "FALSE": "Phương pháp muộn dựng khung trước rồi vỏ, ngược cách ban đầu. Nhận định phương pháp muộn vỏ trước khung là FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Phương pháp muộn dựng khung trước rồi vỏ, ngược cách ban đầu. Nhận định phương pháp muộn vỏ trước khung là FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Phương pháp muộn dựng khung trước rồi vỏ, ngược cách ban đầu. Nhận định phương pháp muộn vỏ trước khung là FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para2",
+          "start": 601,
+          "end": 851,
+          "quote": "Then in the first centuries of the current era, Mediterranean shipbuilders shifted to another shipbuilding method, still in use today, which consisted of building the frame first and then proceeding with the hull and the other components of the ship.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam16-t3-p1-g1",
+      "explanation": "Hải quân La Mã lớn và mạnh nhất vùng, kiểm soát biển nên gọi là our sea. Quan hệ nguyên nhân trong nhận định đúng: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Hải quân La Mã lớn và mạnh nhất vùng, kiểm soát biển nên gọi là our sea. Quan hệ nguyên nhân trong nhận định đúng: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Hải quân La Mã lớn và mạnh nhất vùng, kiểm soát biển nên gọi là our sea. Quan hệ nguyên nhân trong nhận định đúng: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Hải quân La Mã lớn và mạnh nhất vùng, kiểm soát biển nên gọi là our sea. Quan hệ nguyên nhân trong nhận định đúng: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para3",
+          "start": 493,
+          "end": 666,
+          "quote": "Eventually, Rome’s navy became the largest and most powerful in the Mediterranean, and the Romans had control over what they therefore called Mare Nostrum meaning ‘our sea’.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam16-t3-p1-g1",
+      "explanation": "Đa số người chèo là công dân nhập ngũ, không phải nô lệ như định kiến. Nhận định xuất thân quân đội phù hợp: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Đa số người chèo là công dân nhập ngũ, không phải nô lệ như định kiến. Nhận định xuất thân quân đội phù hợp: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Đa số người chèo là công dân nhập ngũ, không phải nô lệ như định kiến. Nhận định xuất thân quân đội phù hợp: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Đa số người chèo là công dân nhập ngũ, không phải nô lệ như định kiến. Nhận định xuất thân quân đội phù hợp: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para4",
+          "start": 358,
+          "end": 488,
+          "quote": "It is worth noting that contrary to popular perception, rowers were not slaves but mostly Roman citizens enrolled in the military.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam16-t3-p1-g2",
+      "explanation": "Tàu chiến được chế tạo nhẹ và rất nhanh. Đề cần tính từ thiết kế lightweight; không điền speedy vì đã có moved quickly.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para3",
+          "start": 0,
+          "end": 54,
+          "quote": "Warships were built to be lightweight and very speedy.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam16-t3-p1-g2",
+      "explanation": "Đầu đâm xuyên vỏ gỗ/phá mái chèo tàu địch làm bằng đồng. Sau made of cần bronze.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para3",
+          "start": 294,
+          "end": 404,
+          "quote": "They had a bronze battering ram, which was used to pierce the timber hulls or break the oars of enemy vessels.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam16-t3-p1-g2",
+      "explanation": "Trireme bố trí người chèo ở tầng trên, giữa và dưới. Danh từ sau three different cần levels.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para4",
+          "start": 106,
+          "end": 198,
+          "quote": "It had rowers in the top, middle and lower levels, and approximately 50 rowers in each bank.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam16-t3-p1-g2",
+      "explanation": "Tàu buôn có vỏ rộng và thân chữ V chìm sâu để ổn định chở hàng. Bộ phận có broad cần hull.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para5",
+          "start": 99,
+          "end": 179,
+          "quote": "They had a wider hull, double planking and a solid interior for added stability.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam16-t3-p1-g2",
+      "explanation": "Ngoài buồm vuông lớn còn buồm tam giác nhỏ trước mũi. Tính từ đối với square là triangular.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para5",
+          "start": 426,
+          "end": 522,
+          "quote": "They had from one to three masts with large square sails and a small triangular sail at the bow.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam16-t3-p1-g2",
+      "explanation": "Âm nhạc tạo nhịp để hàng trăm người chèo phối hợp mái chèo cùng lúc. Công cụ phối hợp được hỏi là music.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para5",
+          "start": 656,
+          "end": 761,
+          "quote": "In order to assist them, music would be played on an instrument, and oars would then keep time with this.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam16-t3-p1-g2",
+      "explanation": "Ngũ cốc từ thung lũng Nile là ví dụ nông sản chở bằng tàu buôn. Sau agricultural goods such as cần grain.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para6",
+          "start": 0,
+          "end": 161,
+          "quote": "The cargo on merchant ships included raw materials (e.g. iron bars, copper, marble and granite), and agricultural products (e.g. grain from Egypt’s Nile valley).",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam16-t3-p1-g2",
+      "explanation": "Khi tới cảng, tàu nhỏ kéo tàu buôn lớn vào bến. Loại tàu thực hiện kéo là towboats.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p1",
+          "paragraphId": "p1-para6",
+          "start": 464,
+          "end": 615,
+          "quote": "Large merchant ships would approach the destination port and, just like today, be intercepted by a number of towboats that would drag them to the quay.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam16-t3-p2-g1",
+      "explanation": "Đoạn D giải thích thợ săn dễ thất lạc tên và bỏ cung gãy thay vì mang về. Đó là nguyên nhân vũ khí ở lại vùng núi.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích thợ săn dễ thất lạc tên và bỏ cung gãy thay vì mang về. Đó là nguyên nhân vũ khí ở lại vùng núi.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích thợ săn dễ thất lạc tên và bỏ cung gãy thay vì mang về. Đó là nguyên nhân vũ khí ở lại vùng núi.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích thợ săn dễ thất lạc tên và bỏ cung gãy thay vì mang về. Đó là nguyên nhân vũ khí ở lại vùng núi.",
+        "D": "Đoạn D giải thích thợ săn dễ thất lạc tên và bỏ cung gãy thay vì mang về. Đó là nguyên nhân vũ khí ở lại vùng núi.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích thợ săn dễ thất lạc tên và bỏ cung gãy thay vì mang về. Đó là nguyên nhân vũ khí ở lại vùng núi.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích thợ săn dễ thất lạc tên và bỏ cung gãy thay vì mang về. Đó là nguyên nhân vũ khí ở lại vùng núi.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích thợ săn dễ thất lạc tên và bỏ cung gãy thay vì mang về. Đó là nguyên nhân vũ khí ở lại vùng núi.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích thợ săn dễ thất lạc tên và bỏ cung gãy thay vì mang về. Đó là nguyên nhân vũ khí ở lại vùng núi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para7",
+          "start": 257,
+          "end": 376,
+          "quote": "Hunters would have easily misplaced arrows and they often discarded broken bows rather than take them all the way home.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam16-t3-p2-g1",
+      "explanation": "Phần C mô tả leo núi mang thiết bị, thường cắm trại trên băng vĩnh cửu. Đây là khó khăn thể lực của chuyến khảo cổ.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần C mô tả leo núi mang thiết bị, thường cắm trại trên băng vĩnh cửu. Đây là khó khăn thể lực của chuyến khảo cổ.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần C mô tả leo núi mang thiết bị, thường cắm trại trên băng vĩnh cửu. Đây là khó khăn thể lực của chuyến khảo cổ.",
+        "C": "Phần C mô tả leo núi mang thiết bị, thường cắm trại trên băng vĩnh cửu. Đây là khó khăn thể lực của chuyến khảo cổ.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần C mô tả leo núi mang thiết bị, thường cắm trại trên băng vĩnh cửu. Đây là khó khăn thể lực của chuyến khảo cổ.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần C mô tả leo núi mang thiết bị, thường cắm trại trên băng vĩnh cửu. Đây là khó khăn thể lực của chuyến khảo cổ.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần C mô tả leo núi mang thiết bị, thường cắm trại trên băng vĩnh cửu. Đây là khó khăn thể lực của chuyến khảo cổ.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần C mô tả leo núi mang thiết bị, thường cắm trại trên băng vĩnh cửu. Đây là khó khăn thể lực của chuyến khảo cổ.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Phần C mô tả leo núi mang thiết bị, thường cắm trại trên băng vĩnh cửu. Đây là khó khăn thể lực của chuyến khảo cổ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para6",
+          "start": 0,
+          "end": 294,
+          "quote": "“Fieldwork is hard work — hiking with all our equipment, often camping on permafrost — but very rewarding. You’re rescuing the archaeology, bringing the melting ice to wider attention, discovering a unique environmental history and really connecting with the natural environment,’ says Barrett.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam16-t3-p2-g1",
+      "explanation": "Phần F cho rằng lạnh hơn khiến mùa vụ thất bát, buộc người săn để bù lương thực. Đây là lý do thức ăn ít sẵn hơn.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho rằng lạnh hơn khiến mùa vụ thất bát, buộc người săn để bù lương thực. Đây là lý do thức ăn ít sẵn hơn.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho rằng lạnh hơn khiến mùa vụ thất bát, buộc người săn để bù lương thực. Đây là lý do thức ăn ít sẵn hơn.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho rằng lạnh hơn khiến mùa vụ thất bát, buộc người săn để bù lương thực. Đây là lý do thức ăn ít sẵn hơn.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho rằng lạnh hơn khiến mùa vụ thất bát, buộc người săn để bù lương thực. Đây là lý do thức ăn ít sẵn hơn.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho rằng lạnh hơn khiến mùa vụ thất bát, buộc người săn để bù lương thực. Đây là lý do thức ăn ít sẵn hơn.",
+        "F": "Phần F cho rằng lạnh hơn khiến mùa vụ thất bát, buộc người săn để bù lương thực. Đây là lý do thức ăn ít sẵn hơn.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho rằng lạnh hơn khiến mùa vụ thất bát, buộc người săn để bù lương thực. Đây là lý do thức ăn ít sẵn hơn.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho rằng lạnh hơn khiến mùa vụ thất bát, buộc người săn để bù lương thực. Đây là lý do thức ăn ít sẵn hơn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para10",
+          "start": 242,
+          "end": 408,
+          "quote": "A colder turn in the Scandinavian climate would likely have meant widespread crop failures, so more people would have depended on hunting to make up for those losses.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam16-t3-p2-g1",
+      "explanation": "Đoạn H nêu hiện vật giai đoạn trống có thể vẫn trong băng, nên tương lai băng rút còn cho thêm phát hiện. Đây là khả năng khảo cổ sắp tới.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nêu hiện vật giai đoạn trống có thể vẫn trong băng, nên tương lai băng rút còn cho thêm phát hiện. Đây là khả năng khảo cổ sắp tới.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nêu hiện vật giai đoạn trống có thể vẫn trong băng, nên tương lai băng rút còn cho thêm phát hiện. Đây là khả năng khảo cổ sắp tới.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nêu hiện vật giai đoạn trống có thể vẫn trong băng, nên tương lai băng rút còn cho thêm phát hiện. Đây là khả năng khảo cổ sắp tới.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nêu hiện vật giai đoạn trống có thể vẫn trong băng, nên tương lai băng rút còn cho thêm phát hiện. Đây là khả năng khảo cổ sắp tới.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nêu hiện vật giai đoạn trống có thể vẫn trong băng, nên tương lai băng rút còn cho thêm phát hiện. Đây là khả năng khảo cổ sắp tới.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nêu hiện vật giai đoạn trống có thể vẫn trong băng, nên tương lai băng rút còn cho thêm phát hiện. Đây là khả năng khảo cổ sắp tới.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nêu hiện vật giai đoạn trống có thể vẫn trong băng, nên tương lai băng rút còn cho thêm phát hiện. Đây là khả năng khảo cổ sắp tới.",
+        "H": "Đoạn H nêu hiện vật giai đoạn trống có thể vẫn trong băng, nên tương lai băng rút còn cho thêm phát hiện. Đây là khả năng khảo cổ sắp tới."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para12",
+          "start": 452,
+          "end": 559,
+          "quote": "That means archaeologists could be extracting some of those artefacts from retreating ice in years to come.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam16-t3-p2-g1",
+      "explanation": "Đoạn G liệt kê da thú chống lạnh và gạc làm lược theo nhu cầu thị trường. Đó là ví dụ hàng được trao đổi.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G liệt kê da thú chống lạnh và gạc làm lược theo nhu cầu thị trường. Đó là ví dụ hàng được trao đổi.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G liệt kê da thú chống lạnh và gạc làm lược theo nhu cầu thị trường. Đó là ví dụ hàng được trao đổi.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G liệt kê da thú chống lạnh và gạc làm lược theo nhu cầu thị trường. Đó là ví dụ hàng được trao đổi.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G liệt kê da thú chống lạnh và gạc làm lược theo nhu cầu thị trường. Đó là ví dụ hàng được trao đổi.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G liệt kê da thú chống lạnh và gạc làm lược theo nhu cầu thị trường. Đó là ví dụ hàng được trao đổi.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G liệt kê da thú chống lạnh và gạc làm lược theo nhu cầu thị trường. Đó là ví dụ hàng được trao đổi.",
+        "G": "Đoạn G liệt kê da thú chống lạnh và gạc làm lược theo nhu cầu thị trường. Đó là ví dụ hàng được trao đổi.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn G liệt kê da thú chống lạnh và gạc làm lược theo nhu cầu thị trường. Đó là ví dụ hàng được trao đổi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para11",
+          "start": 420,
+          "end": 597,
+          "quote": "And growing Norwegian towns, along with export markets, would have created a booming demand for hides to fight off the cold, as well as antlers to make useful things like combs.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam16-t3-p2-g1",
+      "explanation": "Phần B nói hiện vật hữu cơ vừa tan có thể khô, bị gió cuốn hoặc phân hủy nhanh. Nhà khảo cổ phải chạy đua thời gian để cứu chúng.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói hiện vật hữu cơ vừa tan có thể khô, bị gió cuốn hoặc phân hủy nhanh. Nhà khảo cổ phải chạy đua thời gian để cứu chúng.",
+        "B": "Phần B nói hiện vật hữu cơ vừa tan có thể khô, bị gió cuốn hoặc phân hủy nhanh. Nhà khảo cổ phải chạy đua thời gian để cứu chúng.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói hiện vật hữu cơ vừa tan có thể khô, bị gió cuốn hoặc phân hủy nhanh. Nhà khảo cổ phải chạy đua thời gian để cứu chúng.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói hiện vật hữu cơ vừa tan có thể khô, bị gió cuốn hoặc phân hủy nhanh. Nhà khảo cổ phải chạy đua thời gian để cứu chúng.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói hiện vật hữu cơ vừa tan có thể khô, bị gió cuốn hoặc phân hủy nhanh. Nhà khảo cổ phải chạy đua thời gian để cứu chúng.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói hiện vật hữu cơ vừa tan có thể khô, bị gió cuốn hoặc phân hủy nhanh. Nhà khảo cổ phải chạy đua thời gian để cứu chúng.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói hiện vật hữu cơ vừa tan có thể khô, bị gió cuốn hoặc phân hủy nhanh. Nhà khảo cổ phải chạy đua thời gian để cứu chúng.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nói hiện vật hữu cơ vừa tan có thể khô, bị gió cuốn hoặc phân hủy nhanh. Nhà khảo cổ phải chạy đua thời gian để cứu chúng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para3",
+          "start": 0,
+          "end": 168,
+          "quote": "With climate change shrinking ice cover around the world, glacial archaeologists need to race the clock to find newly revealed artefacts, preserve them, and study them.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam16-t3-p2-g2",
+      "explanation": "Da và vải ít tồn tại vì vi sinh vật gây phân hủy nếu không được bảo vệ. Khóa chấp nhận microorganisms hoặc micro-organisms.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para2",
+          "start": 93,
+          "end": 203,
+          "quote": "This is because unless they’re protected from the microorganisms that cause decay, they tend not to last long.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam16-t3-p2-g2",
+      "explanation": "Tuần lộc tập trung trên các mảng băng cuối mùa hè, rồi thợ săn theo. Loài tụ họp được hỏi là reindeer.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 309,
+          "end": 457,
+          "quote": "Reindeer once congregated on these icy patches in the later summer months to escape biting insects, and from the late Stone Age**, hunters followed.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam16-t3-p2-g2",
+      "explanation": "Tuần lộc lên băng tránh côn trùng cắn ở thấp hơn. Đề cần insects, không phải hunters vốn đi theo để săn.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 309,
+          "end": 457,
+          "quote": "Reindeer once congregated on these icy patches in the later summer months to escape biting insects, and from the late Stone Age**, hunters followed.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam16-t3-p2-g3",
+      "explanation": "Dữ liệu cho thấy thợ săn vẫn lên núi khi cực lạnh và có thời kỳ rất ít hiện vật. Hai phát biểu đúng ở cặp 23–24 là B/C.",
+      "optionExplanations": {
+        "A": "Ngoài ván trượt còn tên, cung, dụng cụ và đồ ngựa.",
+        "B": "Nhiều đồ rơi cho thấy vẫn đi săn ở giai đoạn băng giá.",
+        "C": "Có những giai đoạn có rất ít hoặc không thấy dấu hoạt động.",
+        "D": "Không có kết luận phép định tuổi carbon không đáng tin.",
+        "E": "Không so tổng phát hiện Oppland với mọi di chỉ núi khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para8",
+          "start": 487,
+          "end": 551,
+          "quote": "But there were few or no signs of activity during other periods.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para9",
+          "start": 454,
+          "end": 627,
+          "quote": "But it turned out that hunters kept regularly venturing into the mountains even when the climate turned cold, based on the amount of stuff they had apparently dropped there.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam16-t3-p2-g3",
+      "explanation": "Chọn B và C: hoạt động săn không dừng vì lạnh và lượng vật theo niên đại không đồng đều. Không suy khoảng trống dữ liệu thành lỗi định tuổi.",
+      "optionExplanations": {
+        "A": "Mẫu hiện vật đa dạng hơn thiết bị trượt tuyết.",
+        "B": "Hunters kept regularly venturing xác nhận săn vẫn tiếp diễn.",
+        "C": "Few or no signs ... other periods xác nhận ít hiện vật một số thời kỳ.",
+        "D": "Không nói kết quả carbon bị sai.",
+        "E": "Không có xếp hạng số hiện vật giữa các vùng núi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para8",
+          "start": 0,
+          "end": 551,
+          "quote": "Barrett’s team radiocarbon-dated 153 of the artefacts and compared those dates to the timing of major environmental changes in the region — such as periods of cooling or warming — and major social and economic shifts — such as the growth of farming settlements and the spread of international trade networks leading up to the Viking Age. They found that some periods had produced lots of artefacts, which indicates that people had been pretty active in the mountains during those times. But there were few or no signs of activity during other periods.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para9",
+          "start": 0,
+          "end": 627,
+          "quote": "What was surprising, according to Barrett, was the timing of these periods. Oppland’s mountains present daunting terrain and in periods of extreme cold, glaciers could block the higher mountain passes and make travel in the upper reaches of the mountains extremely difficult. Archaeologists assumed people would stick to lower elevations during a time like the Late Antique Little Ice Age, a short period of deeper-than-usual cold from about 536-600 CE. But it turned out that hunters kept regularly venturing into the mountains even when the climate turned cold, based on the amount of stuff they had apparently dropped there.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam16-t3-p2-g4",
+      "explanation": "Thời Viking có nhu cầu da/gạc tăng, lợi cho thợ săn, và nhiều hàng theo đường bộ qua đèo. Cặp 25–26 chọn A/C.",
+      "optionExplanations": {
+        "A": "Growing towns và export markets làm business good cho thợ săn.",
+        "B": "Không xếp đầu thời kỳ là lúc của cải tăng mạnh nhất.",
+        "C": "Plenty of goods travelled on overland routes xác nhận không chỉ dùng tàu.",
+        "D": "Mạng thương mại nối châu Âu/Trung Đông không chứng minh thị trấn hút thương nhân toàn thế giới.",
+        "E": "Không nói Trung Đông quan trọng hơn các thị trường khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para11",
+          "start": 0,
+          "end": 639,
+          "quote": "Many of the artefacts Barrett’s team recovered date from the beginning of the Viking Age, the 700s through to the 900s CE. Trade networks connecting Scandinavia with Europe and the Middle East were expanding around this time. Although we usually think of ships when we think of Scandinavian expansion, these recent discoveries show that plenty of goods travelled on overland routes, like the mountain passes of Oppland. And growing Norwegian towns, along with export markets, would have created a booming demand for hides to fight off the cold, as well as antlers to make useful things like combs. Business must have been good for hunters.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam16-t3-p2-g4",
+      "explanation": "Hai ý đúng là thợ săn hưởng lợi nhu cầu thị trường và hàng hóa còn vận chuyển đường bộ. A/C không xét thứ tự.",
+      "optionExplanations": {
+        "A": "Nhu cầu hides và antlers tạo thị trường tốt cho người săn.",
+        "B": "Không có so sánh mức giàu giữa các giai đoạn Viking.",
+        "C": "Phát hiện ở đèo là bằng chứng tuyến vận chuyển đất liền.",
+        "D": "Không nêu người buôn từ toàn thế giới tới các thị trấn.",
+        "E": "Châu Âu và Trung Đông cùng được nhắc, không ưu tiên riêng Trung Đông."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p2",
+          "paragraphId": "p2-para11",
+          "start": 0,
+          "end": 639,
+          "quote": "Many of the artefacts Barrett’s team recovered date from the beginning of the Viking Age, the 700s through to the 900s CE. Trade networks connecting Scandinavia with Europe and the Middle East were expanding around this time. Although we usually think of ships when we think of Scandinavian expansion, these recent discoveries show that plenty of goods travelled on overland routes, like the mountain passes of Oppland. And growing Norwegian towns, along with export markets, would have created a booming demand for hides to fight off the cold, as well as antlers to make useful things like combs. Business must have been good for hunters.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam16-t3-p3-g1",
+      "explanation": "Bài giới thiệu phát hiện chức năng nhiệt kế của phytochrome nhưng không kể phản ứng kinh ngạc của các nhà khoa học khác.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài giới thiệu phát hiện chức năng nhiệt kế của phytochrome nhưng không kể phản ứng kinh ngạc của các nhà khoa học khác.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài giới thiệu phát hiện chức năng nhiệt kế của phytochrome nhưng không kể phản ứng kinh ngạc của các nhà khoa học khác.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài giới thiệu phát hiện chức năng nhiệt kế của phytochrome nhưng không kể phản ứng kinh ngạc của các nhà khoa học khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 422,
+          "quote": "An international team of scientists led by the University of Cambridge has discovered that the ‘thermometer’ molecule in plants enables them to develop according to seasonal temperature changes. Researchers have revealed that molecules called phytochromes — used by plants to detect light during the day — actually change their function in darkness to become cellular temperature gauges that measure the heat of the night.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Các nhà khoa học ngoài nhóm có ngạc nhiên trước phát hiện hay không."
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam16-t3-p3-g1",
+      "explanation": "Năng suất cần gấp đôi vào 2050 nhưng biến đổi khí hậu đe dọa lớn việc đạt mục tiêu. Khả năng hụt mục tiêu được nêu rõ: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Năng suất cần gấp đôi vào 2050 nhưng biến đổi khí hậu đe dọa lớn việc đạt mục tiêu. Khả năng hụt mục tiêu được nêu rõ: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Năng suất cần gấp đôi vào 2050 nhưng biến đổi khí hậu đe dọa lớn việc đạt mục tiêu. Khả năng hụt mục tiêu được nêu rõ: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Năng suất cần gấp đôi vào 2050 nhưng biến đổi khí hậu đe dọa lớn việc đạt mục tiêu. Khả năng hụt mục tiêu được nêu rõ: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para6",
+          "start": 247,
+          "end": 373,
+          "quote": "‘It is estimated that agricultural yields will need to double by 2050, but climate change is a major threat to achieving this.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam16-t3-p3-g1",
+      "explanation": "Lúa mì và lúa gạo nhạy nhiệt cao; mỗi độ tăng gây giảm năng suất khoảng 10%. Nhận định hai cây chịu tác hại khi nóng lên là TRUE.",
+      "optionExplanations": {
+        "TRUE": "Lúa mì và lúa gạo nhạy nhiệt cao; mỗi độ tăng gây giảm năng suất khoảng 10%. Nhận định hai cây chịu tác hại khi nóng lên là TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Lúa mì và lúa gạo nhạy nhiệt cao; mỗi độ tăng gây giảm năng suất khoảng 10%. Nhận định hai cây chịu tác hại khi nóng lên là TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Lúa mì và lúa gạo nhạy nhiệt cao; mỗi độ tăng gây giảm năng suất khoảng 10%. Nhận định hai cây chịu tác hại khi nóng lên là TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para6",
+          "start": 374,
+          "end": 442,
+          "quote": "Key crops such as wheat and rice are sensitive to high temperatures.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam16-t3-p3-g1",
+      "explanation": "Nghiên cứu hướng tới cây chịu stress nhiệt và khí hậu, không cho biết giảm nhu cầu nước. Chịu nhiệt tốt không tự chứng minh cần ít nước.",
+      "optionExplanations": {
+        "NOT GIVEN": "Nghiên cứu hướng tới cây chịu stress nhiệt và khí hậu, không cho biết giảm nhu cầu nước. Chịu nhiệt tốt không tự chứng minh cần ít nước.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Nghiên cứu hướng tới cây chịu stress nhiệt và khí hậu, không cho biết giảm nhu cầu nước. Chịu nhiệt tốt không tự chứng minh cần ít nước.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Nghiên cứu hướng tới cây chịu stress nhiệt và khí hậu, không cho biết giảm nhu cầu nước. Chịu nhiệt tốt không tự chứng minh cần ít nước."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para6",
+          "start": 0,
+          "end": 246,
+          "quote": "With weather and temperatures set to become ever more unpredictable due to climate change, researchers say the discovery that this light-sensing molecule also functions as the internal thermometer in plant cells could help us breed tougher crops.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Khả năng tạo giống cây dùng ít nước hơn."
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam16-t3-p3-g1",
+      "explanation": "Ánh sáng kích hoạt phytochrome để kìm tăng trưởng; trong bóng râm phân tử bất hoạt nhanh nên cây vươn nhanh tìm nắng. Nhận định đảo quan hệ: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Ánh sáng kích hoạt phytochrome để kìm tăng trưởng; trong bóng râm phân tử bất hoạt nhanh nên cây vươn nhanh tìm nắng. Nhận định đảo quan hệ: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Ánh sáng kích hoạt phytochrome để kìm tăng trưởng; trong bóng râm phân tử bất hoạt nhanh nên cây vươn nhanh tìm nắng. Nhận định đảo quan hệ: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Ánh sáng kích hoạt phytochrome để kìm tăng trưởng; trong bóng râm phân tử bất hoạt nhanh nên cây vươn nhanh tìm nắng. Nhận định đảo quan hệ: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para7",
+          "start": 0,
+          "end": 444,
+          "quote": "In their active state, phytochrome molecules bind themselves to DNA to restrict plant growth. During the day, sunlight activates the molecules, slowing down growth. If a plant finds itself in shade, phytochromes are quickly inactivated — enabling it to grow faster to find sunlight again. This is how plants compete to escape each other’s shade. ‘Light-driven changes to phytochrome activity occur very fast, in less than a second,’ says Wigge.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam16-t3-p3-g1",
+      "explanation": "Ban ngày thay đổi do ánh sáng dưới một giây; ban đêm dark reversion diễn ra từ từ tùy nhiệt. Không cùng tốc độ ngày–đêm: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Ban ngày thay đổi do ánh sáng dưới một giây; ban đêm dark reversion diễn ra từ từ tùy nhiệt. Không cùng tốc độ ngày–đêm: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Ban ngày thay đổi do ánh sáng dưới một giây; ban đêm dark reversion diễn ra từ từ tùy nhiệt. Không cùng tốc độ ngày–đêm: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Ban ngày thay đổi do ánh sáng dưới một giây; ban đêm dark reversion diễn ra từ từ tùy nhiệt. Không cùng tốc độ ngày–đêm: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para7",
+          "start": 346,
+          "end": 444,
+          "quote": "‘Light-driven changes to phytochrome activity occur very fast, in less than a second,’ says Wigge.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para8",
+          "start": 43,
+          "end": 161,
+          "quote": "Instead of a rapid deactivation following sundown, the molecules gradually change from their active to inactive state.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam16-t3-p3-g2",
+      "explanation": "Đoạn H nhắc cộng tác viên sinh học ứng dụng gần Cambridge giúp chuyển hiểu biết ra đồng ruộng. Đây là chuyên gia có thể dùng kết quả.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nhắc cộng tác viên sinh học ứng dụng gần Cambridge giúp chuyển hiểu biết ra đồng ruộng. Đây là chuyên gia có thể dùng kết quả.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nhắc cộng tác viên sinh học ứng dụng gần Cambridge giúp chuyển hiểu biết ra đồng ruộng. Đây là chuyên gia có thể dùng kết quả.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nhắc cộng tác viên sinh học ứng dụng gần Cambridge giúp chuyển hiểu biết ra đồng ruộng. Đây là chuyên gia có thể dùng kết quả.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nhắc cộng tác viên sinh học ứng dụng gần Cambridge giúp chuyển hiểu biết ra đồng ruộng. Đây là chuyên gia có thể dùng kết quả.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nhắc cộng tác viên sinh học ứng dụng gần Cambridge giúp chuyển hiểu biết ra đồng ruộng. Đây là chuyên gia có thể dùng kết quả.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nhắc cộng tác viên sinh học ứng dụng gần Cambridge giúp chuyển hiểu biết ra đồng ruộng. Đây là chuyên gia có thể dùng kết quả.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn H nhắc cộng tác viên sinh học ứng dụng gần Cambridge giúp chuyển hiểu biết ra đồng ruộng. Đây là chuyên gia có thể dùng kết quả.",
+        "H": "Đoạn H nhắc cộng tác viên sinh học ứng dụng gần Cambridge giúp chuyển hiểu biết ra đồng ruộng. Đây là chuyên gia có thể dùng kết quả."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para12",
+          "start": 559,
+          "end": 781,
+          "quote": "‘Cambridge is uniquely well-positioned to do this kind of research as we have outstanding collaborators nearby who work on more applied aspects of plant biology, and can help us transfer this new knowledge into the field.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam16-t3-p3-g2",
+      "explanation": "Đoạn D giải thích phát hiện có thể đẩy nhanh lai tạo cây chống chịu nhiệt/khí hậu. Đây là lợi ích tiềm năng của nghiên cứu.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích phát hiện có thể đẩy nhanh lai tạo cây chống chịu nhiệt/khí hậu. Đây là lợi ích tiềm năng của nghiên cứu.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích phát hiện có thể đẩy nhanh lai tạo cây chống chịu nhiệt/khí hậu. Đây là lợi ích tiềm năng của nghiên cứu.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích phát hiện có thể đẩy nhanh lai tạo cây chống chịu nhiệt/khí hậu. Đây là lợi ích tiềm năng của nghiên cứu.",
+        "D": "Đoạn D giải thích phát hiện có thể đẩy nhanh lai tạo cây chống chịu nhiệt/khí hậu. Đây là lợi ích tiềm năng của nghiên cứu.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích phát hiện có thể đẩy nhanh lai tạo cây chống chịu nhiệt/khí hậu. Đây là lợi ích tiềm năng của nghiên cứu.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích phát hiện có thể đẩy nhanh lai tạo cây chống chịu nhiệt/khí hậu. Đây là lợi ích tiềm năng của nghiên cứu.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích phát hiện có thể đẩy nhanh lai tạo cây chống chịu nhiệt/khí hậu. Đây là lợi ích tiềm năng của nghiên cứu.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D giải thích phát hiện có thể đẩy nhanh lai tạo cây chống chịu nhiệt/khí hậu. Đây là lợi ích tiềm năng của nghiên cứu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para6",
+          "start": 615,
+          "end": 783,
+          "quote": "‘Discovering the molecules that allow plants to sense temperature has the potential to accelerate the breeding of crops resilient to thermal stress and climate change.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam16-t3-p3-g2",
+      "explanation": "Phần G giải thích khoa học cho câu vần oak before ash dự báo mùa: sồi theo nhiệt, tần bì theo ngày dài. Đó là hỗ trợ một câu nói truyền thống.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần G giải thích khoa học cho câu vần oak before ash dự báo mùa: sồi theo nhiệt, tần bì theo ngày dài. Đó là hỗ trợ một câu nói truyền thống.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần G giải thích khoa học cho câu vần oak before ash dự báo mùa: sồi theo nhiệt, tần bì theo ngày dài. Đó là hỗ trợ một câu nói truyền thống.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần G giải thích khoa học cho câu vần oak before ash dự báo mùa: sồi theo nhiệt, tần bì theo ngày dài. Đó là hỗ trợ một câu nói truyền thống.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần G giải thích khoa học cho câu vần oak before ash dự báo mùa: sồi theo nhiệt, tần bì theo ngày dài. Đó là hỗ trợ một câu nói truyền thống.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần G giải thích khoa học cho câu vần oak before ash dự báo mùa: sồi theo nhiệt, tần bì theo ngày dài. Đó là hỗ trợ một câu nói truyền thống.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần G giải thích khoa học cho câu vần oak before ash dự báo mùa: sồi theo nhiệt, tần bì theo ngày dài. Đó là hỗ trợ một câu nói truyền thống.",
+        "G": "Phần G giải thích khoa học cho câu vần oak before ash dự báo mùa: sồi theo nhiệt, tần bì theo ngày dài. Đó là hỗ trợ một câu nói truyền thống.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Phần G giải thích khoa học cho câu vần oak before ash dự báo mùa: sồi theo nhiệt, tần bì theo ngày dài. Đó là hỗ trợ một câu nói truyền thống."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para10",
+          "start": 197,
+          "end": 411,
+          "quote": "In fact, the discovery of the dual role of phytochromes provides the science behind a well-known rhyme long used to predict the coming season: oak before ash we’ll have a splash, ash before oak we’re in for a soak.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para11",
+          "start": 0,
+          "end": 440,
+          "quote": "Wigge explains: ‘Oak trees rely much more on temperature, likely using phytochromes as thermometers to dictate development, whereas ash trees rely on measuring day length to determine their seasonal timing. A warmer spring, and consequently a higher likeliness of a hot summer, will result in oak leafing before ash. A cold spring will see the opposite. As the British know only too well, a colder summer is likely to be a rain-soaked one.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam16-t3-p3-g2",
+      "explanation": "Đoạn C nói nông dân/làm vườn dùng cây ra nụ sớm để đoán thời tiết và lịch thu hoạch hàng trăm năm. Đây là lập kế hoạch theo hành vi cây.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói nông dân/làm vườn dùng cây ra nụ sớm để đoán thời tiết và lịch thu hoạch hàng trăm năm. Đây là lập kế hoạch theo hành vi cây.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói nông dân/làm vườn dùng cây ra nụ sớm để đoán thời tiết và lịch thu hoạch hàng trăm năm. Đây là lập kế hoạch theo hành vi cây.",
+        "C": "Đoạn C nói nông dân/làm vườn dùng cây ra nụ sớm để đoán thời tiết và lịch thu hoạch hàng trăm năm. Đây là lập kế hoạch theo hành vi cây.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói nông dân/làm vườn dùng cây ra nụ sớm để đoán thời tiết và lịch thu hoạch hàng trăm năm. Đây là lập kế hoạch theo hành vi cây.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói nông dân/làm vườn dùng cây ra nụ sớm để đoán thời tiết và lịch thu hoạch hàng trăm năm. Đây là lập kế hoạch theo hành vi cây.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói nông dân/làm vườn dùng cây ra nụ sớm để đoán thời tiết và lịch thu hoạch hàng trăm năm. Đây là lập kế hoạch theo hành vi cây.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói nông dân/làm vườn dùng cây ra nụ sớm để đoán thời tiết và lịch thu hoạch hàng trăm năm. Đây là lập kế hoạch theo hành vi cây.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nói nông dân/làm vườn dùng cây ra nụ sớm để đoán thời tiết và lịch thu hoạch hàng trăm năm. Đây là lập kế hoạch theo hành vi cây."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 242,
+          "quote": "Farmers and gardeners have known for hundreds of years how responsive plants are to temperature: warm winters cause many trees and flowers to bud early, something humans have long used to predict weather and harvest times for the coming year.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam16-t3-p3-g2",
+      "explanation": "Phần A cho biết phát hiện đăng trên Science. Câu hỏi hỏi nơi công bố nghiên cứu, không phải nơi đội khoa học làm việc.",
+      "optionExplanations": {
+        "A": "Phần A cho biết phát hiện đăng trên Science. Câu hỏi hỏi nơi công bố nghiên cứu, không phải nơi đội khoa học làm việc.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho biết phát hiện đăng trên Science. Câu hỏi hỏi nơi công bố nghiên cứu, không phải nơi đội khoa học làm việc.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho biết phát hiện đăng trên Science. Câu hỏi hỏi nơi công bố nghiên cứu, không phải nơi đội khoa học làm việc.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho biết phát hiện đăng trên Science. Câu hỏi hỏi nơi công bố nghiên cứu, không phải nơi đội khoa học làm việc.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho biết phát hiện đăng trên Science. Câu hỏi hỏi nơi công bố nghiên cứu, không phải nơi đội khoa học làm việc.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho biết phát hiện đăng trên Science. Câu hỏi hỏi nơi công bố nghiên cứu, không phải nơi đội khoa học làm việc.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho biết phát hiện đăng trên Science. Câu hỏi hỏi nơi công bố nghiên cứu, không phải nơi đội khoa học làm việc.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho biết phát hiện đăng trên Science. Câu hỏi hỏi nơi công bố nghiên cứu, không phải nơi đội khoa học làm việc."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para3",
+          "start": 0,
+          "end": 173,
+          "quote": "The new findings, published in the journal Science, show that phytochromes control genetic switches in response to temperature as well as light to dictate plant development.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam16-t3-p3-g3",
+      "explanation": "Daffodil rất nhạy nhiệt nên có thể nở sớm nhiều tháng trong mùa đông ấm. Với weather đã có, warm là cách điền gọn; khóa còn chấp nhận warm winter.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para10",
+          "start": 65,
+          "end": 196,
+          "quote": "Other species, such as daffodils, have considerable temperature sensitivity, and can flower months in advance during a warm winter.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam16-t3-p3-g3",
+      "explanation": "Tần bì ra lá trước sồi biểu thị xuân lạnh, kéo theo hè lạnh dễ mưa nhiều. Mùa được dự báo ẩm là summer.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para11",
+          "start": 354,
+          "end": 440,
+          "quote": "As the British know only too well, a colder summer is likely to be a rain-soaked one.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam16-t3-p3-g3",
+      "explanation": "Hệ mô hình nghiên cứu dùng Arabidopsis, một loài cải. Khóa chấp nhận mustard plant, mustard plants hoặc mustard; chỉ chọn một biến thể.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test3-p3",
+          "paragraphId": "p3-para12",
+          "start": 153,
+          "end": 336,
+          "quote": "The work was done in a model system, using a mustard plant called Arabidopsis, but Wigge says the phytochrome genes necessary for temperature sensing are found in crop plants as well.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

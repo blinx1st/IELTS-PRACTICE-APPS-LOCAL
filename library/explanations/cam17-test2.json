@@ -1,0 +1,862 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam17-test2",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "c963ffc63a813bc273d7616d34ed54480f38954843cdfe67de3866ca8c242694",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam17-t2-p1-g1",
+      "explanation": "Thiếu niên ném một hòn đá vào cửa vách đá rồi nghe tiếng vỡ. Vật gây tiếng là rock.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para1",
+          "start": 212,
+          "end": 339,
+          "quote": "One of these young shepherds tossed a rock into an opening on the side of a cliff and was surprised to hear a shattering sound.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam17-t2-p1-g1",
+      "explanation": "Sau đó nhóm đi vào hang và tìm những bình lớn. Nơi họ vào là cave.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para1",
+          "start": 340,
+          "end": 492,
+          "quote": "He and his companions later entered the cave and stumbled across a collection of large clay jars, seven of which contained scrolls with writing on them.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam17-t2-p1-g1",
+      "explanation": "Những bình chứa cuộn sách làm từ đất sét. Đề hỏi vật liệu sau made of nên điền clay.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para1",
+          "start": 340,
+          "end": 492,
+          "quote": "He and his companions later entered the cave and stumbled across a collection of large clay jars, seven of which contained scrolls with writing on them.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam17-t2-p1-g1",
+      "explanation": "Theo giả thuyết phổ biến, người viết thuộc giáo phái Do Thái Essenes. Cần tên nhóm Essenes, không phải tên vùng Judea.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para2",
+          "start": 310,
+          "end": 448,
+          "quote": "The area was known as Judea at that time, and the people are thought to have belonged to a group called the Essenes, a devout Jewish sect.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam17-t2-p1-g1",
+      "explanation": "Đa số văn bản bằng Hebrew; Aramaic và Greek chỉ là những ngôn ngữ khác có xuất hiện. Điền Hebrew cho mainly.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para3",
+          "start": 0,
+          "end": 190,
+          "quote": "The majority of the texts on the Dead Sea Scrolls are in Hebrew, with some fragments written in an ancient version of its alphabet thought to have fallen out of use in the fifth century BCE.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam17-t2-p1-g2",
+      "explanation": "Bán được ít tiền là thông tin khách quan, nhưng không có mô tả thiếu niên thất vọng về số tiền.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bán được ít tiền là thông tin khách quan, nhưng không có mô tả thiếu niên thất vọng về số tiền.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bán được ít tiền là thông tin khách quan, nhưng không có mô tả thiếu niên thất vọng về số tiền.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bán được ít tiền là thông tin khách quan, nhưng không có mô tả thiếu niên thất vọng về số tiền."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para1",
+          "start": 493,
+          "end": 614,
+          "quote": "The teenagers took the seven scrolls to a nearby town where they were sold for a small sum to a local antiquities dealer.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Cảm xúc của những người phát hiện đối với giá bán."
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam17-t2-p1-g2",
+      "explanation": "Nguồn gốc cuộn sách vẫn được giới học giả tranh luận, dù có giả thuyết phổ biến. Nói đã đồng thuận là FALSE.",
+      "optionExplanations": {
+        "FALSE": "Nguồn gốc cuộn sách vẫn được giới học giả tranh luận, dù có giả thuyết phổ biến. Nói đã đồng thuận là FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Nguồn gốc cuộn sách vẫn được giới học giả tranh luận, dù có giả thuyết phổ biến. Nói đã đồng thuận là FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Nguồn gốc cuộn sách vẫn được giới học giả tranh luận, dù có giả thuyết phổ biến. Nói đã đồng thuận là FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para2",
+          "start": 0,
+          "end": 157,
+          "quote": "The origin of the Dead Sea Scrolls, which were written around 2,000 years ago between 150 BCE and 70 CE, is still the subject of scholarly debate even today.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam17-t2-p1-g2",
+      "explanation": "Isaiah là quyển duy nhất được giữ nguyên vẹn; các sách khác chỉ còn mảnh. Vì thế phần lớn sách trong bộ không đầy đủ: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Isaiah là quyển duy nhất được giữ nguyên vẹn; các sách khác chỉ còn mảnh. Vì thế phần lớn sách trong bộ không đầy đủ: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Isaiah là quyển duy nhất được giữ nguyên vẹn; các sách khác chỉ còn mảnh. Vì thế phần lớn sách trong bộ không đầy đủ: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Isaiah là quyển duy nhất được giữ nguyên vẹn; các sách khác chỉ còn mảnh. Vì thế phần lớn sách trong bộ không đầy đủ: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para4",
+          "start": 120,
+          "end": 325,
+          "quote": "The only entire book of the Hebrew Bible preserved among the manuscripts from Qumran is Isaiah; this copy, dated to the first century BCE, is considered the earliest biblical manuscript still in existence.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam17-t2-p1-g2",
+      "explanation": "Copper Scroll dùng vốn từ khác thường và cách viết lạ. Nhận định thông tin được ghi theo lối không thường đúng: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Copper Scroll dùng vốn từ khác thường và cách viết lạ. Nhận định thông tin được ghi theo lối không thường đúng: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Copper Scroll dùng vốn từ khác thường và cách viết lạ. Nhận định thông tin được ghi theo lối không thường đúng: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Copper Scroll dùng vốn từ khác thường và cách viết lạ. Nhận định thông tin được ghi theo lối không thường đúng: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para5",
+          "start": 611,
+          "end": 760,
+          "quote": "Using an unconventional vocabulary and odd spelling, it describes 64 underground hiding places that supposedly contain riches buried for safekeeping.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam17-t2-p1-g2",
+      "explanation": "Mar Samuel trả dưới 100 đô để mua bốn cuộn, không nhận quà. Dòng quảng cáo về quà tặng là chuyện bán lại sau này: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Mar Samuel trả dưới 100 đô để mua bốn cuộn, không nhận quà. Dòng quảng cáo về quà tặng là chuyện bán lại sau này: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Mar Samuel trả dưới 100 đô để mua bốn cuộn, không nhận quà. Dòng quảng cáo về quà tặng là chuyện bán lại sau này: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Mar Samuel trả dưới 100 đô để mua bốn cuộn, không nhận quà. Dòng quảng cáo về quà tặng là chuyện bán lại sau này: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para6",
+          "start": 64,
+          "end": 256,
+          "quote": "In 1948, a Syrian Orthodox archbishop known as Mar Samuel acquired four of the original seven scrolls from a Jerusalem shoemaker and part-time antiquity dealer, paying less than $100 for them.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam17-t2-p1-g2",
+      "explanation": "Ông chào bán cho nhiều đại học, gồm Yale, nhưng không thành. Không có sự háo hức mua như nhận định: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Ông chào bán cho nhiều đại học, gồm Yale, nhưng không thành. Không có sự háo hức mua như nhận định: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Ông chào bán cho nhiều đại học, gồm Yale, nhưng không thành. Không có sự háo hức mua như nhận định: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Ông chào bán cho nhiều đại học, gồm Yale, nhưng không thành. Không có sự háo hức mua như nhận định: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para6",
+          "start": 257,
+          "end": 372,
+          "quote": "He then travelled to the United States and unsuccessfully offered them to a number of universities, including Yale.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam17-t2-p1-g2",
+      "explanation": "Cuộn ghép năm 2017 ghi lễ báo chuyển mùa và hai sự kiện tôn giáo hằng năm. Nhận định có thông tin dịp thường niên là TRUE.",
+      "optionExplanations": {
+        "TRUE": "Cuộn ghép năm 2017 ghi lễ báo chuyển mùa và hai sự kiện tôn giáo hằng năm. Nhận định có thông tin dịp thường niên là TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Cuộn ghép năm 2017 ghi lễ báo chuyển mùa và hai sự kiện tôn giáo hằng năm. Nhận định có thông tin dịp thường niên là TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Cuộn ghép năm 2017 ghi lễ báo chuyển mùa và hai sự kiện tôn giáo hằng năm. Nhận định có thông tin dịp thường niên là TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para7",
+          "start": 400,
+          "end": 537,
+          "quote": "The scroll names celebrations that indicate shifts in seasons and details two yearly religious events known from another Dead Sea Scroll.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam17-t2-p1-g2",
+      "explanation": "Còn một cuộn chưa dịch không có nghĩa nhóm Haifa hiện đang nghiên cứu giải mã nó. Bài không nêu dự án hiện hành đó.",
+      "optionExplanations": {
+        "NOT GIVEN": "Còn một cuộn chưa dịch không có nghĩa nhóm Haifa hiện đang nghiên cứu giải mã nó. Bài không nêu dự án hiện hành đó.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Còn một cuộn chưa dịch không có nghĩa nhóm Haifa hiện đang nghiên cứu giải mã nó. Bài không nêu dự án hiện hành đó.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Còn một cuộn chưa dịch không có nghĩa nhóm Haifa hiện đang nghiên cứu giải mã nó. Bài không nêu dự án hiện hành đó."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p1",
+          "paragraphId": "cam17-test2-p1-para7",
+          "start": 538,
+          "end": 586,
+          "quote": "Only one more known scroll remains untranslated.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Nhóm Haifa có đang làm việc trên cuộn cuối cùng hay không."
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam17-t2-p2-g1",
+      "explanation": "Phần C nêu dòng cà chua Trung Quốc chống bệnh bacterial spot race gây hại năng suất. Đây là loại kháng nhiễm bệnh nguy hiểm.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nêu dòng cà chua Trung Quốc chống bệnh bacterial spot race gây hại năng suất. Đây là loại kháng nhiễm bệnh nguy hiểm.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nêu dòng cà chua Trung Quốc chống bệnh bacterial spot race gây hại năng suất. Đây là loại kháng nhiễm bệnh nguy hiểm.",
+        "C": "Phần C nêu dòng cà chua Trung Quốc chống bệnh bacterial spot race gây hại năng suất. Đây là loại kháng nhiễm bệnh nguy hiểm.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nêu dòng cà chua Trung Quốc chống bệnh bacterial spot race gây hại năng suất. Đây là loại kháng nhiễm bệnh nguy hiểm.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nêu dòng cà chua Trung Quốc chống bệnh bacterial spot race gây hại năng suất. Đây là loại kháng nhiễm bệnh nguy hiểm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para12",
+          "start": 120,
+          "end": 249,
+          "quote": "In this way they managed to create a strain resistant to a common disease called bacterial spot race, which can devastate yields.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam17-t2-p2-g1",
+      "explanation": "Phần B giải thích chọn một cây có đột biến để lai làm mất đa dạng di truyền và đôi khi kèm đặc tính xấu. Đó là vấn đề tập trung vào một loại cây.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần B giải thích chọn một cây có đột biến để lai làm mất đa dạng di truyền và đôi khi kèm đặc tính xấu. Đó là vấn đề tập trung vào một loại cây.",
+        "B": "Phần B giải thích chọn một cây có đột biến để lai làm mất đa dạng di truyền và đôi khi kèm đặc tính xấu. Đó là vấn đề tập trung vào một loại cây.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần B giải thích chọn một cây có đột biến để lai làm mất đa dạng di truyền và đôi khi kèm đặc tính xấu. Đó là vấn đề tập trung vào một loại cây.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần B giải thích chọn một cây có đột biến để lai làm mất đa dạng di truyền và đôi khi kèm đặc tính xấu. Đó là vấn đề tập trung vào một loại cây.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần B giải thích chọn một cây có đột biến để lai làm mất đa dạng di truyền và đôi khi kèm đặc tính xấu. Đó là vấn đề tập trung vào một loại cây."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para7",
+          "start": 0,
+          "end": 285,
+          "quote": "But every time a single plant with a mutation is taken from a larger population for breeding, much genetic diversity is lost. And sometimes the desirable mutations come with less desirable traits. For instance, the tomato strains grown for supermarkets have lost much of their flavour.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam17-t2-p2-g1",
+      "explanation": "Phần E kể foxtail, oat-grass và cowpea trong danh sách ứng viên đưa thành nguồn thức ăn phổ biến. Đây là nhiều ví dụ cây có ích tiềm năng.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần E kể foxtail, oat-grass và cowpea trong danh sách ứng viên đưa thành nguồn thức ăn phổ biến. Đây là nhiều ví dụ cây có ích tiềm năng.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần E kể foxtail, oat-grass và cowpea trong danh sách ứng viên đưa thành nguồn thức ăn phổ biến. Đây là nhiều ví dụ cây có ích tiềm năng.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần E kể foxtail, oat-grass và cowpea trong danh sách ứng viên đưa thành nguồn thức ăn phổ biến. Đây là nhiều ví dụ cây có ích tiềm năng.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần E kể foxtail, oat-grass và cowpea trong danh sách ứng viên đưa thành nguồn thức ăn phổ biến. Đây là nhiều ví dụ cây có ích tiềm năng.",
+        "E": "Phần E kể foxtail, oat-grass và cowpea trong danh sách ứng viên đưa thành nguồn thức ăn phổ biến. Đây là nhiều ví dụ cây có ích tiềm năng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para16",
+          "start": 0,
+          "end": 277,
+          "quote": "The three teams already have their eye on other plants that could be ‘catapulted into the mainstream’, including foxtail, oat-grass and cowpea. By choosing wild plants that are drought or heat tolerant, says Gao, we could create crops that will thrive even as the planet warms.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam17-t2-p2-g1",
+      "explanation": "Phần A so việc thuần hóa từng mất ít nhất 3.000 năm với hai nhóm mới làm lại trong dưới ba năm, còn dinh dưỡng hơn.",
+      "optionExplanations": {
+        "A": "Phần A so việc thuần hóa từng mất ít nhất 3.000 năm với hai nhóm mới làm lại trong dưới ba năm, còn dinh dưỡng hơn.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần A so việc thuần hóa từng mất ít nhất 3.000 năm với hai nhóm mới làm lại trong dưới ba năm, còn dinh dưỡng hơn.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần A so việc thuần hóa từng mất ít nhất 3.000 năm với hai nhóm mới làm lại trong dưới ba năm, còn dinh dưỡng hơn.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần A so việc thuần hóa từng mất ít nhất 3.000 năm với hai nhóm mới làm lại trong dưới ba năm, còn dinh dưỡng hơn.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần A so việc thuần hóa từng mất ít nhất 3.000 năm với hai nhóm mới làm lại trong dưới ba năm, còn dinh dưỡng hơn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para1",
+          "start": 0,
+          "end": 335,
+          "quote": "It took at least 3,000 years for humans to learn how to domesticate the wild tomato and cultivate it for food. Now two separate teams in Brazil and China have done it all over again in less than three years. And they have done it better in some ways, as the re-domesticated tomatoes are more nutritious than the ones we eat at present.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam17-t2-p2-g1",
+      "explanation": "Trong phần C, Kudla mô tả cà chua ngon, vị hơi mạnh và rất thơm. Đây là phản ứng cá nhân về hương vị giống chỉnh sửa gen.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần C, Kudla mô tả cà chua ngon, vị hơi mạnh và rất thơm. Đây là phản ứng cá nhân về hương vị giống chỉnh sửa gen.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần C, Kudla mô tả cà chua ngon, vị hơi mạnh và rất thơm. Đây là phản ứng cá nhân về hương vị giống chỉnh sửa gen.",
+        "C": "Trong phần C, Kudla mô tả cà chua ngon, vị hơi mạnh và rất thơm. Đây là phản ứng cá nhân về hương vị giống chỉnh sửa gen.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần C, Kudla mô tả cà chua ngon, vị hơi mạnh và rất thơm. Đây là phản ứng cá nhân về hương vị giống chỉnh sửa gen.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần C, Kudla mô tả cà chua ngon, vị hơi mạnh và rất thơm. Đây là phản ứng cá nhân về hương vị giống chỉnh sửa gen."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para11",
+          "start": 0,
+          "end": 77,
+          "quote": "‘They are quite tasty,’ says Kudla. ‘A little bit strong. And very aromatic.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam17-t2-p2-g2",
+      "explanation": "Gao đề xuất chọn cây hoang chịu nóng/hạn để tạo giống phát triển được khi hành tinh ấm lên. Ứng phó môi trường tương lai thuộc B.",
+      "optionExplanations": {
+        "A": "Phương án A — Jorg Kudla không diễn đạt đúng thông tin cần ghép ở câu này. Gao đề xuất chọn cây hoang chịu nóng/hạn để tạo giống phát triển được khi hành tinh ấm lên. Ứng phó môi trường tương lai thuộc B.",
+        "B": "Gao đề xuất chọn cây hoang chịu nóng/hạn để tạo giống phát triển được khi hành tinh ấm lên. Ứng phó môi trường tương lai thuộc B.",
+        "C": "Phương án C — Joyce Van Eck không diễn đạt đúng thông tin cần ghép ở câu này. Gao đề xuất chọn cây hoang chịu nóng/hạn để tạo giống phát triển được khi hành tinh ấm lên. Ứng phó môi trường tương lai thuộc B.",
+        "D": "Phương án D — Jonathan Jones không diễn đạt đúng thông tin cần ghép ở câu này. Gao đề xuất chọn cây hoang chịu nóng/hạn để tạo giống phát triển được khi hành tinh ấm lên. Ứng phó môi trường tương lai thuộc B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para16",
+          "start": 144,
+          "end": 277,
+          "quote": "By choosing wild plants that are drought or heat tolerant, says Gao, we could create crops that will thrive even as the planet warms.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam17-t2-p2-g2",
+      "explanation": "Jones cho rằng khó để thức ăn mới đủ phổ biến với người trồng và người ăn mà thành cây chủ lực. Hoài nghi chấp nhận rộng thuộc D.",
+      "optionExplanations": {
+        "A": "Phương án A — Jorg Kudla không diễn đạt đúng thông tin cần ghép ở câu này. Jones cho rằng khó để thức ăn mới đủ phổ biến với người trồng và người ăn mà thành cây chủ lực. Hoài nghi chấp nhận rộng thuộc D.",
+        "B": "Phương án B — Caixia Gao không diễn đạt đúng thông tin cần ghép ở câu này. Jones cho rằng khó để thức ăn mới đủ phổ biến với người trồng và người ăn mà thành cây chủ lực. Hoài nghi chấp nhận rộng thuộc D.",
+        "C": "Phương án C — Joyce Van Eck không diễn đạt đúng thông tin cần ghép ở câu này. Jones cho rằng khó để thức ăn mới đủ phổ biến với người trồng và người ăn mà thành cây chủ lực. Hoài nghi chấp nhận rộng thuộc D.",
+        "D": "Jones cho rằng khó để thức ăn mới đủ phổ biến với người trồng và người ăn mà thành cây chủ lực. Hoài nghi chấp nhận rộng thuộc D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para15",
+          "start": 0,
+          "end": 235,
+          "quote": "This approach could boost the use of many obscure plants, says Jonathan Jones of the Sainsbury Lab in the UK. But it will be hard for new foods to grow so popular with farmers and consumers that they become new staple crops, he thinks.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam17-t2-p2-g2",
+      "explanation": "Kudla giấu loài nhóm đang nhắm tới vì người có kỹ năng có thể làm nhanh nhờ CRISPR. Việc không nên công khai hướng nghiên cứu thuộc A.",
+      "optionExplanations": {
+        "A": "Kudla giấu loài nhóm đang nhắm tới vì người có kỹ năng có thể làm nhanh nhờ CRISPR. Việc không nên công khai hướng nghiên cứu thuộc A.",
+        "B": "Phương án B — Caixia Gao không diễn đạt đúng thông tin cần ghép ở câu này. Kudla giấu loài nhóm đang nhắm tới vì người có kỹ năng có thể làm nhanh nhờ CRISPR. Việc không nên công khai hướng nghiên cứu thuộc A.",
+        "C": "Phương án C — Joyce Van Eck không diễn đạt đúng thông tin cần ghép ở câu này. Kudla giấu loài nhóm đang nhắm tới vì người có kỹ năng có thể làm nhanh nhờ CRISPR. Việc không nên công khai hướng nghiên cứu thuộc A.",
+        "D": "Phương án D — Jonathan Jones không diễn đạt đúng thông tin cần ghép ở câu này. Kudla giấu loài nhóm đang nhắm tới vì người có kỹ năng có thể làm nhanh nhờ CRISPR. Việc không nên công khai hướng nghiên cứu thuộc A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para17",
+          "start": 0,
+          "end": 184,
+          "quote": "But Kudla didn’t want to reveal which species were in his team’s sights, because CRISPR has made the process so easy. ‘Any one with the right skills could go to their lab and do this.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam17-t2-p2-g2",
+      "explanation": "Van Eck nói bước tiếp đắt vì giấy phép CRISPR và phê duyệt quy định. Chi phí giới hạn tiếp tục thuần hóa quả hoang thuộc C.",
+      "optionExplanations": {
+        "A": "Phương án A — Jorg Kudla không diễn đạt đúng thông tin cần ghép ở câu này. Van Eck nói bước tiếp đắt vì giấy phép CRISPR và phê duyệt quy định. Chi phí giới hạn tiếp tục thuần hóa quả hoang thuộc C.",
+        "B": "Phương án B — Caixia Gao không diễn đạt đúng thông tin cần ghép ở câu này. Van Eck nói bước tiếp đắt vì giấy phép CRISPR và phê duyệt quy định. Chi phí giới hạn tiếp tục thuần hóa quả hoang thuộc C.",
+        "C": "Van Eck nói bước tiếp đắt vì giấy phép CRISPR và phê duyệt quy định. Chi phí giới hạn tiếp tục thuần hóa quả hoang thuộc C.",
+        "D": "Phương án D — Jonathan Jones không diễn đạt đúng thông tin cần ghép ở câu này. Van Eck nói bước tiếp đắt vì giấy phép CRISPR và phê duyệt quy định. Chi phí giới hạn tiếp tục thuần hóa quả hoang thuộc C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para14",
+          "start": 381,
+          "end": 537,
+          "quote": "But she adds that taking the work further would be expensive because of the need to pay for a licence for the CRISPR technology and get regulatory approval.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam17-t2-p2-g2",
+      "explanation": "Kudla so 50.000 cây ăn được với 90% năng lượng chỉ từ 15 cây trồng. Con người dùng rất ít nguồn thực vật sẵn có: A.",
+      "optionExplanations": {
+        "A": "Kudla so 50.000 cây ăn được với 90% năng lượng chỉ từ 15 cây trồng. Con người dùng rất ít nguồn thực vật sẵn có: A.",
+        "B": "Phương án B — Caixia Gao không diễn đạt đúng thông tin cần ghép ở câu này. Kudla so 50.000 cây ăn được với 90% năng lượng chỉ từ 15 cây trồng. Con người dùng rất ít nguồn thực vật sẵn có: A.",
+        "C": "Phương án C — Joyce Van Eck không diễn đạt đúng thông tin cần ghép ở câu này. Kudla so 50.000 cây ăn được với 90% năng lượng chỉ từ 15 cây trồng. Con người dùng rất ít nguồn thực vật sẵn có: A.",
+        "D": "Phương án D — Jonathan Jones không diễn đạt đúng thông tin cần ghép ở câu này. Kudla so 50.000 cây ăn được với 90% năng lượng chỉ từ 15 cây trồng. Con người dùng rất ít nguồn thực vật sẵn có: A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para4",
+          "start": 125,
+          "end": 226,
+          "quote": "‘There are 50,000 edible plants in the world, but 90 percent of our energy comes from just 15 crops.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam17-t2-p2-g3",
+      "explanation": "Đột biến có ích đôi khi đi cùng đặc tính xấu; cà chua siêu thị mất nhiều hương vị là ví dụ. Khóa chấp nhận flavour hoặc flavor.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para7",
+          "start": 197,
+          "end": 285,
+          "quote": "For instance, the tomato strains grown for supermarkets have lost much of their flavour.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam17-t2-p2-g3",
+      "explanation": "Sửa gene FRUIT WEIGHT làm quả lớn gấp ba. Cụm three times its original cần size, không nhầm số quả trên chùm của gene khác.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para9",
+          "start": 42,
+          "end": 210,
+          "quote": "For instance, they tripled the size of fruit by editing a gene called FRUIT WEIGHT, and increased the number of tomatoes per truss by editing another called MULTIFLORA.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam17-t2-p2-g3",
+      "explanation": "Nhóm Trung Quốc tạo dòng chịu muối tốt hơn đồng thời nhiều vitamin C. Tác nhân không gây hại mạnh cho dòng đó là salt.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p2",
+          "paragraphId": "cam17-test2-p2-para12",
+          "start": 250,
+          "end": 347,
+          "quote": "They also created another strain that is more salt tolerant — and has higher levels of vitamin C.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam17-t2-p3-g1",
+      "explanation": "Đoạn đầu trình bày niềm tin phổ biến phát hiện đến từ thiên tài và ý tưởng bật ra hoàn chỉnh. Chức năng giới thiệu giả định thông dụng: D.",
+      "optionExplanations": {
+        "A": "Chưa bảo vệ niềm tin này; tác giả sẽ phản biện.",
+        "B": "Không so hai hệ niềm tin độc lập.",
+        "C": "Phản bác bắt đầu đoạn sau, đoạn đầu chỉ phác quan niệm.",
+        "D": "Popularly believed và conventional wisdom chỉ giả định quen thuộc."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para2",
+          "start": 0,
+          "end": 509,
+          "quote": "Scientific discovery is popularly believed to result from the sheer genius of such intellectual stars as naturalist Charles Darwin and theoretical physicist Albert Einstein. Our view of such unique contributions to science often disregards the person’s prior experience and the efforts of their lesser-known predecessors. Conventional wisdom also places great weight on insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone’s head — fully formed and functional.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam17-t2-p3-g1",
+      "explanation": "Tác giả thừa nhận có phần đúng nhưng nói quan niệm đó chủ yếu xuyên tạc bản chất khám phá. Đây là phê phán một ý kiến: A.",
+      "optionExplanations": {
+        "A": "Misrepresents the real nature là đánh giá phản biện trực tiếp.",
+        "B": "Chưa đưa chứng cứ để biện minh một lập trường trong đoạn ngắn này.",
+        "C": "Cách tiếp cận thử-sai được giải thích ở đoạn tiếp.",
+        "D": "Không củng cố quan niệm thiên tài mà vừa giới thiệu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para3",
+          "start": 0,
+          "end": 221,
+          "quote": "There may be some limited truth to this view. However, we believe that it largely misrepresents the real nature of scientific discovery, as well as that of creativity and innovation in many other realms of human endeavor.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam17-t2-p3-g1",
+      "explanation": "Tác giả gác riêng Darwin và Einstein, công nhận đóng góp lớn rồi nói đổi mới thường là tích lũy thử-sai. Họ được xử lý như ngoại lệ: A.",
+      "optionExplanations": {
+        "A": "Setting aside such greats tách họ khỏi quy luật chung đang đề xuất.",
+        "B": "Không phân tích cụ thể phương pháp làm việc của hai người bị hiểu sai.",
+        "C": "Không kêu gọi mọi người noi hình mẫu họ.",
+        "D": "Đóng góp đã được duly celebrated, không nói cần công nhận hơn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para4",
+          "start": 0,
+          "end": 427,
+          "quote": "Setting aside such greats as Darwin and Einstein — whose monumental contributions are duly celebrated — we suggest that innovation is more a process of trial and error, where two steps forward may sometimes come with one step back, as well as one or more steps to the right or left. This evolutionary view of human innovation undermines the notion of creative genius and recognizes the cumulative nature of scientific progress.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam17-t2-p3-g1",
+      "explanation": "Một ý tưởng cấu trúc nguyên tử của Nicholson, dù lý thuyết khác sai, là điểm xuất phát mô hình Bohr. Ý tưởng làm nền cho đột phá người khác: C.",
+      "optionExplanations": {
+        "A": "Ông được giới thiệu unheralded, không có kết luận danh tiếng lớn.",
+        "B": "Không kể hiểu trọn ý tưởng muộn hơn như ý chính.",
+        "C": "Bohr jumped off ... idea nêu vai trò nền tảng.",
+        "D": "Không mô tả phản ứng hoài nghi ban đầu của cộng đồng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para5",
+          "start": 606,
+          "end": 757,
+          "quote": "Niels Bohr, the Nobel prize-winning father of modern atomic theory, jumped off from this interesting idea to conceive his now-famous model of the atom.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam17-t2-p3-g1",
+      "explanation": "Westrope chỉnh bàn đạp vì chấn thương không gập gối được, tình cờ có lợi tốc độ; không do nghiên cứu tài tình. Điểm đáng chú ý là nguyên nhân đơn giản: A.",
+      "optionExplanations": {
+        "A": "Chấn thương và nhu cầu tư thế tạo cải tiến tình cờ.",
+        "B": "Lan rộng nhanh là hệ quả, không phải ý chính giải thích nguồn phát minh.",
+        "C": "Đoạn hỏi rồi phủ định việc nghiên cứu hệ thống.",
+        "D": "Tác giả dùng ví dụ bác cách giải thích thiên tài thiết kế."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para7",
+          "start": 0,
+          "end": 972,
+          "quote": "Support for this evolutionary view of behavioral innovation comes from many domains. Consider one example of an influential innovation in US horseracing. The so-called ‘acey-deucy’ stirrup placement, in which the rider’s foot in his left stirrup is placed as much as 25 centimeters lower than the right, is believed to confer important speed advantages when turning on oval tracks. It was developed by a relatively unknown jockey named Jackie Westrope. Had Westrope conducted methodical investigations or examined extensive film records in a shrewd plan to outrun his rivals? Had he foreseen the speed advantage that would be conferred by riding acey-deucy? No. He suffered a leg injury, which left him unable to fully bend his left knee. His modification just happened to coincide with enhanced left-hand turning performance. This led to the rapid and widespread adoption of riding acey-deucy by many riders, a racing style which continues in today’s thoroughbred racing.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam17-t2-p3-g2",
+      "explanation": "Gọi insight, creativity, genius chỉ dán nhãn chứ chưa giải thích đổi mới. Nhận định việc phong thiên tài giúp hiểu quá trình trái quan điểm: NO.",
+      "optionExplanations": {
+        "NO": "Gọi insight, creativity, genius chỉ dán nhãn chứ chưa giải thích đổi mới. Nhận định việc phong thiên tài giúp hiểu quá trình trái quan điểm: NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Gọi insight, creativity, genius chỉ dán nhãn chứ chưa giải thích đổi mới. Nhận định việc phong thiên tài giúp hiểu quá trình trái quan điểm: NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Gọi insight, creativity, genius chỉ dán nhãn chứ chưa giải thích đổi mới. Nhận định việc phong thiên tài giúp hiểu quá trình trái quan điểm: NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para9",
+          "start": 317,
+          "end": 399,
+          "quote": "These notions merely label rather than explain the evolution of human innovations.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam17-t2-p3-g2",
+      "explanation": "Bài cho tác giả, năm và nội dung Law of Effect, không nêu lúc đó giới tâm lý cùng tìm nguyên nhân khoa học của sáng tạo.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài cho tác giả, năm và nội dung Law of Effect, không nêu lúc đó giới tâm lý cùng tìm nguyên nhân khoa học của sáng tạo.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Bài cho tác giả, năm và nội dung Law of Effect, không nêu lúc đó giới tâm lý cùng tìm nguyên nhân khoa học của sáng tạo.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Bài cho tác giả, năm và nội dung Law of Effect, không nêu lúc đó giới tâm lý cùng tìm nguyên nhân khoa học của sáng tạo."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para10",
+          "start": 0,
+          "end": 482,
+          "quote": "The Law of Effect was advanced by psychologist Edward Thorndike in 1898, some 40 years after Charles Darwin published his groundbreaking work on biological evolution, On the Origin of Species. This simple law holds that organisms tend to repeat successful behaviors and to refrain from performing unsuccessful ones. Just like Darwin’s Law of Natural Selection, the Law of Effect involves an entirely mechanical process of variation and selection, without any end objective in sight.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Bối cảnh mục tiêu nghiên cứu chung của giới tâm lý khi luật ra đời."
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam17-t2-p3-g2",
+      "explanation": "Law of Effect được mô tả biến thiên và chọn lọc cơ học không có mục tiêu cuối định trước. Nhận định không có hoạch định phù hợp cách bài trình bày: YES.",
+      "optionExplanations": {
+        "YES": "Law of Effect được mô tả biến thiên và chọn lọc cơ học không có mục tiêu cuối định trước. Nhận định không có hoạch định phù hợp cách bài trình bày: YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Law of Effect được mô tả biến thiên và chọn lọc cơ học không có mục tiêu cuối định trước. Nhận định không có hoạch định phù hợp cách bài trình bày: YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Law of Effect được mô tả biến thiên và chọn lọc cơ học không có mục tiêu cuối định trước. Nhận định không có hoạch định phù hợp cách bài trình bày: YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para10",
+          "start": 316,
+          "end": 482,
+          "quote": "Just like Darwin’s Law of Natural Selection, the Law of Effect involves an entirely mechanical process of variation and selection, without any end objective in sight.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam17-t2-p3-g2",
+      "explanation": "Nguồn nguyên liệu ý tưởng mới mà Law of Effect tác động còn chưa rõ và cần nghiên cứu thêm. Nói luật giải thích rõ nguồn ý tưởng là NO.",
+      "optionExplanations": {
+        "NO": "Nguồn nguyên liệu ý tưởng mới mà Law of Effect tác động còn chưa rõ và cần nghiên cứu thêm. Nói luật giải thích rõ nguồn ý tưởng là NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Nguồn nguyên liệu ý tưởng mới mà Law of Effect tác động còn chưa rõ và cần nghiên cứu thêm. Nói luật giải thích rõ nguồn ý tưởng là NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Nguồn nguyên liệu ý tưởng mới mà Law of Effect tác động còn chưa rõ và cần nghiên cứu thêm. Nói luật giải thích rõ nguồn ý tưởng là NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para11",
+          "start": 70,
+          "end": 260,
+          "quote": "In particular, the provenance of the raw material on which the Law of Effect operates is not as clearly known as that of the genetic mutations on which the Law of Natural Selection operates.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam17-t2-p3-g2",
+      "explanation": "Tác giả kêu gọi từ bỏ niềm tin thiết kế thông minh và thiên tài, không cung cấp xu hướng bao nhiêu nhà khoa học đã từ bỏ.",
+      "optionExplanations": {
+        "NOT GIVEN": "Tác giả kêu gọi từ bỏ niềm tin thiết kế thông minh và thiên tài, không cung cấp xu hướng bao nhiêu nhà khoa học đã từ bỏ.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Tác giả kêu gọi từ bỏ niềm tin thiết kế thông minh và thiên tài, không cung cấp xu hướng bao nhiêu nhà khoa học đã từ bỏ.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Tác giả kêu gọi từ bỏ niềm tin thiết kế thông minh và thiên tài, không cung cấp xu hướng bao nhiêu nhà khoa học đã từ bỏ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para12",
+          "start": 0,
+          "end": 159,
+          "quote": "The time seems right for abandoning the naive notions of intelligent design and genius, and for scientifically exploring the true origins of creative behavior.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Nhiều nhà khoa học hiện có thực sự chuyển khỏi quan niệm thiên tài hay không."
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam17-t2-p3-g3",
+      "explanation": "Quan niệm truyền thống là một trí tuệ lớn đột ngột nảy ý hoàn chỉnh. Sudden inspiration tương ứng F.",
+      "optionExplanations": {
+        "A": "Phương án A — invention không diễn đạt đúng thông tin cần ghép ở câu này. Quan niệm truyền thống là một trí tuệ lớn đột ngột nảy ý hoàn chỉnh. Sudden inspiration tương ứng F.",
+        "B": "Phương án B — goals không diễn đạt đúng thông tin cần ghép ở câu này. Quan niệm truyền thống là một trí tuệ lớn đột ngột nảy ý hoàn chỉnh. Sudden inspiration tương ứng F.",
+        "C": "Phương án C — compromise không diễn đạt đúng thông tin cần ghép ở câu này. Quan niệm truyền thống là một trí tuệ lớn đột ngột nảy ý hoàn chỉnh. Sudden inspiration tương ứng F.",
+        "D": "Phương án D — mistakes không diễn đạt đúng thông tin cần ghép ở câu này. Quan niệm truyền thống là một trí tuệ lớn đột ngột nảy ý hoàn chỉnh. Sudden inspiration tương ứng F.",
+        "E": "Phương án E — luck không diễn đạt đúng thông tin cần ghép ở câu này. Quan niệm truyền thống là một trí tuệ lớn đột ngột nảy ý hoàn chỉnh. Sudden inspiration tương ứng F.",
+        "F": "Quan niệm truyền thống là một trí tuệ lớn đột ngột nảy ý hoàn chỉnh. Sudden inspiration tương ứng F.",
+        "G": "Phương án G — experiments không diễn đạt đúng thông tin cần ghép ở câu này. Quan niệm truyền thống là một trí tuệ lớn đột ngột nảy ý hoàn chỉnh. Sudden inspiration tương ứng F."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para2",
+          "start": 322,
+          "end": 509,
+          "quote": "Conventional wisdom also places great weight on insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone’s head — fully formed and functional.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam17-t2-p3-g3",
+      "explanation": "Nicholson tin proto-elements tồn tại nhưng thực ra không có; từ sai lầm ấy vẫn nảy ý có ích cho Bohr. Tóm tắt cần D. mistakes.",
+      "optionExplanations": {
+        "A": "Phương án A — invention không diễn đạt đúng thông tin cần ghép ở câu này. Nicholson tin proto-elements tồn tại nhưng thực ra không có; từ sai lầm ấy vẫn nảy ý có ích cho Bohr. Tóm tắt cần D. mistakes.",
+        "B": "Phương án B — goals không diễn đạt đúng thông tin cần ghép ở câu này. Nicholson tin proto-elements tồn tại nhưng thực ra không có; từ sai lầm ấy vẫn nảy ý có ích cho Bohr. Tóm tắt cần D. mistakes.",
+        "C": "Phương án C — compromise không diễn đạt đúng thông tin cần ghép ở câu này. Nicholson tin proto-elements tồn tại nhưng thực ra không có; từ sai lầm ấy vẫn nảy ý có ích cho Bohr. Tóm tắt cần D. mistakes.",
+        "D": "Nicholson tin proto-elements tồn tại nhưng thực ra không có; từ sai lầm ấy vẫn nảy ý có ích cho Bohr. Tóm tắt cần D. mistakes.",
+        "E": "Phương án E — luck không diễn đạt đúng thông tin cần ghép ở câu này. Nicholson tin proto-elements tồn tại nhưng thực ra không có; từ sai lầm ấy vẫn nảy ý có ích cho Bohr. Tóm tắt cần D. mistakes.",
+        "F": "Phương án F — inspiration không diễn đạt đúng thông tin cần ghép ở câu này. Nicholson tin proto-elements tồn tại nhưng thực ra không có; từ sai lầm ấy vẫn nảy ý có ích cho Bohr. Tóm tắt cần D. mistakes.",
+        "G": "Phương án G — experiments không diễn đạt đúng thông tin cần ghép ở câu này. Nicholson tin proto-elements tồn tại nhưng thực ra không có; từ sai lầm ấy vẫn nảy ý có ích cho Bohr. Tóm tắt cần D. mistakes."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para5",
+          "start": 326,
+          "end": 475,
+          "quote": "These successes are all the more noteworthy given the fact that Nicholson was wrong about the presence of proto-elements: they do not actually exist.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam17-t2-p3-g3",
+      "explanation": "Hai nhu cầu riêng về keo và đánh dấu sách tình cờ gặp nhau tạo Post-It. Happy accident tương đương E. luck.",
+      "optionExplanations": {
+        "A": "Phương án A — invention không diễn đạt đúng thông tin cần ghép ở câu này. Hai nhu cầu riêng về keo và đánh dấu sách tình cờ gặp nhau tạo Post-It. Happy accident tương đương E. luck.",
+        "B": "Phương án B — goals không diễn đạt đúng thông tin cần ghép ở câu này. Hai nhu cầu riêng về keo và đánh dấu sách tình cờ gặp nhau tạo Post-It. Happy accident tương đương E. luck.",
+        "C": "Phương án C — compromise không diễn đạt đúng thông tin cần ghép ở câu này. Hai nhu cầu riêng về keo và đánh dấu sách tình cờ gặp nhau tạo Post-It. Happy accident tương đương E. luck.",
+        "D": "Phương án D — mistakes không diễn đạt đúng thông tin cần ghép ở câu này. Hai nhu cầu riêng về keo và đánh dấu sách tình cờ gặp nhau tạo Post-It. Happy accident tương đương E. luck.",
+        "E": "Hai nhu cầu riêng về keo và đánh dấu sách tình cờ gặp nhau tạo Post-It. Happy accident tương đương E. luck.",
+        "F": "Phương án F — inspiration không diễn đạt đúng thông tin cần ghép ở câu này. Hai nhu cầu riêng về keo và đánh dấu sách tình cờ gặp nhau tạo Post-It. Happy accident tương đương E. luck.",
+        "G": "Phương án G — experiments không diễn đạt đúng thông tin cần ghép ở câu này. Hai nhu cầu riêng về keo và đánh dấu sách tình cờ gặp nhau tạo Post-It. Happy accident tương đương E. luck."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para8",
+          "start": 0,
+          "end": 130,
+          "quote": "Plenty of other stories show that fresh advances can arise from error, misadventure, and also pure serendipity — a happy accident.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam17-t2-p3-g3",
+      "explanation": "Cả chọn lọc tự nhiên và Law of Effect là biến thiên–chọn lọc không đích cuối định trước. Clear goals là B, không phải experiments.",
+      "optionExplanations": {
+        "A": "Phương án A — invention không diễn đạt đúng thông tin cần ghép ở câu này. Cả chọn lọc tự nhiên và Law of Effect là biến thiên–chọn lọc không đích cuối định trước. Clear goals là B, không phải experiments.",
+        "B": "Cả chọn lọc tự nhiên và Law of Effect là biến thiên–chọn lọc không đích cuối định trước. Clear goals là B, không phải experiments.",
+        "C": "Phương án C — compromise không diễn đạt đúng thông tin cần ghép ở câu này. Cả chọn lọc tự nhiên và Law of Effect là biến thiên–chọn lọc không đích cuối định trước. Clear goals là B, không phải experiments.",
+        "D": "Phương án D — mistakes không diễn đạt đúng thông tin cần ghép ở câu này. Cả chọn lọc tự nhiên và Law of Effect là biến thiên–chọn lọc không đích cuối định trước. Clear goals là B, không phải experiments.",
+        "E": "Phương án E — luck không diễn đạt đúng thông tin cần ghép ở câu này. Cả chọn lọc tự nhiên và Law of Effect là biến thiên–chọn lọc không đích cuối định trước. Clear goals là B, không phải experiments.",
+        "F": "Phương án F — inspiration không diễn đạt đúng thông tin cần ghép ở câu này. Cả chọn lọc tự nhiên và Law of Effect là biến thiên–chọn lọc không đích cuối định trước. Clear goals là B, không phải experiments.",
+        "G": "Phương án G — experiments không diễn đạt đúng thông tin cần ghép ở câu này. Cả chọn lọc tự nhiên và Law of Effect là biến thiên–chọn lọc không đích cuối định trước. Clear goals là B, không phải experiments."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam17-test2-p3",
+          "paragraphId": "cam17-test2-p3-para10",
+          "start": 316,
+          "end": 482,
+          "quote": "Just like Darwin’s Law of Natural Selection, the Law of Effect involves an entirely mechanical process of variation and selection, without any end objective in sight.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

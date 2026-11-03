@@ -1,0 +1,854 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam13-test2",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "3b6416efe72b514b8cdc71106b8515136388154a1e12984bb79177c8f4ad278c",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam13-t2-p1-g1",
+      "explanation": "Trong Kinh Thánh, quế được trộn với dầu để xức lên người. Chất dùng cùng quế là oils; giữ số nhiều trong nguồn.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para1",
+          "start": 144,
+          "end": 369,
+          "quote": "It was known in biblical times, and is mentioned in several books of the Bible, both as an ingredient that was mixed with oils for anointing people's bodies, and also as a token indicating friendship among lovers and friends.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam13-t2-p1-g1",
+      "explanation": "Quế còn là vật biểu thị tình bạn giữa người thân yêu. Ý show tương ứng indicating; danh từ cần điền là friendship.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para1",
+          "start": 144,
+          "end": 369,
+          "quote": "It was known in biblical times, and is mentioned in several books of the Bible, both as an ingredient that was mixed with oils for anointing people's bodies, and also as a token indicating friendship among lovers and friends.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam13-t2-p1-g1",
+      "explanation": "Người La Mã đốt quế tạo mùi dễ chịu trong tang lễ. Sự kiện được hỏi sau at là funerals.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para1",
+          "start": 370,
+          "end": 457,
+          "quote": "In ancient Rome, mourners attending funerals burnt cinnamon to create a pleasant scent.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam13-t2-p1-g1",
+      "explanation": "Đĩa gia vị tại tiệc thể hiện chủ nhà có của cải để mua hàng đắt tiền. Từ chỉ điều quế biểu thị là wealth.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para1",
+          "start": 757,
+          "end": 886,
+          "quote": "At a banquet, a host would offer guests a plate with various spices piled upon it as a sign of the wealth at his or her disposal.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam13-t2-p1-g1",
+      "explanation": "Bài nêu chứng khó tiêu như ví dụ bệnh mà người xưa tin quế chữa được. Tên bệnh trong chỗ trống là indigestion.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para1",
+          "start": 887,
+          "end": 1001,
+          "quote": "Cinnamon was also reported to have health benefits, and was thought to cure various ailments, such as indigestion.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam13-t2-p1-g1",
+      "explanation": "Thương nhân lấy quế từ India, nơi cây được trồng. Đây là điểm xuất phát của tuyến thương mại, không phải Alexandria hoặc Venice.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 347,
+          "end": 445,
+          "quote": "They took it from India, where it was grown, on camels via an overland route to the Mediterranean.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam13-t2-p1-g1",
+      "explanation": "Chặng đường bộ tới Địa Trung Hải sử dụng lạc đà. Sau merchants used cần phương tiện camels.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 347,
+          "end": 445,
+          "quote": "They took it from India, where it was grown, on camels via an overland route to the Mediterranean.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam13-t2-p1-g1",
+      "explanation": "Chuyến đường bộ kết thúc tại Alexandria, nơi thương nhân châu Âu đến bằng tàu để mua. Đây là điểm đến ở Địa Trung Hải.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 446,
+          "end": 495,
+          "quote": "Their journey ended when they reached Alexandria.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam13-t2-p1-g1",
+      "explanation": "Sau mua tại Alexandria, thương nhân châu Âu đưa quế về Venice rồi bán khắp châu Âu. Thành phố phân phối được hỏi là Venice.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 496,
+          "end": 595,
+          "quote": "European traders sailed there to purchase their supply of cinnamon, then brought it back to Venice.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam13-t2-p1-g2",
+      "explanation": "Bồ Đào Nha tới cuối thế kỷ 15, nắm độc quyền và chỉ bị Hà Lan phá vỡ năm 1640. Như vậy quyền kiểm soát kéo dài suốt thế kỷ 16: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Bồ Đào Nha tới cuối thế kỷ 15, nắm độc quyền và chỉ bị Hà Lan phá vỡ năm 1640. Như vậy quyền kiểm soát kéo dài suốt thế kỷ 16: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Bồ Đào Nha tới cuối thế kỷ 15, nắm độc quyền và chỉ bị Hà Lan phá vỡ năm 1640. Như vậy quyền kiểm soát kéo dài suốt thế kỷ 16: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Bồ Đào Nha tới cuối thế kỷ 15, nắm độc quyền và chỉ bị Hà Lan phá vỡ năm 1640. Như vậy quyền kiểm soát kéo dài suốt thế kỷ 16: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para3",
+          "start": 0,
+          "end": 164,
+          "quote": "Seeking the high profits promised by the cinnamon market, Portuguese traders arrived on the island of Ceylon in the Indian Ocean toward the end of the 15th century.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para5",
+          "start": 341,
+          "end": 446,
+          "quote": "By 1640, the Dutch broke the 150-year Portuguese monopoly when they overran and occupied their factories.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam13-t2-p1-g2",
+      "explanation": "Hà Lan tới đầu thế kỷ 17 nhưng đến 1640 mới phá độc quyền, 1658 mới đuổi hẳn Bồ Đào Nha. Không giành quyền ngay khi đến: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Hà Lan tới đầu thế kỷ 17 nhưng đến 1640 mới phá độc quyền, 1658 mới đuổi hẳn Bồ Đào Nha. Không giành quyền ngay khi đến: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Hà Lan tới đầu thế kỷ 17 nhưng đến 1640 mới phá độc quyền, 1658 mới đuổi hẳn Bồ Đào Nha. Không giành quyền ngay khi đến: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Hà Lan tới đầu thế kỷ 17 nhưng đến 1640 mới phá độc quyền, 1658 mới đuổi hẳn Bồ Đào Nha. Không giành quyền ngay khi đến: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para5",
+          "start": 0,
+          "end": 169,
+          "quote": "When the Dutch arrived off the coast of southern Asia at the very beginning of the 17th century, they set their sights on displacing the Portuguese as kings of cinnamon.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para5",
+          "start": 447,
+          "end": 574,
+          "quote": "By 1658, they had permanently expelled the Portuguese from the island, thereby gaining control of the lucrative cinnamon trade.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam13-t2-p1-g2",
+      "explanation": "Cây trồng được bổ sung để bù số cây hoang dã cạn kiệt. Bài không so sánh năng suất mỗi loại cây, nên NOT GIVEN.",
+      "optionExplanations": {
+        "NOT GIVEN": "Cây trồng được bổ sung để bù số cây hoang dã cạn kiệt. Bài không so sánh năng suất mỗi loại cây, nên NOT GIVEN.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Cây trồng được bổ sung để bù số cây hoang dã cạn kiệt. Bài không so sánh năng suất mỗi loại cây, nên NOT GIVEN.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Cây trồng được bổ sung để bù số cây hoang dã cạn kiệt. Bài không so sánh năng suất mỗi loại cây, nên NOT GIVEN."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para6",
+          "start": 418,
+          "end": 552,
+          "quote": "Eventually, the Dutch began cultivating their own cinnamon trees to supplement the diminishing number of wild trees available for use.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Lượng quế cây Hà Lan trồng tạo ra so với cây hoang dã."
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam13-t2-p1-g2",
+      "explanation": "Thương mại gia vị giảm tiềm năng kinh tế rồi bị cà phê, trà, chocolate và đường thay thế. Điều này trái nhận định giữ nguyên tầm quan trọng: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Thương mại gia vị giảm tiềm năng kinh tế rồi bị cà phê, trà, chocolate và đường thay thế. Điều này trái nhận định giữ nguyên tầm quan trọng: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Thương mại gia vị giảm tiềm năng kinh tế rồi bị cà phê, trà, chocolate và đường thay thế. Điều này trái nhận định giữ nguyên tầm quan trọng: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Thương mại gia vị giảm tiềm năng kinh tế rồi bị cà phê, trà, chocolate và đường thay thế. Điều này trái nhận định giữ nguyên tầm quan trọng: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p1",
+          "paragraphId": "p1-para7",
+          "start": 409,
+          "end": 621,
+          "quote": "Not only was a monopoly of cinnamon becoming impossible, but the spice trade overall was diminishing in economic potential, and was eventually superseded by the rise of trade in coffee, tea, chocolate, and sugar.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam13-t2-p2-g1",
+      "explanation": "Đoạn B nêu oxytocin giúp hào phóng, đọc cảm xúc và tranh luận xây dựng hơn. Đây là nghiên cứu tác động có lợi lên con người.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu oxytocin giúp hào phóng, đọc cảm xúc và tranh luận xây dựng hơn. Đây là nghiên cứu tác động có lợi lên con người.",
+        "B": "Đoạn B nêu oxytocin giúp hào phóng, đọc cảm xúc và tranh luận xây dựng hơn. Đây là nghiên cứu tác động có lợi lên con người.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu oxytocin giúp hào phóng, đọc cảm xúc và tranh luận xây dựng hơn. Đây là nghiên cứu tác động có lợi lên con người.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu oxytocin giúp hào phóng, đọc cảm xúc và tranh luận xây dựng hơn. Đây là nghiên cứu tác động có lợi lên con người.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu oxytocin giúp hào phóng, đọc cảm xúc và tranh luận xây dựng hơn. Đây là nghiên cứu tác động có lợi lên con người.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B nêu oxytocin giúp hào phóng, đọc cảm xúc và tranh luận xây dựng hơn. Đây là nghiên cứu tác động có lợi lên con người."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 603,
+          "end": 828,
+          "quote": "‘Now, everyone is interested.’ These follow-up studies have shown that after a sniff of the hormone, people become more charitable, better at reading emotions on others’ faces and at communicating constructively in arguments.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam13-t2-p2-g1",
+      "explanation": "Đoạn F giải thích hormone cổ xưa đảm nhiệm nhiều chức năng; tư duy bậc cao, cá nhân và bối cảnh làm kết quả thay đổi. Đây là lý do tác động phức tạp.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F giải thích hormone cổ xưa đảm nhiệm nhiều chức năng; tư duy bậc cao, cá nhân và bối cảnh làm kết quả thay đổi. Đây là lý do tác động phức tạp.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F giải thích hormone cổ xưa đảm nhiệm nhiều chức năng; tư duy bậc cao, cá nhân và bối cảnh làm kết quả thay đổi. Đây là lý do tác động phức tạp.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F giải thích hormone cổ xưa đảm nhiệm nhiều chức năng; tư duy bậc cao, cá nhân và bối cảnh làm kết quả thay đổi. Đây là lý do tác động phức tạp.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F giải thích hormone cổ xưa đảm nhiệm nhiều chức năng; tư duy bậc cao, cá nhân và bối cảnh làm kết quả thay đổi. Đây là lý do tác động phức tạp.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F giải thích hormone cổ xưa đảm nhiệm nhiều chức năng; tư duy bậc cao, cá nhân và bối cảnh làm kết quả thay đổi. Đây là lý do tác động phức tạp.",
+        "F": "Đoạn F giải thích hormone cổ xưa đảm nhiệm nhiều chức năng; tư duy bậc cao, cá nhân và bối cảnh làm kết quả thay đổi. Đây là lý do tác động phức tạp."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para7",
+          "start": 209,
+          "end": 364,
+          "quote": "‘It's a very simple and ancient molecule that has been co-opted for many different functions,’ says Sue Carter at the University of Illinois, Chicago, USA.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para7",
+          "start": 501,
+          "end": 719,
+          "quote": "‘Oxytocin probably does some very basic things, but once you add our higher-order thinking and social situations, these basic processes could manifest in different ways depending on individual differences and context.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam13-t2-p2-g1",
+      "explanation": "Heinrichs nhớ lại tám năm lĩnh vực còn vắng người nghiên cứu rồi mới thu hút mọi người. Giai đoạn ít chú ý khoa học nằm ở B.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Heinrichs nhớ lại tám năm lĩnh vực còn vắng người nghiên cứu rồi mới thu hút mọi người. Giai đoạn ít chú ý khoa học nằm ở B.",
+        "B": "Heinrichs nhớ lại tám năm lĩnh vực còn vắng người nghiên cứu rồi mới thu hút mọi người. Giai đoạn ít chú ý khoa học nằm ở B.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Heinrichs nhớ lại tám năm lĩnh vực còn vắng người nghiên cứu rồi mới thu hút mọi người. Giai đoạn ít chú ý khoa học nằm ở B.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Heinrichs nhớ lại tám năm lĩnh vực còn vắng người nghiên cứu rồi mới thu hút mọi người. Giai đoạn ít chú ý khoa học nằm ở B.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Heinrichs nhớ lại tám năm lĩnh vực còn vắng người nghiên cứu rồi mới thu hút mọi người. Giai đoạn ít chú ý khoa học nằm ở B.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Heinrichs nhớ lại tám năm lĩnh vực còn vắng người nghiên cứu rồi mới thu hút mọi người. Giai đoạn ít chú ý khoa học nằm ở B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 534,
+          "end": 602,
+          "quote": "‘For eight years, it was quite a lonesome field,’ Heinrichs recalls.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam13-t2-p2-g1",
+      "explanation": "Đoạn E nói trước đây giới nghiên cứu bỏ qua kết quả chỉ có hiệu lực ở một số người hoặc hoàn cảnh. Đây là việc không để ý một phần dữ liệu.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nói trước đây giới nghiên cứu bỏ qua kết quả chỉ có hiệu lực ở một số người hoặc hoàn cảnh. Đây là việc không để ý một phần dữ liệu.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nói trước đây giới nghiên cứu bỏ qua kết quả chỉ có hiệu lực ở một số người hoặc hoàn cảnh. Đây là việc không để ý một phần dữ liệu.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nói trước đây giới nghiên cứu bỏ qua kết quả chỉ có hiệu lực ở một số người hoặc hoàn cảnh. Đây là việc không để ý một phần dữ liệu.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nói trước đây giới nghiên cứu bỏ qua kết quả chỉ có hiệu lực ở một số người hoặc hoàn cảnh. Đây là việc không để ý một phần dữ liệu.",
+        "E": "Đoạn E nói trước đây giới nghiên cứu bỏ qua kết quả chỉ có hiệu lực ở một số người hoặc hoàn cảnh. Đây là việc không để ý một phần dữ liệu.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E nói trước đây giới nghiên cứu bỏ qua kết quả chỉ có hiệu lực ở một số người hoặc hoàn cảnh. Đây là việc không để ý một phần dữ liệu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para6",
+          "start": 206,
+          "end": 361,
+          "quote": "Where once researchers took no notice of such findings, now a more nuanced understanding of oxytocin’s effects is propelling investigations down new lines.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam13-t2-p2-g2",
+      "explanation": "Trong thí nghiệm Heinrichs, người dùng hormone đầu tư nhiều tiền hơn với người lạ không bảo đảm trung thực. Đó là tăng tin tưởng, ghép A.",
+      "optionExplanations": {
+        "A": "Trong thí nghiệm Heinrichs, người dùng hormone đầu tư nhiều tiền hơn với người lạ không bảo đảm trung thực. Đó là tăng tin tưởng, ghép A.",
+        "B": "Phương án B — Simone Shamay-Tsoory không diễn đạt đúng thông tin cần ghép ở câu này. Trong thí nghiệm Heinrichs, người dùng hormone đầu tư nhiều tiền hơn với người lạ không bảo đảm trung thực. Đó là tăng tin tưởng, ghép A.",
+        "C": "Phương án C — Jennifer Bartz không diễn đạt đúng thông tin cần ghép ở câu này. Trong thí nghiệm Heinrichs, người dùng hormone đầu tư nhiều tiền hơn với người lạ không bảo đảm trung thực. Đó là tăng tin tưởng, ghép A.",
+        "D": "Phương án D — Carolyn DeClerck không diễn đạt đúng thông tin cần ghép ở câu này. Trong thí nghiệm Heinrichs, người dùng hormone đầu tư nhiều tiền hơn với người lạ không bảo đảm trung thực. Đó là tăng tin tưởng, ghép A.",
+        "E": "Phương án E — Carsten De Dreu không diễn đạt đúng thông tin cần ghép ở câu này. Trong thí nghiệm Heinrichs, người dùng hormone đầu tư nhiều tiền hơn với người lạ không bảo đảm trung thực. Đó là tăng tin tưởng, ghép A.",
+        "F": "Phương án F — Sue Carter không diễn đạt đúng thông tin cần ghép ở câu này. Trong thí nghiệm Heinrichs, người dùng hormone đầu tư nhiều tiền hơn với người lạ không bảo đảm trung thực. Đó là tăng tin tưởng, ghép A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 296,
+          "end": 445,
+          "quote": "The team found that participants who had sniffed oxytocin via a nasal spray beforehand invested more money than those who received a placebo instead.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam13-t2-p2-g2",
+      "explanation": "Shamay-Tsoory phát hiện người hít hormone ghen tị hơn khi đối thủ thắng trong trò chơi cạnh tranh. Jealousy tương đương envy, nên chọn B.",
+      "optionExplanations": {
+        "A": "Phương án A — Markus Heinrichs không diễn đạt đúng thông tin cần ghép ở câu này. Shamay-Tsoory phát hiện người hít hormone ghen tị hơn khi đối thủ thắng trong trò chơi cạnh tranh. Jealousy tương đương envy, nên chọn B.",
+        "B": "Shamay-Tsoory phát hiện người hít hormone ghen tị hơn khi đối thủ thắng trong trò chơi cạnh tranh. Jealousy tương đương envy, nên chọn B.",
+        "C": "Phương án C — Jennifer Bartz không diễn đạt đúng thông tin cần ghép ở câu này. Shamay-Tsoory phát hiện người hít hormone ghen tị hơn khi đối thủ thắng trong trò chơi cạnh tranh. Jealousy tương đương envy, nên chọn B.",
+        "D": "Phương án D — Carolyn DeClerck không diễn đạt đúng thông tin cần ghép ở câu này. Shamay-Tsoory phát hiện người hít hormone ghen tị hơn khi đối thủ thắng trong trò chơi cạnh tranh. Jealousy tương đương envy, nên chọn B.",
+        "E": "Phương án E — Carsten De Dreu không diễn đạt đúng thông tin cần ghép ở câu này. Shamay-Tsoory phát hiện người hít hormone ghen tị hơn khi đối thủ thắng trong trò chơi cạnh tranh. Jealousy tương đương envy, nên chọn B.",
+        "F": "Phương án F — Sue Carter không diễn đạt đúng thông tin cần ghép ở câu này. Shamay-Tsoory phát hiện người hít hormone ghen tị hơn khi đối thủ thắng trong trò chơi cạnh tranh. Jealousy tương đương envy, nên chọn B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para4",
+          "start": 63,
+          "end": 290,
+          "quote": "Simone Shamay-Tsoory at the University of Haifa, Israel, found that when volunteers played a competitive game, those who inhaled the hormone showed more pleasure when they beat other players, and felt more envy when others won.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam13-t2-p2-g2",
+      "explanation": "Bartz thấy hormone chỉ cải thiện đọc cảm xúc ở người vốn kém giao tiếp và giảm hợp tác ở người lo âu. Tác động phụ thuộc loại người: C.",
+      "optionExplanations": {
+        "A": "Phương án A — Markus Heinrichs không diễn đạt đúng thông tin cần ghép ở câu này. Bartz thấy hormone chỉ cải thiện đọc cảm xúc ở người vốn kém giao tiếp và giảm hợp tác ở người lo âu. Tác động phụ thuộc loại người: C.",
+        "B": "Phương án B — Simone Shamay-Tsoory không diễn đạt đúng thông tin cần ghép ở câu này. Bartz thấy hormone chỉ cải thiện đọc cảm xúc ở người vốn kém giao tiếp và giảm hợp tác ở người lo âu. Tác động phụ thuộc loại người: C.",
+        "C": "Bartz thấy hormone chỉ cải thiện đọc cảm xúc ở người vốn kém giao tiếp và giảm hợp tác ở người lo âu. Tác động phụ thuộc loại người: C.",
+        "D": "Phương án D — Carolyn DeClerck không diễn đạt đúng thông tin cần ghép ở câu này. Bartz thấy hormone chỉ cải thiện đọc cảm xúc ở người vốn kém giao tiếp và giảm hợp tác ở người lo âu. Tác động phụ thuộc loại người: C.",
+        "E": "Phương án E — Carsten De Dreu không diễn đạt đúng thông tin cần ghép ở câu này. Bartz thấy hormone chỉ cải thiện đọc cảm xúc ở người vốn kém giao tiếp và giảm hợp tác ở người lo âu. Tác động phụ thuộc loại người: C.",
+        "F": "Phương án F — Sue Carter không diễn đạt đúng thông tin cần ghép ở câu này. Bartz thấy hormone chỉ cải thiện đọc cảm xúc ở người vốn kém giao tiếp và giảm hợp tác ở người lo âu. Tác động phụ thuộc loại người: C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para4",
+          "start": 291,
+          "end": 401,
+          "quote": "What's more, administering oxytocin also has sharply contrasting outcomes depending on a person's disposition.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam13-t2-p2-g3",
+      "explanation": "Ảnh hưởng oxytocin được nhận ra đầu tiên qua nghiên cứu động vật, với chuột đồng và cừu làm ví dụ. Từ bao quát cần điền là animals.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para2",
+          "start": 80,
+          "end": 195,
+          "quote": "It was through various studies focusing on animals that scientists first became aware of the influence of oxytocin.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam13-t2-p2-g3",
+      "explanation": "Ở người, hormone được giải phóng khi phụ nữ sinh con, tăng gắn bó mẹ–bé. Điền childbirth, không phải tên hormone.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para2",
+          "start": 371,
+          "end": 468,
+          "quote": "It is also released by women in childbirth, strengthening the attachment between mother and baby.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam13-t2-p2-g3",
+      "explanation": "Thí nghiệm so sánh nhóm xịt oxytocin với nhóm nhận giả dược. Chất nhóm đối chứng nhận là placebo.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 296,
+          "end": 445,
+          "quote": "The team found that participants who had sniffed oxytocin via a nasal spray beforehand invested more money than those who received a placebo instead.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam13-t2-p2-g3",
+      "explanation": "Nghiên cứu Haifa dùng một trò chơi cạnh tranh để quan sát vui mừng và ghen tị. Giới hạn một từ yêu cầu game, không chép cả competitive game.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para4",
+          "start": 63,
+          "end": 290,
+          "quote": "Simone Shamay-Tsoory at the University of Haifa, Israel, found that when volunteers played a competitive game, those who inhaled the hormone showed more pleasure when they beat other players, and felt more envy when others won.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam13-t2-p2-g3",
+      "explanation": "Nghiên cứu Antwerp thấy người dùng hormone ít hợp tác với người hoàn toàn xa lạ. Điền strangers để chỉ đối tượng họ ít muốn giúp.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para5",
+          "start": 92,
+          "end": 296,
+          "quote": "Studies conducted by Carolyn DeClerck of the University of Antwerp, Belgium, revealed that people who had received a dose of oxytocin actually became less cooperative when dealing with complete strangers.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam13-t2-p2-g3",
+      "explanation": "Nam giới Hà Lan liên tưởng từ tích cực nhanh hơn với tên Hà Lan so với tên ngoại quốc. Danh từ được so sánh là names.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p2",
+          "paragraphId": "p2-para5",
+          "start": 297,
+          "end": 542,
+          "quote": "Meanwhile, Carsten De Dreu at the University of Amsterdam in the Netherlands discovered that volunteers given oxytocin showed favouritism: Dutch men became quicker to associate positive words with Dutch names than with foreign ones, for example.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam13-t2-p3-g1",
+      "explanation": "Các nhà quản lý nhận ra xu hướng lớn nhưng bỏ sót ảnh hưởng sâu và ít hiển nhiên lên khát vọng, thái độ, hành vi người mua. Vấn đề là chưa hiểu tác động: D.",
+      "optionExplanations": {
+        "A": "Câu đầu nói đa số nhận diện được xu hướng lớn, trái A.",
+        "B": "Không chỉ lỗi chọn theo dõi xu hướng chính; tác giả nhấn hiểu thiếu ảnh hưởng của chúng.",
+        "C": "Không có thông tin họ diễn giải sai dữ liệu nghiên cứu thị trường.",
+        "D": "Fail to recognize ... profound ways nói trực tiếp việc chưa nhận thức ảnh hưởng lên người tiêu dùng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 56,
+          "end": 330,
+          "quote": "But in the course of conducting research in a number of industries and working directly with companies, we have discovered that managers often fail to recognize the less obvious but profound ways these trends are influencing consumers’ aspirations, attitudes, and behaviors.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam13-t2-p3-g1",
+      "explanation": "Coach lo giảm giá toàn dòng sẽ làm rẻ hình ảnh xa xỉ nên tạo nhãn Poppy riêng. Mục tiêu là bảo vệ danh tiếng hàng sang: C.",
+      "optionExplanations": {
+        "A": "Coach đổi mới khác với nhiều đối thủ giảm giá.",
+        "B": "Poppy có giá thấp hơn; họ không giữ nguyên giá toàn bộ sản phẩm.",
+        "C": "Tránh cheapening the brand bảo vệ định vị xa xỉ.",
+        "D": "Họ tạo nhãn phụ chứ không đổi toàn bộ diện mạo thương hiệu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para4",
+          "start": 525,
+          "end": 586,
+          "quote": "However, that would have risked cheapening the brand’s image.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam13-t2-p3-g1",
+      "explanation": "Tesco bổ sung điểm thưởng xanh nhưng không từ bỏ bán lẻ truyền thống. Chương trình tăng giá trị mà không thay hoạt động cốt lõi: A.",
+      "optionExplanations": {
+        "A": "Not abandoned its traditional retail offerings xác nhận giữ mô hình bán lẻ.",
+        "B": "Đoạn không cho kết quả thu hút nhóm khách hàng mới.",
+        "C": "Chương trình khuyến khích hành động có kết quả cụ thể, không nêu nâng nhận thức là mục tiêu chính.",
+        "D": "Không cung cấp lịch sử chương trình tương tự trước đó."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para5",
+          "start": 613,
+          "end": 780,
+          "quote": "Tesco has not abandoned its traditional retail offerings but augmented its business with these innovations, thereby infusing its value proposition with a green streak.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam13-t2-p3-g1",
+      "explanation": "Tác giả nói thoạt nhìn việc tích hợp xu hướng tưởng không liên quan có vẻ không đáng bỏ nguồn lực. Đó là chiến lược ít lợi ích hiển nhiên: D.",
+      "optionExplanations": {
+        "A": "Không mô tả mức rủi ro cực cao của Nike.",
+        "B": "Không giới hạn khả năng áp dụng ở doanh nghiệp lớn.",
+        "C": "Không so sánh khả năng thực hiện ở quá khứ với hiện tại.",
+        "D": "At first glance ... hardly worthwhile diễn đạt sự thiếu lợi ích rõ ràng lúc đầu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para6",
+          "start": 278,
+          "end": 431,
+          "quote": "At first glance, spending resources to incorporate elements of a seemingly irrelevant trend into one’s core offerings sounds like it’s hardly worthwhile.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam13-t2-p3-g1",
+      "explanation": "ME2 thưởng điểm vận động thể chất để dùng trong trò chơi, giải quyết lo ngại ít vận động và béo phì. Khác biệt này nằm ở D.",
+      "optionExplanations": {
+        "A": "Không nói công nghệ ME2 phát triển cho ngành thể thao.",
+        "B": "Khách là trẻ muốn chơi game, không nhất thiết đã có động lực cải thiện thể lực.",
+        "C": "Màn hình và đồ họa 3D giống game khác; không phải nét mới.",
+        "D": "Trò chơi cầm tay kết hợp vận động, chống lối sống không lành mạnh."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para7",
+          "start": 669,
+          "end": 907,
+          "quote": "What set it apart was that it incorporated the traditional physical component of children’s play: it contained a pedometer, which tracked and awarded points for physical activity (walking, running, biking, skateboarding, climbing stairs).",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam13-t2-p3-g2",
+      "explanation": "iToys dùng ME2 chống liên hệ game với thiếu vận động, biến lo ngại tác hại thành điểm khác biệt sản phẩm. Chọn D, không phải Nike vốn kết hợp số hóa với giày.",
+      "optionExplanations": {
+        "A": "Phương án A — Coach không diễn đạt đúng thông tin cần ghép ở câu này. iToys dùng ME2 chống liên hệ game với thiếu vận động, biến lo ngại tác hại thành điểm khác biệt sản phẩm. Chọn D, không phải Nike vốn kết hợp số hóa với giày.",
+        "B": "Phương án B — Tesco không diễn đạt đúng thông tin cần ghép ở câu này. iToys dùng ME2 chống liên hệ game với thiếu vận động, biến lo ngại tác hại thành điểm khác biệt sản phẩm. Chọn D, không phải Nike vốn kết hợp số hóa với giày.",
+        "C": "Phương án C — Nike không diễn đạt đúng thông tin cần ghép ở câu này. iToys dùng ME2 chống liên hệ game với thiếu vận động, biến lo ngại tác hại thành điểm khác biệt sản phẩm. Chọn D, không phải Nike vốn kết hợp số hóa với giày.",
+        "D": "iToys dùng ME2 chống liên hệ game với thiếu vận động, biến lo ngại tác hại thành điểm khác biệt sản phẩm. Chọn D, không phải Nike vốn kết hợp số hóa với giày."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para7",
+          "start": 1000,
+          "end": 1169,
+          "quote": "The ME2, introduced in mid-2008, catered to kids’ huge desire to play video games while countering the negatives, such as associations with lack of exercise and obesity.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam13-t2-p3-g2",
+      "explanation": "Nike hợp tác Apple tạo Nike+, kết hợp giày với thiết bị và iPod. Đây là mở rộng sản phẩm qua hợp tác nhà sản xuất khác: C.",
+      "optionExplanations": {
+        "A": "Phương án A — Coach không diễn đạt đúng thông tin cần ghép ở câu này. Nike hợp tác Apple tạo Nike+, kết hợp giày với thiết bị và iPod. Đây là mở rộng sản phẩm qua hợp tác nhà sản xuất khác: C.",
+        "B": "Phương án B — Tesco không diễn đạt đúng thông tin cần ghép ở câu này. Nike hợp tác Apple tạo Nike+, kết hợp giày với thiết bị và iPod. Đây là mở rộng sản phẩm qua hợp tác nhà sản xuất khác: C.",
+        "C": "Nike hợp tác Apple tạo Nike+, kết hợp giày với thiết bị và iPod. Đây là mở rộng sản phẩm qua hợp tác nhà sản xuất khác: C.",
+        "D": "Phương án D — iToys không diễn đạt đúng thông tin cần ghép ở câu này. Nike hợp tác Apple tạo Nike+, kết hợp giày với thiết bị và iPod. Đây là mở rộng sản phẩm qua hợp tác nhà sản xuất khác: C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para6",
+          "start": 553,
+          "end": 756,
+          "quote": "In 2006, they teamed up with technology company Apple to launch Nike+, a digital sports kit comprising a sensor that attaches to the running shoe and a wireless receiver that connects to the user’s iPod.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam13-t2-p3-g2",
+      "explanation": "Tesco thưởng điểm đổi tiền cho tái dùng túi, tái chế và tiết kiệm năng lượng. Đó là cơ chế khuyến khích thể hiện trách nhiệm môi trường: B.",
+      "optionExplanations": {
+        "A": "Phương án A — Coach không diễn đạt đúng thông tin cần ghép ở câu này. Tesco thưởng điểm đổi tiền cho tái dùng túi, tái chế và tiết kiệm năng lượng. Đó là cơ chế khuyến khích thể hiện trách nhiệm môi trường: B.",
+        "B": "Tesco thưởng điểm đổi tiền cho tái dùng túi, tái chế và tiết kiệm năng lượng. Đó là cơ chế khuyến khích thể hiện trách nhiệm môi trường: B.",
+        "C": "Phương án C — Nike không diễn đạt đúng thông tin cần ghép ở câu này. Tesco thưởng điểm đổi tiền cho tái dùng túi, tái chế và tiết kiệm năng lượng. Đó là cơ chế khuyến khích thể hiện trách nhiệm môi trường: B.",
+        "D": "Phương án D — iToys không diễn đạt đúng thông tin cần ghép ở câu này. Tesco thưởng điểm đổi tiền cho tái dùng túi, tái chế và tiết kiệm năng lượng. Đó là cơ chế khuyến khích thể hiện trách nhiệm môi trường: B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para5",
+          "start": 527,
+          "end": 612,
+          "quote": "Like points earned on regular purchases, these green points can be redeemed for cash.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam13-t2-p3-g2",
+      "explanation": "Nghiên cứu khách hàng Coach thấy họ muốn đưa bản thân và đất nước vượt khó. Thái độ tích cực với hoàn cảnh khó khăn thuộc Coach: A.",
+      "optionExplanations": {
+        "A": "Nghiên cứu khách hàng Coach thấy họ muốn đưa bản thân và đất nước vượt khó. Thái độ tích cực với hoàn cảnh khó khăn thuộc Coach: A.",
+        "B": "Phương án B — Tesco không diễn đạt đúng thông tin cần ghép ở câu này. Nghiên cứu khách hàng Coach thấy họ muốn đưa bản thân và đất nước vượt khó. Thái độ tích cực với hoàn cảnh khó khăn thuộc Coach: A.",
+        "C": "Phương án C — Nike không diễn đạt đúng thông tin cần ghép ở câu này. Nghiên cứu khách hàng Coach thấy họ muốn đưa bản thân và đất nước vượt khó. Thái độ tích cực với hoàn cảnh khó khăn thuộc Coach: A.",
+        "D": "Phương án D — iToys không diễn đạt đúng thông tin cần ghép ở câu này. Nghiên cứu khách hàng Coach thấy họ muốn đưa bản thân và đất nước vượt khó. Thái độ tích cực với hoàn cảnh khó khăn thuộc Coach: A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para4",
+          "start": 587,
+          "end": 734,
+          "quote": "Instead, they initiated a consumer-research project which revealed that customers were eager to lift themselves and the country out of tough times.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam13-t2-p3-g2",
+      "explanation": "Nike nhận ra cách sống số trong ngành công nghệ, ban đầu tưởng không liên quan giày thể thao, rồi tích hợp vào Nike+. Vì vậy C.",
+      "optionExplanations": {
+        "A": "Phương án A — Coach không diễn đạt đúng thông tin cần ghép ở câu này. Nike nhận ra cách sống số trong ngành công nghệ, ban đầu tưởng không liên quan giày thể thao, rồi tích hợp vào Nike+. Vì vậy C.",
+        "B": "Phương án B — Tesco không diễn đạt đúng thông tin cần ghép ở câu này. Nike nhận ra cách sống số trong ngành công nghệ, ban đầu tưởng không liên quan giày thể thao, rồi tích hợp vào Nike+. Vì vậy C.",
+        "C": "Nike nhận ra cách sống số trong ngành công nghệ, ban đầu tưởng không liên quan giày thể thao, rồi tích hợp vào Nike+. Vì vậy C.",
+        "D": "Phương án D — iToys không diễn đạt đúng thông tin cần ghép ở câu này. Nike nhận ra cách sống số trong ngành công nghệ, ban đầu tưởng không liên quan giày thể thao, rồi tích hợp vào Nike+. Vì vậy C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para6",
+          "start": 432,
+          "end": 552,
+          "quote": "But consider Nike’s move to integrate the digital revolution into its reputation for high-performance athletic footwear.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam13-t2-p3-g2",
+      "explanation": "Nhãn phụ Poppy giúp Coach tránh giảm giá diện rộng trên sản phẩm cốt lõi, giữ giá trị thương hiệu chính. Chọn A.",
+      "optionExplanations": {
+        "A": "Nhãn phụ Poppy giúp Coach tránh giảm giá diện rộng trên sản phẩm cốt lõi, giữ giá trị thương hiệu chính. Chọn A.",
+        "B": "Phương án B — Tesco không diễn đạt đúng thông tin cần ghép ở câu này. Nhãn phụ Poppy giúp Coach tránh giảm giá diện rộng trên sản phẩm cốt lõi, giữ giá trị thương hiệu chính. Chọn A.",
+        "C": "Phương án C — Nike không diễn đạt đúng thông tin cần ghép ở câu này. Nhãn phụ Poppy giúp Coach tránh giảm giá diện rộng trên sản phẩm cốt lõi, giữ giá trị thương hiệu chính. Chọn A.",
+        "D": "Phương án D — iToys không diễn đạt đúng thông tin cần ghép ở câu này. Nhãn phụ Poppy giúp Coach tránh giảm giá diện rộng trên sản phẩm cốt lõi, giữ giá trị thương hiệu chính. Chọn A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para4",
+          "start": 906,
+          "end": 982,
+          "quote": "Creating the sub-brand allowed Coach to avert an across-the-board price cut.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam13-t2-p3-g3",
+      "explanation": "Sau khi hiểu thay đổi hành vi và quan điểm tác động ngành hàng, doanh nghiệp xác định chiến lược đổi mới thích hợp. Đây là B, không phải luôn dùng cả ba chiến lược.",
+      "optionExplanations": {
+        "A": "Phương án A — employ a combination of strategies to maintain your consumer base. không diễn đạt đúng thông tin cần ghép ở câu này. Sau khi hiểu thay đổi hành vi và quan điểm tác động ngành hàng, doanh nghiệp xác định chiến lược đổi mới thích hợp. Đây là B, không phải luôn dùng cả ba chiến lược.",
+        "B": "Sau khi hiểu thay đổi hành vi và quan điểm tác động ngành hàng, doanh nghiệp xác định chiến lược đổi mới thích hợp. Đây là B, không phải luôn dùng cả ba chiến lược.",
+        "C": "Phương án C — emphasise your brand's traditional values with the counteract-and-affirm strategy. không diễn đạt đúng thông tin cần ghép ở câu này. Sau khi hiểu thay đổi hành vi và quan điểm tác động ngành hàng, doanh nghiệp xác định chiến lược đổi mới thích hợp. Đây là B, không phải luôn dùng cả ba chiến lược.",
+        "D": "Phương án D — use the combine-and-transcend strategy to integrate the two worlds. không diễn đạt đúng thông tin cần ghép ở câu này. Sau khi hiểu thay đổi hành vi và quan điểm tác động ngành hàng, doanh nghiệp xác định chiến lược đổi mới thích hợp. Đây là B, không phải luôn dùng cả ba chiến lược."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 191,
+          "quote": "Once you have gained perspective on how trend-related changes in consumer opinions and behaviors impact on your category, you can determine which of our three innovation strategies to pursue.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam13-t2-p3-g3",
+      "explanation": "Khi xu hướng làm nổi bật hậu quả không mong muốn, doanh nghiệp tái khẳng định giá trị cốt lõi để chống hệ quả đó. Đúng counteract-and-reaffirm ở C.",
+      "optionExplanations": {
+        "A": "Phương án A — employ a combination of strategies to maintain your consumer base. không diễn đạt đúng thông tin cần ghép ở câu này. Khi xu hướng làm nổi bật hậu quả không mong muốn, doanh nghiệp tái khẳng định giá trị cốt lõi để chống hệ quả đó. Đúng counteract-and-reaffirm ở C.",
+        "B": "Phương án B — identify the most appropriate innovation strategy to use. không diễn đạt đúng thông tin cần ghép ở câu này. Khi xu hướng làm nổi bật hậu quả không mong muốn, doanh nghiệp tái khẳng định giá trị cốt lõi để chống hệ quả đó. Đúng counteract-and-reaffirm ở C.",
+        "C": "Khi xu hướng làm nổi bật hậu quả không mong muốn, doanh nghiệp tái khẳng định giá trị cốt lõi để chống hệ quả đó. Đúng counteract-and-reaffirm ở C.",
+        "D": "Phương án D — use the combine-and-transcend strategy to integrate the two worlds. không diễn đạt đúng thông tin cần ghép ở câu này. Khi xu hướng làm nổi bật hậu quả không mong muốn, doanh nghiệp tái khẳng định giá trị cốt lõi để chống hệ quả đó. Đúng counteract-and-reaffirm ở C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para8",
+          "start": 549,
+          "end": 775,
+          "quote": "Finally, if aspects of the category clash with undesired outcomes of a trend, such as associations with unhealthy lifestyles, there is an opportunity to counteract those changes by reaffirming the core values of your category.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam13-t2-p3-g3",
+      "explanation": "Khi sản phẩm ngày càng cách xa mối quan tâm mới của khách, cần vượt ranh giới ngành hàng để kết hợp hai thế giới. Đó là combine-and-transcend: D.",
+      "optionExplanations": {
+        "A": "Phương án A — employ a combination of strategies to maintain your consumer base. không diễn đạt đúng thông tin cần ghép ở câu này. Khi sản phẩm ngày càng cách xa mối quan tâm mới của khách, cần vượt ranh giới ngành hàng để kết hợp hai thế giới. Đó là combine-and-transcend: D.",
+        "B": "Phương án B — identify the most appropriate innovation strategy to use. không diễn đạt đúng thông tin cần ghép ở câu này. Khi sản phẩm ngày càng cách xa mối quan tâm mới của khách, cần vượt ranh giới ngành hàng để kết hợp hai thế giới. Đó là combine-and-transcend: D.",
+        "C": "Phương án C — emphasise your brand's traditional values with the counteract-and-affirm strategy. không diễn đạt đúng thông tin cần ghép ở câu này. Khi sản phẩm ngày càng cách xa mối quan tâm mới của khách, cần vượt ranh giới ngành hàng để kết hợp hai thế giới. Đó là combine-and-transcend: D.",
+        "D": "Khi sản phẩm ngày càng cách xa mối quan tâm mới của khách, cần vượt ranh giới ngành hàng để kết hợp hai thế giới. Đó là combine-and-transcend: D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test2-p3",
+          "paragraphId": "p3-para8",
+          "start": 380,
+          "end": 548,
+          "quote": "If analysis reveals an increasing disparity between your category and consumers’ new focus, your innovations need to transcend the category to integrate the two worlds.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

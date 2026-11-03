@@ -7,8 +7,8 @@ Nhấp đúp **MO_UNG_DUNG.cmd** để mở app tại http://127.0.0.1:8765. Dù
 - **Reading:** hai cột cuộn độc lập, thi 60 phút hoặc không hạn giờ, luyện passage, bảng điền trực tiếp và matching chọn tròn.
 - **Listening:** thi sát thật, luyện cả đề hoặc từng Part. Audio local ghép theo sách/test/Part. Thi sát thật nghe một lần 1×, phát liên tiếp và có 2 phút kiểm tra cuối bài. Luyện tập có tốc độ 0,5–2×, tua ±5 giây, âm lượng và lặp A–B.
 - Tự lưu đáp án, cờ, highlight **5 màu chọn trực tiếp** (vàng/cam/đỏ/xanh lá/xanh biển) và Note riêng. Listening giữ checkpoint mỗi 2 giây; gặp sự cố dừng và chờ Resume, ghi nhận gián đoạn.
-- Nộp bài khóa đáp án; chỉ **Chấm bài** mới hiện điểm và đáp án đúng. Listening mở transcript theo Part sau chấm. Thống kê/lịch sử tách theo kỹ năng; đủ 40 câu mới có band tham khảo.
-- SQLite giữ phiên bản đề/khóa/audio/transcript theo lượt làm. ZIP v2 sao lưu cả audio được tham chiếu, đọc được ZIP cũ; giới hạn 2 GB ZIP và 4 GB tổng giải nén.
+- Nộp bài khóa đáp án; Reading dùng **Chấm và chữa bài**, Listening dùng **Chấm bài** để hiện điểm và đáp án đúng. Listening mở transcript theo Part sau chấm. Thống kê/lịch sử tách theo kỹ năng; đủ 40 câu mới có band tham khảo.
+- SQLite giữ phiên bản đề/khóa/audio/transcript và lời giải theo lượt làm. ZIP v3 sao lưu cả audio và snapshot chữa bài, đọc được ZIP v1–2; giới hạn 2 GB ZIP và 4 GB tổng giải nén.
 
 **Clone là có thư viện:** repository kèm đề, khóa đáp án, transcript, ảnh Source và 128 audio trong `library/` (khoảng 1 GB dữ liệu chạy app), cùng PDF/audio gốc trong **Tài liệu Cambridge/** theo lựa chọn của chủ repository. Bộ file đang theo dõi khoảng 2,94 GiB; lịch sử Git có thể khiến clone lớn hơn. Máy mới chạy **CAI_DAT_LAN_DAU.cmd**, không cần chép thư viện riêng. Dependencies, bản build, dữ liệu học, ZIP và file môi trường được bỏ qua. Cache đã tracked vẫn còn trong Git; quy tắc ignore mới chỉ ngăn thêm cache mới. Chuyển lịch sử học bằng ZIP trong app. Xem [GITHUB.md](GITHUB.md).
 
@@ -42,3 +42,8 @@ Lưu ý transcript: Cambridge 13 có nhiều dòng gạch chân bị OCR bỏ s�
 
 
 Bản cập nhật bố cục: 18 bảng có tỷ lệ cột riêng và 146 nhóm điền văn bản giữ tiêu đề, đoạn, cấp bullet theo sách; ô đáp án nằm ngay trong nội dung và theo cỡ chữ Display. Xem [biên bản và ảnh trước/sau](docs/BOOK_LAYOUT_REVIEW.md).
+# Chữa bài Reading có dẫn chứng
+
+Sau khi nộp, bấm **Chấm và chữa bài** để xem lý do, đối chiếu đáp án và cuộn tới dẫn chứng trong bài đọc. Dùng offline, giữ nguyên highlight/Note và lịch sử cũ. Các đề có lời giải được ghi rõ trong thư viện.
+
+Nội dung hiện có: **32 đề Reading Cambridge 13–20, 1.280 câu**. Có lý do chọn đáp án, phân tích lựa chọn và dẫn chứng trong bài đọc. Riêng Cambridge 20 Test 2 câu 30 có cảnh báo xung đột giữa khóa nguồn và bài đọc; app giữ khóa/điểm cũ và trình bày rõ vấn đề. Xem [hướng dẫn và phạm vi kiểm tra](docs/READING_REVIEW.md).

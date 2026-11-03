@@ -1,0 +1,939 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam16-test4",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "8dd16524bd0a43ae36711c8f2952baf7f5a67e3be84239a56699e1d4a3cca9da",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam16-t4-p1-g1",
+      "explanation": "Người Ba Tư cắm cọc thành đường thẳng trên đồi để đường hầm giữ đúng tuyến. Bộ phận đánh dấu trên mặt đất là posts.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para2",
+          "start": 174,
+          "end": 451,
+          "quote": "In the early first millennium BCE, they introduced the qanat method of tunnel construction, which consisted of placing posts over a hill in a straight line, to ensure that the tunnel kept to its route, and then digging vertical shafts down into the ground at regular intervals.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam16-t4-p1-g1",
+      "explanation": "Nước từ trên sườn đồi qua hầm tới một kênh cấp nước cho người. Chỗ nhận dòng ở cuối là canal.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para2",
+          "start": 661,
+          "end": 801,
+          "quote": "Once the tunnel was completed, it allowed water to flow from the top of a hillside down towards a canal, which supplied water for human use.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam16-t4-p1-g1",
+      "explanation": "Giếng đứng vừa đưa đất đào lên vừa giúp thông khí lúc thi công. Chức năng đối với không khí cần điền ventilation.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para2",
+          "start": 547,
+          "end": 660,
+          "quote": "The excavated soil was taken up to the surface using the shafts, which also provided ventilation during the work.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam16-t4-p1-g1",
+      "explanation": "Miệng giếng La Mã được che bằng nắp gỗ hoặc đá. Vật phủ trên giếng là lid, không phải rod dùng treo dây dọi.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 238,
+          "end": 378,
+          "quote": "The shafts were equipped with handholds and footholds to help those climbing in and out of them and were covered with a wooden or stone lid.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam16-t4-p1-g1",
+      "explanation": "Quả nặng cuối dây dọi phải nằm giữa giếng để kiểm tra phương thẳng đứng. Bộ phận treo cuối dây là weight.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 379,
+          "end": 571,
+          "quote": "To ensure that the shafts were vertical, Romans hung a plumb line from a rod placed across the top of each shaft and made sure that the weight at the end of it hung in the center of the shaft.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam16-t4-p1-g1",
+      "explanation": "Chỗ bám tay/chân giúp người leo ra vào giếng. Chức năng đi với help và dạng V-ing cần climbing.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para3",
+          "start": 238,
+          "end": 378,
+          "quote": "The shafts were equipped with handholds and footholds to help those climbing in and out of them and were covered with a wooden or stone lid.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam16-t4-p1-g2",
+      "explanation": "Đào hai đầu dùng khi núi cao khiến qanat không thực tế; bài không nói thay thế hoàn toàn. Việc hai phương pháp vẫn được đối chiếu sau đó bác completely replaced: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Đào hai đầu dùng khi núi cao khiến qanat không thực tế; bài không nói thay thế hoàn toàn. Việc hai phương pháp vẫn được đối chiếu sau đó bác completely replaced: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Đào hai đầu dùng khi núi cao khiến qanat không thực tế; bài không nói thay thế hoàn toàn. Việc hai phương pháp vẫn được đối chiếu sau đó bác completely replaced: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Đào hai đầu dùng khi núi cao khiến qanat không thực tế; bài không nói thay thế hoàn toàn. Việc hai phương pháp vẫn được đối chiếu sau đó bác completely replaced: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 162,
+          "end": 258,
+          "quote": "It was used to cut through high mountains when the qanat method was not a practical alternative.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam16-t4-p1-g2",
+      "explanation": "Phương pháp đòi quy hoạch và kiến thức khảo sát, toán, hình học, nhưng không quy định chỉ tuyển thợ đã có kinh nghiệm.",
+      "optionExplanations": {
+        "NOT GIVEN": "Phương pháp đòi quy hoạch và kiến thức khảo sát, toán, hình học, nhưng không quy định chỉ tuyển thợ đã có kinh nghiệm.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Phương pháp đòi quy hoạch và kiến thức khảo sát, toán, hình học, nhưng không quy định chỉ tuyển thợ đã có kinh nghiệm.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Phương pháp đòi quy hoạch và kiến thức khảo sát, toán, hình học, nhưng không quy định chỉ tuyển thợ đã có kinh nghiệm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 259,
+          "end": 436,
+          "quote": "This method required greater planning and advanced knowledge of surveying, mathematics and geometry as both ends of a tunnel had to meet correctly at the center of the mountain.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Tiêu chí kinh nghiệm khi tuyển toàn bộ thợ đào hai đầu."
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam16-t4-p1-g2",
+      "explanation": "Sự cố Saldae ghi bằng chữ khắc trên thành đường hầm, không trong sách cổ. Nguồn thông tin bị nhận định đổi sai: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Sự cố Saldae ghi bằng chữ khắc trên thành đường hầm, không trong sách cổ. Nguồn thông tin bị nhận định đổi sai: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Sự cố Saldae ghi bằng chữ khắc trên thành đường hầm, không trong sách cổ. Nguồn thông tin bị nhận định đổi sai: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Sự cố Saldae ghi bằng chữ khắc trên thành đường hầm, không trong sách cổ. Nguồn thông tin bị nhận định đổi sai: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 868,
+          "end": 1181,
+          "quote": "An inscription written on the side of a 428-meter tunnel, built by the Romans as part of the Saldae aqueduct system in modern-day Algeria, describes how the two teams of builders missed each other in the mountain and how the later construction of a lateral link between both corridors corrected the initial error.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam16-t4-p1-g2",
+      "explanation": "Hai đội không gặp nhau trong núi nên phải xây đoạn nối ngang giữa hai hành lang. Điều sai là hai phần không hội tụ: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Hai đội không gặp nhau trong núi nên phải xây đoạn nối ngang giữa hai hành lang. Điều sai là hai phần không hội tụ: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Hai đội không gặp nhau trong núi nên phải xây đoạn nối ngang giữa hai hành lang. Điều sai là hai phần không hội tụ: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Hai đội không gặp nhau trong núi nên phải xây đoạn nối ngang giữa hai hành lang. Điều sai là hai phần không hội tụ: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para4",
+          "start": 868,
+          "end": 1181,
+          "quote": "An inscription written on the side of a 428-meter tunnel, built by the Romans as part of the Saldae aqueduct system in modern-day Algeria, describes how the two teams of builders missed each other in the mountain and how the later construction of a lateral link between both corridors corrected the initial error.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam16-t4-p1-g3",
+      "explanation": "Dấu đường hầm ở Dolaucothi là khai thác vàng. Câu trả lời ngắn hỏi khoáng sản nên chỉ cần gold.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para5",
+          "start": 470,
+          "end": 563,
+          "quote": "Traces of such tunnels used to mine gold can still be found at the Dolaucothi mines in Wales.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam16-t4-p1-g3",
+      "explanation": "Ngoài người bảo trợ, chữ khắc đôi khi nêu kiến trúc sư. Architect là câu trả lời gọn; khóa còn chấp nhận các cụm chỉ tên kiến trúc sư đã liệt kê.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para6",
+          "start": 1008,
+          "end": 1132,
+          "quote": "Most tunnels had inscriptions showing the names of patrons who ordered construction and sometimes the name of the architect.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam16-t4-p1-g3",
+      "explanation": "Hầm Çevlik chuyển dòng lũ đe dọa cảng Seleuceia Pieria. Phần cần bảo vệ là harbour/harbor; không phải toàn thành phố được hỏi chung.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p1",
+          "paragraphId": "p1-para6",
+          "start": 1133,
+          "end": 1422,
+          "quote": "For example, the 1.4-kilometer Çevlik tunnel in Turkey, built to divert the floodwater threatening the harbor of the ancient city of Seleuceia Pieria, had inscriptions on the entrance, still visible today, that also indicate that the tunnel was started in 69 CE and was completed in 81 CE.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam16-t4-p2-g1",
+      "explanation": "Dùng thiết bị trên máy bay nối với thay đổi mạch đọc trong não mà đa số không hay biết. Điểm chính là ảnh hưởng ngầm của công nghệ: A.",
+      "optionExplanations": {
+        "A": "Invisible transformation và unbeknown nêu tác động khó nhận biết.",
+        "B": "Mô tả thiết bị trẻ dùng không phải lời khuyên dùng công nghệ dạy đọc.",
+        "C": "Không kêu gọi khách trên máy bay dùng thêm thiết bị.",
+        "D": "Không có số liệu độ phổ biến game so với đọc cho mọi người."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para2",
+          "start": 296,
+          "end": 576,
+          "quote": "Unbeknown to most of us, an invisible, game-changing transformation links everyone in this picture: the neuronal circuit that underlies the brain’s ability to read is subtly, rapidly changing and this has implications for everyone from the pre-reading toddler to the expert adult.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam16-t4-p2-g1",
+      "explanation": "Turkle nói xã hội sai khi bỏ qua điều bị phá vỡ/giảm đi trong lúc đổi mới, không phải vì đổi mới. Cần chú ý mất mát tiềm năng: B.",
+      "optionExplanations": {
+        "A": "Bà không phát biểu trực tiếp thống kê đọc giấy giảm.",
+        "B": "Ignore what we disrupt or diminish diễn đạt điều cần quan tâm.",
+        "C": "Không đề xuất tuyển thêm người trẻ vào đổi mới.",
+        "D": "Không đối chiếu phát triển sản phẩm với phát triển ý tưởng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para4",
+          "start": 97,
+          "end": 247,
+          "quote": "As MIT scholar Sherry Turkle has written, we do not err as a society when we innovate but when we ignore what we disrupt or diminish while innovating.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam16-t4-p2-g1",
+      "explanation": "Mạch đọc cần môi trường và thích nghi theo yêu cầu hệ chữ/phương tiện. Khi môi trường ưu tiên nhanh, đa nhiệm, nó cũng đổi theo. Chọn D.",
+      "optionExplanations": {
+        "A": "Bài nói không có sẵn mạch đọc từ di truyền, trái A.",
+        "B": "Nhiều phương tiện chỉ là ví dụ để giải thích tính thích nghi của não.",
+        "C": "Không nhấn yêu cầu bất ngờ của hệ chữ.",
+        "D": "Adapt to that environment’s requirements là điều chỉnh theo yêu cầu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para5",
+          "start": 0,
+          "end": 657,
+          "quote": "We know from research that the reading circuit is not given to human beings through a genetic blueprint like vision or language; it needs an environment to develop. Further, it will adapt to that environment’s requirements — from different writing systems to the characteristics of whatever medium is used. If the dominant medium advantages processes that are fast, multi-task oriented and well-suited for large volumes of information, like the current digital medium, so will the reading circuit. As UCLA psychologist Patricia Greenfield writes, the result is that less attention and time will be allocated to slower, time-demanding deep reading processes.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam16-t4-p2-g1",
+      "explanation": "Thiếu kiên nhẫn với văn bản dài, khó khiến sinh viên bỏ văn học kinh điển để chọn đơn giản hơn. Thái độ chi phối lựa chọn đọc: B.",
+      "optionExplanations": {
+        "A": "Không nói Edmundson đã đổi phương pháp giảng dạy.",
+        "B": "Actively avoid ... in favour of chỉ thay đổi lựa chọn tài liệu.",
+        "C": "Phần lo ngại của người viết không phải so cảm xúc Edmundson với người khác.",
+        "D": "Không đối chiếu sinh viên với quan điểm toàn công chúng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para6",
+          "start": 103,
+          "end": 374,
+          "quote": "English literature scholar and teacher Mark Edmundson describes how many college students actively avoid the classic literature of the 19th and 20th centuries in favour of something simpler as they no longer have the patience to read longer, denser, more difficult texts.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam16-t4-p2-g2",
+      "explanation": "Nghiên cứu màn hình cho thấy tác động đáng lo lên hiểu đọc. Troubling tương đương D. worrying.",
+      "optionExplanations": {
+        "A": "Phương án A — fast không diễn đạt đúng thông tin cần ghép ở câu này. Nghiên cứu màn hình cho thấy tác động đáng lo lên hiểu đọc. Troubling tương đương D. worrying.",
+        "B": "Phương án B — isolated không diễn đạt đúng thông tin cần ghép ở câu này. Nghiên cứu màn hình cho thấy tác động đáng lo lên hiểu đọc. Troubling tương đương D. worrying.",
+        "C": "Phương án C — emotional không diễn đạt đúng thông tin cần ghép ở câu này. Nghiên cứu màn hình cho thấy tác động đáng lo lên hiểu đọc. Troubling tương đương D. worrying.",
+        "D": "Nghiên cứu màn hình cho thấy tác động đáng lo lên hiểu đọc. Troubling tương đương D. worrying.",
+        "E": "Phương án E — many không diễn đạt đúng thông tin cần ghép ở câu này. Nghiên cứu màn hình cho thấy tác động đáng lo lên hiểu đọc. Troubling tương đương D. worrying.",
+        "F": "Phương án F — hard không diễn đạt đúng thông tin cần ghép ở câu này. Nghiên cứu màn hình cho thấy tác động đáng lo lên hiểu đọc. Troubling tương đương D. worrying.",
+        "G": "Phương án G — combined không diễn đạt đúng thông tin cần ghép ở câu này. Nghiên cứu màn hình cho thấy tác động đáng lo lên hiểu đọc. Troubling tương đương D. worrying.",
+        "H": "Phương án H — thorough không diễn đạt đúng thông tin cần ghép ở câu này. Nghiên cứu màn hình cho thấy tác động đáng lo lên hiểu đọc. Troubling tương đương D. worrying."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para7",
+          "start": 0,
+          "end": 170,
+          "quote": "Multiple studies show that digital screen use may be causing a variety of troubling downstream effects on reading comprehension in older high school and college students.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam16-t4-p2-g2",
+      "explanation": "Câu hỏi về truyện kiểm tra mức hiểu cốt truyện, nhất là thứ tự chi tiết. How thorough diễn đạt hiểu đến đâu: H.",
+      "optionExplanations": {
+        "A": "Phương án A — fast không diễn đạt đúng thông tin cần ghép ở câu này. Câu hỏi về truyện kiểm tra mức hiểu cốt truyện, nhất là thứ tự chi tiết. How thorough diễn đạt hiểu đến đâu: H.",
+        "B": "Phương án B — isolated không diễn đạt đúng thông tin cần ghép ở câu này. Câu hỏi về truyện kiểm tra mức hiểu cốt truyện, nhất là thứ tự chi tiết. How thorough diễn đạt hiểu đến đâu: H.",
+        "C": "Phương án C — emotional không diễn đạt đúng thông tin cần ghép ở câu này. Câu hỏi về truyện kiểm tra mức hiểu cốt truyện, nhất là thứ tự chi tiết. How thorough diễn đạt hiểu đến đâu: H.",
+        "D": "Phương án D — worrying không diễn đạt đúng thông tin cần ghép ở câu này. Câu hỏi về truyện kiểm tra mức hiểu cốt truyện, nhất là thứ tự chi tiết. How thorough diễn đạt hiểu đến đâu: H.",
+        "E": "Phương án E — many không diễn đạt đúng thông tin cần ghép ở câu này. Câu hỏi về truyện kiểm tra mức hiểu cốt truyện, nhất là thứ tự chi tiết. How thorough diễn đạt hiểu đến đâu: H.",
+        "F": "Phương án F — hard không diễn đạt đúng thông tin cần ghép ở câu này. Câu hỏi về truyện kiểm tra mức hiểu cốt truyện, nhất là thứ tự chi tiết. How thorough diễn đạt hiểu đến đâu: H.",
+        "G": "Phương án G — combined không diễn đạt đúng thông tin cần ghép ở câu này. Câu hỏi về truyện kiểm tra mức hiểu cốt truyện, nhất là thứ tự chi tiết. How thorough diễn đạt hiểu đến đâu: H.",
+        "H": "Câu hỏi về truyện kiểm tra mức hiểu cốt truyện, nhất là thứ tự chi tiết. How thorough diễn đạt hiểu đến đâu: H."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para7",
+          "start": 171,
+          "end": 320,
+          "quote": "In Stavanger, Norway, psychologist Anne Mangen and her colleagues studied how high school students comprehend the same material in different mediums.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam16-t4-p2-g2",
+      "explanation": "Nhóm đọc giấy sắp thứ tự và tái tạo diễn biến tốt hơn, nên nhóm màn hình thấy nhớ thứ tự khó hơn. Chọn F. hard.",
+      "optionExplanations": {
+        "A": "Phương án A — fast không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm đọc giấy sắp thứ tự và tái tạo diễn biến tốt hơn, nên nhóm màn hình thấy nhớ thứ tự khó hơn. Chọn F. hard.",
+        "B": "Phương án B — isolated không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm đọc giấy sắp thứ tự và tái tạo diễn biến tốt hơn, nên nhóm màn hình thấy nhớ thứ tự khó hơn. Chọn F. hard.",
+        "C": "Phương án C — emotional không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm đọc giấy sắp thứ tự và tái tạo diễn biến tốt hơn, nên nhóm màn hình thấy nhớ thứ tự khó hơn. Chọn F. hard.",
+        "D": "Phương án D — worrying không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm đọc giấy sắp thứ tự và tái tạo diễn biến tốt hơn, nên nhóm màn hình thấy nhớ thứ tự khó hơn. Chọn F. hard.",
+        "E": "Phương án E — many không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm đọc giấy sắp thứ tự và tái tạo diễn biến tốt hơn, nên nhóm màn hình thấy nhớ thứ tự khó hơn. Chọn F. hard.",
+        "F": "Nhóm đọc giấy sắp thứ tự và tái tạo diễn biến tốt hơn, nên nhóm màn hình thấy nhớ thứ tự khó hơn. Chọn F. hard.",
+        "G": "Phương án G — combined không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm đọc giấy sắp thứ tự và tái tạo diễn biến tốt hơn, nên nhóm màn hình thấy nhớ thứ tự khó hơn. Chọn F. hard.",
+        "H": "Phương án H — thorough không diễn đạt đúng thông tin cần ghép ở câu này. Nhóm đọc giấy sắp thứ tự và tái tạo diễn biến tốt hơn, nên nhóm màn hình thấy nhớ thứ tự khó hơn. Chọn F. hard."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para7",
+          "start": 500,
+          "end": 709,
+          "quote": "Results indicated that students who read on print were superior in their comprehension to screen-reading peers, particularly in their ability to sequence detail and reconstruct the plot in chronological order.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam16-t4-p2-g2",
+      "explanation": "Người đọc lướt bắt từng từ thay vì xử lý sâu toàn văn. Isolated words and phrases tương ứng hành vi này: B.",
+      "optionExplanations": {
+        "A": "Phương án A — fast không diễn đạt đúng thông tin cần ghép ở câu này. Người đọc lướt bắt từng từ thay vì xử lý sâu toàn văn. Isolated words and phrases tương ứng hành vi này: B.",
+        "B": "Người đọc lướt bắt từng từ thay vì xử lý sâu toàn văn. Isolated words and phrases tương ứng hành vi này: B.",
+        "C": "Phương án C — emotional không diễn đạt đúng thông tin cần ghép ở câu này. Người đọc lướt bắt từng từ thay vì xử lý sâu toàn văn. Isolated words and phrases tương ứng hành vi này: B.",
+        "D": "Phương án D — worrying không diễn đạt đúng thông tin cần ghép ở câu này. Người đọc lướt bắt từng từ thay vì xử lý sâu toàn văn. Isolated words and phrases tương ứng hành vi này: B.",
+        "E": "Phương án E — many không diễn đạt đúng thông tin cần ghép ở câu này. Người đọc lướt bắt từng từ thay vì xử lý sâu toàn văn. Isolated words and phrases tương ứng hành vi này: B.",
+        "F": "Phương án F — hard không diễn đạt đúng thông tin cần ghép ở câu này. Người đọc lướt bắt từng từ thay vì xử lý sâu toàn văn. Isolated words and phrases tương ứng hành vi này: B.",
+        "G": "Phương án G — combined không diễn đạt đúng thông tin cần ghép ở câu này. Người đọc lướt bắt từng từ thay vì xử lý sâu toàn văn. Isolated words and phrases tương ứng hành vi này: B.",
+        "H": "Phương án H — thorough không diễn đạt đúng thông tin cần ghép ở câu này. Người đọc lướt bắt từng từ thay vì xử lý sâu toàn văn. Isolated words and phrases tương ứng hành vi này: B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para8",
+          "start": 0,
+          "end": 189,
+          "quote": "Ziming Liu from San Jose State University has conducted a series of studies which indicate that the ‘new norm’ in reading is skimming, involving word-spotting and browsing through the text.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam16-t4-p2-g2",
+      "explanation": "Đọc lướt để ít thời gian hiểu cảm xúc người khác và cảm thụ vẻ đẹp. Nội dung cảm xúc chỉ được nắm nông là C. emotional.",
+      "optionExplanations": {
+        "A": "Phương án A — fast không diễn đạt đúng thông tin cần ghép ở câu này. Đọc lướt để ít thời gian hiểu cảm xúc người khác và cảm thụ vẻ đẹp. Nội dung cảm xúc chỉ được nắm nông là C. emotional.",
+        "B": "Phương án B — isolated không diễn đạt đúng thông tin cần ghép ở câu này. Đọc lướt để ít thời gian hiểu cảm xúc người khác và cảm thụ vẻ đẹp. Nội dung cảm xúc chỉ được nắm nông là C. emotional.",
+        "C": "Đọc lướt để ít thời gian hiểu cảm xúc người khác và cảm thụ vẻ đẹp. Nội dung cảm xúc chỉ được nắm nông là C. emotional.",
+        "D": "Phương án D — worrying không diễn đạt đúng thông tin cần ghép ở câu này. Đọc lướt để ít thời gian hiểu cảm xúc người khác và cảm thụ vẻ đẹp. Nội dung cảm xúc chỉ được nắm nông là C. emotional.",
+        "E": "Phương án E — many không diễn đạt đúng thông tin cần ghép ở câu này. Đọc lướt để ít thời gian hiểu cảm xúc người khác và cảm thụ vẻ đẹp. Nội dung cảm xúc chỉ được nắm nông là C. emotional.",
+        "F": "Phương án F — hard không diễn đạt đúng thông tin cần ghép ở câu này. Đọc lướt để ít thời gian hiểu cảm xúc người khác và cảm thụ vẻ đẹp. Nội dung cảm xúc chỉ được nắm nông là C. emotional.",
+        "G": "Phương án G — combined không diễn đạt đúng thông tin cần ghép ở câu này. Đọc lướt để ít thời gian hiểu cảm xúc người khác và cảm thụ vẻ đẹp. Nội dung cảm xúc chỉ được nắm nông là C. emotional.",
+        "H": "Phương án H — thorough không diễn đạt đúng thông tin cần ghép ở câu này. Đọc lướt để ít thời gian hiểu cảm xúc người khác và cảm thụ vẻ đẹp. Nội dung cảm xúc chỉ được nắm nông là C. emotional."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para8",
+          "start": 412,
+          "end": 565,
+          "quote": "In other words, we don’t have time to grasp complexity, to understand another’s feelings, to perceive beauty, and to create thoughts of the reader’s own.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam16-t4-p2-g3",
+      "explanation": "Cách đọc trên các phương tiện đổi cả thứ ta đọc và mục đích đọc. Vì thế phương tiện có thể ảnh hưởng chọn nội dung: YES.",
+      "optionExplanations": {
+        "YES": "Cách đọc trên các phương tiện đổi cả thứ ta đọc và mục đích đọc. Vì thế phương tiện có thể ảnh hưởng chọn nội dung: YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Cách đọc trên các phương tiện đổi cả thứ ta đọc và mục đích đọc. Vì thế phương tiện có thể ảnh hưởng chọn nội dung: YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Cách đọc trên các phương tiện đổi cả thứ ta đọc và mục đích đọc. Vì thế phương tiện có thể ảnh hưởng chọn nội dung: YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para9",
+          "start": 226,
+          "end": 371,
+          "quote": "It is about how we all have begun to read on various mediums and how that changes not only what we read, but also the purposes for which we read.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam16-t4-p2-g3",
+      "explanation": "Tác giả nhấn không chỉ người trẻ, suy giảm phân tích và thấu cảm ảnh hưởng mọi người như nhau. Nhận định vài tuổi dễ mất hơn là NO.",
+      "optionExplanations": {
+        "NO": "Tác giả nhấn không chỉ người trẻ, suy giảm phân tích và thấu cảm ảnh hưởng mọi người như nhau. Nhận định vài tuổi dễ mất hơn là NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Tác giả nhấn không chỉ người trẻ, suy giảm phân tích và thấu cảm ảnh hưởng mọi người như nhau. Nhận định vài tuổi dễ mất hơn là NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả nhấn không chỉ người trẻ, suy giảm phân tích và thấu cảm ảnh hưởng mọi người như nhau. Nhận định vài tuổi dễ mất hơn là NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para9",
+          "start": 404,
+          "end": 479,
+          "quote": "The subtle atrophy of critical analysis and empathy affects us all equally.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam16-t4-p2-g3",
+      "explanation": "Bài nói đọc nông khiến ta dễ tin thông tin sai, không so lượng thông tin sai hiện nay với trước kia.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài nói đọc nông khiến ta dễ tin thông tin sai, không so lượng thông tin sai hiện nay với trước kia.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Bài nói đọc nông khiến ta dễ tin thông tin sai, không so lượng thông tin sai hiện nay với trước kia.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Bài nói đọc nông khiến ta dễ tin thông tin sai, không so lượng thông tin sai hiện nay với trước kia."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para9",
+          "start": 554,
+          "end": 738,
+          "quote": "It incentivizes a retreat to the most familiar stores of unchecked information, which require and receive no analysis, leaving us susceptible to false information and irrational ideas.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Mức phổ biến thông tin sai giữa thời đại số và các thời kỳ trước."
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam16-t4-p2-g3",
+      "explanation": "Tác giả nói có khoa học/công nghệ để nhận diện và sửa thay đổi trước khi ăn sâu. Cơ hội khắc phục vẫn còn: YES.",
+      "optionExplanations": {
+        "YES": "Tác giả nói có khoa học/công nghệ để nhận diện và sửa thay đổi trước khi ăn sâu. Cơ hội khắc phục vẫn còn: YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Tác giả nói có khoa học/công nghệ để nhận diện và sửa thay đổi trước khi ăn sâu. Cơ hội khắc phục vẫn còn: YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả nói có khoa học/công nghệ để nhận diện và sửa thay đổi trước khi ăn sâu. Cơ hội khắc phục vẫn còn: YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p2",
+          "paragraphId": "p2-para10",
+          "start": 257,
+          "end": 385,
+          "quote": "We possess both the science and the technology to identify and redress the changes in how we read before they become entrenched.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam16-t4-p3-g1",
+      "explanation": "Phần A cho ví dụ AI dự báo tội phạm, bệnh và nhấn nó thường dự báo tốt hơn người. Heading iii khớp sự vượt trội dự báo dù tồn tại ngờ vực.",
+      "optionExplanations": {
+        "i": "Phương án i — An increasing divergence of attitudes towards AI không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho ví dụ AI dự báo tội phạm, bệnh và nhấn nó thường dự báo tốt hơn người. Heading iii khớp sự vượt trội dự báo dù tồn tại ngờ vực.",
+        "ii": "Phương án ii — Reasons why we have more faith in human judgement than in AI không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho ví dụ AI dự báo tội phạm, bệnh và nhấn nó thường dự báo tốt hơn người. Heading iii khớp sự vượt trội dự báo dù tồn tại ngờ vực.",
+        "iii": "Phần A cho ví dụ AI dự báo tội phạm, bệnh và nhấn nó thường dự báo tốt hơn người. Heading iii khớp sự vượt trội dự báo dù tồn tại ngờ vực.",
+        "iv": "Phương án iv — The process by which AI can help us make good decisions không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho ví dụ AI dự báo tội phạm, bệnh và nhấn nó thường dự báo tốt hơn người. Heading iii khớp sự vượt trội dự báo dù tồn tại ngờ vực.",
+        "v": "Phương án v — The advantages of involving users in AI processes không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho ví dụ AI dự báo tội phạm, bệnh và nhấn nó thường dự báo tốt hơn người. Heading iii khớp sự vượt trội dự báo dù tồn tại ngờ vực.",
+        "vi": "Phương án vi — Widespread distrust of an AI innovation không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho ví dụ AI dự báo tội phạm, bệnh và nhấn nó thường dự báo tốt hơn người. Heading iii khớp sự vượt trội dự báo dù tồn tại ngờ vực.",
+        "vii": "Phương án vii — Encouraging openness about how AI functions không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho ví dụ AI dự báo tội phạm, bệnh và nhấn nó thường dự báo tốt hơn người. Heading iii khớp sự vượt trội dự báo dù tồn tại ngờ vực.",
+        "viii": "Phương án viii — A surprisingly successful AI application không diễn đạt đúng thông tin cần ghép ở câu này. Phần A cho ví dụ AI dự báo tội phạm, bệnh và nhấn nó thường dự báo tốt hơn người. Heading iii khớp sự vượt trội dự báo dù tồn tại ngờ vực."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para1",
+          "start": 0,
+          "end": 324,
+          "quote": "Artificial intelligence (AI) can already predict the future. Police forces are using it to map when and where crime is likely to occur. Doctors can use it to predict when a patient is most likely to have a heart attack or stroke. Researchers are even trying to give AI imagination so it can plan for unexpected consequences.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 111,
+          "quote": "Many decisions in our lives require a good forecast, and AI is almost always better at forecasting than we are.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam16-t4-p3-g1",
+      "explanation": "Phần B kể bác sĩ không thấy ích lợi khi Watson đồng ý, lại ngờ năng lực khi bất đồng nên bỏ khuyến nghị. Đây là mất tin tưởng rộng với sáng kiến AI: vi.",
+      "optionExplanations": {
+        "i": "Phương án i — An increasing divergence of attitudes towards AI không diễn đạt đúng thông tin cần ghép ở câu này. Phần B kể bác sĩ không thấy ích lợi khi Watson đồng ý, lại ngờ năng lực khi bất đồng nên bỏ khuyến nghị. Đây là mất tin tưởng rộng với sáng kiến AI: vi.",
+        "ii": "Phương án ii — Reasons why we have more faith in human judgement than in AI không diễn đạt đúng thông tin cần ghép ở câu này. Phần B kể bác sĩ không thấy ích lợi khi Watson đồng ý, lại ngờ năng lực khi bất đồng nên bỏ khuyến nghị. Đây là mất tin tưởng rộng với sáng kiến AI: vi.",
+        "iii": "Phương án iii — The superiority of AI projections over those made by humans không diễn đạt đúng thông tin cần ghép ở câu này. Phần B kể bác sĩ không thấy ích lợi khi Watson đồng ý, lại ngờ năng lực khi bất đồng nên bỏ khuyến nghị. Đây là mất tin tưởng rộng với sáng kiến AI: vi.",
+        "iv": "Phương án iv — The process by which AI can help us make good decisions không diễn đạt đúng thông tin cần ghép ở câu này. Phần B kể bác sĩ không thấy ích lợi khi Watson đồng ý, lại ngờ năng lực khi bất đồng nên bỏ khuyến nghị. Đây là mất tin tưởng rộng với sáng kiến AI: vi.",
+        "v": "Phương án v — The advantages of involving users in AI processes không diễn đạt đúng thông tin cần ghép ở câu này. Phần B kể bác sĩ không thấy ích lợi khi Watson đồng ý, lại ngờ năng lực khi bất đồng nên bỏ khuyến nghị. Đây là mất tin tưởng rộng với sáng kiến AI: vi.",
+        "vi": "Phần B kể bác sĩ không thấy ích lợi khi Watson đồng ý, lại ngờ năng lực khi bất đồng nên bỏ khuyến nghị. Đây là mất tin tưởng rộng với sáng kiến AI: vi.",
+        "vii": "Phương án vii — Encouraging openness about how AI functions không diễn đạt đúng thông tin cần ghép ở câu này. Phần B kể bác sĩ không thấy ích lợi khi Watson đồng ý, lại ngờ năng lực khi bất đồng nên bỏ khuyến nghị. Đây là mất tin tưởng rộng với sáng kiến AI: vi.",
+        "viii": "Phương án viii — A surprisingly successful AI application không diễn đạt đúng thông tin cần ghép ở câu này. Phần B kể bác sĩ không thấy ích lợi khi Watson đồng ý, lại ngờ năng lực khi bất đồng nên bỏ khuyến nghị. Đây là mất tin tưởng rộng với sáng kiến AI: vi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para4",
+          "start": 0,
+          "end": 694,
+          "quote": "Take the case of Watson for Oncology, one of technology giant IBM’s supercomputer programs. Their attempt to promote this program to cancer doctors was a PR disaster. The AI promised to deliver top-quality recommendations on the treatment of 12 cancers that accounted for 80% of the world’s cases. But when doctors first interacted with Watson, they found themselves in a rather difficult situation. On the one hand, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not see much point in Watson’s recommendations. The supercomputer was simply telling them what they already knew, and these recommendations did not change the actual treatment.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 506,
+          "quote": "On the other hand, if Watson generated a recommendation that contradicted the experts’ opinion, doctors would typically conclude that Watson wasn’t competent. And the machine wouldn’t be able to explain why its treatment was plausible because its machine-learning algorithms were simply too complex to be fully understood by humans. Consequently, this has caused even more suspicion and disbelief, leading many doctors to ignore the seemingly outlandish AI recommendations and stick to their own expertise.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam16-t4-p3-g1",
+      "explanation": "Phần C giải thích con người quen cách người khác nghĩ nhưng khó hiểu AI, và truyền thông nhấn lỗi. Heading ii bao quát lý do tin phán đoán người hơn máy.",
+      "optionExplanations": {
+        "i": "Phương án i — An increasing divergence of attitudes towards AI không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích con người quen cách người khác nghĩ nhưng khó hiểu AI, và truyền thông nhấn lỗi. Heading ii bao quát lý do tin phán đoán người hơn máy.",
+        "ii": "Phần C giải thích con người quen cách người khác nghĩ nhưng khó hiểu AI, và truyền thông nhấn lỗi. Heading ii bao quát lý do tin phán đoán người hơn máy.",
+        "iii": "Phương án iii — The superiority of AI projections over those made by humans không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích con người quen cách người khác nghĩ nhưng khó hiểu AI, và truyền thông nhấn lỗi. Heading ii bao quát lý do tin phán đoán người hơn máy.",
+        "iv": "Phương án iv — The process by which AI can help us make good decisions không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích con người quen cách người khác nghĩ nhưng khó hiểu AI, và truyền thông nhấn lỗi. Heading ii bao quát lý do tin phán đoán người hơn máy.",
+        "v": "Phương án v — The advantages of involving users in AI processes không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích con người quen cách người khác nghĩ nhưng khó hiểu AI, và truyền thông nhấn lỗi. Heading ii bao quát lý do tin phán đoán người hơn máy.",
+        "vi": "Phương án vi — Widespread distrust of an AI innovation không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích con người quen cách người khác nghĩ nhưng khó hiểu AI, và truyền thông nhấn lỗi. Heading ii bao quát lý do tin phán đoán người hơn máy.",
+        "vii": "Phương án vii — Encouraging openness about how AI functions không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích con người quen cách người khác nghĩ nhưng khó hiểu AI, và truyền thông nhấn lỗi. Heading ii bao quát lý do tin phán đoán người hơn máy.",
+        "viii": "Phương án viii — A surprisingly successful AI application không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích con người quen cách người khác nghĩ nhưng khó hiểu AI, và truyền thông nhấn lỗi. Heading ii bao quát lý do tin phán đoán người hơn máy."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para6",
+          "start": 0,
+          "end": 638,
+          "quote": "This is just one example of people’s lack of confidence in AI and their reluctance to accept what AI has to offer. Trust in other people is often based on our understanding of how others think and having experience of their reliability. This helps create a psychological feeling of safety. AI, on the other hand, is still fairly new and unfamiliar to most people. Even if it can be technically explained (and that’s not always the case), AI’s decision-making process is usually too difficult for most people to comprehend. And interacting with something we don’t understand can cause anxiety and give us a sense that we’re losing control.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para7",
+          "start": 0,
+          "end": 416,
+          "quote": "Many people are also simply not familiar with many instances of AI actually working, because it often happens in the background. Instead, they are acutely aware of instances where AI goes wrong. Embarrassing AI failures receive a disproportionate amount of media attention, emphasising the message that we cannot rely on technology. Machine learning is not foolproof, in part because the humans who design it aren’t.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam16-t4-p3-g1",
+      "explanation": "Phần D cho thấy phim củng cố người lạc quan lẫn hoài nghi theo hai hướng cực hơn, tạo phân hóa. Heading i nói độ chênh thái độ tăng.",
+      "optionExplanations": {
+        "i": "Phần D cho thấy phim củng cố người lạc quan lẫn hoài nghi theo hai hướng cực hơn, tạo phân hóa. Heading i nói độ chênh thái độ tăng.",
+        "ii": "Phương án ii — Reasons why we have more faith in human judgement than in AI không diễn đạt đúng thông tin cần ghép ở câu này. Phần D cho thấy phim củng cố người lạc quan lẫn hoài nghi theo hai hướng cực hơn, tạo phân hóa. Heading i nói độ chênh thái độ tăng.",
+        "iii": "Phương án iii — The superiority of AI projections over those made by humans không diễn đạt đúng thông tin cần ghép ở câu này. Phần D cho thấy phim củng cố người lạc quan lẫn hoài nghi theo hai hướng cực hơn, tạo phân hóa. Heading i nói độ chênh thái độ tăng.",
+        "iv": "Phương án iv — The process by which AI can help us make good decisions không diễn đạt đúng thông tin cần ghép ở câu này. Phần D cho thấy phim củng cố người lạc quan lẫn hoài nghi theo hai hướng cực hơn, tạo phân hóa. Heading i nói độ chênh thái độ tăng.",
+        "v": "Phương án v — The advantages of involving users in AI processes không diễn đạt đúng thông tin cần ghép ở câu này. Phần D cho thấy phim củng cố người lạc quan lẫn hoài nghi theo hai hướng cực hơn, tạo phân hóa. Heading i nói độ chênh thái độ tăng.",
+        "vi": "Phương án vi — Widespread distrust of an AI innovation không diễn đạt đúng thông tin cần ghép ở câu này. Phần D cho thấy phim củng cố người lạc quan lẫn hoài nghi theo hai hướng cực hơn, tạo phân hóa. Heading i nói độ chênh thái độ tăng.",
+        "vii": "Phương án vii — Encouraging openness about how AI functions không diễn đạt đúng thông tin cần ghép ở câu này. Phần D cho thấy phim củng cố người lạc quan lẫn hoài nghi theo hai hướng cực hơn, tạo phân hóa. Heading i nói độ chênh thái độ tăng.",
+        "viii": "Phương án viii — A surprisingly successful AI application không diễn đạt đúng thông tin cần ghép ở câu này. Phần D cho thấy phim củng cố người lạc quan lẫn hoài nghi theo hai hướng cực hơn, tạo phân hóa. Heading i nói độ chênh thái độ tăng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 502,
+          "quote": "Feelings about AI run deep. In a recent experiment, people from a range of backgrounds were given various sci-fi films about AI to watch and then asked questions about automation in everyday life. It was found that, regardless of whether the film they watched depicted AI in a positive or negative light, simply watching a cinematic vision of our technological future polarised the participants’ attitudes. Optimists became more extreme in their enthusiasm for AI and sceptics became even more guarded.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para9",
+          "start": 0,
+          "end": 450,
+          "quote": "This suggests people use relevant evidence about AI in a biased manner to support their existing attitudes, a deep-rooted human tendency known as “confirmation bias”. As AI is represented more and more in media and entertainment, it could lead to a society split between those who benefit from AI and those who reject it. More pertinently, refusing to accept the advantages offered by AI could place a large group of people at a serious disadvantage.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam16-t4-p3-g1",
+      "explanation": "Phần E đề xuất công khai thuật toán và mục đích qua thực hành minh bạch để tăng hiểu. Khuyến khích cởi mở về vận hành là vii.",
+      "optionExplanations": {
+        "i": "Phương án i — An increasing divergence of attitudes towards AI không diễn đạt đúng thông tin cần ghép ở câu này. Phần E đề xuất công khai thuật toán và mục đích qua thực hành minh bạch để tăng hiểu. Khuyến khích cởi mở về vận hành là vii.",
+        "ii": "Phương án ii — Reasons why we have more faith in human judgement than in AI không diễn đạt đúng thông tin cần ghép ở câu này. Phần E đề xuất công khai thuật toán và mục đích qua thực hành minh bạch để tăng hiểu. Khuyến khích cởi mở về vận hành là vii.",
+        "iii": "Phương án iii — The superiority of AI projections over those made by humans không diễn đạt đúng thông tin cần ghép ở câu này. Phần E đề xuất công khai thuật toán và mục đích qua thực hành minh bạch để tăng hiểu. Khuyến khích cởi mở về vận hành là vii.",
+        "iv": "Phương án iv — The process by which AI can help us make good decisions không diễn đạt đúng thông tin cần ghép ở câu này. Phần E đề xuất công khai thuật toán và mục đích qua thực hành minh bạch để tăng hiểu. Khuyến khích cởi mở về vận hành là vii.",
+        "v": "Phương án v — The advantages of involving users in AI processes không diễn đạt đúng thông tin cần ghép ở câu này. Phần E đề xuất công khai thuật toán và mục đích qua thực hành minh bạch để tăng hiểu. Khuyến khích cởi mở về vận hành là vii.",
+        "vi": "Phương án vi — Widespread distrust of an AI innovation không diễn đạt đúng thông tin cần ghép ở câu này. Phần E đề xuất công khai thuật toán và mục đích qua thực hành minh bạch để tăng hiểu. Khuyến khích cởi mở về vận hành là vii.",
+        "vii": "Phần E đề xuất công khai thuật toán và mục đích qua thực hành minh bạch để tăng hiểu. Khuyến khích cởi mở về vận hành là vii.",
+        "viii": "Phương án viii — A surprisingly successful AI application không diễn đạt đúng thông tin cần ghép ở câu này. Phần E đề xuất công khai thuật toán và mục đích qua thực hành minh bạch để tăng hiểu. Khuyến khích cởi mở về vận hành là vii."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para11",
+          "start": 0,
+          "end": 378,
+          "quote": "Another solution may be to reveal more about the algorithms which AI uses and the purposes they serve. Several high-profile social media companies and online marketplaces already release transparency reports about government requests and surveillance disclosures. A similar practice for AI could help people have a better understanding of the way algorithmic decisions are made.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam16-t4-p3-g1",
+      "explanation": "Phần F cho người dùng sửa thuật toán/nhận trách nhiệm giúp tin tưởng và chấp nhận hơn. Lợi ích đưa người dùng vào quá trình là v.",
+      "optionExplanations": {
+        "i": "Phương án i — An increasing divergence of attitudes towards AI không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho người dùng sửa thuật toán/nhận trách nhiệm giúp tin tưởng và chấp nhận hơn. Lợi ích đưa người dùng vào quá trình là v.",
+        "ii": "Phương án ii — Reasons why we have more faith in human judgement than in AI không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho người dùng sửa thuật toán/nhận trách nhiệm giúp tin tưởng và chấp nhận hơn. Lợi ích đưa người dùng vào quá trình là v.",
+        "iii": "Phương án iii — The superiority of AI projections over those made by humans không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho người dùng sửa thuật toán/nhận trách nhiệm giúp tin tưởng và chấp nhận hơn. Lợi ích đưa người dùng vào quá trình là v.",
+        "iv": "Phương án iv — The process by which AI can help us make good decisions không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho người dùng sửa thuật toán/nhận trách nhiệm giúp tin tưởng và chấp nhận hơn. Lợi ích đưa người dùng vào quá trình là v.",
+        "v": "Phần F cho người dùng sửa thuật toán/nhận trách nhiệm giúp tin tưởng và chấp nhận hơn. Lợi ích đưa người dùng vào quá trình là v.",
+        "vi": "Phương án vi — Widespread distrust of an AI innovation không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho người dùng sửa thuật toán/nhận trách nhiệm giúp tin tưởng và chấp nhận hơn. Lợi ích đưa người dùng vào quá trình là v.",
+        "vii": "Phương án vii — Encouraging openness about how AI functions không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho người dùng sửa thuật toán/nhận trách nhiệm giúp tin tưởng và chấp nhận hơn. Lợi ích đưa người dùng vào quá trình là v.",
+        "viii": "Phương án viii — A surprisingly successful AI application không diễn đạt đúng thông tin cần ghép ở câu này. Phần F cho người dùng sửa thuật toán/nhận trách nhiệm giúp tin tưởng và chấp nhận hơn. Lợi ích đưa người dùng vào quá trình là v."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para12",
+          "start": 0,
+          "end": 376,
+          "quote": "Research suggests that allowing people some control over AI decision-making could also improve trust and enable AI to learn from human experience. For example, one study showed that when people were allowed the freedom to slightly modify an algorithm, they felt more satisfied with its decisions, more likely to believe it was superior and more likely to use it in the future.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para13",
+          "start": 0,
+          "end": 209,
+          "quote": "We don’t need to understand the intricate inner workings of AI systems, but if people are given a degree of responsibility for how they are implemented, they will be more willing to accept AI into their lives.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam16-t4-p3-g2",
+      "explanation": "Phần A nêu nghịch lý AI dự báo tốt mà con người không tin rồi đặt nhu cầu giải quyết. Tác giả đang chỉ sự tồn tại một vấn đề: C.",
+      "optionExplanations": {
+        "A": "Chưa đưa giải pháp cụ thể ở A.",
+        "B": "Ví dụ dự báo mở nền cho vấn đề thiếu tin, không chỉ bảo vệ một ý kiến.",
+        "C": "Lack confidence và need ... understand đặt rõ vấn đề cần xử lý.",
+        "D": "Nguyên nhân ngờ vực được giải thích về sau, A mới nêu câu hỏi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 335,
+          "quote": "Many decisions in our lives require a good forecast, and AI is almost always better at forecasting than we are. Yet for all these technological advances, we still seem to deeply lack confidence in AI predictions. Recent cases show that people don’t like relying on AI and prefer to trust human experts, even if these experts are wrong.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para3",
+          "start": 0,
+          "end": 182,
+          "quote": "If we want AI to really benefit people, we need to find a way to get people to trust it. To do that, we need to understand why people are so reluctant to trust AI in the first place.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam16-t4-p3-g2",
+      "explanation": "AI phức tạp, mới lạ và khó hiểu khiến người dùng lo và mất cảm giác kiểm soát. Sự phức tạp tạo cảm giác ở thế bất lợi: B.",
+      "optionExplanations": {
+        "A": "Đoạn không nêu sợ mất việc là lý do được hỏi.",
+        "B": "Quy trình khó hiểu gây anxiety và mất control.",
+        "C": "Không ghi người dùng chủ trương chờ thử nghiệm lâu hơn.",
+        "D": "Bài công nhận quy trình thực sự khó hiểu, không chỉ do hiểu lầm khiến tưởng khó."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para6",
+          "start": 523,
+          "end": 638,
+          "quote": "And interacting with something we don’t understand can cause anxiety and give us a sense that we’re losing control.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam16-t4-p3-g2",
+      "explanation": "Truyền thông dành lượng chú ý không cân xứng cho thất bại AI, củng cố thông điệp không thể tin công nghệ. Tác động lên công chúng là A.",
+      "optionExplanations": {
+        "A": "Nhấn thất bại khiến người ta mất lòng tin.",
+        "B": "Bài nói lệch về thất bại, không nói tổng thời lượng AI luôn quá nhiều.",
+        "C": "Không cáo buộc tường thuật sự kiện sai sự thật.",
+        "D": "Lỗi nhà thiết kế là nhận xét của tác giả, không phải ấn tượng truyền thông được nêu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para7",
+          "start": 195,
+          "end": 332,
+          "quote": "Embarrassing AI failures receive a disproportionate amount of media attention, emphasising the message that we cannot rely on technology.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam16-t4-p3-g3",
+      "explanation": "Phim làm người lạc quan hăng hơn, người hoài nghi dè hơn bất kể nội dung phim tích cực/tiêu cực. Đó là củng cố quan điểm sẵn, không đổi sang quan điểm khác: NO.",
+      "optionExplanations": {
+        "NO": "Phim làm người lạc quan hăng hơn, người hoài nghi dè hơn bất kể nội dung phim tích cực/tiêu cực. Đó là củng cố quan điểm sẵn, không đổi sang quan điểm khác: NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Phim làm người lạc quan hăng hơn, người hoài nghi dè hơn bất kể nội dung phim tích cực/tiêu cực. Đó là củng cố quan điểm sẵn, không đổi sang quan điểm khác: NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Phim làm người lạc quan hăng hơn, người hoài nghi dè hơn bất kể nội dung phim tích cực/tiêu cực. Đó là củng cố quan điểm sẵn, không đổi sang quan điểm khác: NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 502,
+          "quote": "Feelings about AI run deep. In a recent experiment, people from a range of backgrounds were given various sci-fi films about AI to watch and then asked questions about automation in everyday life. It was found that, regardless of whether the film they watched depicted AI in a positive or negative light, simply watching a cinematic vision of our technological future polarised the participants’ attitudes. Optimists became more extreme in their enthusiasm for AI and sceptics became even more guarded.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para9",
+          "start": 0,
+          "end": 450,
+          "quote": "This suggests people use relevant evidence about AI in a biased manner to support their existing attitudes, a deep-rooted human tendency known as “confirmation bias”. As AI is represented more and more in media and entertainment, it could lead to a society split between those who benefit from AI and those who reject it. More pertinently, refusing to accept the advantages offered by AI could place a large group of people at a serious disadvantage.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam16-t4-p3-g3",
+      "explanation": "Bài dự đoán AI xuất hiện nhiều hơn trong giải trí/truyền thông, không nói mô tả sẽ nghiêng tích cực hơn.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài dự đoán AI xuất hiện nhiều hơn trong giải trí/truyền thông, không nói mô tả sẽ nghiêng tích cực hơn.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Bài dự đoán AI xuất hiện nhiều hơn trong giải trí/truyền thông, không nói mô tả sẽ nghiêng tích cực hơn.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Bài dự đoán AI xuất hiện nhiều hơn trong giải trí/truyền thông, không nói mô tả sẽ nghiêng tích cực hơn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para9",
+          "start": 167,
+          "end": 321,
+          "quote": "As AI is represented more and more in media and entertainment, it could lead to a society split between those who benefit from AI and those who reject it.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Xu hướng tích cực hay tiêu cực của nội dung mô tả AI trong tương lai."
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam16-t4-p3-g3",
+      "explanation": "Từ chối lợi ích AI có thể đặt nhóm người lớn vào bất lợi nghiêm trọng. Nhận định về tác hại cho nhiều đời sống phù hợp: YES.",
+      "optionExplanations": {
+        "YES": "Từ chối lợi ích AI có thể đặt nhóm người lớn vào bất lợi nghiêm trọng. Nhận định về tác hại cho nhiều đời sống phù hợp: YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Từ chối lợi ích AI có thể đặt nhóm người lớn vào bất lợi nghiêm trọng. Nhận định về tác hại cho nhiều đời sống phù hợp: YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Từ chối lợi ích AI có thể đặt nhóm người lớn vào bất lợi nghiêm trọng. Nhận định về tác hại cho nhiều đời sống phù hợp: YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para9",
+          "start": 322,
+          "end": 450,
+          "quote": "More pertinently, refusing to accept the advantages offered by AI could place a large group of people at a serious disadvantage.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam16-t4-p3-g3",
+      "explanation": "Kinh nghiệm trước với AI có thể cải thiện đáng kể ý kiến về công nghệ. Very little impact trái significantly improve nên NO.",
+      "optionExplanations": {
+        "NO": "Kinh nghiệm trước với AI có thể cải thiện đáng kể ý kiến về công nghệ. Very little impact trái significantly improve nên NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Kinh nghiệm trước với AI có thể cải thiện đáng kể ý kiến về công nghệ. Very little impact trái significantly improve nên NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Kinh nghiệm trước với AI có thể cải thiện đáng kể ý kiến về công nghệ. Very little impact trái significantly improve nên NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para10",
+          "start": 74,
+          "end": 224,
+          "quote": "Simply having previous experience with AI can significantly improve people’s opinions about the technology, as was found in the study mentioned above.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam16-t4-p3-g3",
+      "explanation": "Được sửa thuật toán một chút làm người dùng hài lòng, tin nó tốt và muốn dùng tiếp hơn. Khả năng sửa giúp tăng chấp nhận: YES.",
+      "optionExplanations": {
+        "YES": "Được sửa thuật toán một chút làm người dùng hài lòng, tin nó tốt và muốn dùng tiếp hơn. Khả năng sửa giúp tăng chấp nhận: YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Được sửa thuật toán một chút làm người dùng hài lòng, tin nó tốt và muốn dùng tiếp hơn. Khả năng sửa giúp tăng chấp nhận: YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Được sửa thuật toán một chút làm người dùng hài lòng, tin nó tốt và muốn dùng tiếp hơn. Khả năng sửa giúp tăng chấp nhận: YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test4-p3",
+          "paragraphId": "p3-para12",
+          "start": 0,
+          "end": 376,
+          "quote": "Research suggests that allowing people some control over AI decision-making could also improve trust and enable AI to learn from human experience. For example, one study showed that when people were allowed the freedom to slightly modify an algorithm, they felt more satisfied with its decisions, more likely to believe it was superior and more likely to use it in the future.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

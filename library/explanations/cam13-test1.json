@@ -1,0 +1,908 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam13-test1",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "b48abb8df482558011d387fd970f6a39199dc253f1fe84e950c185a7cb03224f",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam13-t1-p1-g1",
+      "explanation": "Doanh nghiệp có thể cập nhật chi tiết thường xuyên để thông tin luôn chính xác. Sau allowed businesses to cần động từ nguyên mẫu update.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para2",
+          "start": 596,
+          "end": 747,
+          "quote": "In addition, because participating businesses were able to update the details they gave on a regular basis, the information provided remained accurate.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam13-t1-p1-g1",
+      "explanation": "Đánh giá quốc gia xem xét ảnh hưởng từng doanh nghiệp lên môi trường. Sau impact on the cần environment.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para2",
+          "start": 964,
+          "end": 1043,
+          "quote": "As part of this, the effect of each business on the environment was considered.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam13-t1-p1-g1",
+      "explanation": "Người được phỏng vấn là Tana Umaga, cựu đội trưởng rugby All Blacks. Chức danh sau former sports là captain.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para3",
+          "start": 112,
+          "end": 213,
+          "quote": "One of the most popular was an interview with former New Zealand All Blacks rugby captain Tana Umaga.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam13-t1-p1-g1",
+      "explanation": "Hành trình tương tác đi qua những địa điểm dùng làm bối cảnh phim bom tấn. Điền films, không phải scenery vốn là phong cảnh nền.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para3",
+          "start": 214,
+          "end": 421,
+          "quote": "Another feature that attracted a lot of attention was an interactive journey through a number of the locations chosen for blockbuster films which had made use of New Zealand’s stunning scenery as a backdrop.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam13-t1-p1-g1",
+      "explanation": "Các tuyến lái xe được phân biệt tùy mùa; season là yếu tố làm thông tin tuyến đường thay đổi.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para3",
+          "start": 548,
+          "end": 750,
+          "quote": "To make it easier to plan motoring holidays, the site catalogued the most popular driving routes in the country, highlighting different routes according to the season and indicating distances and times.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam13-t1-p1-g1",
+      "explanation": "Travel Planner có tuyến đường, giao thông công cộng và liên kết tới nơi lưu trú. Chỗ trống sau local cần accommodation.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 276,
+          "end": 327,
+          "quote": "There were also links to accommodation in the area.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam13-t1-p1-g1",
+      "explanation": "Mục Your Words cho phép gửi blog về chuyến đi để xem xét đăng trên website. Loại nội dung của người dùng là blog.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 458,
+          "end": 602,
+          "quote": "The website also had a ‘Your Words’ section where anyone could submit a blog of their New Zealand travels for possible inclusion on the website.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam13-t1-p1-g2",
+      "explanation": "Website giúp người dùng tự tạo hành trình phù hợp nhu cầu, không cung cấp những gói có sẵn như nhận định. Ready-made trái với create ... to suit their own needs: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Website giúp người dùng tự tạo hành trình phù hợp nhu cầu, không cung cấp những gói có sẵn như nhận định. Ready-made trái với create ... to suit their own needs: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Website giúp người dùng tự tạo hành trình phù hợp nhu cầu, không cung cấp những gói có sẵn như nhận định. Ready-made trái với create ... to suit their own needs: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Website giúp người dùng tự tạo hành trình phù hợp nhu cầu, không cung cấp những gói có sẵn như nhận định. Ready-made trái với create ... to suit their own needs: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 0,
+          "end": 154,
+          "quote": "The website was set up to allow both individuals and travel organisations to create itineraries and travel packages to suit their own needs and interests.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam13-t1-p1-g2",
+      "explanation": "Có thể tìm theo địa lý hoặc tính chất hoạt động, nhưng bài không thống kê tiêu chí mà đa số người dùng tìm đầu tiên. Vì thế NOT GIVEN.",
+      "optionExplanations": {
+        "NOT GIVEN": "Có thể tìm theo địa lý hoặc tính chất hoạt động, nhưng bài không thống kê tiêu chí mà đa số người dùng tìm đầu tiên. Vì thế NOT GIVEN.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Có thể tìm theo địa lý hoặc tính chất hoạt động, nhưng bài không thống kê tiêu chí mà đa số người dùng tìm đầu tiên. Vì thế NOT GIVEN.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Có thể tìm theo địa lý hoặc tính chất hoạt động, nhưng bài không thống kê tiêu chí mà đa số người dùng tìm đầu tiên. Vì thế NOT GIVEN."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 155,
+          "end": 293,
+          "quote": "On the website, visitors can search for activities not solely by geographical location, but also by the particular nature of the activity.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Tiêu chí tìm kiếm đầu tiên của đa số khách truy cập."
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam13-t1-p1-g2",
+      "explanation": "26% là phần đóng góp chung của giao thông và lưu trú, không phải chỉ lưu trú. Gán toàn bộ tỷ lệ đó cho accommodation làm sai phạm vi: FALSE.",
+      "optionExplanations": {
+        "FALSE": "26% là phần đóng góp chung của giao thông và lưu trú, không phải chỉ lưu trú. Gán toàn bộ tỷ lệ đó cho accommodation làm sai phạm vi: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. 26% là phần đóng góp chung của giao thông và lưu trú, không phải chỉ lưu trú. Gán toàn bộ tỷ lệ đó cho accommodation làm sai phạm vi: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. 26% là phần đóng góp chung của giao thông và lưu trú, không phải chỉ lưu trú. Gán toàn bộ tỷ lệ đó cho accommodation làm sai phạm vi: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 294,
+          "end": 496,
+          "quote": "This is important as research shows that activities are the key driver of visitor satisfaction, contributing 74% to visitor satisfaction, while transport and accommodation account for the remaining 26%.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam13-t1-p1-g2",
+      "explanation": "Khách thích hoạt động văn hóa nhất khi được tương tác, chẳng hạn tìm hiểu cuộc sống Maori tại marae. Đây là việc tham gia văn hóa địa phương: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Khách thích hoạt động văn hóa nhất khi được tương tác, chẳng hạn tìm hiểu cuộc sống Maori tại marae. Đây là việc tham gia văn hóa địa phương: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Khách thích hoạt động văn hóa nhất khi được tương tác, chẳng hạn tìm hiểu cuộc sống Maori tại marae. Đây là việc tham gia văn hóa địa phương: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Khách thích hoạt động văn hóa nhất khi được tương tác, chẳng hạn tìm hiểu cuộc sống Maori tại marae. Đây là việc tham gia văn hóa địa phương: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 575,
+          "end": 750,
+          "quote": "It has also been found that visitors enjoy cultural activities most when they are interactive, such as visiting a marae (meeting ground) to learn about traditional Maori life.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam13-t1-p1-g2",
+      "explanation": "Bài nói khách thích hoạt động ít người, không so sánh sở thích khách sạn nhỏ và lớn. Không được chuyển thông tin về quy mô hoạt động sang nơi ở.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài nói khách thích hoạt động ít người, không so sánh sở thích khách sạn nhỏ và lớn. Không được chuyển thông tin về quy mô hoạt động sang nơi ở.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài nói khách thích hoạt động ít người, không so sánh sở thích khách sạn nhỏ và lớn. Không được chuyển thông tin về quy mô hoạt động sang nơi ở.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài nói khách thích hoạt động ít người, không so sánh sở thích khách sạn nhỏ và lớn. Không được chuyển thông tin về quy mô hoạt động sang nơi ở."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 884,
+          "end": 1052,
+          "quote": "In addition, it appears that visitors to New Zealand don’t want to be ‘one of the crowd’ and find activities that involve only a few people more special and meaningful.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Sự ưu tiên khách sạn nhỏ thay vì khách sạn lớn của du khách."
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam13-t1-p1-g2",
+      "explanation": "Chuyến đi thường được xem là cơ hội một lần trong đời. Điều đó tương đương nhiều khách nghĩ khó quay lại New Zealand: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Chuyến đi thường được xem là cơ hội một lần trong đời. Điều đó tương đương nhiều khách nghĩ khó quay lại New Zealand: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Chuyến đi thường được xem là cơ hội một lần trong đời. Điều đó tương đương nhiều khách nghĩ khó quay lại New Zealand: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Chuyến đi thường được xem là cơ hội một lần trong đời. Điều đó tương đương nhiều khách nghĩ khó quay lại New Zealand: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p1",
+          "paragraphId": "p1-para7",
+          "start": 260,
+          "end": 444,
+          "quote": "Because of the long-haul flight, most visitors stay for longer (average 20 days) and want to see as much of the country as possible on what is often seen as a once-in-a-lifetime visit.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam13-t1-p2-g1",
+      "explanation": "Đoạn A tập trung khó khăn định nghĩa và nghiên cứu sự chán nản: nhiều trạng thái trùng nhau và thiếu đồng thuận. Heading iv bao quát vấn đề của tiếp cận khoa học.",
+      "optionExplanations": {
+        "i": "Phương án i — The productive outcomes that may result from boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A tập trung khó khăn định nghĩa và nghiên cứu sự chán nản: nhiều trạng thái trùng nhau và thiếu đồng thuận. Heading iv bao quát vấn đề của tiếp cận khoa học.",
+        "ii": "Phương án ii — What teachers can do to prevent boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A tập trung khó khăn định nghĩa và nghiên cứu sự chán nản: nhiều trạng thái trùng nhau và thiếu đồng thuận. Heading iv bao quát vấn đề của tiếp cận khoa học.",
+        "iii": "Phương án iii — A new explanation and a new cure for boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A tập trung khó khăn định nghĩa và nghiên cứu sự chán nản: nhiều trạng thái trùng nhau và thiếu đồng thuận. Heading iv bao quát vấn đề của tiếp cận khoa học.",
+        "iv": "Đoạn A tập trung khó khăn định nghĩa và nghiên cứu sự chán nản: nhiều trạng thái trùng nhau và thiếu đồng thuận. Heading iv bao quát vấn đề của tiếp cận khoa học.",
+        "v": "Phương án v — A potential danger arising from boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A tập trung khó khăn định nghĩa và nghiên cứu sự chán nản: nhiều trạng thái trùng nhau và thiếu đồng thuận. Heading iv bao quát vấn đề của tiếp cận khoa học.",
+        "vi": "Phương án vi — Creating a system of classification for feelings of boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A tập trung khó khăn định nghĩa và nghiên cứu sự chán nản: nhiều trạng thái trùng nhau và thiếu đồng thuận. Heading iv bao quát vấn đề của tiếp cận khoa học.",
+        "vii": "Phương án vii — Age groups most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A tập trung khó khăn định nghĩa và nghiên cứu sự chán nản: nhiều trạng thái trùng nhau và thiếu đồng thuận. Heading iv bao quát vấn đề của tiếp cận khoa học.",
+        "viii": "Phương án viii — Identifying those most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A tập trung khó khăn định nghĩa và nghiên cứu sự chán nản: nhiều trạng thái trùng nhau và thiếu đồng thuận. Heading iv bao quát vấn đề của tiếp cận khoa học."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para2",
+          "start": 173,
+          "end": 252,
+          "quote": "But defining boredom so that it can be studied in the lab has proved difficult.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam13-t1-p2-g1",
+      "explanation": "Đoạn B chia chán nản thành năm loại trên hai trục đo. Trọng tâm là xây hệ phân loại, đúng heading vi.",
+      "optionExplanations": {
+        "i": "Phương án i — The productive outcomes that may result from boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B chia chán nản thành năm loại trên hai trục đo. Trọng tâm là xây hệ phân loại, đúng heading vi.",
+        "ii": "Phương án ii — What teachers can do to prevent boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B chia chán nản thành năm loại trên hai trục đo. Trọng tâm là xây hệ phân loại, đúng heading vi.",
+        "iii": "Phương án iii — A new explanation and a new cure for boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B chia chán nản thành năm loại trên hai trục đo. Trọng tâm là xây hệ phân loại, đúng heading vi.",
+        "iv": "Phương án iv — Problems with a scientific approach to boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B chia chán nản thành năm loại trên hai trục đo. Trọng tâm là xây hệ phân loại, đúng heading vi.",
+        "v": "Phương án v — A potential danger arising from boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B chia chán nản thành năm loại trên hai trục đo. Trọng tâm là xây hệ phân loại, đúng heading vi.",
+        "vi": "Đoạn B chia chán nản thành năm loại trên hai trục đo. Trọng tâm là xây hệ phân loại, đúng heading vi.",
+        "vii": "Phương án vii — Age groups most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B chia chán nản thành năm loại trên hai trục đo. Trọng tâm là xây hệ phân loại, đúng heading vi.",
+        "viii": "Phương án viii — Identifying those most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B chia chán nản thành năm loại trên hai trục đo. Trọng tâm là xây hệ phân loại, đúng heading vi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 0,
+          "end": 226,
+          "quote": "By asking people about their experiences of boredom, Thomas Goetz and his team at the University of Konstanz in Germany have recently identified five distinct types: indifferent, calibrating, searching, reactant and apathetic.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam13-t1-p2-g1",
+      "explanation": "Thí nghiệm cho thấy chán nản có thể làm người ta sáng tạo hơn. Đoạn C bàn kết quả hữu ích của chán nản: heading i.",
+      "optionExplanations": {
+        "i": "Thí nghiệm cho thấy chán nản có thể làm người ta sáng tạo hơn. Đoạn C bàn kết quả hữu ích của chán nản: heading i.",
+        "ii": "Phương án ii — What teachers can do to prevent boredom không diễn đạt đúng thông tin cần ghép ở câu này. Thí nghiệm cho thấy chán nản có thể làm người ta sáng tạo hơn. Đoạn C bàn kết quả hữu ích của chán nản: heading i.",
+        "iii": "Phương án iii — A new explanation and a new cure for boredom không diễn đạt đúng thông tin cần ghép ở câu này. Thí nghiệm cho thấy chán nản có thể làm người ta sáng tạo hơn. Đoạn C bàn kết quả hữu ích của chán nản: heading i.",
+        "iv": "Phương án iv — Problems with a scientific approach to boredom không diễn đạt đúng thông tin cần ghép ở câu này. Thí nghiệm cho thấy chán nản có thể làm người ta sáng tạo hơn. Đoạn C bàn kết quả hữu ích của chán nản: heading i.",
+        "v": "Phương án v — A potential danger arising from boredom không diễn đạt đúng thông tin cần ghép ở câu này. Thí nghiệm cho thấy chán nản có thể làm người ta sáng tạo hơn. Đoạn C bàn kết quả hữu ích của chán nản: heading i.",
+        "vi": "Phương án vi — Creating a system of classification for feelings of boredom không diễn đạt đúng thông tin cần ghép ở câu này. Thí nghiệm cho thấy chán nản có thể làm người ta sáng tạo hơn. Đoạn C bàn kết quả hữu ích của chán nản: heading i.",
+        "vii": "Phương án vii — Age groups most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Thí nghiệm cho thấy chán nản có thể làm người ta sáng tạo hơn. Đoạn C bàn kết quả hữu ích của chán nản: heading i.",
+        "viii": "Phương án viii — Identifying those most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Thí nghiệm cho thấy chán nản có thể làm người ta sáng tạo hơn. Đoạn C bàn kết quả hữu ích của chán nản: heading i."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para4",
+          "start": 151,
+          "end": 206,
+          "quote": "Mann has found that being bored makes us more creative.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam13-t1-p2-g1",
+      "explanation": "Đoạn D cảnh báo chán nản kéo dài có thể độc hại và khiến người ta ngừng quan tâm. Đây là nguy cơ tiềm tàng, phù hợp heading v.",
+      "optionExplanations": {
+        "i": "Phương án i — The productive outcomes that may result from boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D cảnh báo chán nản kéo dài có thể độc hại và khiến người ta ngừng quan tâm. Đây là nguy cơ tiềm tàng, phù hợp heading v.",
+        "ii": "Phương án ii — What teachers can do to prevent boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D cảnh báo chán nản kéo dài có thể độc hại và khiến người ta ngừng quan tâm. Đây là nguy cơ tiềm tàng, phù hợp heading v.",
+        "iii": "Phương án iii — A new explanation and a new cure for boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D cảnh báo chán nản kéo dài có thể độc hại và khiến người ta ngừng quan tâm. Đây là nguy cơ tiềm tàng, phù hợp heading v.",
+        "iv": "Phương án iv — Problems with a scientific approach to boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D cảnh báo chán nản kéo dài có thể độc hại và khiến người ta ngừng quan tâm. Đây là nguy cơ tiềm tàng, phù hợp heading v.",
+        "v": "Đoạn D cảnh báo chán nản kéo dài có thể độc hại và khiến người ta ngừng quan tâm. Đây là nguy cơ tiềm tàng, phù hợp heading v.",
+        "vi": "Phương án vi — Creating a system of classification for feelings of boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D cảnh báo chán nản kéo dài có thể độc hại và khiến người ta ngừng quan tâm. Đây là nguy cơ tiềm tàng, phù hợp heading v.",
+        "vii": "Phương án vii — Age groups most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D cảnh báo chán nản kéo dài có thể độc hại và khiến người ta ngừng quan tâm. Đây là nguy cơ tiềm tàng, phù hợp heading v.",
+        "viii": "Phương án viii — Identifying those most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D cảnh báo chán nản kéo dài có thể độc hại và khiến người ta ngừng quan tâm. Đây là nguy cơ tiềm tàng, phù hợp heading v."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para5",
+          "start": 416,
+          "end": 611,
+          "quote": "But even if boredom has evolved to help us survive, it can still be toxic if allowed to fester.’ For Eastwood, the central feature of boredom is a failure to put our ‘attention system’ into gear.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para5",
+          "start": 912,
+          "end": 1071,
+          "quote": "Perhaps most worryingly, says Eastwood, repeatedly failing to engage attention can lead to a state where we don’t know what to do any more, and no longer care.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam13-t1-p2-g1",
+      "explanation": "Đoạn E liên hệ tính cách với độ dễ chán: người tìm khoái lạc dễ bị ảnh hưởng, người tò mò chịu đựng tốt hơn. Trọng tâm xác định ai dễ chịu tác động: viii.",
+      "optionExplanations": {
+        "i": "Phương án i — The productive outcomes that may result from boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liên hệ tính cách với độ dễ chán: người tìm khoái lạc dễ bị ảnh hưởng, người tò mò chịu đựng tốt hơn. Trọng tâm xác định ai dễ chịu tác động: viii.",
+        "ii": "Phương án ii — What teachers can do to prevent boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liên hệ tính cách với độ dễ chán: người tìm khoái lạc dễ bị ảnh hưởng, người tò mò chịu đựng tốt hơn. Trọng tâm xác định ai dễ chịu tác động: viii.",
+        "iii": "Phương án iii — A new explanation and a new cure for boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liên hệ tính cách với độ dễ chán: người tìm khoái lạc dễ bị ảnh hưởng, người tò mò chịu đựng tốt hơn. Trọng tâm xác định ai dễ chịu tác động: viii.",
+        "iv": "Phương án iv — Problems with a scientific approach to boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liên hệ tính cách với độ dễ chán: người tìm khoái lạc dễ bị ảnh hưởng, người tò mò chịu đựng tốt hơn. Trọng tâm xác định ai dễ chịu tác động: viii.",
+        "v": "Phương án v — A potential danger arising from boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liên hệ tính cách với độ dễ chán: người tìm khoái lạc dễ bị ảnh hưởng, người tò mò chịu đựng tốt hơn. Trọng tâm xác định ai dễ chịu tác động: viii.",
+        "vi": "Phương án vi — Creating a system of classification for feelings of boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liên hệ tính cách với độ dễ chán: người tìm khoái lạc dễ bị ảnh hưởng, người tò mò chịu đựng tốt hơn. Trọng tâm xác định ai dễ chịu tác động: viii.",
+        "vii": "Phương án vii — Age groups most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E liên hệ tính cách với độ dễ chán: người tìm khoái lạc dễ bị ảnh hưởng, người tò mò chịu đựng tốt hơn. Trọng tâm xác định ai dễ chịu tác động: viii.",
+        "viii": "Đoạn E liên hệ tính cách với độ dễ chán: người tìm khoái lạc dễ bị ảnh hưởng, người tò mò chịu đựng tốt hơn. Trọng tâm xác định ai dễ chịu tác động: viii."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para7",
+          "start": 288,
+          "end": 378,
+          "quote": "Other personality traits, such as curiosity, are associated with a high boredom threshold.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam13-t1-p2-g1",
+      "explanation": "Đoạn F nêu lối sống quá kết nối là nguồn chán mới và đề xuất rời điện thoại để gắn kết đời sống có ý nghĩa. Có cả lời giải thích lẫn cách khắc phục mới: iii.",
+      "optionExplanations": {
+        "i": "Phương án i — The productive outcomes that may result from boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nêu lối sống quá kết nối là nguồn chán mới và đề xuất rời điện thoại để gắn kết đời sống có ý nghĩa. Có cả lời giải thích lẫn cách khắc phục mới: iii.",
+        "ii": "Phương án ii — What teachers can do to prevent boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nêu lối sống quá kết nối là nguồn chán mới và đề xuất rời điện thoại để gắn kết đời sống có ý nghĩa. Có cả lời giải thích lẫn cách khắc phục mới: iii.",
+        "iii": "Đoạn F nêu lối sống quá kết nối là nguồn chán mới và đề xuất rời điện thoại để gắn kết đời sống có ý nghĩa. Có cả lời giải thích lẫn cách khắc phục mới: iii.",
+        "iv": "Phương án iv — Problems with a scientific approach to boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nêu lối sống quá kết nối là nguồn chán mới và đề xuất rời điện thoại để gắn kết đời sống có ý nghĩa. Có cả lời giải thích lẫn cách khắc phục mới: iii.",
+        "v": "Phương án v — A potential danger arising from boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nêu lối sống quá kết nối là nguồn chán mới và đề xuất rời điện thoại để gắn kết đời sống có ý nghĩa. Có cả lời giải thích lẫn cách khắc phục mới: iii.",
+        "vi": "Phương án vi — Creating a system of classification for feelings of boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nêu lối sống quá kết nối là nguồn chán mới và đề xuất rời điện thoại để gắn kết đời sống có ý nghĩa. Có cả lời giải thích lẫn cách khắc phục mới: iii.",
+        "vii": "Phương án vii — Age groups most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nêu lối sống quá kết nối là nguồn chán mới và đề xuất rời điện thoại để gắn kết đời sống có ý nghĩa. Có cả lời giải thích lẫn cách khắc phục mới: iii.",
+        "viii": "Phương án viii — Identifying those most affected by boredom không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nêu lối sống quá kết nối là nguồn chán mới và đề xuất rời điện thoại để gắn kết đời sống có ý nghĩa. Có cả lời giải thích lẫn cách khắc phục mới: iii."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para8",
+          "start": 0,
+          "end": 120,
+          "quote": "Psychologist Francoise Wemelsfelder speculates that our over-connected lifestyles might even be a new source of boredom.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam13-t1-p2-g2",
+      "explanation": "Toohey so sánh chán nản với ghê tởm: nó giúp tránh tình huống xã hội có hại. Quan điểm tránh trải nghiệm khó chịu khớp E.",
+      "optionExplanations": {
+        "A": "Phương án A — The way we live today may encourage boredom. không diễn đạt đúng thông tin cần ghép ở câu này. Toohey so sánh chán nản với ghê tởm: nó giúp tránh tình huống xã hội có hại. Quan điểm tránh trải nghiệm khó chịu khớp E.",
+        "B": "Phương án B — One sort of boredom is worse than all the others. không diễn đạt đúng thông tin cần ghép ở câu này. Toohey so sánh chán nản với ghê tởm: nó giúp tránh tình huống xã hội có hại. Quan điểm tránh trải nghiệm khó chịu khớp E.",
+        "C": "Phương án C — Levels of boredom may fall in the future. không diễn đạt đúng thông tin cần ghép ở câu này. Toohey so sánh chán nản với ghê tởm: nó giúp tránh tình huống xã hội có hại. Quan điểm tránh trải nghiệm khó chịu khớp E.",
+        "D": "Phương án D — Trying to cope with boredom can increase its negative effects. không diễn đạt đúng thông tin cần ghép ở câu này. Toohey so sánh chán nản với ghê tởm: nó giúp tránh tình huống xã hội có hại. Quan điểm tránh trải nghiệm khó chịu khớp E.",
+        "E": "Toohey so sánh chán nản với ghê tởm: nó giúp tránh tình huống xã hội có hại. Quan điểm tránh trải nghiệm khó chịu khớp E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para2",
+          "start": 710,
+          "end": 829,
+          "quote": "‘If disgust protects humans from infection, boredom may protect them from “infectious” social situations,’ he suggests.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam13-t1-p2-g2",
+      "explanation": "Goetz gọi reactant boredom là loại gây hại nhất trong năm loại. Nhận định một loại tệ hơn tất cả loại khác khớp B.",
+      "optionExplanations": {
+        "A": "Phương án A — The way we live today may encourage boredom. không diễn đạt đúng thông tin cần ghép ở câu này. Goetz gọi reactant boredom là loại gây hại nhất trong năm loại. Nhận định một loại tệ hơn tất cả loại khác khớp B.",
+        "B": "Goetz gọi reactant boredom là loại gây hại nhất trong năm loại. Nhận định một loại tệ hơn tất cả loại khác khớp B.",
+        "C": "Phương án C — Levels of boredom may fall in the future. không diễn đạt đúng thông tin cần ghép ở câu này. Goetz gọi reactant boredom là loại gây hại nhất trong năm loại. Nhận định một loại tệ hơn tất cả loại khác khớp B.",
+        "D": "Phương án D — Trying to cope with boredom can increase its negative effects. không diễn đạt đúng thông tin cần ghép ở câu này. Goetz gọi reactant boredom là loại gây hại nhất trong năm loại. Nhận định một loại tệ hơn tất cả loại khác khớp B.",
+        "E": "Phương án E — Boredom may encourage us to avoid an unpleasant experience. không diễn đạt đúng thông tin cần ghép ở câu này. Goetz gọi reactant boredom là loại gây hại nhất trong năm loại. Nhận định một loại tệ hơn tất cả loại khác khớp B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 528,
+          "end": 655,
+          "quote": "Of the five types, the most damaging is ‘reactant’ boredom with its explosive combination of high arousal and negative emotion.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam13-t1-p2-g2",
+      "explanation": "Eastwood nói cố cải thiện tình trạng chán đôi khi làm mình tệ hơn, sinh thêm bực bội. Đó là đối phó làm tăng tác động tiêu cực: D.",
+      "optionExplanations": {
+        "A": "Phương án A — The way we live today may encourage boredom. không diễn đạt đúng thông tin cần ghép ở câu này. Eastwood nói cố cải thiện tình trạng chán đôi khi làm mình tệ hơn, sinh thêm bực bội. Đó là đối phó làm tăng tác động tiêu cực: D.",
+        "B": "Phương án B — One sort of boredom is worse than all the others. không diễn đạt đúng thông tin cần ghép ở câu này. Eastwood nói cố cải thiện tình trạng chán đôi khi làm mình tệ hơn, sinh thêm bực bội. Đó là đối phó làm tăng tác động tiêu cực: D.",
+        "C": "Phương án C — Levels of boredom may fall in the future. không diễn đạt đúng thông tin cần ghép ở câu này. Eastwood nói cố cải thiện tình trạng chán đôi khi làm mình tệ hơn, sinh thêm bực bội. Đó là đối phó làm tăng tác động tiêu cực: D.",
+        "D": "Eastwood nói cố cải thiện tình trạng chán đôi khi làm mình tệ hơn, sinh thêm bực bội. Đó là đối phó làm tăng tác động tiêu cực: D.",
+        "E": "Phương án E — Boredom may encourage us to avoid an unpleasant experience. không diễn đạt đúng thông tin cần ghép ở câu này. Eastwood nói cố cải thiện tình trạng chán đôi khi làm mình tệ hơn, sinh thêm bực bội. Đó là đối phó làm tăng tác động tiêu cực: D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para5",
+          "start": 705,
+          "end": 789,
+          "quote": "What's more, your efforts to improve the situation can end up making you feel worse.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam13-t1-p2-g2",
+      "explanation": "Wemelsfelder cho rằng lối sống kết nối quá mức hiện nay có thể tạo thêm chán nản. Vì vậy ghép A, nói cách sống hôm nay khuyến khích sự chán.",
+      "optionExplanations": {
+        "A": "Wemelsfelder cho rằng lối sống kết nối quá mức hiện nay có thể tạo thêm chán nản. Vì vậy ghép A, nói cách sống hôm nay khuyến khích sự chán.",
+        "B": "Phương án B — One sort of boredom is worse than all the others. không diễn đạt đúng thông tin cần ghép ở câu này. Wemelsfelder cho rằng lối sống kết nối quá mức hiện nay có thể tạo thêm chán nản. Vì vậy ghép A, nói cách sống hôm nay khuyến khích sự chán.",
+        "C": "Phương án C — Levels of boredom may fall in the future. không diễn đạt đúng thông tin cần ghép ở câu này. Wemelsfelder cho rằng lối sống kết nối quá mức hiện nay có thể tạo thêm chán nản. Vì vậy ghép A, nói cách sống hôm nay khuyến khích sự chán.",
+        "D": "Phương án D — Trying to cope with boredom can increase its negative effects. không diễn đạt đúng thông tin cần ghép ở câu này. Wemelsfelder cho rằng lối sống kết nối quá mức hiện nay có thể tạo thêm chán nản. Vì vậy ghép A, nói cách sống hôm nay khuyến khích sự chán.",
+        "E": "Phương án E — Boredom may encourage us to avoid an unpleasant experience. không diễn đạt đúng thông tin cần ghép ở câu này. Wemelsfelder cho rằng lối sống kết nối quá mức hiện nay có thể tạo thêm chán nản. Vì vậy ghép A, nói cách sống hôm nay khuyến khích sự chán."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para8",
+          "start": 0,
+          "end": 120,
+          "quote": "Psychologist Francoise Wemelsfelder speculates that our over-connected lifestyles might even be a new source of boredom.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam13-t1-p2-g3",
+      "explanation": "Hệ thống chú ý không hoạt động khiến không thể tập trung. Sau cannot cần động từ focus, không dùng danh từ attention.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para5",
+          "start": 612,
+          "end": 704,
+          "quote": "This causes an inability to focus on anything, which makes time seem to go painfully slowly.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam13-t1-p2-g3",
+      "explanation": "Người lấy khoái lạc làm động lực dễ chịu chán nản nặng hơn. Mục tiêu sống cần điền là pleasure.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para7",
+          "start": 216,
+          "end": 287,
+          "quote": "People who are motivated by pleasure seem to suffer particularly badly.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam13-t1-p2-g3",
+      "explanation": "Curiosity gắn với ngưỡng chịu chán cao: người tò mò đối phó tốt hơn. Câu hỏi cần danh từ chỉ đặc điểm này.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p2",
+          "paragraphId": "p2-para7",
+          "start": 288,
+          "end": 378,
+          "quote": "Other personality traits, such as curiosity, are associated with a high boredom threshold.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam13-t1-p3-g1",
+      "explanation": "Đoạn mở đầu liệt kê nhạc đánh lừa chuyên gia, tranh bán giá cao và phần mềm tự tạo ý tưởng. Chuỗi thành tựu cho thấy lĩnh vực đã tiến xa: B.",
+      "optionExplanations": {
+        "A": "Đoạn này nhấn thành tựu chứ chưa đối chiếu mức chấp nhận khác nhau.",
+        "B": "Nhiều thành công trong âm nhạc, hội họa và ý tưởng mới chứng minh tiến bộ đáng kể.",
+        "C": "Có ví dụ nhiều ngành nhưng không xếp ngành nào thành công hơn.",
+        "D": "Các ví dụ xác nhận tiến bộ; không hạ thấp thành tựu so với niềm tin công chúng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 462,
+          "quote": "The Painting Fool is one of a growing number of computer programs which, so their makers claim, possess creative talents. Classical music by an artificial composer has had audiences enraptured, and even tricked them into believing a human was behind the score. Artworks painted by a robot have sold for thousands of dollars and been hung in prestigious galleries. And software has been built which creates art that could not have been imagined by the programmer.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam13-t1-p3-g1",
+      "explanation": "Wiggins nói máy sáng tạo có thể lấy mất điều đặc biệt làm nên con người. Nỗi lo là đe dọa phẩm chất căn bản của con người: C.",
+      "optionExplanations": {
+        "A": "Ông không bàn chất lượng thẩm mỹ thấp hơn.",
+        "B": "Không dự báo máy sẽ thay thế hoàn toàn nghệ thuật con người.",
+        "C": "At the very core of humanity và something special nói tới bản chất con người.",
+        "D": "Không nói kỹ năng sáng tạo của con người sẽ suy giảm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para3",
+          "start": 354,
+          "end": 444,
+          "quote": "They are worried that it is taking something special away from what it means to be human.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam13-t1-p3-g1",
+      "explanation": "Aaron hiện thực ý tưởng lập trình viên; Painting Fool tự tìm chất liệu trên mạng và nảy sinh ý tưởng. Khác biệt nằm ở nguồn nội dung: C.",
+      "optionExplanations": {
+        "A": "Không so sánh nền tảng hai lập trình viên.",
+        "B": "Phản ứng công chúng không phải khác biệt được giải thích giữa hai chương trình.",
+        "C": "Aaron lấy ý tưởng người lập trình; Painting Fool tự khai thác mạng.",
+        "D": "Bài không đối chiếu tiêu chuẩn kỹ thuật đầu ra của hai chương trình."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para4",
+          "start": 380,
+          "end": 487,
+          "quote": "Impressive perhaps, but it is still little more than a tool to realise the programmer's own creative ideas.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 119,
+          "end": 273,
+          "quote": "Unlike earlier ‘artists’ such as Aaron, the Painting Fool only needs minimal direction and can come up with its own concepts by going online for material.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam13-t1-p3-g1",
+      "explanation": "Colton chỉ ra tranh tưởng tượng của trẻ được khen nhưng máy làm tương tự lại bị coi máy móc. Đó là tiêu chuẩn kép khi đánh giá nghệ thuật người và máy: D.",
+      "optionExplanations": {
+        "A": "Ví dụ trẻ nhằm vạch tiêu chuẩn kép, không nói tranh máy thường bị chê trẻ con.",
+        "B": "Colton muốn áp dụng cùng tiêu chí cho người và máy, trái phương án này.",
+        "C": "Ông công nhận trí tưởng tượng của máy, không coi kỳ vọng ấy vô lý.",
+        "D": "Double standards diễn đạt trực tiếp việc dùng tiêu chí khác nhau."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 526,
+          "end": 696,
+          "quote": "While some might say they have a mechanical look, Colton argues that such reactions arise from people's double standards towards software-produced and human-produced art.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam13-t1-p3-g1",
+      "explanation": "Lỗi màu làm bức tranh ghế đen trắng có sắc thái ma mị. Ví dụ nhấn mạnh hiệu ứng nghệ thuật nổi bật sinh ra ngoài dự kiến: A.",
+      "optionExplanations": {
+        "A": "Eerie, ghostlike quality mô tả hiệu ứng đặc sắc.",
+        "B": "Hiệu ứng phát sinh từ lỗi kỹ thuật, không được dùng để chứng minh kỹ năng chủ ý.",
+        "C": "Kelly chỉ là đối chiếu cách đánh giá việc hạn chế màu, không nói tranh ghế bắt chước ông.",
+        "D": "Có lỗi kỹ thuật nhưng mục đích ví dụ là hiệu quả thú vị nó tạo ra."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 1113,
+          "end": 1161,
+          "quote": "This gives the work an eerie, ghostlike quality.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam13-t1-p3-g2",
+      "explanation": "Colton cho rằng so sánh trực tiếp là không công bằng vì con người có hàng nghìn năm phát triển kỹ năng. Cần xét thời gian dài khi so thành tựu người và máy: D.",
+      "optionExplanations": {
+        "A": "Phương án A — generating work that was virtually indistinguishable from that of humans. không diễn đạt đúng thông tin cần ghép ở câu này. Colton cho rằng so sánh trực tiếp là không công bằng vì con người có hàng nghìn năm phát triển kỹ năng. Cần xét thời gian dài khi so thành tựu người và máy: D.",
+        "B": "Phương án B — knowing whether it was the work of humans or software. không diễn đạt đúng thông tin cần ghép ở câu này. Colton cho rằng so sánh trực tiếp là không công bằng vì con người có hàng nghìn năm phát triển kỹ năng. Cần xét thời gian dài khi so thành tựu người và máy: D.",
+        "C": "Phương án C — producing work entirely dependent on the imagination of its creator. không diễn đạt đúng thông tin cần ghép ở câu này. Colton cho rằng so sánh trực tiếp là không công bằng vì con người có hàng nghìn năm phát triển kỹ năng. Cần xét thời gian dài khi so thành tựu người và máy: D.",
+        "D": "Colton cho rằng so sánh trực tiếp là không công bằng vì con người có hàng nghìn năm phát triển kỹ năng. Cần xét thời gian dài khi so thành tựu người và máy: D.",
+        "E": "Phương án E — revealing the technical details of his program. không diễn đạt đúng thông tin cần ghép ở câu này. Colton cho rằng so sánh trực tiếp là không công bằng vì con người có hàng nghìn năm phát triển kỹ năng. Cần xét thời gian dài khi so thành tựu người và máy: D.",
+        "F": "Phương án F — persuading the public to appreciate computer art. không diễn đạt đúng thông tin cần ghép ở câu này. Colton cho rằng so sánh trực tiếp là không công bằng vì con người có hàng nghìn năm phát triển kỹ năng. Cần xét thời gian dài khi so thành tựu người và máy: D.",
+        "G": "Phương án G — discovering that it was the product of a computer program. không diễn đạt đúng thông tin cần ghép ở câu này. Colton cho rằng so sánh trực tiếp là không công bằng vì con người có hàng nghìn năm phát triển kỹ năng. Cần xét thời gian dài khi so thành tựu người và máy: D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 0,
+          "end": 154,
+          "quote": "Researchers like Colton don't believe it is right to measure machine creativity directly to that of humans who ‘have had millennia to develop our skills’.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam13-t1-p3-g2",
+      "explanation": "EMI đánh lừa cả chuyên gia tưởng đang nghe Bach thật. Tác phẩm gần như không phân biệt được với nhạc người sáng tác: A.",
+      "optionExplanations": {
+        "A": "EMI đánh lừa cả chuyên gia tưởng đang nghe Bach thật. Tác phẩm gần như không phân biệt được với nhạc người sáng tác: A.",
+        "B": "Phương án B — knowing whether it was the work of humans or software. không diễn đạt đúng thông tin cần ghép ở câu này. EMI đánh lừa cả chuyên gia tưởng đang nghe Bach thật. Tác phẩm gần như không phân biệt được với nhạc người sáng tác: A.",
+        "C": "Phương án C — producing work entirely dependent on the imagination of its creator. không diễn đạt đúng thông tin cần ghép ở câu này. EMI đánh lừa cả chuyên gia tưởng đang nghe Bach thật. Tác phẩm gần như không phân biệt được với nhạc người sáng tác: A.",
+        "D": "Phương án D — comparing the artistic achievements of humans and computers. không diễn đạt đúng thông tin cần ghép ở câu này. EMI đánh lừa cả chuyên gia tưởng đang nghe Bach thật. Tác phẩm gần như không phân biệt được với nhạc người sáng tác: A.",
+        "E": "Phương án E — revealing the technical details of his program. không diễn đạt đúng thông tin cần ghép ở câu này. EMI đánh lừa cả chuyên gia tưởng đang nghe Bach thật. Tác phẩm gần như không phân biệt được với nhạc người sáng tác: A.",
+        "F": "Phương án F — persuading the public to appreciate computer art. không diễn đạt đúng thông tin cần ghép ở câu này. EMI đánh lừa cả chuyên gia tưởng đang nghe Bach thật. Tác phẩm gần như không phân biệt được với nhạc người sáng tác: A.",
+        "G": "Phương án G — discovering that it was the product of a computer program. không diễn đạt đúng thông tin cần ghép ở câu này. EMI đánh lừa cả chuyên gia tưởng đang nghe Bach thật. Tác phẩm gần như không phân biệt được với nhạc người sáng tác: A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 553,
+          "end": 673,
+          "quote": "Audiences were moved to tears, and EMI even fooled classical music experts into thinking they were hearing genuine Bach.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam13-t1-p3-g2",
+      "explanation": "Wiggins chỉ trích Cope cố tình mô tả mơ hồ cách phần mềm hoạt động. Điều ông không làm là tiết lộ chi tiết kỹ thuật: E.",
+      "optionExplanations": {
+        "A": "Phương án A — generating work that was virtually indistinguishable from that of humans. không diễn đạt đúng thông tin cần ghép ở câu này. Wiggins chỉ trích Cope cố tình mô tả mơ hồ cách phần mềm hoạt động. Điều ông không làm là tiết lộ chi tiết kỹ thuật: E.",
+        "B": "Phương án B — knowing whether it was the work of humans or software. không diễn đạt đúng thông tin cần ghép ở câu này. Wiggins chỉ trích Cope cố tình mô tả mơ hồ cách phần mềm hoạt động. Điều ông không làm là tiết lộ chi tiết kỹ thuật: E.",
+        "C": "Phương án C — producing work entirely dependent on the imagination of its creator. không diễn đạt đúng thông tin cần ghép ở câu này. Wiggins chỉ trích Cope cố tình mô tả mơ hồ cách phần mềm hoạt động. Điều ông không làm là tiết lộ chi tiết kỹ thuật: E.",
+        "D": "Phương án D — comparing the artistic achievements of humans and computers. không diễn đạt đúng thông tin cần ghép ở câu này. Wiggins chỉ trích Cope cố tình mô tả mơ hồ cách phần mềm hoạt động. Điều ông không làm là tiết lộ chi tiết kỹ thuật: E.",
+        "E": "Wiggins chỉ trích Cope cố tình mô tả mơ hồ cách phần mềm hoạt động. Điều ông không làm là tiết lộ chi tiết kỹ thuật: E.",
+        "F": "Phương án F — persuading the public to appreciate computer art. không diễn đạt đúng thông tin cần ghép ở câu này. Wiggins chỉ trích Cope cố tình mô tả mơ hồ cách phần mềm hoạt động. Điều ông không làm là tiết lộ chi tiết kỹ thuật: E.",
+        "G": "Phương án G — discovering that it was the product of a computer program. không diễn đạt đúng thông tin cần ghép ở câu này. Wiggins chỉ trích Cope cố tình mô tả mơ hồ cách phần mềm hoạt động. Điều ông không làm là tiết lộ chi tiết kỹ thuật: E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 710,
+          "end": 860,
+          "quote": "Some, such as Wiggins, have blasted Cope’s work as pseudoscience, and condemned him for his deliberately vague explanation of how the software worked.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam13-t1-p3-g2",
+      "explanation": "Hofstadter xem sản phẩm EMI là bản sao hoàn toàn dựa vào xung lực sáng tạo của nghệ sĩ gốc. Ý phụ thuộc trí tưởng tượng người tạo khớp C.",
+      "optionExplanations": {
+        "A": "Phương án A — generating work that was virtually indistinguishable from that of humans. không diễn đạt đúng thông tin cần ghép ở câu này. Hofstadter xem sản phẩm EMI là bản sao hoàn toàn dựa vào xung lực sáng tạo của nghệ sĩ gốc. Ý phụ thuộc trí tưởng tượng người tạo khớp C.",
+        "B": "Phương án B — knowing whether it was the work of humans or software. không diễn đạt đúng thông tin cần ghép ở câu này. Hofstadter xem sản phẩm EMI là bản sao hoàn toàn dựa vào xung lực sáng tạo của nghệ sĩ gốc. Ý phụ thuộc trí tưởng tượng người tạo khớp C.",
+        "C": "Hofstadter xem sản phẩm EMI là bản sao hoàn toàn dựa vào xung lực sáng tạo của nghệ sĩ gốc. Ý phụ thuộc trí tưởng tượng người tạo khớp C.",
+        "D": "Phương án D — comparing the artistic achievements of humans and computers. không diễn đạt đúng thông tin cần ghép ở câu này. Hofstadter xem sản phẩm EMI là bản sao hoàn toàn dựa vào xung lực sáng tạo của nghệ sĩ gốc. Ý phụ thuộc trí tưởng tượng người tạo khớp C.",
+        "E": "Phương án E — revealing the technical details of his program. không diễn đạt đúng thông tin cần ghép ở câu này. Hofstadter xem sản phẩm EMI là bản sao hoàn toàn dựa vào xung lực sáng tạo của nghệ sĩ gốc. Ý phụ thuộc trí tưởng tượng người tạo khớp C.",
+        "F": "Phương án F — persuading the public to appreciate computer art. không diễn đạt đúng thông tin cần ghép ở câu này. Hofstadter xem sản phẩm EMI là bản sao hoàn toàn dựa vào xung lực sáng tạo của nghệ sĩ gốc. Ý phụ thuộc trí tưởng tượng người tạo khớp C.",
+        "G": "Phương án G — discovering that it was the product of a computer program. không diễn đạt đúng thông tin cần ghép ở câu này. Hofstadter xem sản phẩm EMI là bản sao hoàn toàn dựa vào xung lực sáng tạo của nghệ sĩ gốc. Ý phụ thuộc trí tưởng tượng người tạo khớp C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 861,
+          "end": 1010,
+          "quote": "Meanwhile, Douglas Hofstadter of Indiana University said EMI created replicas which still rely completely on the original artist's creative impulses.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam13-t1-p3-g2",
+      "explanation": "Khán giả nổi giận khi biết sự thật nguồn nhạc là phần mềm. Họ không giận khi mới nghe, mà sau lúc phát hiện tác giả máy tính: G.",
+      "optionExplanations": {
+        "A": "Phương án A — generating work that was virtually indistinguishable from that of humans. không diễn đạt đúng thông tin cần ghép ở câu này. Khán giả nổi giận khi biết sự thật nguồn nhạc là phần mềm. Họ không giận khi mới nghe, mà sau lúc phát hiện tác giả máy tính: G.",
+        "B": "Phương án B — knowing whether it was the work of humans or software. không diễn đạt đúng thông tin cần ghép ở câu này. Khán giả nổi giận khi biết sự thật nguồn nhạc là phần mềm. Họ không giận khi mới nghe, mà sau lúc phát hiện tác giả máy tính: G.",
+        "C": "Phương án C — producing work entirely dependent on the imagination of its creator. không diễn đạt đúng thông tin cần ghép ở câu này. Khán giả nổi giận khi biết sự thật nguồn nhạc là phần mềm. Họ không giận khi mới nghe, mà sau lúc phát hiện tác giả máy tính: G.",
+        "D": "Phương án D — comparing the artistic achievements of humans and computers. không diễn đạt đúng thông tin cần ghép ở câu này. Khán giả nổi giận khi biết sự thật nguồn nhạc là phần mềm. Họ không giận khi mới nghe, mà sau lúc phát hiện tác giả máy tính: G.",
+        "E": "Phương án E — revealing the technical details of his program. không diễn đạt đúng thông tin cần ghép ở câu này. Khán giả nổi giận khi biết sự thật nguồn nhạc là phần mềm. Họ không giận khi mới nghe, mà sau lúc phát hiện tác giả máy tính: G.",
+        "F": "Phương án F — persuading the public to appreciate computer art. không diễn đạt đúng thông tin cần ghép ở câu này. Khán giả nổi giận khi biết sự thật nguồn nhạc là phần mềm. Họ không giận khi mới nghe, mà sau lúc phát hiện tác giả máy tính: G.",
+        "G": "Khán giả nổi giận khi biết sự thật nguồn nhạc là phần mềm. Họ không giận khi mới nghe, mà sau lúc phát hiện tác giả máy tính: G."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 1011,
+          "end": 1126,
+          "quote": "When audiences found out the truth they were often outraged with Cope, and one music lover even tried to punch him.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam13-t1-p3-g2",
+      "explanation": "Người tham gia không được báo trước nhạc do người hay máy sáng tác; họ phải đoán rồi đánh giá. Thông tin bị giấu là nguồn người/phần mềm: B.",
+      "optionExplanations": {
+        "A": "Phương án A — generating work that was virtually indistinguishable from that of humans. không diễn đạt đúng thông tin cần ghép ở câu này. Người tham gia không được báo trước nhạc do người hay máy sáng tác; họ phải đoán rồi đánh giá. Thông tin bị giấu là nguồn người/phần mềm: B.",
+        "B": "Người tham gia không được báo trước nhạc do người hay máy sáng tác; họ phải đoán rồi đánh giá. Thông tin bị giấu là nguồn người/phần mềm: B.",
+        "C": "Phương án C — producing work entirely dependent on the imagination of its creator. không diễn đạt đúng thông tin cần ghép ở câu này. Người tham gia không được báo trước nhạc do người hay máy sáng tác; họ phải đoán rồi đánh giá. Thông tin bị giấu là nguồn người/phần mềm: B.",
+        "D": "Phương án D — comparing the artistic achievements of humans and computers. không diễn đạt đúng thông tin cần ghép ở câu này. Người tham gia không được báo trước nhạc do người hay máy sáng tác; họ phải đoán rồi đánh giá. Thông tin bị giấu là nguồn người/phần mềm: B.",
+        "E": "Phương án E — revealing the technical details of his program. không diễn đạt đúng thông tin cần ghép ở câu này. Người tham gia không được báo trước nhạc do người hay máy sáng tác; họ phải đoán rồi đánh giá. Thông tin bị giấu là nguồn người/phần mềm: B.",
+        "F": "Phương án F — persuading the public to appreciate computer art. không diễn đạt đúng thông tin cần ghép ở câu này. Người tham gia không được báo trước nhạc do người hay máy sáng tác; họ phải đoán rồi đánh giá. Thông tin bị giấu là nguồn người/phần mềm: B.",
+        "G": "Phương án G — discovering that it was the product of a computer program. không diễn đạt đúng thông tin cần ghép ở câu này. Người tham gia không được báo trước nhạc do người hay máy sáng tác; họ phải đoán rồi đánh giá. Thông tin bị giấu là nguồn người/phần mềm: B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para8",
+          "start": 264,
+          "end": 429,
+          "quote": "The participants weren't told beforehand whether the tunes were composed by humans or computers, but were asked to guess, and then rate how much they liked each one.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam13-t1-p3-g3",
+      "explanation": "Tác giả giới thiệu nghiên cứu Moffat như manh mối giải thích vì sao thích nhạc rồi phản đối khi biết nguồn máy tính. Nhận định phù hợp cách dẫn nghiên cứu: YES.",
+      "optionExplanations": {
+        "YES": "Tác giả giới thiệu nghiên cứu Moffat như manh mối giải thích vì sao thích nhạc rồi phản đối khi biết nguồn máy tính. Nhận định phù hợp cách dẫn nghiên cứu: YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Tác giả giới thiệu nghiên cứu Moffat như manh mối giải thích vì sao thích nhạc rồi phản đối khi biết nguồn máy tính. Nhận định phù hợp cách dẫn nghiên cứu: YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tác giả giới thiệu nghiên cứu Moffat như manh mối giải thích vì sao thích nhạc rồi phản đối khi biết nguồn máy tính. Nhận định phù hợp cách dẫn nghiên cứu: YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para8",
+          "start": 96,
+          "end": 188,
+          "quote": "A study by computer scientist David Moffat of Glasgow Caledonian University provides a clue.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam13-t1-p3-g3",
+      "explanation": "Bài nêu xu hướng chung và nói ngay cả chuyên gia cũng có thiên kiến. Không xác nhận mọi người không chuyên đều phản ứng theo một cách dự đoán được.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài nêu xu hướng chung và nói ngay cả chuyên gia cũng có thiên kiến. Không xác nhận mọi người không chuyên đều phản ứng theo một cách dự đoán được.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Bài nêu xu hướng chung và nói ngay cả chuyên gia cũng có thiên kiến. Không xác nhận mọi người không chuyên đều phản ứng theo một cách dự đoán được.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Bài nêu xu hướng chung và nói ngay cả chuyên gia cũng có thiên kiến. Không xác nhận mọi người không chuyên đều phản ứng theo một cách dự đoán được."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para8",
+          "start": 189,
+          "end": 263,
+          "quote": "He asked both expert musicians and non-experts to assess six compositions.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Phản ứng đồng nhất và khả năng dự đoán của từng người không chuyên."
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam13-t1-p3-g3",
+      "explanation": "Bloom liên hệ sự yêu thích với quá trình sáng tạo; Kruger cho thấy nghĩ tác phẩm tốn công làm tăng thích thú. Hai kết quả bổ trợ nhau, không khiến lý thuyết Bloom đáng ngờ: NO.",
+      "optionExplanations": {
+        "NO": "Bloom liên hệ sự yêu thích với quá trình sáng tạo; Kruger cho thấy nghĩ tác phẩm tốn công làm tăng thích thú. Hai kết quả bổ trợ nhau, không khiến lý thuyết Bloom đáng ngờ: NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Bloom liên hệ sự yêu thích với quá trình sáng tạo; Kruger cho thấy nghĩ tác phẩm tốn công làm tăng thích thú. Hai kết quả bổ trợ nhau, không khiến lý thuyết Bloom đáng ngờ: NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Bloom liên hệ sự yêu thích với quá trình sáng tạo; Kruger cho thấy nghĩ tác phẩm tốn công làm tăng thích thú. Hai kết quả bổ trợ nhau, không khiến lý thuyết Bloom đáng ngờ: NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para9",
+          "start": 37,
+          "end": 181,
+          "quote": "Paul Bloom of Yale University has a suggestion: he reckons part of the pleasure we get from art stems from the creative process behind the work.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam13-test1-p3",
+          "paragraphId": "p3-para9",
+          "start": 238,
+          "end": 419,
+          "quote": "Meanwhile, experiments by Justin Kruger of New York University have shown that people's enjoyment of an artwork increases if they think more time and effort was needed to create it.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

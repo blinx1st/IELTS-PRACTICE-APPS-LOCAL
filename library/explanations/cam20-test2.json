@@ -1,0 +1,876 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam20-test2",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "2c7688119230b7d0ab75f285aaf8b65761b4abebcf1b1884eaab95ac822cbfaa",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": [
+      30
+    ]
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam20-t2-p1-g1",
+      "explanation": "Manatee và dugong trông giống nhau nhưng đuôi manatee rộng, tròn, còn đuôi dugong chia thùy như cá voi. Bộ phận khác hình dạng là tail.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para1",
+          "start": 269,
+          "end": 370,
+          "quote": "However, the manatee has a broad, rounded tail, whereas the dugong's is fluked, like that of a whale.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam20-t2-p1-g1",
+      "explanation": "Cổ ngắn không quay đầu ngang được nên manatee xoay cả thân, dùng vây để lái. Chỗ trống hỏi bộ phận hỗ trợ xoay là flippers.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 207,
+          "end": 314,
+          "quote": "To see something on its left or its right, a manatee must turn its entire body, steering with its flippers.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam20-t2-p1-g1",
+      "explanation": "Lông trên thân giúp cảm nhận rung động trong nước. Khóa hiện tại dùng danh từ tập hợp hair; nguồn viết hairs để chỉ các sợi lông. Khi làm bài dùng hair theo khóa đã lưu.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 615,
+          "end": 721,
+          "quote": "They also have some hairs covering their bodies which help them sense vibrations in the water around them.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam20-t2-p1-g1",
+      "explanation": "Thức ăn chủ yếu là cỏ biển và thực vật biển khác. Ví dụ sau 'such as' là seagrasses theo nguồn và khóa.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para3",
+          "start": 0,
+          "end": 68,
+          "quote": "Seagrasses and other marine plants make up most of a manatee's diet.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam20-t2-p1-g1",
+      "explanation": "Thay vì răng cửa, manatee dùng môi như đôi tay để xé cây khỏi đáy biển. Bộ phận nắm và kéo thức ăn là lips.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para4",
+          "start": 264,
+          "end": 408,
+          "quote": "Instead of having incisors to grasp their food, manatees have lips which function like a pair of hands to help tear food away from the seafloor.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam20-t2-p1-g1",
+      "explanation": "Cơ hoành và việc trữ khí trong ruột có thể giúp điều chỉnh độ nổi. Danh từ sau 'regulate the' cần buoyancy, không phải chính cơ hoành.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para4",
+          "start": 761,
+          "end": 856,
+          "quote": "It's thought that manatees use their muscular diaphragm and breathing to adjust their buoyancy.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam20-t2-p1-g2",
+      "explanation": "West Indian manatee sống cả nước ngọt và mặn, trong rừng ngập mặn, rạn san hô, sông, hồ và đầm. Nhiều môi trường thủy sinh được liệt kê rõ.",
+      "optionExplanations": {
+        "TRUE": "West Indian manatee sống cả nước ngọt và mặn, trong rừng ngập mặn, rạn san hô, sông, hồ và đầm. Nhiều môi trường thủy sinh được liệt kê rõ.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. West Indian manatee sống cả nước ngọt và mặn, trong rừng ngập mặn, rạn san hô, sông, hồ và đầm. Nhiều môi trường thủy sinh được liệt kê rõ.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. West Indian manatee sống cả nước ngọt và mặn, trong rừng ngập mặn, rạn san hô, sông, hồ và đầm. Nhiều môi trường thủy sinh được liệt kê rõ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para6",
+          "start": 100,
+          "end": 233,
+          "quote": "It moves between fresh water and salt water, taking advantage of coastal mangroves and coral reefs, rivers, lakes and inland lagoons.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam20-t2-p1-g2",
+      "explanation": "Bài cho vùng phân bố hai phân loài và cách Florida manatee tìm nước ấm mùa đông. Không so nhiệt độ nước chúng sống với Antillean manatee.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài cho vùng phân bố hai phân loài và cách Florida manatee tìm nước ấm mùa đông. Không so nhiệt độ nước chúng sống với Antillean manatee.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài cho vùng phân bố hai phân loài và cách Florida manatee tìm nước ấm mùa đông. Không so nhiệt độ nước chúng sống với Antillean manatee.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài cho vùng phân bố hai phân loài và cách Florida manatee tìm nước ấm mùa đông. Không so nhiệt độ nước chúng sống với Antillean manatee."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para6",
+          "start": 234,
+          "end": 463,
+          "quote": "There are two subspecies of West Indian manatee: the Antillean manatee is found in waters from the Bahamas to Brazil, whereas the Florida manatee is found in US waters, although some individuals have been recorded in the Bahamas.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Nước nơi Florida manatee sống có ấm hơn nước của Antillean manatee hay không."
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam20-t2-p1-g2",
+      "explanation": "Ngoài bờ biển Mauritania–Angola, African manatee còn sống trong sông tới các nước không giáp biển Mali và Niger. Từ 'limited' làm nhận định sai.",
+      "optionExplanations": {
+        "FALSE": "Ngoài bờ biển Mauritania–Angola, African manatee còn sống trong sông tới các nước không giáp biển Mali và Niger. Từ 'limited' làm nhận định sai.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Ngoài bờ biển Mauritania–Angola, African manatee còn sống trong sông tới các nước không giáp biển Mali và Niger. Từ 'limited' làm nhận định sai.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Ngoài bờ biển Mauritania–Angola, African manatee còn sống trong sông tới các nước không giáp biển Mali và Niger. Từ 'limited' làm nhận định sai."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para7",
+          "start": 135,
+          "end": 242,
+          "quote": "The species also makes use of rivers, with the mammals seen in landlocked countries such as Mali and Niger.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam20-t2-p1-g2",
+      "explanation": "Bài ước tính 140.000 Amazonian manatee bị giết trong giai đoạn 1935–1954, nhưng không nói khi nào người ta mới biết quy mô đó. Thời kỳ bị giết khác với thời điểm công bố phát hiện.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài ước tính 140.000 Amazonian manatee bị giết trong giai đoạn 1935–1954, nhưng không nói khi nào người ta mới biết quy mô đó. Thời kỳ bị giết khác với thời điểm công bố phát hiện.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài ước tính 140.000 Amazonian manatee bị giết trong giai đoạn 1935–1954, nhưng không nói khi nào người ta mới biết quy mô đó. Thời kỳ bị giết khác với thời điểm công bố phát hiện.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài ước tính 140.000 Amazonian manatee bị giết trong giai đoạn 1935–1954, nhưng không nói khi nào người ta mới biết quy mô đó. Thời kỳ bị giết khác với thời điểm công bố phát hiện."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para9",
+          "start": 214,
+          "end": 363,
+          "quote": "It is estimated that 140,000 Amazonian manatees were killed between 1935 and 1954 for their meat, fat and skin, with the latter used to make leather.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Số lượng bị mất có chỉ được tiết lộ nhiều năm sau hay không."
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam20-t2-p1-g2",
+      "explanation": "Hai phân loài West Indian được dự báo giảm 20% trong 40 năm tới. Đây là dự đoán suy giảm ở các thập niên sắp đến.",
+      "optionExplanations": {
+        "TRUE": "Hai phân loài West Indian được dự báo giảm 20% trong 40 năm tới. Đây là dự đoán suy giảm ở các thập niên sắp đến.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Hai phân loài West Indian được dự báo giảm 20% trong 40 năm tới. Đây là dự đoán suy giảm ở các thập niên sắp đến.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Hai phân loài West Indian được dự báo giảm 20% trong 40 năm tới. Đây là dự đoán suy giảm ở các thập niên sắp đến."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para10",
+          "start": 80,
+          "end": 154,
+          "quote": "Both are also expected to undergo a decline of 20% over the next 40 years.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam20-t2-p1-g2",
+      "explanation": "Nghiên cứu tổng hợp số ca mắc lưới và ăn nhựa trong cả giai đoạn 2009–2020. Tổng số ca không cho biết nguy cơ tăng hay giảm theo năm.",
+      "optionExplanations": {
+        "NOT GIVEN": "Nghiên cứu tổng hợp số ca mắc lưới và ăn nhựa trong cả giai đoạn 2009–2020. Tổng số ca không cho biết nguy cơ tăng hay giảm theo năm.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Nghiên cứu tổng hợp số ca mắc lưới và ăn nhựa trong cả giai đoạn 2009–2020. Tổng số ca không cho biết nguy cơ tăng hay giảm theo năm.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Nghiên cứu tổng hợp số ca mắc lưới và ăn nhựa trong cả giai đoạn 2009–2020. Tổng số ca không cho biết nguy cơ tăng hay giảm theo năm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para10",
+          "start": 155,
+          "end": 345,
+          "quote": "A review of almost 1,800 cases of entanglement in fishing nets and of plastic consumption among marine mammals in US waters from 2009 to 2020 found that at least 700 cases involved manatees.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Xu hướng gia tăng đáng kể của nguy cơ trong giai đoạn, thay vì chỉ tổng số ca."
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam20-t2-p1-g2",
+      "explanation": "Một số nơi ở Florida giới hạn tốc độ thuyền mùa đông để manatee có thêm thời gian phản ứng. Đây là luật nhằm giảm khả năng va chạm.",
+      "optionExplanations": {
+        "TRUE": "Một số nơi ở Florida giới hạn tốc độ thuyền mùa đông để manatee có thêm thời gian phản ứng. Đây là luật nhằm giảm khả năng va chạm.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Một số nơi ở Florida giới hạn tốc độ thuyền mùa đông để manatee có thêm thời gian phản ứng. Đây là luật nhằm giảm khả năng va chạm.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Một số nơi ở Florida giới hạn tốc độ thuyền mùa đông để manatee có thêm thời gian phản ứng. Đây là luật nhằm giảm khả năng va chạm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p1",
+          "paragraphId": "p1-para10",
+          "start": 408,
+          "end": 538,
+          "quote": "However, laws in certain parts of Florida now limit boat speeds during winter, allowing slow-moving manatees more time to respond.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam20-t2-p2-g1",
+      "explanation": "Đoạn B bác quan niệm trì hoãn do lười hoặc quản lý thời gian kém, rồi nêu quản lý cảm xúc mới là nguyên nhân nghiên cứu chỉ ra. Đây là các giả định sai phổ biến.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B bác quan niệm trì hoãn do lười hoặc quản lý thời gian kém, rồi nêu quản lý cảm xúc mới là nguyên nhân nghiên cứu chỉ ra. Đây là các giả định sai phổ biến.",
+        "B": "Đoạn B bác quan niệm trì hoãn do lười hoặc quản lý thời gian kém, rồi nêu quản lý cảm xúc mới là nguyên nhân nghiên cứu chỉ ra. Đây là các giả định sai phổ biến.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B bác quan niệm trì hoãn do lười hoặc quản lý thời gian kém, rồi nêu quản lý cảm xúc mới là nguyên nhân nghiên cứu chỉ ra. Đây là các giả định sai phổ biến.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B bác quan niệm trì hoãn do lười hoặc quản lý thời gian kém, rồi nêu quản lý cảm xúc mới là nguyên nhân nghiên cứu chỉ ra. Đây là các giả định sai phổ biến.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B bác quan niệm trì hoãn do lười hoặc quản lý thời gian kém, rồi nêu quản lý cảm xúc mới là nguyên nhân nghiên cứu chỉ ra. Đây là các giả định sai phổ biến.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B bác quan niệm trì hoãn do lười hoặc quản lý thời gian kém, rồi nêu quản lý cảm xúc mới là nguyên nhân nghiên cứu chỉ ra. Đây là các giả định sai phổ biến."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 0,
+          "end": 91,
+          "quote": "Contrary to popular belief, procrastination is not due to laziness or poor time management.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam20-t2-p2-g1",
+      "explanation": "Đoạn F khuyên nhớ rằng mình không phải người đầu tiên hay cuối cùng trì hoãn. Nhận ra người khác cũng như vậy giúp giảm tự chỉ trích.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F khuyên nhớ rằng mình không phải người đầu tiên hay cuối cùng trì hoãn. Nhận ra người khác cũng như vậy giúp giảm tự chỉ trích.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F khuyên nhớ rằng mình không phải người đầu tiên hay cuối cùng trì hoãn. Nhận ra người khác cũng như vậy giúp giảm tự chỉ trích.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F khuyên nhớ rằng mình không phải người đầu tiên hay cuối cùng trì hoãn. Nhận ra người khác cũng như vậy giúp giảm tự chỉ trích.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F khuyên nhớ rằng mình không phải người đầu tiên hay cuối cùng trì hoãn. Nhận ra người khác cũng như vậy giúp giảm tự chỉ trích.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F khuyên nhớ rằng mình không phải người đầu tiên hay cuối cùng trì hoãn. Nhận ra người khác cũng như vậy giúp giảm tự chỉ trích.",
+        "F": "Đoạn F khuyên nhớ rằng mình không phải người đầu tiên hay cuối cùng trì hoãn. Nhận ra người khác cũng như vậy giúp giảm tự chỉ trích."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para8",
+          "start": 668,
+          "end": 758,
+          "quote": "We should remind ourselves that we're not the first person to procrastinate, nor the last.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam20-t2-p2-g1",
+      "explanation": "Đoạn B dẫn hình ảnh não cho thấy khác biệt ở vùng phát hiện đe dọa và điều hòa cảm xúc giữa người thường trì hoãn và người khác. Đây là bằng chứng thần kinh được hỏi.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B dẫn hình ảnh não cho thấy khác biệt ở vùng phát hiện đe dọa và điều hòa cảm xúc giữa người thường trì hoãn và người khác. Đây là bằng chứng thần kinh được hỏi.",
+        "B": "Đoạn B dẫn hình ảnh não cho thấy khác biệt ở vùng phát hiện đe dọa và điều hòa cảm xúc giữa người thường trì hoãn và người khác. Đây là bằng chứng thần kinh được hỏi.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B dẫn hình ảnh não cho thấy khác biệt ở vùng phát hiện đe dọa và điều hòa cảm xúc giữa người thường trì hoãn và người khác. Đây là bằng chứng thần kinh được hỏi.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B dẫn hình ảnh não cho thấy khác biệt ở vùng phát hiện đe dọa và điều hòa cảm xúc giữa người thường trì hoãn và người khác. Đây là bằng chứng thần kinh được hỏi.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B dẫn hình ảnh não cho thấy khác biệt ở vùng phát hiện đe dọa và điều hòa cảm xúc giữa người thường trì hoãn và người khác. Đây là bằng chứng thần kinh được hỏi.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn B dẫn hình ảnh não cho thấy khác biệt ở vùng phát hiện đe dọa và điều hòa cảm xúc giữa người thường trì hoãn và người khác. Đây là bằng chứng thần kinh được hỏi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 442,
+          "end": 679,
+          "quote": "Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation are actually different in people who chronically procrastinate compared to those who don't procrastinate frequently.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam20-t2-p2-g2",
+      "explanation": "Quan niệm phổ biến cho rằng trì hoãn bắt nguồn từ lười, dù nghiên cứu bác điều đó. Chỗ trống sau 'result of' cần danh từ laziness.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 0,
+          "end": 91,
+          "quote": "Contrary to popular belief, procrastination is not due to laziness or poor time management.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam20-t2-p2-g2",
+      "explanation": "Chỉ nghĩ tới nhiệm vụ đã đe dọa giá trị bản thân hoặc làm lo âu thì ta dễ trì hoãn. Sau 'feel' cần tính từ anxious, không phải danh từ anxiety.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 317,
+          "end": 441,
+          "quote": "If just thinking about the task threatens our sense of self-worth or makes us anxious, we will be more likely to put it off.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam20-t2-p2-g2",
+      "explanation": "Nghiên cứu so vùng điều hòa cảm xúc và phát hiện đe dọa. Identifying diễn đạt detection, nên danh từ số nhiều còn thiếu là threats.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 442,
+          "end": 679,
+          "quote": "Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation are actually different in people who chronically procrastinate compared to those who don't procrastinate frequently.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam20-t2-p2-g2",
+      "explanation": "Chuẩn bị thi là ví dụ nhiệm vụ khó hoặc nặng cảm xúc dễ bị hoãn. Chỗ trống sau 'take' cần exams theo nguồn.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para4",
+          "start": 0,
+          "end": 118,
+          "quote": "Tasks that are emotionally loaded or difficult, such as preparing for exams, are prime candidates for procrastination.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam20-t2-p2-g2",
+      "explanation": "Ngoài người tự trọng thấp, người cầu toàn sợ sản phẩm bị phán xét cũng hay trì hoãn. Từ chỉ nhóm người là perfectionists ở số nhiều.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para4",
+          "start": 181,
+          "end": 305,
+          "quote": "Another group of people who tend to procrastinate are perfectionists, who worry their work will be judged harshly by others.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam20-t2-p2-g2",
+      "explanation": "Việc cải thiện tâm trạng chỉ tạm thời, rồi cảm giác tội lỗi làm cảm xúc tệ hơn và củng cố trì hoãn. Điền guilt, không phải một lợi ích lâu dài.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para4",
+          "start": 792,
+          "end": 946,
+          "quote": "Afterwards, people tend to be left with a sense of guilt that not only increases their negative mood, but also reinforces their tendency to procrastinate.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam20-t2-p2-g3",
+      "explanation": "Nghiên cứu nhân viên cho thấy người thường trì hoãn có thu nhập năm thấp hơn và công việc kém ổn định hơn. Nhóm 23–24 chọn A và C không xét thứ tự.",
+      "optionExplanations": {
+        "A": "Đúng: thu nhập hàng năm thấp hơn được nêu trực tiếp.",
+        "B": "Không có so sánh riêng chất lượng sản phẩm công việc của nhân viên.",
+        "C": "Đúng: employment stability thấp hơn tương ứng khó giữ việc lâu bằng người khác.",
+        "D": "Không đo mức vui thích trong đời sống công việc.",
+        "E": "Không có so sánh quan hệ đồng nghiệp."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para6",
+          "start": 821,
+          "end": 978,
+          "quote": "In fact, in one US survey of over 22,000 employees, participants who said they regularly procrastinated had less annual income and less employment stability.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam20-t2-p2-g3",
+      "explanation": "Hai mặt so sánh được nêu là thu nhập và độ ổn định việc làm. Những hậu quả có thể suy đoán khác không thay cho hai kết quả nghiên cứu này.",
+      "optionExplanations": {
+        "A": "Đúng: nghiên cứu ghi nhận thu nhập thấp hơn.",
+        "B": "Kết quả thành tích sinh viên ở đầu đoạn không phải so sánh chất lượng việc của nhân viên.",
+        "C": "Đúng: công việc kém ổn định hơn là mặt so sánh thứ hai.",
+        "D": "Không có số liệu về sự hài lòng công việc.",
+        "E": "Không có thông tin về quan hệ đồng nghiệp."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para6",
+          "start": 821,
+          "end": 978,
+          "quote": "In fact, in one US survey of over 22,000 employees, participants who said they regularly procrastinated had less annual income and less employment stability.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam20-t2-p2-g4",
+      "explanation": "Đoạn F khuyên giảm thứ gây xao lãng và không tự phê phán quá nặng. Vì thế nhóm 25–26 nhận A và E; nhớ giá trị nhiệm vụ không đồng nghĩa xếp thứ tự ưu tiên.",
+      "optionExplanations": {
+        "A": "Đúng: tự tha thứ, cảm thông và không quá khắt khe được khuyên rõ.",
+        "B": "Không có hướng dẫn đặt mục tiêu vừa sức.",
+        "C": "Không có khuyên tự thưởng sau khi xong việc.",
+        "D": "Nhớ vì sao việc quan trọng khác với sắp xếp các việc theo độ ưu tiên.",
+        "E": "Đúng: quản lý môi trường để chống yếu tố làm mất tập trung."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para8",
+          "start": 182,
+          "end": 364,
+          "quote": "There are a number of evidence-based strategies that can help us fend off distractions that can occupy our minds when we should be focusing on the thing we should be getting on with.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para8",
+          "start": 593,
+          "end": 667,
+          "quote": "We should admit that we feel bad, but not be overly critical of ourselves.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam20-t2-p2-g4",
+      "explanation": "A và E là hai chiến lược được văn bản hỗ trợ: thay môi trường để tập trung và giảm tự chỉ trích để phá vòng cảm xúc tiêu cực.",
+      "optionExplanations": {
+        "A": "Đúng: cảm thông với bản thân làm nhẹ cảm xúc xấu sau trì hoãn.",
+        "B": "Bài không đề xuất chia hay điều chỉnh mục tiêu.",
+        "C": "Không nhắc phần thưởng cho việc hoàn thành nhiệm vụ.",
+        "D": "Đoạn không yêu cầu lập danh sách ưu tiên nhiệm vụ.",
+        "E": "Đúng: tránh các yếu tố chiếm tâm trí thay cho nhiệm vụ cần làm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para8",
+          "start": 182,
+          "end": 364,
+          "quote": "There are a number of evidence-based strategies that can help us fend off distractions that can occupy our minds when we should be focusing on the thing we should be getting on with.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam20-test2-p2",
+          "paragraphId": "p2-para8",
+          "start": 593,
+          "end": 667,
+          "quote": "We should admit that we feel bad, but not be overly critical of ourselves.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam20-t2-p3-g1",
+      "explanation": "DeJesus không tự đưa phán quyết strike mà nhận quyết định qua tai nghe. Vai trò thông báo cho khán giả không phải cùng ABS quyết định.",
+      "optionExplanations": {
+        "NO": "DeJesus không tự đưa phán quyết strike mà nhận quyết định qua tai nghe. Vai trò thông báo cho khán giả không phải cùng ABS quyết định.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. DeJesus không tự đưa phán quyết strike mà nhận quyết định qua tai nghe. Vai trò thông báo cho khán giả không phải cùng ABS quyết định.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. DeJesus không tự đưa phán quyết strike mà nhận quyết định qua tai nghe. Vai trò thông báo cho khán giả không phải cùng ABS quyết định."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para1",
+          "start": 214,
+          "end": 373,
+          "quote": "Instead of making any judgments himself about a strike*, DeJesus had decisions fed to him through an earpiece, connected to a modified missile-tracking system.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam20-t2-p3-g1",
+      "explanation": "Sau phàn nàn về các phán quyết lạ mùa đầu, MLB điều chỉnh kích thước strike zone. 'In response' xác nhận điều chỉnh là phản ứng với chỉ trích của cầu thủ.",
+      "optionExplanations": {
+        "YES": "Sau phàn nàn về các phán quyết lạ mùa đầu, MLB điều chỉnh kích thước strike zone. 'In response' xác nhận điều chỉnh là phản ứng với chỉ trích của cầu thủ.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Sau phàn nàn về các phán quyết lạ mùa đầu, MLB điều chỉnh kích thước strike zone. 'In response' xác nhận điều chỉnh là phản ứng với chỉ trích của cầu thủ.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Sau phàn nàn về các phán quyết lạ mùa đầu, MLB điều chỉnh kích thước strike zone. 'In response' xác nhận điều chỉnh là phản ứng với chỉ trích của cầu thủ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para4",
+          "start": 82,
+          "end": 219,
+          "quote": "In response, MLB decided to tweak the dimensions of the zone, and the following year the consensus was that ABS is profoundly consistent.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam20-t2-p3-g1",
+      "explanation": "MLB khẳng định thiết bị rất chính xác và giúp giảm tranh cãi. Không nói họ muốn biện minh khoản tiền đã chi để cải thiện phép tính.",
+      "optionExplanations": {
+        "NOT GIVEN": "MLB khẳng định thiết bị rất chính xác và giúp giảm tranh cãi. Không nói họ muốn biện minh khoản tiền đã chi để cải thiện phép tính.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. MLB khẳng định thiết bị rất chính xác và giúp giảm tranh cãi. Không nói họ muốn biện minh khoản tiền đã chi để cải thiện phép tính.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. MLB khẳng định thiết bị rất chính xác và giúp giảm tranh cãi. Không nói họ muốn biện minh khoản tiền đã chi để cải thiện phép tính."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para4",
+          "start": 220,
+          "end": 409,
+          "quote": "MLB says the device is near-perfect, precise to within fractions of an inch. \"It'll reduce controversy in the game, and be good for the game,\" says Rob Manfred, who is Commissioner for MLB.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Động cơ chứng minh khoản đầu tư cho độ chính xác là xứng đáng."
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam20-t2-p3-g1",
+      "explanation": "Có xung đột trong tài liệu nguồn: khóa đang lưu ghi NOT GIVEN, nhưng đoạn văn nói fastball làm lối chơi thiếu hoạt động và kiểu bóng hấp dẫn trước đó không còn. Câu 'more exciting' vì vậy bị đoạn văn phản bác, phù hợp NO về nghĩa. App giữ nguyên khóa và điểm hiện có; không có căn cứ để biện minh NOT GIVEN ở câu này.",
+      "optionExplanations": {
+        "YES": "Có xung đột trong tài liệu nguồn: khóa đang lưu ghi NOT GIVEN, nhưng đoạn văn nói fastball làm lối chơi thiếu hoạt động và kiểu bóng hấp dẫn trước đó không còn. Câu 'more exciting' vì vậy bị đoạn văn phản bác, phù hợp NO về nghĩa. App giữ nguyên khóa và điểm hiện có; không có căn cứ để biện minh NOT GIVEN ở câu này.",
+        "NO": "Có xung đột trong tài liệu nguồn: khóa đang lưu ghi NOT GIVEN, nhưng đoạn văn nói fastball làm lối chơi thiếu hoạt động và kiểu bóng hấp dẫn trước đó không còn. Câu 'more exciting' vì vậy bị đoạn văn phản bác, phù hợp NO về nghĩa. App giữ nguyên khóa và điểm hiện có; không có căn cứ để biện minh NOT GIVEN ở câu này.",
+        "NOT GIVEN": "Có xung đột trong tài liệu nguồn: khóa đang lưu ghi NOT GIVEN, nhưng đoạn văn nói fastball làm lối chơi thiếu hoạt động và kiểu bóng hấp dẫn trước đó không còn. Câu 'more exciting' vì vậy bị đoạn văn phản bác, phù hợp NO về nghĩa. App giữ nguyên khóa và điểm hiện có; không có căn cứ để biện minh NOT GIVEN ở câu này."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para6",
+          "start": 668,
+          "end": 763,
+          "quote": "It flattened the game into strikeouts, walks, and home runs-a type of play lacking much action.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Không có chi tiết vắng mặt thích hợp để xác nhận NOT GIVEN: đoạn 6 đã nhận xét tác động của fastball. Cần hiệu đính khóa nguồn trước khi thay đáp án chấm.",
+      "sourceWarning": "Khóa nguồn và nội dung mâu thuẫn: khóa hiện tại là NOT GIVEN; dẫn chứng hỗ trợ NO. Điểm vẫn theo khóa cũ để bảo toàn lịch sử."
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam20-t2-p3-g1",
+      "explanation": "Nhóm Sword bàn các thay đổi từ gậy tới hình sân và loại chúng khỏi giải pháp, nhưng không mô tả mức độ tranh luận. Brainstorming không tự chứng minh tranh cãi gay gắt.",
+      "optionExplanations": {
+        "NOT GIVEN": "Nhóm Sword bàn các thay đổi từ gậy tới hình sân và loại chúng khỏi giải pháp, nhưng không mô tả mức độ tranh luận. Brainstorming không tự chứng minh tranh cãi gay gắt.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Nhóm Sword bàn các thay đổi từ gậy tới hình sân và loại chúng khỏi giải pháp, nhưng không mô tả mức độ tranh luận. Brainstorming không tự chứng minh tranh cãi gay gắt.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Nhóm Sword bàn các thay đổi từ gậy tới hình sân và loại chúng khỏi giải pháp, nhưng không mô tả mức độ tranh luận. Brainstorming không tự chứng minh tranh cãi gay gắt."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para7",
+          "start": 0,
+          "end": 42,
+          "quote": "Sword's team brainstormed potential fixes.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Những đề xuất thay đổi gậy có dẫn tới tranh luận dữ dội trong nhóm hay không."
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam20-t2-p3-g1",
+      "explanation": "Sword nói có thể nạp vùng strike bất kỳ, như tam giác hay hình Texas, và đổi khi môn chơi phát triển. ABS do đó làm việc đổi hình vùng strike khả thi.",
+      "optionExplanations": {
+        "YES": "Sword nói có thể nạp vùng strike bất kỳ, như tam giác hay hình Texas, và đổi khi môn chơi phát triển. ABS do đó làm việc đổi hình vùng strike khả thi.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Sword nói có thể nạp vùng strike bất kỳ, như tam giác hay hình Texas, và đổi khi môn chơi phát triển. ABS do đó làm việc đổi hình vùng strike khả thi.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Sword nói có thể nạp vùng strike bất kỳ, như tam giác hay hình Texas, và đổi khi môn chơi phát triển. ABS do đó làm việc đổi hình vùng strike khả thi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para7",
+          "start": 259,
+          "end": 436,
+          "quote": "According to Sword, once you get the technology right, you can load any strike zone you want into the system. \"It might be a triangle, or a blob, or something shaped like Texas.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam20-t2-p3-g2",
+      "explanation": "MLB vẫn muốn trọng tài người công bố như họ từng làm. 'In their former roles' diễn đạt vai trò trước đây, chọn F.",
+      "optionExplanations": {
+        "A": "Phương án A — pitch boundary không diễn đạt đúng thông tin cần ghép ở câu này. MLB vẫn muốn trọng tài người công bố như họ từng làm. 'In their former roles' diễn đạt vai trò trước đây, chọn F.",
+        "B": "Phương án B — numerous disputes không diễn đạt đúng thông tin cần ghép ở câu này. MLB vẫn muốn trọng tài người công bố như họ từng làm. 'In their former roles' diễn đạt vai trò trước đây, chọn F.",
+        "C": "Phương án C — team tactics không diễn đạt đúng thông tin cần ghép ở câu này. MLB vẫn muốn trọng tài người công bố như họ từng làm. 'In their former roles' diễn đạt vai trò trước đây, chọn F.",
+        "D": "Phương án D — subjective assessment không diễn đạt đúng thông tin cần ghép ở câu này. MLB vẫn muốn trọng tài người công bố như họ từng làm. 'In their former roles' diễn đạt vai trò trước đây, chọn F.",
+        "E": "Phương án E — widespread approval không diễn đạt đúng thông tin cần ghép ở câu này. MLB vẫn muốn trọng tài người công bố như họ từng làm. 'In their former roles' diễn đạt vai trò trước đây, chọn F.",
+        "F": "MLB vẫn muốn trọng tài người công bố như họ từng làm. 'In their former roles' diễn đạt vai trò trước đây, chọn F.",
+        "G": "Phương án G — total silence không diễn đạt đúng thông tin cần ghép ở câu này. MLB vẫn muốn trọng tài người công bố như họ từng làm. 'In their former roles' diễn đạt vai trò trước đây, chọn F.",
+        "H": "Phương án H — perceived area không diễn đạt đúng thông tin cần ghép ở câu này. MLB vẫn muốn trọng tài người công bố như họ từng làm. 'In their former roles' diễn đạt vai trò trước đây, chọn F."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 147,
+          "quote": "Major League Baseball (MLB), who had commissioned the system, wanted human umpires to announce the calls, just as they would have done in the past.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam20-t2-p3-g2",
+      "explanation": "Trước ABS, quyết định strike phụ thuộc nhận định của trọng tài. Subjective assessment diễn đạt judgment call, chọn D.",
+      "optionExplanations": {
+        "A": "Phương án A — pitch boundary không diễn đạt đúng thông tin cần ghép ở câu này. Trước ABS, quyết định strike phụ thuộc nhận định của trọng tài. Subjective assessment diễn đạt judgment call, chọn D.",
+        "B": "Phương án B — numerous disputes không diễn đạt đúng thông tin cần ghép ở câu này. Trước ABS, quyết định strike phụ thuộc nhận định của trọng tài. Subjective assessment diễn đạt judgment call, chọn D.",
+        "C": "Phương án C — team tactics không diễn đạt đúng thông tin cần ghép ở câu này. Trước ABS, quyết định strike phụ thuộc nhận định của trọng tài. Subjective assessment diễn đạt judgment call, chọn D.",
+        "D": "Trước ABS, quyết định strike phụ thuộc nhận định của trọng tài. Subjective assessment diễn đạt judgment call, chọn D.",
+        "E": "Phương án E — widespread approval không diễn đạt đúng thông tin cần ghép ở câu này. Trước ABS, quyết định strike phụ thuộc nhận định của trọng tài. Subjective assessment diễn đạt judgment call, chọn D.",
+        "F": "Phương án F — former roles không diễn đạt đúng thông tin cần ghép ở câu này. Trước ABS, quyết định strike phụ thuộc nhận định của trọng tài. Subjective assessment diễn đạt judgment call, chọn D.",
+        "G": "Phương án G — total silence không diễn đạt đúng thông tin cần ghép ở câu này. Trước ABS, quyết định strike phụ thuộc nhận định của trọng tài. Subjective assessment diễn đạt judgment call, chọn D.",
+        "H": "Phương án H — perceived area không diễn đạt đúng thông tin cần ghép ở câu này. Trước ABS, quyết định strike phụ thuộc nhận định của trọng tài. Subjective assessment diễn đạt judgment call, chọn D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 225,
+          "end": 300,
+          "quote": "Previously, calling a strike was a judgment call on the part of the umpire.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam20-t2-p3-g2",
+      "explanation": "Strike zone là vùng tưởng tượng từ đầu gối tới giữa ngực, không phải đường kẻ vật lý. Chọn H, perceived area.",
+      "optionExplanations": {
+        "A": "Phương án A — pitch boundary không diễn đạt đúng thông tin cần ghép ở câu này. Strike zone là vùng tưởng tượng từ đầu gối tới giữa ngực, không phải đường kẻ vật lý. Chọn H, perceived area.",
+        "B": "Phương án B — numerous disputes không diễn đạt đúng thông tin cần ghép ở câu này. Strike zone là vùng tưởng tượng từ đầu gối tới giữa ngực, không phải đường kẻ vật lý. Chọn H, perceived area.",
+        "C": "Phương án C — team tactics không diễn đạt đúng thông tin cần ghép ở câu này. Strike zone là vùng tưởng tượng từ đầu gối tới giữa ngực, không phải đường kẻ vật lý. Chọn H, perceived area.",
+        "D": "Phương án D — subjective assessment không diễn đạt đúng thông tin cần ghép ở câu này. Strike zone là vùng tưởng tượng từ đầu gối tới giữa ngực, không phải đường kẻ vật lý. Chọn H, perceived area.",
+        "E": "Phương án E — widespread approval không diễn đạt đúng thông tin cần ghép ở câu này. Strike zone là vùng tưởng tượng từ đầu gối tới giữa ngực, không phải đường kẻ vật lý. Chọn H, perceived area.",
+        "F": "Phương án F — former roles không diễn đạt đúng thông tin cần ghép ở câu này. Strike zone là vùng tưởng tượng từ đầu gối tới giữa ngực, không phải đường kẻ vật lý. Chọn H, perceived area.",
+        "G": "Phương án G — total silence không diễn đạt đúng thông tin cần ghép ở câu này. Strike zone là vùng tưởng tượng từ đầu gối tới giữa ngực, không phải đường kẻ vật lý. Chọn H, perceived area.",
+        "H": "Strike zone là vùng tưởng tượng từ đầu gối tới giữa ngực, không phải đường kẻ vật lý. Chọn H, perceived area."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 301,
+          "end": 523,
+          "quote": "Even if the batter does not hit the ball, a pitch that passes through the 'strike zone' (an imaginary zone about seventeen inches wide, stretching from the batter's knees to the middle of his chest) is considered a strike.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam20-t2-p3-g2",
+      "explanation": "Trong lịch sử có vô số tranh luận về ranh giới vùng strike và việc bóng có đi qua. 'Numerous disputes' diễn đạt countless arguments, chọn B.",
+      "optionExplanations": {
+        "A": "Phương án A — pitch boundary không diễn đạt đúng thông tin cần ghép ở câu này. Trong lịch sử có vô số tranh luận về ranh giới vùng strike và việc bóng có đi qua. 'Numerous disputes' diễn đạt countless arguments, chọn B.",
+        "B": "Trong lịch sử có vô số tranh luận về ranh giới vùng strike và việc bóng có đi qua. 'Numerous disputes' diễn đạt countless arguments, chọn B.",
+        "C": "Phương án C — team tactics không diễn đạt đúng thông tin cần ghép ở câu này. Trong lịch sử có vô số tranh luận về ranh giới vùng strike và việc bóng có đi qua. 'Numerous disputes' diễn đạt countless arguments, chọn B.",
+        "D": "Phương án D — subjective assessment không diễn đạt đúng thông tin cần ghép ở câu này. Trong lịch sử có vô số tranh luận về ranh giới vùng strike và việc bóng có đi qua. 'Numerous disputes' diễn đạt countless arguments, chọn B.",
+        "E": "Phương án E — widespread approval không diễn đạt đúng thông tin cần ghép ở câu này. Trong lịch sử có vô số tranh luận về ranh giới vùng strike và việc bóng có đi qua. 'Numerous disputes' diễn đạt countless arguments, chọn B.",
+        "F": "Phương án F — former roles không diễn đạt đúng thông tin cần ghép ở câu này. Trong lịch sử có vô số tranh luận về ranh giới vùng strike và việc bóng có đi qua. 'Numerous disputes' diễn đạt countless arguments, chọn B.",
+        "G": "Phương án G — total silence không diễn đạt đúng thông tin cần ghép ở câu này. Trong lịch sử có vô số tranh luận về ranh giới vùng strike và việc bóng có đi qua. 'Numerous disputes' diễn đạt countless arguments, chọn B.",
+        "H": "Phương án H — perceived area không diễn đạt đúng thông tin cần ghép ở câu này. Trong lịch sử có vô số tranh luận về ranh giới vùng strike và việc bóng có đi qua. 'Numerous disputes' diễn đạt countless arguments, chọn B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para3",
+          "start": 0,
+          "end": 228,
+          "quote": "For a hundred and fifty years or so, the strike zone has been the game's animating force-countless arguments between a team's manager and the umpire have taken place over its boundaries and whether a ball had crossed through it.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam20-t2-p3-g2",
+      "explanation": "Ở trận đầu dùng ABS, không có la ó hay phản đối và không ai nói lời nào. Đáp án G là total silence; im lặng không tự đồng nghĩa widespread approval.",
+      "optionExplanations": {
+        "A": "Phương án A — pitch boundary không diễn đạt đúng thông tin cần ghép ở câu này. Ở trận đầu dùng ABS, không có la ó hay phản đối và không ai nói lời nào. Đáp án G là total silence; im lặng không tự đồng nghĩa widespread approval.",
+        "B": "Phương án B — numerous disputes không diễn đạt đúng thông tin cần ghép ở câu này. Ở trận đầu dùng ABS, không có la ó hay phản đối và không ai nói lời nào. Đáp án G là total silence; im lặng không tự đồng nghĩa widespread approval.",
+        "C": "Phương án C — team tactics không diễn đạt đúng thông tin cần ghép ở câu này. Ở trận đầu dùng ABS, không có la ó hay phản đối và không ai nói lời nào. Đáp án G là total silence; im lặng không tự đồng nghĩa widespread approval.",
+        "D": "Phương án D — subjective assessment không diễn đạt đúng thông tin cần ghép ở câu này. Ở trận đầu dùng ABS, không có la ó hay phản đối và không ai nói lời nào. Đáp án G là total silence; im lặng không tự đồng nghĩa widespread approval.",
+        "E": "Phương án E — widespread approval không diễn đạt đúng thông tin cần ghép ở câu này. Ở trận đầu dùng ABS, không có la ó hay phản đối và không ai nói lời nào. Đáp án G là total silence; im lặng không tự đồng nghĩa widespread approval.",
+        "F": "Phương án F — former roles không diễn đạt đúng thông tin cần ghép ở câu này. Ở trận đầu dùng ABS, không có la ó hay phản đối và không ai nói lời nào. Đáp án G là total silence; im lặng không tự đồng nghĩa widespread approval.",
+        "G": "Ở trận đầu dùng ABS, không có la ó hay phản đối và không ai nói lời nào. Đáp án G là total silence; im lặng không tự đồng nghĩa widespread approval.",
+        "H": "Phương án H — perceived area không diễn đạt đúng thông tin cần ghép ở câu này. Ở trận đầu dùng ABS, không có la ó hay phản đối và không ai nói lời nào. Đáp án G là total silence; im lặng không tự đồng nghĩa widespread approval."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 629,
+          "end": 648,
+          "quote": "Nobody said a word.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam20-t2-p3-g3",
+      "explanation": "Viola mô tả máy đúng thiết kế nhưng cứng nhắc, thiếu đối thoại và sự công nhận kỹ năng từng có giữa cầu thủ với trọng tài. Ý ngầm là độ chính xác có thể làm mất một phần sức hấp dẫn của trận đấu.",
+      "optionExplanations": {
+        "A": "Đoạn không nói máy chắc chắn đưa phán quyết sai; thậm chí thừa nhận nó hoạt động đúng thiết kế.",
+        "B": "Đúng: tính cứng nhắc có thể làm mất nét tương tác người–người của môn chơi.",
+        "C": "Không dự báo trọng tài người biến mất.",
+        "D": "Đoạn tập trung sự cứng nhắc và đối thoại, không khẳng định sẽ có thêm yêu cầu sửa luật."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 578,
+          "quote": "A human, at least, yells back. When I spoke with Frank Viola, a coach for Carolina team, he said that ABS works as designed, but that it was also unforgiving and pedantic, almost legalistic. \"Manfred is a lawyer,\" Viola noted. Some pitchers have complained that, compared with a human's, the robot's strike zone seems too precise. Viola was once a major-league player himself. When he was pitching, he explained, umpires rewarded skill. \"Throw it where you aimed, and it would be a strike, even if it was an inch or two outside. There was a dialogue between pitcher and umpire.\"",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam20-t2-p3-g3",
+      "explanation": "Sword nói ABS thuộc dự án làm bóng chày thú vị hơn vì lãnh đạo sợ mất khán giả trẻ. Giữ người xem trẻ là mục tiêu được nêu trực tiếp.",
+      "optionExplanations": {
+        "A": "Có thí nghiệm, nhưng câu hỏi hỏi mục đích đưa ABS vào, không phải bảo đảm kết quả.",
+        "B": "So với công nghệ môn khác ở đoạn tám không phải lý do Sword nêu.",
+        "C": "Không nói sự thay đổi thái độ với vai trò thể thao nói chung.",
+        "D": "Đúng: tránh mất người hâm mộ trẻ bằng cách tăng sự hấp dẫn của bóng chày."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para6",
+          "start": 114,
+          "end": 303,
+          "quote": "According to Sword, ABS was part of a larger project to make baseball more exciting since executives are terrified of losing younger fans, as has been the case with horse racing and boxing.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam20-t2-p3-g3",
+      "explanation": "Noë phản đối thuật toán lấy đi lựa chọn khó, còn Russo hỏi một thế giới hoàn hảo còn gì để bàn. Cả hai hỗ trợ ý rằng chính xác hoàn hảo không đồng nhất với thú vị.",
+      "optionExplanations": {
+        "A": "Hai người đều nghi ngờ lý tưởng hoàn hảo; không được dùng làm cặp quan điểm đối lập.",
+        "B": "Russo phê phán mong muốn mọi thứ hoàn hảo, nhưng mục đích chung là chỉ giới hạn của độ chính xác đối với trải nghiệm.",
+        "C": "Đúng: lời hai người cho thấy giá trị thưởng thức không chỉ ở độ chuẩn xác.",
+        "D": "Không ai trong hai người đang lập luận cần tăng số người hâm mộ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test2-p3",
+          "paragraphId": "p3-para9",
+          "start": 0,
+          "end": 857,
+          "quote": "I decided to email Alva Noë, a professor at Berkeley University and a baseball fan, for his opinion. \"Hardly a day goes by that I don't wake up and run through the reasons that this [robo-umpires] is such a terrible idea,\" he replied. He later told me, \"This is part of a movement to use algorithms to take the hard choices of living out of life.\" Perhaps he's right. We watch baseball to kill time, not to maximize it. Some players I have met take a dissenting stance toward the robots too, believing that accuracy is not the answer. According to Joe Russo, who plays for a New Jersey team, \"With technology, people just want everything to be perfect. That's not reality. I think perfect would be weird. Your teams are always winning, work is always just great, there's always money in your pocket, your car never breaks down. What is there to talk about?\"",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

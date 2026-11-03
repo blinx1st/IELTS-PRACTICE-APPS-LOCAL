@@ -1,0 +1,884 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam20-test1",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "3acb9d2992d498f225a18321c8b349d21162439c2feead91fc8ae2f7b63d3507",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam20-t1-p1-g1",
+      "explanation": "Kākāpō được xác định là loài vẹt duy nhất không bay. Khẳng định còn vẹt khác cùng không bay mâu thuẫn với only.",
+      "optionExplanations": {
+        "FALSE": "Kākāpō được xác định là loài vẹt duy nhất không bay. Khẳng định còn vẹt khác cùng không bay mâu thuẫn với only.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Kākāpō được xác định là loài vẹt duy nhất không bay. Khẳng định còn vẹt khác cùng không bay mâu thuẫn với only.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Kākāpō được xác định là loài vẹt duy nhất không bay. Khẳng định còn vẹt khác cùng không bay mâu thuẫn với only."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para2",
+          "start": 264,
+          "end": 412,
+          "quote": "It is the world's only flightless parrot, and is also possibly one of the world's longest-living birds, with a reported lifespan of up to 100 years.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam20-t1-p1-g1",
+      "explanation": "Kākāpō sinh sản vào hè và thu nhưng chỉ trong những năm đủ thức ăn. Vì vậy không thể nói chim trưởng thành có con mỗi năm.",
+      "optionExplanations": {
+        "FALSE": "Kākāpō sinh sản vào hè và thu nhưng chỉ trong những năm đủ thức ăn. Vì vậy không thể nói chim trưởng thành có con mỗi năm.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Kākāpō sinh sản vào hè và thu nhưng chỉ trong những năm đủ thức ăn. Vì vậy không thể nói chim trưởng thành có con mỗi năm.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Kākāpō sinh sản vào hè và thu nhưng chỉ trong những năm đủ thức ăn. Vì vậy không thể nói chim trưởng thành có con mỗi năm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 0,
+          "end": 76,
+          "quote": "Kākāpō breed in summer and autumn, but only in years when food is plentiful.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam20-t1-p1-g1",
+      "explanation": "Chim đực không tham gia ấp hay nuôi con; chim cái phải rời tổ tự kiếm thức ăn. Ý chim đực mang thức ăn về cho chim cái làm tổ trái với vai trò được mô tả.",
+      "optionExplanations": {
+        "FALSE": "Chim đực không tham gia ấp hay nuôi con; chim cái phải rời tổ tự kiếm thức ăn. Ý chim đực mang thức ăn về cho chim cái làm tổ trái với vai trò được mô tả.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Chim đực không tham gia ấp hay nuôi con; chim cái phải rời tổ tự kiếm thức ăn. Ý chim đực mang thức ăn về cho chim cái làm tổ trái với vai trò được mô tả.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Chim đực không tham gia ấp hay nuôi con; chim cái phải rời tổ tự kiếm thức ăn. Ý chim đực mang thức ăn về cho chim cái làm tổ trái với vai trò được mô tả."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 77,
+          "end": 177,
+          "quote": "Males play no part in incubation or chick-rearing - females alone incubate eggs and feed the chicks.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 271,
+          "end": 435,
+          "quote": "The female kākāpō has to spend long periods away from the nest searching for food, which leaves the unattended eggs and chicks particularly vulnerable to predators.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam20-t1-p1-g1",
+      "explanation": "Bài nói cả người định cư lẫn chó và chuột họ mang theo đều săn kākāpō. Không xếp chuột là mối đe dọa lớn hơn con người.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài nói cả người định cư lẫn chó và chuột họ mang theo đều săn kākāpō. Không xếp chuột là mối đe dọa lớn hơn con người.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài nói cả người định cư lẫn chó và chuột họ mang theo đều săn kākāpō. Không xếp chuột là mối đe dọa lớn hơn con người.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài nói cả người định cư lẫn chó và chuột họ mang theo đều săn kākāpō. Không xếp chuột là mối đe dọa lớn hơn con người."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para5",
+          "start": 295,
+          "end": 366,
+          "quote": "With them came the Polynesian dog and rat, which also preyed on kākāpō.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Mức đe dọa tương đối của chuột Polynesia so với người định cư Polynesia."
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam20-t1-p1-g1",
+      "explanation": "Mèo hoang làm số kākāpō ở Rakiura giảm nhanh; 'As a result' dẫn tới việc di chuyển quần thể sống sót sang ba đảo. Quan hệ nguyên nhân được nêu rõ.",
+      "optionExplanations": {
+        "TRUE": "Mèo hoang làm số kākāpō ở Rakiura giảm nhanh; 'As a result' dẫn tới việc di chuyển quần thể sống sót sang ba đảo. Quan hệ nguyên nhân được nêu rõ.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Mèo hoang làm số kākāpō ở Rakiura giảm nhanh; 'As a result' dẫn tới việc di chuyển quần thể sống sót sang ba đảo. Quan hệ nguyên nhân được nêu rõ.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Mèo hoang làm số kākāpō ở Rakiura giảm nhanh; 'As a result' dẫn tới việc di chuyển quần thể sống sót sang ba đảo. Quan hệ nguyên nhân được nêu rõ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para8",
+          "start": 0,
+          "end": 98,
+          "quote": "Unfortunately, predation by feral cats on Rakiura Island led to a rapid decline in kākāpō numbers.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam20-t1-p1-g1",
+      "explanation": "Quản lý tích cực gồm cứu và nuôi bằng tay chim non yếu, cùng bổ sung thức ăn và loại chuột. Đây là một biện pháp giúp quần thể bắt đầu tăng.",
+      "optionExplanations": {
+        "TRUE": "Quản lý tích cực gồm cứu và nuôi bằng tay chim non yếu, cùng bổ sung thức ăn và loại chuột. Đây là một biện pháp giúp quần thể bắt đầu tăng.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Quản lý tích cực gồm cứu và nuôi bằng tay chim non yếu, cùng bổ sung thức ăn và loại chuột. Đây là một biện pháp giúp quần thể bắt đầu tăng.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Quản lý tích cực gồm cứu và nuôi bằng tay chim non yếu, cùng bổ sung thức ăn và loại chuột. Đây là một biện pháp giúp quần thể bắt đầu tăng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para9",
+          "start": 504,
+          "end": 633,
+          "quote": "This involved moving the birds between islands, supplementary feeding of adults and rescuing and hand-raising any failing chicks.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam20-t1-p1-g2",
+      "explanation": "Khẩu phần chay gồm lá, rễ, vỏ cây, củ và lá dương xỉ. Đề đã liệt kê các phần cây và fern fronds nên mục còn thiếu là bulbs.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para3",
+          "start": 238,
+          "end": 364,
+          "quote": "They are entirely vegetarian, with their diet including the leaves, roots and bark of trees as well as bulbs, and fern fronds.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam20-t1-p1-g2",
+      "explanation": "Trứng được đẻ trong đất và đất được đảo trước, trong khi ấp. Địa điểm chỗ trống hỏi là soil, không phải cành cây.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 178,
+          "end": 270,
+          "quote": "The 1-4 eggs are laid in soil, which is repeatedly turned over before and during incubation.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam20-t1-p1-g2",
+      "explanation": "Người Polynesia dùng lông làm áo choàng mềm. Meat là để ăn; vật liệu quần áo là feathers ở số nhiều.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para5",
+          "start": 234,
+          "end": 294,
+          "quote": "They ate its meat and used its feathers to make soft cloaks.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam20-t1-p1-g2",
+      "explanation": "Hươu do người châu Âu đưa vào làm cạn thức ăn trong rừng còn lại. Đề hỏi con vật ăn nguồn thức ăn của kākāpō, không phải loài trực tiếp ăn chim; đáp án deer.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para5",
+          "start": 591,
+          "end": 725,
+          "quote": "A great deal of habitat was lost through forest clearance, and introduced species such as deer depleted the remaining forests of food.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam20-t1-p1-g2",
+      "explanation": "Quần thể chim đực được phát hiện năm 1977 nhưng đến 1980 mới xác nhận có chim cái. Đề hỏi thời điểm xác nhận chim cái nên chọn 1980.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para7",
+          "start": 494,
+          "end": 583,
+          "quote": "There were about 200 individuals, and in 1980 it was confirmed females were also present.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam20-t1-p1-g2",
+      "explanation": "Kế hoạch phục hồi 1996 đi kèm ban cố vấn và khoản tài trợ lớn hơn. Sau 'an increase in' cần funding, không phải số chim tăng ở giai đoạn sau.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para9",
+          "start": 0,
+          "end": 178,
+          "quote": "In 1996, a new Recovery Plan was launched, together with a specialist advisory group called the Kākāpō Scientific and Technical Advisory Committee and a higher amount of funding.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam20-t1-p1-g2",
+      "explanation": "Một mục tiêu hiện tại là bảo đảm các bên liên quan tiếp tục tham gia đầy đủ bảo tồn loài. Danh từ số nhiều trong nguồn là stakeholders.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p1",
+          "paragraphId": "p1-para11",
+          "start": 77,
+          "end": 351,
+          "quote": "Its key goals are: minimise the loss of genetic diversity in the kākāpō population, restore or maintain sufficient habitat to accommodate the expected increase in the kākāpō population, and ensure stakeholders continue to be fully engaged in the preservation of the species.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam20-t1-p2-g1",
+      "explanation": "Phần C giải thích nghiên cứu cây trưởng thành sống sót bị hạn chế vì số mẫu còn rất ít. Đoạn không mang nhãn mới vẫn thuộc C, tiếp nối thông tin các cây sống sót.",
+      "optionExplanations": {
+        "A": "Phương án A — Section A không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích nghiên cứu cây trưởng thành sống sót bị hạn chế vì số mẫu còn rất ít. Đoạn không mang nhãn mới vẫn thuộc C, tiếp nối thông tin các cây sống sót.",
+        "B": "Phương án B — Section B không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích nghiên cứu cây trưởng thành sống sót bị hạn chế vì số mẫu còn rất ít. Đoạn không mang nhãn mới vẫn thuộc C, tiếp nối thông tin các cây sống sót.",
+        "C": "Phần C giải thích nghiên cứu cây trưởng thành sống sót bị hạn chế vì số mẫu còn rất ít. Đoạn không mang nhãn mới vẫn thuộc C, tiếp nối thông tin các cây sống sót.",
+        "D": "Phương án D — Section D không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích nghiên cứu cây trưởng thành sống sót bị hạn chế vì số mẫu còn rất ít. Đoạn không mang nhãn mới vẫn thuộc C, tiếp nối thông tin các cây sống sót.",
+        "E": "Phương án E — Section E không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích nghiên cứu cây trưởng thành sống sót bị hạn chế vì số mẫu còn rất ít. Đoạn không mang nhãn mới vẫn thuộc C, tiếp nối thông tin các cây sống sót.",
+        "F": "Phương án F — Section F không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích nghiên cứu cây trưởng thành sống sót bị hạn chế vì số mẫu còn rất ít. Đoạn không mang nhãn mới vẫn thuộc C, tiếp nối thông tin các cây sống sót.",
+        "G": "Phương án G — Section G không diễn đạt đúng thông tin cần ghép ở câu này. Phần C giải thích nghiên cứu cây trưởng thành sống sót bị hạn chế vì số mẫu còn rất ít. Đoạn không mang nhãn mới vẫn thuộc C, tiếp nối thông tin các cây sống sót."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-para4",
+          "start": 147,
+          "end": 339,
+          "quote": "Nevertheless, opportunities are limited as the number of these mature survivors is relatively small. 'What are the reasons for their survival?' asks Russell. 'Avoidance, tolerance, resistance?",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam20-t1-p2-g1",
+      "explanation": "Phần G đối chiếu Russell ủng hộ lợi ích sinh thái với Elliot dè dặt trước cây lai, nhân giống và nguy cơ bệnh mới. Đây là sự khác biệt ý kiến về tái đưa elm vào Anh.",
+      "optionExplanations": {
+        "A": "Phương án A — Section A không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đối chiếu Russell ủng hộ lợi ích sinh thái với Elliot dè dặt trước cây lai, nhân giống và nguy cơ bệnh mới. Đây là sự khác biệt ý kiến về tái đưa elm vào Anh.",
+        "B": "Phương án B — Section B không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đối chiếu Russell ủng hộ lợi ích sinh thái với Elliot dè dặt trước cây lai, nhân giống và nguy cơ bệnh mới. Đây là sự khác biệt ý kiến về tái đưa elm vào Anh.",
+        "C": "Phương án C — Section C không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đối chiếu Russell ủng hộ lợi ích sinh thái với Elliot dè dặt trước cây lai, nhân giống và nguy cơ bệnh mới. Đây là sự khác biệt ý kiến về tái đưa elm vào Anh.",
+        "D": "Phương án D — Section D không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đối chiếu Russell ủng hộ lợi ích sinh thái với Elliot dè dặt trước cây lai, nhân giống và nguy cơ bệnh mới. Đây là sự khác biệt ý kiến về tái đưa elm vào Anh.",
+        "E": "Phương án E — Section E không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đối chiếu Russell ủng hộ lợi ích sinh thái với Elliot dè dặt trước cây lai, nhân giống và nguy cơ bệnh mới. Đây là sự khác biệt ý kiến về tái đưa elm vào Anh.",
+        "F": "Phương án F — Section F không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đối chiếu Russell ủng hộ lợi ích sinh thái với Elliot dè dặt trước cây lai, nhân giống và nguy cơ bệnh mới. Đây là sự khác biệt ý kiến về tái đưa elm vào Anh.",
+        "G": "Phần G đối chiếu Russell ủng hộ lợi ích sinh thái với Elliot dè dặt trước cây lai, nhân giống và nguy cơ bệnh mới. Đây là sự khác biệt ý kiến về tái đưa elm vào Anh."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-G",
+          "start": 0,
+          "end": 810,
+          "quote": "All of this raises questions of social acceptance, acknowledges Russell. 'If we're putting elm back into the landscape, a small element of it is not native are we bothered about that?' For her, the environmental case for reintroducing elm is strong. 'They will host wildlife, which is a good thing.' Others are more wary. 'On the face of it, it seems like a good idea,' says Elliot. The problem, he suggests, is that, 'You're replacing a native species with a horticultural analogue*. You're effectively cloning.' There's also the risk of introducing new diseases. Rather than plant new elms, the Woodland Trust emphasises providing space to those elms that have survived independently. 'Sometimes the best thing you can do is just give nature time to recover over time, you might get resistance,' says Elliot.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam20-t1-p2-g1",
+      "explanation": "Phần B nêu đợt dịch sau được kích hoạt bởi gỗ elm từ Canada, có vỏ nguyên và bọ mang nấm. Đó là đường bệnh được đưa vào Anh.",
+      "optionExplanations": {
+        "A": "Phương án A — Section A không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu đợt dịch sau được kích hoạt bởi gỗ elm từ Canada, có vỏ nguyên và bọ mang nấm. Đó là đường bệnh được đưa vào Anh.",
+        "B": "Phần B nêu đợt dịch sau được kích hoạt bởi gỗ elm từ Canada, có vỏ nguyên và bọ mang nấm. Đó là đường bệnh được đưa vào Anh.",
+        "C": "Phương án C — Section C không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu đợt dịch sau được kích hoạt bởi gỗ elm từ Canada, có vỏ nguyên và bọ mang nấm. Đó là đường bệnh được đưa vào Anh.",
+        "D": "Phương án D — Section D không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu đợt dịch sau được kích hoạt bởi gỗ elm từ Canada, có vỏ nguyên và bọ mang nấm. Đó là đường bệnh được đưa vào Anh.",
+        "E": "Phương án E — Section E không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu đợt dịch sau được kích hoạt bởi gỗ elm từ Canada, có vỏ nguyên và bọ mang nấm. Đó là đường bệnh được đưa vào Anh.",
+        "F": "Phương án F — Section F không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu đợt dịch sau được kích hoạt bởi gỗ elm từ Canada, có vỏ nguyên và bọ mang nấm. Đó là đường bệnh được đưa vào Anh.",
+        "G": "Phương án G — Section G không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu đợt dịch sau được kích hoạt bởi gỗ elm từ Canada, có vỏ nguyên và bọ mang nấm. Đó là đường bệnh được đưa vào Anh."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-B",
+          "start": 144,
+          "end": 292,
+          "quote": "A first epidemic, which occurred in the 1920s, gradually died down, but in the '70s a second epidemic was triggered by shipments of elm from Canada.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam20-t1-p2-g1",
+      "explanation": "Phần E mô tả gió biển mạnh làm bọ khó tấn công elm ở Brighton, giúp nhiều cây sống sót. Đây là điều kiện địa phương đặc biệt được hỏi.",
+      "optionExplanations": {
+        "A": "Phương án A — Section A không diễn đạt đúng thông tin cần ghép ở câu này. Phần E mô tả gió biển mạnh làm bọ khó tấn công elm ở Brighton, giúp nhiều cây sống sót. Đây là điều kiện địa phương đặc biệt được hỏi.",
+        "B": "Phương án B — Section B không diễn đạt đúng thông tin cần ghép ở câu này. Phần E mô tả gió biển mạnh làm bọ khó tấn công elm ở Brighton, giúp nhiều cây sống sót. Đây là điều kiện địa phương đặc biệt được hỏi.",
+        "C": "Phương án C — Section C không diễn đạt đúng thông tin cần ghép ở câu này. Phần E mô tả gió biển mạnh làm bọ khó tấn công elm ở Brighton, giúp nhiều cây sống sót. Đây là điều kiện địa phương đặc biệt được hỏi.",
+        "D": "Phương án D — Section D không diễn đạt đúng thông tin cần ghép ở câu này. Phần E mô tả gió biển mạnh làm bọ khó tấn công elm ở Brighton, giúp nhiều cây sống sót. Đây là điều kiện địa phương đặc biệt được hỏi.",
+        "E": "Phần E mô tả gió biển mạnh làm bọ khó tấn công elm ở Brighton, giúp nhiều cây sống sót. Đây là điều kiện địa phương đặc biệt được hỏi.",
+        "F": "Phương án F — Section F không diễn đạt đúng thông tin cần ghép ở câu này. Phần E mô tả gió biển mạnh làm bọ khó tấn công elm ở Brighton, giúp nhiều cây sống sót. Đây là điều kiện địa phương đặc biệt được hỏi.",
+        "G": "Phương án G — Section G không diễn đạt đúng thông tin cần ghép ở câu này. Phần E mô tả gió biển mạnh làm bọ khó tấn công elm ở Brighton, giúp nhiều cây sống sót. Đây là điều kiện địa phương đặc biệt được hỏi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-E",
+          "start": 471,
+          "end": 595,
+          "quote": "Strong winds from the sea make it difficult for the determined elm bark beetle to attack this coastal city's elm population.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam20-t1-p2-g1",
+      "explanation": "Phần C cho biết cây non dễ bị tấn công khi thân đạt đường kính khoảng 10–15 cm, phù hợp cho bọ đẻ trứng và nấm phát triển. Câu hỏi tìm giai đoạn trở nên dễ tổn thương.",
+      "optionExplanations": {
+        "A": "Phương án A — Section A không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết cây non dễ bị tấn công khi thân đạt đường kính khoảng 10–15 cm, phù hợp cho bọ đẻ trứng và nấm phát triển. Câu hỏi tìm giai đoạn trở nên dễ tổn thương.",
+        "B": "Phương án B — Section B không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết cây non dễ bị tấn công khi thân đạt đường kính khoảng 10–15 cm, phù hợp cho bọ đẻ trứng và nấm phát triển. Câu hỏi tìm giai đoạn trở nên dễ tổn thương.",
+        "C": "Phần C cho biết cây non dễ bị tấn công khi thân đạt đường kính khoảng 10–15 cm, phù hợp cho bọ đẻ trứng và nấm phát triển. Câu hỏi tìm giai đoạn trở nên dễ tổn thương.",
+        "D": "Phương án D — Section D không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết cây non dễ bị tấn công khi thân đạt đường kính khoảng 10–15 cm, phù hợp cho bọ đẻ trứng và nấm phát triển. Câu hỏi tìm giai đoạn trở nên dễ tổn thương.",
+        "E": "Phương án E — Section E không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết cây non dễ bị tấn công khi thân đạt đường kính khoảng 10–15 cm, phù hợp cho bọ đẻ trứng và nấm phát triển. Câu hỏi tìm giai đoạn trở nên dễ tổn thương.",
+        "F": "Phương án F — Section F không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết cây non dễ bị tấn công khi thân đạt đường kính khoảng 10–15 cm, phù hợp cho bọ đẻ trứng và nấm phát triển. Câu hỏi tìm giai đoạn trở nên dễ tổn thương.",
+        "G": "Phương án G — Section G không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết cây non dễ bị tấn công khi thân đạt đường kính khoảng 10–15 cm, phù hợp cho bọ đẻ trứng và nấm phát triển. Câu hỏi tìm giai đoạn trở nên dễ tổn thương."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-C",
+          "start": 298,
+          "end": 451,
+          "quote": "Once the trunk of the elm reaches 10-15 centimetres or so in diameter, it becomes a perfect size for beetles to lay eggs and for the fungus to take hold.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam20-t1-p2-g2",
+      "explanation": "Russell nói sau bốn đến sáu tuần, cây nhạy bệnh rụng lá hoặc đã chết, trong khi cây kháng không có triệu chứng. Dấu hiệu xuất hiện nhanh thuộc Karen Russell, B.",
+      "optionExplanations": {
+        "A": "Phương án A — Matt Elliot không diễn đạt đúng thông tin cần ghép ở câu này. Russell nói sau bốn đến sáu tuần, cây nhạy bệnh rụng lá hoặc đã chết, trong khi cây kháng không có triệu chứng. Dấu hiệu xuất hiện nhanh thuộc Karen Russell, B.",
+        "B": "Russell nói sau bốn đến sáu tuần, cây nhạy bệnh rụng lá hoặc đã chết, trong khi cây kháng không có triệu chứng. Dấu hiệu xuất hiện nhanh thuộc Karen Russell, B.",
+        "C": "Phương án C — Peter Bourne không diễn đạt đúng thông tin cần ghép ở câu này. Russell nói sau bốn đến sáu tuần, cây nhạy bệnh rụng lá hoặc đã chết, trong khi cây kháng không có triệu chứng. Dấu hiệu xuất hiện nhanh thuộc Karen Russell, B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-F",
+          "start": 256,
+          "end": 642,
+          "quote": "A new generation of seedlings have been bred and tested to see if they can withstand the fungus by cutting a small slit on the bark and injecting a tiny amount of the pathogen. 'The effects are very quick,' says Russell. 'You return in four to six weeks and trees that are resistant show no symptoms, whereas those that are susceptible show leaf loss and may even have died completely.'",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam20-t1-p2-g2",
+      "explanation": "Elliot đề xuất dành không gian, thời gian cho những cây tự sống sót thay vì lập tức trồng cây mới. Quan điểm chờ tự nhiên phục hồi thuộc Matt Elliot, A.",
+      "optionExplanations": {
+        "A": "Elliot đề xuất dành không gian, thời gian cho những cây tự sống sót thay vì lập tức trồng cây mới. Quan điểm chờ tự nhiên phục hồi thuộc Matt Elliot, A.",
+        "B": "Phương án B — Karen Russell không diễn đạt đúng thông tin cần ghép ở câu này. Elliot đề xuất dành không gian, thời gian cho những cây tự sống sót thay vì lập tức trồng cây mới. Quan điểm chờ tự nhiên phục hồi thuộc Matt Elliot, A.",
+        "C": "Phương án C — Peter Bourne không diễn đạt đúng thông tin cần ghép ở câu này. Elliot đề xuất dành không gian, thời gian cho những cây tự sống sót thay vì lập tức trồng cây mới. Quan điểm chờ tự nhiên phục hồi thuộc Matt Elliot, A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-G",
+          "start": 565,
+          "end": 810,
+          "quote": "Rather than plant new elms, the Woodland Trust emphasises providing space to those elms that have survived independently. 'Sometimes the best thing you can do is just give nature time to recover over time, you might get resistance,' says Elliot.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam20-t1-p2-g2",
+      "explanation": "Russell muốn tìm nguyên nhân sống sót là tránh bệnh, chịu đựng hay kháng bệnh, và không tin tất cả chỉ do may mắn. Chọn B.",
+      "optionExplanations": {
+        "A": "Phương án A — Matt Elliot không diễn đạt đúng thông tin cần ghép ở câu này. Russell muốn tìm nguyên nhân sống sót là tránh bệnh, chịu đựng hay kháng bệnh, và không tin tất cả chỉ do may mắn. Chọn B.",
+        "B": "Russell muốn tìm nguyên nhân sống sót là tránh bệnh, chịu đựng hay kháng bệnh, và không tin tất cả chỉ do may mắn. Chọn B.",
+        "C": "Phương án C — Peter Bourne không diễn đạt đúng thông tin cần ghép ở câu này. Russell muốn tìm nguyên nhân sống sót là tránh bệnh, chịu đựng hay kháng bệnh, và không tin tất cả chỉ do may mắn. Chọn B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-para4",
+          "start": 396,
+          "end": 445,
+          "quote": "I don't see how it can be entirely down to luck.'",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam20-t1-p2-g2",
+      "explanation": "Bourne cảnh báo bọ có thể tiến vào nếu không cẩn thận vì mối đe dọa đã ở sát bên. 'On our doorstep' diễn đạt rất gần, chọn Peter Bourne, C.",
+      "optionExplanations": {
+        "A": "Phương án A — Matt Elliot không diễn đạt đúng thông tin cần ghép ở câu này. Bourne cảnh báo bọ có thể tiến vào nếu không cẩn thận vì mối đe dọa đã ở sát bên. 'On our doorstep' diễn đạt rất gần, chọn Peter Bourne, C.",
+        "B": "Phương án B — Karen Russell không diễn đạt đúng thông tin cần ghép ở câu này. Bourne cảnh báo bọ có thể tiến vào nếu không cẩn thận vì mối đe dọa đã ở sát bên. 'On our doorstep' diễn đạt rất gần, chọn Peter Bourne, C.",
+        "C": "Bourne cảnh báo bọ có thể tiến vào nếu không cẩn thận vì mối đe dọa đã ở sát bên. 'On our doorstep' diễn đạt rất gần, chọn Peter Bourne, C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-E",
+          "start": 596,
+          "end": 740,
+          "quote": "However, the situation is precarious. 'The beetles can just march in if we're not careful, as the threat is right on our doorstep,' says Bourne.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam20-t1-p2-g2",
+      "explanation": "Elliot nói phải xem ảnh cũ mới hình dung tầm hiện diện của những cây lớn đã biến mất. Việc nhìn bằng chứng quá khứ giúp hiểu tác động dịch, chọn A.",
+      "optionExplanations": {
+        "A": "Elliot nói phải xem ảnh cũ mới hình dung tầm hiện diện của những cây lớn đã biến mất. Việc nhìn bằng chứng quá khứ giúp hiểu tác động dịch, chọn A.",
+        "B": "Phương án B — Karen Russell không diễn đạt đúng thông tin cần ghép ở câu này. Elliot nói phải xem ảnh cũ mới hình dung tầm hiện diện của những cây lớn đã biến mất. Việc nhìn bằng chứng quá khứ giúp hiểu tác động dịch, chọn A.",
+        "C": "Phương án C — Peter Bourne không diễn đạt đúng thông tin cần ghép ở câu này. Elliot nói phải xem ảnh cũ mới hình dung tầm hiện diện của những cây lớn đã biến mất. Việc nhìn bằng chứng quá khứ giúp hiểu tác động dịch, chọn A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-A",
+          "start": 323,
+          "end": 614,
+          "quote": "Any reintroduction will start from a very low base. 'The impact of the disease is difficult to picture if you hadn't seen what was there before,' says Matt Elliot of the Woodland Trust. 'You look at old photographs from the 1960s and it's only then that you realise the impact [elms had] ...",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam20-t1-p2-g3",
+      "explanation": "Elm đứng thứ hai sau oak về loại gỗ cứng được chọn ở Anh trong nhiều thế kỷ. Loại duy nhất phổ biến hơn theo câu tóm tắt là oak.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-D",
+          "start": 0,
+          "end": 154,
+          "quote": "For centuries, elm ran a close second to oak as the hardwood tree of choice in Britain and was in many instances the most prominent tree in the landscape.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam20-t1-p2-g3",
+      "explanation": "Gỗ elm thế kỷ 18 dùng làm thùng chứa và sàn. Boxes đã diễn đạt storage crates, nên chỗ còn lại là flooring.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-D",
+          "start": 418,
+          "end": 534,
+          "quote": "In the 18th century, it was planted more widely and its wood was used for items such as storage crates and flooring.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam20-t1-p2-g3",
+      "explanation": "Elm chịu va đập tốt nên dùng làm sống đáy tàu Cutty Sark và thiết bị khai mỏ. Bộ phận tàu cần điền là keel.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p2",
+          "paragraphId": "p2-D",
+          "start": 535,
+          "end": 708,
+          "quote": "It was also suitable for items that experienced high levels of impact and was used to build the keel of the 19th-century sailing ship Cutty Sark as well as mining equipment.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam20-t1-p3-g1",
+      "explanation": "Tác giả bắt đầu bằng việc ai cũng đôi lúc phải cân nhắc thông tin để quyết định khi căng thẳng, rồi đặt câu hỏi xử lý tốt hay kém hơn. Đây là một thách thức chung.",
+      "optionExplanations": {
+        "A": "Không có định nghĩa các thuật ngữ chuyên môn trong đoạn mở.",
+        "B": "Đoạn đặt câu hỏi nghiên cứu, không trình bày một giả định phổ biến để phản bác.",
+        "C": "Đúng: 'we are all sometimes required' xác định khó khăn mọi người đều có thể gặp.",
+        "D": "Không xếp một tình huống là gây lo âu nhất; chỉ nêu các ví dụ y tế, tài chính và nghề nghiệp."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para1",
+          "start": 0,
+          "end": 333,
+          "quote": "Some of the most important decisions of our lives occur while we're feeling stressed and anxious. From medical decisions to financial and professional ones, we are all sometimes required to weigh up information under stressful conditions. But do we become better or worse at processing and using information under such circumstances?",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam20-t1-p3-g1",
+      "explanation": "Ngày làm của lính cứu hỏa luân phiên yên tĩnh và khẩn cấp, tạo điều kiện so sánh xử lý thông tin ở mức stress khác nhau. Sự biến thiên ấy khiến họ phù hợp nghiên cứu.",
+      "optionExplanations": {
+        "A": "Đúng: mức căng thẳng thay đổi trong công việc tạo bối cảnh thí nghiệm lý tưởng.",
+        "B": "Nghiên cứu không tập trung chiến lược họ dùng để đối phó stress.",
+        "C": "Không so với tính điển hình của các nghề dịch vụ công khác.",
+        "D": "Không có phân tích tính cách giúp họ chịu stress tốt."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para2",
+          "start": 472,
+          "end": 621,
+          "quote": "These ups and downs presented the perfect setting for an experiment on how people's ability to use information changes when they feel under pressure.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam20-t1-p3-g1",
+      "explanation": "Đoạn kể các bước: ước lượng nguy cơ của 40 biến cố, nhận tin tốt hoặc xấu, rồi đưa ước lượng mới. Đây là phương pháp thực hiện, không phải kết quả hay mục tiêu.",
+      "optionExplanations": {
+        "A": "Kết quả được nêu ở đoạn trước và sau; đoạn này mô tả quy trình.",
+        "B": "Không biện luận vì sao quy trình tốt hơn cách khác.",
+        "C": "Mục tiêu đã được giới thiệu trước, không phải trọng tâm đoạn bốn.",
+        "D": "Đúng: người viết mô tả cụ thể cách tiến hành thử nghiệm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para4",
+          "start": 0,
+          "end": 420,
+          "quote": "This is how we arrived at these results. We asked the firefighters to estimate their likelihood of experiencing 40 different adverse events in their life, such as being involved in an accident or becoming a victim of card fraud. We then gave them either good news (that their likelihood of experiencing these events was lower than they'd thought) or bad news (that it was higher) and asked them to provide new estimates.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam20-t1-p3-g1",
+      "explanation": "Thay đổi sinh lý làm ta tiếp nhận cảnh báo và chú ý điều có thể sai; tín hiệu thần kinh tăng trước dấu hiệu cảnh báo bất ngờ. Đây là sự nhạy cảm cao hơn với nguy cơ bên ngoài.",
+      "optionExplanations": {
+        "A": "Đoạn nói tăng tiếp nhận, chú ý cảnh báo, không đo tốc độ phản ứng hành động.",
+        "B": "Cơ chế tự kích hoạt không đồng nghĩa giúp chủ động kiểm soát lo âu.",
+        "C": "Đúng: hệ thống trở nên nhạy hơn trước dấu hiệu đe dọa như gương mặt sợ hãi.",
+        "D": "Động lực là tiếp nhận cảnh báo, không phải nhu cầu truyền cảnh báo cho người khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 0,
+          "end": 339,
+          "quote": "When we experience stressful events, a physiological change is triggered that causes us to take in warnings and focus on what might go wrong. Brain imaging reveals that this 'switch' is related to a sudden boost in a neural signal important for learning, specifically in response to unexpected warning signs, such as faces expressing fear.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam20-t1-p3-g2",
+      "explanation": "Khi thư giãn, lính cứu hỏa thể hiện xu hướng lạc quan thường thấy: ít chú ý tin xấu và đón nhận tin tốt. Đuôi B phù hợp.",
+      "optionExplanations": {
+        "A": "Phương án A — made them feel optimistic. không diễn đạt đúng thông tin cần ghép ở câu này. Khi thư giãn, lính cứu hỏa thể hiện xu hướng lạc quan thường thấy: ít chú ý tin xấu và đón nhận tin tốt. Đuôi B phù hợp.",
+        "B": "Khi thư giãn, lính cứu hỏa thể hiện xu hướng lạc quan thường thấy: ít chú ý tin xấu và đón nhận tin tốt. Đuôi B phù hợp.",
+        "C": "Phương án C — responded to negative and positive information in the same way. không diễn đạt đúng thông tin cần ghép ở câu này. Khi thư giãn, lính cứu hỏa thể hiện xu hướng lạc quan thường thấy: ít chú ý tin xấu và đón nhận tin tốt. Đuôi B phù hợp.",
+        "D": "Phương án D — were feeling under stress. không diễn đạt đúng thông tin cần ghép ở câu này. Khi thư giãn, lính cứu hỏa thể hiện xu hướng lạc quan thường thấy: ít chú ý tin xấu và đón nhận tin tốt. Đuôi B phù hợp.",
+        "E": "Phương án E — put them in a stressful situation. không diễn đạt đúng thông tin cần ghép ở câu này. Khi thư giãn, lính cứu hỏa thể hiện xu hướng lạc quan thường thấy: ít chú ý tin xấu và đón nhận tin tốt. Đuôi B phù hợp.",
+        "F": "Phương án F — behaved in a similar manner, regardless of the circumstances. không diễn đạt đúng thông tin cần ghép ở câu này. Khi thư giãn, lính cứu hỏa thể hiện xu hướng lạc quan thường thấy: ít chú ý tin xấu và đón nhận tin tốt. Đuôi B phù hợp.",
+        "G": "Phương án G — thought it more likely that they would experience something bad. không diễn đạt đúng thông tin cần ghép ở câu này. Khi thư giãn, lính cứu hỏa thể hiện xu hướng lạc quan thường thấy: ít chú ý tin xấu và đón nhận tin tốt. Đuôi B phù hợp."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 86,
+          "quote": "People are normally quite optimistic - they will ignore bad news and embrace the good.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam20-t1-p3-g2",
+      "explanation": "Khi stress, họ tiếp nhận tin nguy cơ cao hơn và điều chỉnh niềm tin theo nó. G diễn đạt hệ quả: nghĩ khả năng mình gặp chuyện xấu cao hơn.",
+      "optionExplanations": {
+        "A": "Phương án A — made them feel optimistic. không diễn đạt đúng thông tin cần ghép ở câu này. Khi stress, họ tiếp nhận tin nguy cơ cao hơn và điều chỉnh niềm tin theo nó. G diễn đạt hệ quả: nghĩ khả năng mình gặp chuyện xấu cao hơn.",
+        "B": "Phương án B — took relatively little notice of bad news. không diễn đạt đúng thông tin cần ghép ở câu này. Khi stress, họ tiếp nhận tin nguy cơ cao hơn và điều chỉnh niềm tin theo nó. G diễn đạt hệ quả: nghĩ khả năng mình gặp chuyện xấu cao hơn.",
+        "C": "Phương án C — responded to negative and positive information in the same way. không diễn đạt đúng thông tin cần ghép ở câu này. Khi stress, họ tiếp nhận tin nguy cơ cao hơn và điều chỉnh niềm tin theo nó. G diễn đạt hệ quả: nghĩ khả năng mình gặp chuyện xấu cao hơn.",
+        "D": "Phương án D — were feeling under stress. không diễn đạt đúng thông tin cần ghép ở câu này. Khi stress, họ tiếp nhận tin nguy cơ cao hơn và điều chỉnh niềm tin theo nó. G diễn đạt hệ quả: nghĩ khả năng mình gặp chuyện xấu cao hơn.",
+        "E": "Phương án E — put them in a stressful situation. không diễn đạt đúng thông tin cần ghép ở câu này. Khi stress, họ tiếp nhận tin nguy cơ cao hơn và điều chỉnh niềm tin theo nó. G diễn đạt hệ quả: nghĩ khả năng mình gặp chuyện xấu cao hơn.",
+        "F": "Phương án F — behaved in a similar manner, regardless of the circumstances. không diễn đạt đúng thông tin cần ghép ở câu này. Khi stress, họ tiếp nhận tin nguy cơ cao hơn và điều chỉnh niềm tin theo nó. G diễn đạt hệ quả: nghĩ khả năng mình gặp chuyện xấu cao hơn.",
+        "G": "Khi stress, họ tiếp nhận tin nguy cơ cao hơn và điều chỉnh niềm tin theo nó. G diễn đạt hệ quả: nghĩ khả năng mình gặp chuyện xấu cao hơn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 207,
+          "end": 440,
+          "quote": "Under these conditions, they became hyper-vigilant to bad news, even when it had nothing to do with their job (such as learning that the likelihood of card fraud was higher than they'd thought), and altered their beliefs in response.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam20-t1-p3-g2",
+      "explanation": "Stress không làm đổi cách phản ứng với tin tốt. Vì vậy dù trong điều kiện thư giãn hay áp lực, phản ứng với tin tốt tương tự nhau, chọn F.",
+      "optionExplanations": {
+        "A": "Phương án A — made them feel optimistic. không diễn đạt đúng thông tin cần ghép ở câu này. Stress không làm đổi cách phản ứng với tin tốt. Vì vậy dù trong điều kiện thư giãn hay áp lực, phản ứng với tin tốt tương tự nhau, chọn F.",
+        "B": "Phương án B — took relatively little notice of bad news. không diễn đạt đúng thông tin cần ghép ở câu này. Stress không làm đổi cách phản ứng với tin tốt. Vì vậy dù trong điều kiện thư giãn hay áp lực, phản ứng với tin tốt tương tự nhau, chọn F.",
+        "C": "Phương án C — responded to negative and positive information in the same way. không diễn đạt đúng thông tin cần ghép ở câu này. Stress không làm đổi cách phản ứng với tin tốt. Vì vậy dù trong điều kiện thư giãn hay áp lực, phản ứng với tin tốt tương tự nhau, chọn F.",
+        "D": "Phương án D — were feeling under stress. không diễn đạt đúng thông tin cần ghép ở câu này. Stress không làm đổi cách phản ứng với tin tốt. Vì vậy dù trong điều kiện thư giãn hay áp lực, phản ứng với tin tốt tương tự nhau, chọn F.",
+        "E": "Phương án E — put them in a stressful situation. không diễn đạt đúng thông tin cần ghép ở câu này. Stress không làm đổi cách phản ứng với tin tốt. Vì vậy dù trong điều kiện thư giãn hay áp lực, phản ứng với tin tốt tương tự nhau, chọn F.",
+        "F": "Stress không làm đổi cách phản ứng với tin tốt. Vì vậy dù trong điều kiện thư giãn hay áp lực, phản ứng với tin tốt tương tự nhau, chọn F.",
+        "G": "Phương án G — thought it more likely that they would experience something bad. không diễn đạt đúng thông tin cần ghép ở câu này. Stress không làm đổi cách phản ứng với tin tốt. Vì vậy dù trong điều kiện thư giãn hay áp lực, phản ứng với tin tốt tương tự nhau, chọn F."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 441,
+          "end": 590,
+          "quote": "In contrast, stress didn't change how they responded to good news (such as learning that the likelihood of card fraud was lower than they'd thought).",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam20-t1-p3-g2",
+      "explanation": "Sinh viên được báo phải phát biểu bất ngờ, có hội đồng chấm và video lên mạng. Tình huống gây stress này làm cortisol và nhịp tim tăng, chọn E.",
+      "optionExplanations": {
+        "A": "Phương án A — made them feel optimistic. không diễn đạt đúng thông tin cần ghép ở câu này. Sinh viên được báo phải phát biểu bất ngờ, có hội đồng chấm và video lên mạng. Tình huống gây stress này làm cortisol và nhịp tim tăng, chọn E.",
+        "B": "Phương án B — took relatively little notice of bad news. không diễn đạt đúng thông tin cần ghép ở câu này. Sinh viên được báo phải phát biểu bất ngờ, có hội đồng chấm và video lên mạng. Tình huống gây stress này làm cortisol và nhịp tim tăng, chọn E.",
+        "C": "Phương án C — responded to negative and positive information in the same way. không diễn đạt đúng thông tin cần ghép ở câu này. Sinh viên được báo phải phát biểu bất ngờ, có hội đồng chấm và video lên mạng. Tình huống gây stress này làm cortisol và nhịp tim tăng, chọn E.",
+        "D": "Phương án D — were feeling under stress. không diễn đạt đúng thông tin cần ghép ở câu này. Sinh viên được báo phải phát biểu bất ngờ, có hội đồng chấm và video lên mạng. Tình huống gây stress này làm cortisol và nhịp tim tăng, chọn E.",
+        "E": "Sinh viên được báo phải phát biểu bất ngờ, có hội đồng chấm và video lên mạng. Tình huống gây stress này làm cortisol và nhịp tim tăng, chọn E.",
+        "F": "Phương án F — behaved in a similar manner, regardless of the circumstances. không diễn đạt đúng thông tin cần ghép ở câu này. Sinh viên được báo phải phát biểu bất ngờ, có hội đồng chấm và video lên mạng. Tình huống gây stress này làm cortisol và nhịp tim tăng, chọn E.",
+        "G": "Phương án G — thought it more likely that they would experience something bad. không diễn đạt đúng thông tin cần ghép ở câu này. Sinh viên được báo phải phát biểu bất ngờ, có hội đồng chấm và video lên mạng. Tình huống gây stress này làm cortisol và nhịp tim tăng, chọn E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 0,
+          "end": 176,
+          "quote": "Back in our lab, we observed the same pattern in students who were told they had to give a surprise public speech, which would be judged by a panel, recorded and posted online.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam20-t1-p3-g2",
+      "explanation": "Cả lính cứu hỏa lẫn sinh viên đều xử lý thông tin tiêu cực tốt hơn khi bị căng thẳng. Điều kiện chung là feeling under stress, D, không phải mọi loại thông tin đều tốt hơn.",
+      "optionExplanations": {
+        "A": "Phương án A — made them feel optimistic. không diễn đạt đúng thông tin cần ghép ở câu này. Cả lính cứu hỏa lẫn sinh viên đều xử lý thông tin tiêu cực tốt hơn khi bị căng thẳng. Điều kiện chung là feeling under stress, D, không phải mọi loại thông tin đều tốt hơn.",
+        "B": "Phương án B — took relatively little notice of bad news. không diễn đạt đúng thông tin cần ghép ở câu này. Cả lính cứu hỏa lẫn sinh viên đều xử lý thông tin tiêu cực tốt hơn khi bị căng thẳng. Điều kiện chung là feeling under stress, D, không phải mọi loại thông tin đều tốt hơn.",
+        "C": "Phương án C — responded to negative and positive information in the same way. không diễn đạt đúng thông tin cần ghép ở câu này. Cả lính cứu hỏa lẫn sinh viên đều xử lý thông tin tiêu cực tốt hơn khi bị căng thẳng. Điều kiện chung là feeling under stress, D, không phải mọi loại thông tin đều tốt hơn.",
+        "D": "Cả lính cứu hỏa lẫn sinh viên đều xử lý thông tin tiêu cực tốt hơn khi bị căng thẳng. Điều kiện chung là feeling under stress, D, không phải mọi loại thông tin đều tốt hơn.",
+        "E": "Phương án E — put them in a stressful situation. không diễn đạt đúng thông tin cần ghép ở câu này. Cả lính cứu hỏa lẫn sinh viên đều xử lý thông tin tiêu cực tốt hơn khi bị căng thẳng. Điều kiện chung là feeling under stress, D, không phải mọi loại thông tin đều tốt hơn.",
+        "F": "Phương án F — behaved in a similar manner, regardless of the circumstances. không diễn đạt đúng thông tin cần ghép ở câu này. Cả lính cứu hỏa lẫn sinh viên đều xử lý thông tin tiêu cực tốt hơn khi bị căng thẳng. Điều kiện chung là feeling under stress, D, không phải mọi loại thông tin đều tốt hơn.",
+        "G": "Phương án G — thought it more likely that they would experience something bad. không diễn đạt đúng thông tin cần ghép ở câu này. Cả lính cứu hỏa lẫn sinh viên đều xử lý thông tin tiêu cực tốt hơn khi bị căng thẳng. Điều kiện chung là feeling under stress, D, không phải mọi loại thông tin đều tốt hơn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para3",
+          "start": 0,
+          "end": 188,
+          "quote": "We found that perceived threat acted as a trigger for a stress reaction that made the task of processing information easier for the firefighters - but only as long as it conveyed bad news.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 177,
+          "end": 365,
+          "quote": "Sure enough, their cortisol levels spiked, their heart rates went up and they suddenly became better at processing unrelated, yet alarming, information about rates of disease and violence.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam20-t1-p3-g3",
+      "explanation": "Xem nội dung tích cực khiến ta dễ đăng lời tích cực; xem phàn nàn khiến ta dễ đăng tiêu cực. Sắc thái bài đăng phản ánh sắc thái dòng tin được xem.",
+      "optionExplanations": {
+        "YES": "Xem nội dung tích cực khiến ta dễ đăng lời tích cực; xem phàn nàn khiến ta dễ đăng tiêu cực. Sắc thái bài đăng phản ánh sắc thái dòng tin được xem.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Xem nội dung tích cực khiến ta dễ đăng lời tích cực; xem phàn nàn khiến ta dễ đăng tiêu cực. Sắc thái bài đăng phản ánh sắc thái dòng tin được xem.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Xem nội dung tích cực khiến ta dễ đăng lời tích cực; xem phàn nàn khiến ta dễ đăng tiêu cực. Sắc thái bài đăng phản ánh sắc thái dòng tin được xem."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para9",
+          "start": 279,
+          "end": 432,
+          "quote": "Studies show that if we observe positive feeds on social media, such as images of a pink sunset, we are more likely to post uplifting messages ourselves.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para9",
+          "start": 433,
+          "end": 564,
+          "quote": "If we observe negative posts, such as complaints about a long queue at the coffee shop, we will in turn create more negative posts.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam20-t1-p3-g3",
+      "explanation": "Bài liên hệ kiểm tra điện thoại với stress và so hoạt động đăng mạng với nhiều hoạt động hàng ngày. Không có so sánh điện thoại với các thiết bị truyền thông điện tử khác.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài liên hệ kiểm tra điện thoại với stress và so hoạt động đăng mạng với nhiều hoạt động hàng ngày. Không có so sánh điện thoại với các thiết bị truyền thông điện tử khác.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Bài liên hệ kiểm tra điện thoại với stress và so hoạt động đăng mạng với nhiều hoạt động hàng ngày. Không có so sánh điện thoại với các thiết bị truyền thông điện tử khác.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Bài liên hệ kiểm tra điện thoại với stress và so hoạt động đăng mạng với nhiều hoạt động hàng ngày. Không có so sánh điện thoại với các thiết bị truyền thông điện tử khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para10",
+          "start": 178,
+          "end": 306,
+          "quote": "Repeatedly checking your phone, according to a survey conducted by the American Psychological Association, is related to stress.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Điện thoại gây tác động lên stress lớn hơn máy tính, TV hoặc thiết bị điện tử khác hay không."
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam20-t1-p3-g3",
+      "explanation": "Stress làm tăng khả năng tiếp nhận các báo cáo tiêu cực, từ đó stress lại tăng. Câu hỏi nói càng đọc càng kém tiếp nhận, ngược chiều cơ chế được mô tả.",
+      "optionExplanations": {
+        "NO": "Stress làm tăng khả năng tiếp nhận các báo cáo tiêu cực, từ đó stress lại tăng. Câu hỏi nói càng đọc càng kém tiếp nhận, ngược chiều cơ chế được mô tả.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Stress làm tăng khả năng tiếp nhận các báo cáo tiêu cực, từ đó stress lại tăng. Câu hỏi nói càng đọc càng kém tiếp nhận, ngược chiều cơ chế được mô tả.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Stress làm tăng khả năng tiếp nhận các báo cáo tiêu cực, từ đó stress lại tăng. Câu hỏi nói càng đọc càng kém tiếp nhận, ngược chiều cơ chế được mô tả."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para11",
+          "start": 468,
+          "end": 681,
+          "quote": "And so, a reliable pattern emerges - stress is triggered, spreading from one person to the next, which temporarily enhances the likelihood that people will take in negative reports, which increases stress further.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam20-t1-p3-g3",
+      "explanation": "Vòng lặp tin đáng sợ và stress có thể khiến người ta hủy chuyến đi dù thảm họa ở xa hoặc bán cổ phiếu khi nên giữ. Đây là phòng ngừa quá mức do phóng đại nguy cơ.",
+      "optionExplanations": {
+        "YES": "Vòng lặp tin đáng sợ và stress có thể khiến người ta hủy chuyến đi dù thảm họa ở xa hoặc bán cổ phiếu khi nên giữ. Đây là phòng ngừa quá mức do phóng đại nguy cơ.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Vòng lặp tin đáng sợ và stress có thể khiến người ta hủy chuyến đi dù thảm họa ở xa hoặc bán cổ phiếu khi nên giữ. Đây là phòng ngừa quá mức do phóng đại nguy cơ.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Vòng lặp tin đáng sợ và stress có thể khiến người ta hủy chuyến đi dù thảm họa ở xa hoặc bán cổ phiếu khi nên giữ. Đây là phòng ngừa quá mức do phóng đại nguy cơ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para11",
+          "start": 682,
+          "end": 828,
+          "quote": "As a result, trips are cancelled, even if the disaster took place across the globe; stocks are sold, even when holding on is the best thing to do.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam20-t1-p3-g3",
+      "explanation": "Hy vọng và các cảm xúc tích cực cũng lây lan, có thể thúc đẩy tìm giải pháp. Hiểu quan hệ giữa cảm xúc và xử lý thông tin giúp truyền thông theo hướng có ích.",
+      "optionExplanations": {
+        "YES": "Hy vọng và các cảm xúc tích cực cũng lây lan, có thể thúc đẩy tìm giải pháp. Hiểu quan hệ giữa cảm xúc và xử lý thông tin giúp truyền thông theo hướng có ích.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Hy vọng và các cảm xúc tích cực cũng lây lan, có thể thúc đẩy tìm giải pháp. Hiểu quan hệ giữa cảm xúc và xử lý thông tin giúp truyền thông theo hướng có ích.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Hy vọng và các cảm xúc tích cực cũng lây lan, có thể thúc đẩy tìm giải pháp. Hiểu quan hệ giữa cảm xúc và xử lý thông tin giúp truyền thông theo hướng có ích."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam20-test1-p3",
+          "paragraphId": "p3-para12",
+          "start": 0,
+          "end": 146,
+          "quote": "The good news, however, is that positive emotions, such as hope, are contagious too, and are powerful in inducing people to act to find solutions.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

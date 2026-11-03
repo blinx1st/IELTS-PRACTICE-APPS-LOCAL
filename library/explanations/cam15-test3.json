@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam15-test3",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "6f825d867f57b5cb0e4e0e6ae54534f938205b1a5c167dc5c065a7f0dfc07ef2",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam15-t3-p1-g1",
+      "explanation": "Moore muốn làm điêu khắc nhưng tuân ý cha học nghề giáo. Lựa chọn sau khi rời trường đúng điều cha muốn: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Moore muốn làm điêu khắc nhưng tuân ý cha học nghề giáo. Lựa chọn sau khi rời trường đúng điều cha muốn: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Moore muốn làm điêu khắc nhưng tuân ý cha học nghề giáo. Lựa chọn sau khi rời trường đúng điều cha muốn: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Moore muốn làm điêu khắc nhưng tuân ý cha học nghề giáo. Lựa chọn sau khi rời trường đúng điều cha muốn: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para2",
+          "start": 288,
+          "end": 424,
+          "quote": "After leaving school, Moore hoped to become a sculptor, but instead he complied with his father’s wish that he train as a schoolteacher.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam15-t3-p1-g1",
+      "explanation": "Năm đầu ông chủ yếu vẽ, tới năm hai mới có giáo viên điêu khắc. Không bắt đầu điêu khắc ngay học kỳ đầu: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Năm đầu ông chủ yếu vẽ, tới năm hai mới có giáo viên điêu khắc. Không bắt đầu điêu khắc ngay học kỳ đầu: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Năm đầu ông chủ yếu vẽ, tới năm hai mới có giáo viên điêu khắc. Không bắt đầu điêu khắc ngay học kỳ đầu: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Năm đầu ông chủ yếu vẽ, tới năm hai mới có giáo viên điêu khắc. Không bắt đầu điêu khắc ngay học kỳ đầu: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para3",
+          "start": 144,
+          "end": 230,
+          "quote": "Although he wanted to study sculpture, no teacher was appointed until his second year.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam15-t3-p1-g1",
+      "explanation": "Đoạn cho thời điểm học và học bổng Royal College, không đánh giá danh tiếng giảng dạy điêu khắc của trường lúc đó.",
+      "optionExplanations": {
+        "NOT GIVEN": "Đoạn cho thời điểm học và học bổng Royal College, không đánh giá danh tiếng giảng dạy điêu khắc của trường lúc đó.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Đoạn cho thời điểm học và học bổng Royal College, không đánh giá danh tiếng giảng dạy điêu khắc của trường lúc đó.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Đoạn cho thời điểm học và học bổng Royal College, không đánh giá danh tiếng giảng dạy điêu khắc của trường lúc đó."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para3",
+          "start": 361,
+          "end": 452,
+          "quote": "In September 1921, he moved to London and began three years of advanced study in sculpture.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Danh tiếng chất lượng dạy điêu khắc của Royal College khi Moore nhập học."
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam15-t3-p1-g1",
+      "explanation": "Qua thăm bảo tàng London, đặc biệt British Museum, ông phát hiện sức mạnh và vẻ đẹp điêu khắc Ai Cập, châu Phi cổ. Nhận định đúng: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Qua thăm bảo tàng London, đặc biệt British Museum, ông phát hiện sức mạnh và vẻ đẹp điêu khắc Ai Cập, châu Phi cổ. Nhận định đúng: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Qua thăm bảo tàng London, đặc biệt British Museum, ông phát hiện sức mạnh và vẻ đẹp điêu khắc Ai Cập, châu Phi cổ. Nhận định đúng: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Qua thăm bảo tàng London, đặc biệt British Museum, ông phát hiện sức mạnh và vẻ đẹp điêu khắc Ai Cập, châu Phi cổ. Nhận định đúng: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para4",
+          "start": 0,
+          "end": 192,
+          "quote": "Alongside the instruction he received at the Royal College, Moore visited many of the London museums, particularly the British Museum, which had a wide-ranging collection of ancient sculpture.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam15-t3-p1-g1",
+      "explanation": "Bài mô tả Moore bị ấn tượng bởi tượng Maya, không kể mức chú ý của công chúng với hiện vật đó.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài mô tả Moore bị ấn tượng bởi tượng Maya, không kể mức chú ý của công chúng với hiện vật đó.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài mô tả Moore bị ấn tượng bởi tượng Maya, không kể mức chú ý của công chúng với hiện vật đó.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài mô tả Moore bị ấn tượng bởi tượng Maya, không kể mức chú ý của công chúng với hiện vật đó."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para5",
+          "start": 81,
+          "end": 196,
+          "quote": "When he visited the Trocadero Museum in Paris, he was impressed by a cast of a Mayan* sculpture of the rain spirit.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Sự quan tâm đông đảo của công chúng dành cho tượng Maya ở Trocadero."
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam15-t3-p1-g1",
+      "explanation": "Moore cho rằng tượng có sức mạnh và tính nguyên bản không tượng đá nào khác có. Nhận định nó giống tượng khác mâu thuẫn đánh giá độc đáo: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Moore cho rằng tượng có sức mạnh và tính nguyên bản không tượng đá nào khác có. Nhận định nó giống tượng khác mâu thuẫn đánh giá độc đáo: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Moore cho rằng tượng có sức mạnh và tính nguyên bản không tượng đá nào khác có. Nhận định nó giống tượng khác mâu thuẫn đánh giá độc đáo: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Moore cho rằng tượng có sức mạnh và tính nguyên bản không tượng đá nào khác có. Nhận định nó giống tượng khác mâu thuẫn đánh giá độc đáo: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para5",
+          "start": 305,
+          "end": 441,
+          "quote": "Moore became fascinated with this stone sculpture, which he thought had a power and originality that no other stone sculpture possessed.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam15-t3-p1-g1",
+      "explanation": "Unit One muốn công chúng Anh thấy giá trị trào lưu nghệ thuật và kiến trúc hiện đại. Mục tiêu tăng sự chấp nhận/phổ biến khớp nhận định: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Unit One muốn công chúng Anh thấy giá trị trào lưu nghệ thuật và kiến trúc hiện đại. Mục tiêu tăng sự chấp nhận/phổ biến khớp nhận định: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Unit One muốn công chúng Anh thấy giá trị trào lưu nghệ thuật và kiến trúc hiện đại. Mục tiêu tăng sự chấp nhận/phổ biến khớp nhận định: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Unit One muốn công chúng Anh thấy giá trị trào lưu nghệ thuật và kiến trúc hiện đại. Mục tiêu tăng sự chấp nhận/phổ biến khớp nhận định: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para6",
+          "start": 201,
+          "end": 341,
+          "quote": "The aim of the group was to convince the English public of the merits of the emerging international movement in modern art and architecture.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam15-t3-p1-g2",
+      "explanation": "Phản ứng báo chí tiêu cực dẫn tới lời kêu gọi Moore từ chức tại Royal College. Từ đi với offer his cần resignation.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para7",
+          "start": 317,
+          "end": 508,
+          "quote": "There were calls for his resignation from the Royal College, and the following year, when his contract expired, he left to start a sculpture department at the Chelsea School of Art in London.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam15-t3-p1-g2",
+      "explanation": "Thế chiến II thiếu vật liệu khiến ông chuyển trọng tâm sang vẽ. Thứ không sẵn cho điêu khắc là materials.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para9",
+          "start": 140,
+          "end": 195,
+          "quote": "A shortage of materials forced him to focus on drawing.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam15-t3-p1-g2",
+      "explanation": "Về Castleford năm 1942, Moore phác họa những người thợ mỏ ở đó. Chủ thể tranh cần điền là miners.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para9",
+          "start": 311,
+          "end": 406,
+          "quote": "In 1942, he returned to Castleford to make a series of sketches of the miners who worked there.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam15-t3-p1-g2",
+      "explanation": "Harlow đặt ông làm tượng mô tả một gia đình. Sau sculpture of a cần family.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para10",
+          "start": 0,
+          "end": 99,
+          "quote": "In 1944, Harlow, a town near London, offered Moore a commission for a sculpture depicting a family.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam15-t3-p1-g2",
+      "explanation": "Tượng đúc thành nhiều bản giúp người sưu tập khắp thế giới tiếp cận tác phẩm. Nhóm người bắt đầu mua là collectors.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para10",
+          "start": 397,
+          "end": 473,
+          "quote": "In this way, Moore’s work became available to collectors all over the world.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam15-t3-p1-g2",
+      "explanation": "Thu nhập tăng cho phép làm dự án tham vọng và quy mô lớn hơn. Đại lượng tài chính tạo điều kiện là income.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p1",
+          "paragraphId": "p1-para10",
+          "start": 474,
+          "end": 602,
+          "quote": "The boost to his income enabled him to take on ambitious projects and start working on the scale he felt his sculpture demanded.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam15-t3-p2-g1",
+      "explanation": "Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới.",
+      "optionExplanations": {
+        "i": "Phương án i — Getting the finance for production không diễn đạt đúng thông tin cần ghép ở câu này. Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới.",
+        "ii": "Phương án ii — An unexpected benefit không diễn đạt đúng thông tin cần ghép ở câu này. Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới.",
+        "iii": "Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới.",
+        "iv": "Phương án iv — The range of potential customers for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới.",
+        "v": "Phương án v — What makes the device different from alternatives không diễn đạt đúng thông tin cần ghép ở câu này. Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới.",
+        "vi": "Phương án vi — Cleaning water from a range of sources không diễn đạt đúng thông tin cần ghép ở câu này. Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới.",
+        "vii": "Phương án vii — Overcoming production difficulties không diễn đạt đúng thông tin cần ghép ở câu này. Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới.",
+        "viii": "Phương án viii — Profit not the primary goal không diễn đạt đúng thông tin cần ghép ở câu này. Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới.",
+        "ix": "Phương án ix — A warm welcome for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới.",
+        "x": "Phương án x — The number of people affected by water shortages không diễn đạt đúng thông tin cần ghép ở câu này. Phần A kể ý tưởng từ mái nhà Thái Lan rồi hai thập niên sau thành thiết bị lọc nước di động. Heading iii nối cảm hứng ban đầu với sản phẩm mới."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para1",
+          "start": 0,
+          "end": 386,
+          "quote": "Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was absorbed by a plate and then used to heat water for domestic use. Two decades later Janssen developed that basic idea he saw in Southeast Asia into a portable device that uses the power from the sun to purify water.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam15-t3-p2-g1",
+      "explanation": "Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn.",
+      "optionExplanations": {
+        "i": "Phương án i — Getting the finance for production không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn.",
+        "ii": "Phương án ii — An unexpected benefit không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn.",
+        "iii": "Phương án iii — From initial inspiration to new product không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn.",
+        "iv": "Phương án iv — The range of potential customers for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn.",
+        "v": "Phương án v — What makes the device different from alternatives không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn.",
+        "vi": "Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn.",
+        "vii": "Phương án vii — Overcoming production difficulties không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn.",
+        "viii": "Phương án viii — Profit not the primary goal không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn.",
+        "ix": "Phương án ix — A warm welcome for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn.",
+        "x": "Phương án x — The number of people affected by water shortages không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu máy xử lý nước biển, sông, giếng và mưa; cũng dùng nơi nước ngầm ô nhiễm. Heading vi bao quát làm sạch nhiều nguồn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para2",
+          "start": 0,
+          "end": 327,
+          "quote": "The Desolenator operates as a mobile desalination unit that can take water from different places, such as the sea, rivers, boreholes and rain, and purify it for human consumption. It is particularly valuable in regions where natural groundwater reserves have been polluted, or where seawater is the only water source available.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam15-t3-p2-g1",
+      "explanation": "Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v.",
+      "optionExplanations": {
+        "i": "Phương án i — Getting the finance for production không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v.",
+        "ii": "Phương án ii — An unexpected benefit không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v.",
+        "iii": "Phương án iii — From initial inspiration to new product không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v.",
+        "iv": "Phương án iv — The range of potential customers for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v.",
+        "v": "Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v.",
+        "vi": "Phương án vi — Cleaning water from a range of sources không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v.",
+        "vii": "Phương án vii — Overcoming production difficulties không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v.",
+        "viii": "Phương án viii — Profit not the primary goal không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v.",
+        "ix": "Phương án ix — A warm welcome for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v.",
+        "x": "Phương án x — The number of people affected by water shortages không diễn đạt đúng thông tin cần ghép ở câu này. Phần C nhấn máy chỉ cần mặt trời, khác hệ khử muối cần nguồn điện phát; rồi mô tả vận hành. Điểm khác biệt với lựa chọn khác là v."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 118,
+          "end": 249,
+          "quote": "Its main selling point is that unlike standard desalination techniques, it doesn’t require a generated power supply: just sunlight.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam15-t3-p2-g1",
+      "explanation": "Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x.",
+      "optionExplanations": {
+        "i": "Phương án i — Getting the finance for production không diễn đạt đúng thông tin cần ghép ở câu này. Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x.",
+        "ii": "Phương án ii — An unexpected benefit không diễn đạt đúng thông tin cần ghép ở câu này. Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x.",
+        "iii": "Phương án iii — From initial inspiration to new product không diễn đạt đúng thông tin cần ghép ở câu này. Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x.",
+        "iv": "Phương án iv — The range of potential customers for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x.",
+        "v": "Phương án v — What makes the device different from alternatives không diễn đạt đúng thông tin cần ghép ở câu này. Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x.",
+        "vi": "Phương án vi — Cleaning water from a range of sources không diễn đạt đúng thông tin cần ghép ở câu này. Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x.",
+        "vii": "Phương án vii — Overcoming production difficulties không diễn đạt đúng thông tin cần ghép ở câu này. Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x.",
+        "viii": "Phương án viii — Profit not the primary goal không diễn đạt đúng thông tin cần ghép ở câu này. Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x.",
+        "ix": "Phương án ix — A warm welcome for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x.",
+        "x": "Phần D đưa tỷ lệ dân thế giới thiếu nước hiện tại và dự báo 2030. Trọng tâm quy mô người chịu ảnh hưởng: x."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para5",
+          "start": 0,
+          "end": 140,
+          "quote": "A recent analysis found that at least two-thirds of the world’s population lives with severe water scarcity for at least a month every year.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam15-t3-p2-g1",
+      "explanation": "Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv.",
+      "optionExplanations": {
+        "i": "Phương án i — Getting the finance for production không diễn đạt đúng thông tin cần ghép ở câu này. Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv.",
+        "ii": "Phương án ii — An unexpected benefit không diễn đạt đúng thông tin cần ghép ở câu này. Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv.",
+        "iii": "Phương án iii — From initial inspiration to new product không diễn đạt đúng thông tin cần ghép ở câu này. Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv.",
+        "iv": "Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv.",
+        "v": "Phương án v — What makes the device different from alternatives không diễn đạt đúng thông tin cần ghép ở câu này. Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv.",
+        "vi": "Phương án vi — Cleaning water from a range of sources không diễn đạt đúng thông tin cần ghép ở câu này. Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv.",
+        "vii": "Phương án vii — Overcoming production difficulties không diễn đạt đúng thông tin cần ghép ở câu này. Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv.",
+        "viii": "Phương án viii — Profit not the primary goal không diễn đạt đúng thông tin cần ghép ở câu này. Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv.",
+        "ix": "Phương án ix — A warm welcome for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv.",
+        "x": "Phương án x — The number of people affected by water shortages không diễn đạt đúng thông tin cần ghép ở câu này. Phần E liệt kê hộ gia đình nước đang phát triển, người sống ngoài lưới điện, cắm trại, tàu thuyền và quân đội. Đây là phạm vi khách hàng: iv."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para6",
+          "start": 0,
+          "end": 951,
+          "quote": "The device is aimed at a wide variety of users — from homeowners in the developing world who do not have a constant supply of water to people living off the grid in rural parts of the US. The first commercial versions of the Desolenator are expected to be in operation in India early next year, after field tests are carried out. The market for the self-sufficient devices in developing countries is twofold — those who cannot afford the money for the device outright and pay through microfinance, and middle-income homes that can lease their own equipment. ‘People in India don’t pay for a fridge outright; they pay for it over six months. They would put the Desolenator on their roof and hook it up to their municipal supply and they would get very reliable drinking water on a daily basis,’ Janssen says. In the developed world, it is aimed at niche markets where tap water is unavailable — for camping, on boats, or for the military, for instance.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam15-t3-p2-g1",
+      "explanation": "Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii.",
+      "optionExplanations": {
+        "i": "Phương án i — Getting the finance for production không diễn đạt đúng thông tin cần ghép ở câu này. Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii.",
+        "ii": "Phương án ii — An unexpected benefit không diễn đạt đúng thông tin cần ghép ở câu này. Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii.",
+        "iii": "Phương án iii — From initial inspiration to new product không diễn đạt đúng thông tin cần ghép ở câu này. Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii.",
+        "iv": "Phương án iv — The range of potential customers for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii.",
+        "v": "Phương án v — What makes the device different from alternatives không diễn đạt đúng thông tin cần ghép ở câu này. Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii.",
+        "vi": "Phương án vi — Cleaning water from a range of sources không diễn đạt đúng thông tin cần ghép ở câu này. Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii.",
+        "vii": "Phương án vii — Overcoming production difficulties không diễn đạt đúng thông tin cần ghép ở câu này. Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii.",
+        "viii": "Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii.",
+        "ix": "Phương án ix — A warm welcome for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii.",
+        "x": "Phương án x — The number of people affected by water shortages không diễn đạt đúng thông tin cần ghép ở câu này. Phần F giải thích giá theo thị trường và sứ mệnh xã hội/nhân đạo dù vẫn cần tài chính khả thi. Lợi nhuận không phải mục tiêu đầu tiên: viii."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para7",
+          "start": 230,
+          "end": 270,
+          "quote": "‘We are a venture with a social mission.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam15-t3-p2-g1",
+      "explanation": "Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có.",
+      "optionExplanations": {
+        "i": "Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có.",
+        "ii": "Phương án ii — An unexpected benefit không diễn đạt đúng thông tin cần ghép ở câu này. Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có.",
+        "iii": "Phương án iii — From initial inspiration to new product không diễn đạt đúng thông tin cần ghép ở câu này. Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có.",
+        "iv": "Phương án iv — The range of potential customers for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có.",
+        "v": "Phương án v — What makes the device different from alternatives không diễn đạt đúng thông tin cần ghép ở câu này. Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có.",
+        "vi": "Phương án vi — Cleaning water from a range of sources không diễn đạt đúng thông tin cần ghép ở câu này. Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có.",
+        "vii": "Phương án vii — Overcoming production difficulties không diễn đạt đúng thông tin cần ghép ở câu này. Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có.",
+        "viii": "Phương án viii — Profit not the primary goal không diễn đạt đúng thông tin cần ghép ở câu này. Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có.",
+        "ix": "Phương án ix — A warm welcome for the device không diễn đạt đúng thông tin cần ghép ở câu này. Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có.",
+        "x": "Phương án x — The number of people affected by water shortages không diễn đạt đúng thông tin cần ghép ở câu này. Phần G nêu công ty đã huy động 340.000 bảng và mục tiêu bán sản phẩm. Trong các heading, i khớp thông tin vốn tài trợ đã có."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para8",
+          "start": 119,
+          "end": 160,
+          "quote": "It has raised £340,000 in funding so far.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam15-t3-p2-g2",
+      "explanation": "Hai bánh xe làm máy dễ vận chuyển tới các nơi. Đề hỏi bộ phận hỗ trợ di động nên điền wheels.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 250,
+          "end": 328,
+          "quote": "It measures 120cm by 90cm, and is easy to transport, thanks to its two wheels.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam15-t3-p2-g2",
+      "explanation": "Nước chảy thành một màng mỏng giữa kính đôi và tấm mặt trời. Đề đã có a nên điền film.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 329,
+          "end": 481,
+          "quote": "Water enters through a pipe, and flows as a thin film between a sheet of double glazing and the surface of a solar panel, where it is heated by the sun.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam15-t3-p2-g2",
+      "explanation": "Bộ lọc đơn giản giữ các hạt và có thể lắc để bỏ chúng. Bộ phận bắt hạt là filter.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 641,
+          "end": 741,
+          "quote": "The device has a very simple filter to trap particles, and this can easily be shaken to remove them.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam15-t3-p2-g2",
+      "explanation": "Một ống thải muối, fluoride và chất bỏ đi; ống kia cho nước cất. Từ bao quát cần điền là waste.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 742,
+          "end": 878,
+          "quote": "There are two tubes for liquid coming out: one for the waste — salt from seawater, fluoride, etc. — and another for the distilled water.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam15-t3-p2-g2",
+      "explanation": "LCD hiển thị hiệu năng máy và truyền thông tin về công ty. Nội dung được theo dõi là performance.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 879,
+          "end": 1004,
+          "quote": "The performance of the unit is shown on an LCD screen and transmitted to the company which provides servicing when necessary.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam15-t3-p2-g2",
+      "explanation": "Công ty nhận dữ liệu để cung cấp bảo dưỡng khi cần. Sau requires cần danh từ servicing theo nguồn.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p2",
+          "paragraphId": "p2-para4",
+          "start": 879,
+          "end": 1004,
+          "quote": "The performance of the unit is shown on an LCD screen and transmitted to the company which provides servicing when necessary.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam15-t3-p3-g1",
+      "explanation": "Cùng Cô bé quàng khăn đỏ có biến thể bà bị nuốt hay bị nhốt, bé tự cứu hay được người khác cứu. Chi tiết cốt truyện biến đổi toàn cầu: C.",
+      "optionExplanations": {
+        "A": "Phương án A — may be provided through methods used in biological research. không diễn đạt đúng thông tin cần ghép ở câu này. Cùng Cô bé quàng khăn đỏ có biến thể bà bị nuốt hay bị nhốt, bé tự cứu hay được người khác cứu. Chi tiết cốt truyện biến đổi toàn cầu: C.",
+        "B": "Phương án B — are the reason for their survival. không diễn đạt đúng thông tin cần ghép ở câu này. Cùng Cô bé quàng khăn đỏ có biến thể bà bị nuốt hay bị nhốt, bé tự cứu hay được người khác cứu. Chi tiết cốt truyện biến đổi toàn cầu: C.",
+        "C": "Cùng Cô bé quàng khăn đỏ có biến thể bà bị nuốt hay bị nhốt, bé tự cứu hay được người khác cứu. Chi tiết cốt truyện biến đổi toàn cầu: C.",
+        "D": "Phương án D — contain animals which transform to become humans. không diễn đạt đúng thông tin cần ghép ở câu này. Cùng Cô bé quàng khăn đỏ có biến thể bà bị nuốt hay bị nhốt, bé tự cứu hay được người khác cứu. Chi tiết cốt truyện biến đổi toàn cầu: C.",
+        "E": "Phương án E — were originally spoken rather than written. không diễn đạt đúng thông tin cần ghép ở câu này. Cùng Cô bé quàng khăn đỏ có biến thể bà bị nuốt hay bị nhốt, bé tự cứu hay được người khác cứu. Chi tiết cốt truyện biến đổi toàn cầu: C.",
+        "F": "Phương án F — have been developed without factual basis. không diễn đạt đúng thông tin cần ghép ở câu này. Cùng Cô bé quàng khăn đỏ có biến thể bà bị nuốt hay bị nhốt, bé tự cứu hay được người khác cứu. Chi tiết cốt truyện biến đổi toàn cầu: C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 765,
+          "quote": "People of every culture tell each other fairy tales but the same story often takes a variety of forms in different parts of the world. In the story of Little Red Riding Hood that European children are familiar with, a young girl on the way to see her grandmother meets a wolf and tells him where she is going. The wolf runs on ahead and disposes of the grandmother, then gets into bed dressed in the grandmother's clothes to wait for Little Red Riding Hood. You may think you know the story — but which version? In some versions, the wolf swallows up the grandmother, while in others it locks her in a cupboard. In some stories Red Riding Hood gets the better of the wolf on her own, while in others a hunter or a woodcutter hears her cries and comes to her rescue.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam15-t3-p3-g1",
+      "explanation": "Tehrani không thấy yếu tố cảnh báo/sống sót bền hơn chi tiết khác. Ông bác việc bài học hữu ích là lý do truyện tồn tại, nên nối B sau rejects the idea.",
+      "optionExplanations": {
+        "A": "Phương án A — may be provided through methods used in biological research. không diễn đạt đúng thông tin cần ghép ở câu này. Tehrani không thấy yếu tố cảnh báo/sống sót bền hơn chi tiết khác. Ông bác việc bài học hữu ích là lý do truyện tồn tại, nên nối B sau rejects the idea.",
+        "B": "Tehrani không thấy yếu tố cảnh báo/sống sót bền hơn chi tiết khác. Ông bác việc bài học hữu ích là lý do truyện tồn tại, nên nối B sau rejects the idea.",
+        "C": "Phương án C — show considerable global variation. không diễn đạt đúng thông tin cần ghép ở câu này. Tehrani không thấy yếu tố cảnh báo/sống sót bền hơn chi tiết khác. Ông bác việc bài học hữu ích là lý do truyện tồn tại, nên nối B sau rejects the idea.",
+        "D": "Phương án D — contain animals which transform to become humans. không diễn đạt đúng thông tin cần ghép ở câu này. Tehrani không thấy yếu tố cảnh báo/sống sót bền hơn chi tiết khác. Ông bác việc bài học hữu ích là lý do truyện tồn tại, nên nối B sau rejects the idea.",
+        "E": "Phương án E — were originally spoken rather than written. không diễn đạt đúng thông tin cần ghép ở câu này. Tehrani không thấy yếu tố cảnh báo/sống sót bền hơn chi tiết khác. Ông bác việc bài học hữu ích là lý do truyện tồn tại, nên nối B sau rejects the idea.",
+        "F": "Phương án F — have been developed without factual basis. không diễn đạt đúng thông tin cần ghép ở câu này. Tehrani không thấy yếu tố cảnh báo/sống sót bền hơn chi tiết khác. Ông bác việc bài học hữu ích là lý do truyện tồn tại, nên nối B sau rejects the idea."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para3",
+          "start": 390,
+          "end": 426,
+          "quote": "But his research suggests otherwise.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 478,
+          "quote": "But the really big surprise came when he looked at the cautionary elements of the story. ‘Studies on hunter-gatherer folk tales suggest that these narratives include really important information about the environment and the possible dangers that may be faced there — stuff that’s relevant to survival,’ he says. Yet in his analysis such elements were just as flexible as seemingly trivial details. What, then, is important enough to be reproduced from generation to generation?",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam15-t3-p3-g1",
+      "explanation": "Giới học thuật đặt nhiều lý thuyết dù thiếu hiểu biết lớn về lịch sử kể chuyện. Ý lý thuyết phát triển thiếu nền bằng chứng là F.",
+      "optionExplanations": {
+        "A": "Phương án A — may be provided through methods used in biological research. không diễn đạt đúng thông tin cần ghép ở câu này. Giới học thuật đặt nhiều lý thuyết dù thiếu hiểu biết lớn về lịch sử kể chuyện. Ý lý thuyết phát triển thiếu nền bằng chứng là F.",
+        "B": "Phương án B — are the reason for their survival. không diễn đạt đúng thông tin cần ghép ở câu này. Giới học thuật đặt nhiều lý thuyết dù thiếu hiểu biết lớn về lịch sử kể chuyện. Ý lý thuyết phát triển thiếu nền bằng chứng là F.",
+        "C": "Phương án C — show considerable global variation. không diễn đạt đúng thông tin cần ghép ở câu này. Giới học thuật đặt nhiều lý thuyết dù thiếu hiểu biết lớn về lịch sử kể chuyện. Ý lý thuyết phát triển thiếu nền bằng chứng là F.",
+        "D": "Phương án D — contain animals which transform to become humans. không diễn đạt đúng thông tin cần ghép ở câu này. Giới học thuật đặt nhiều lý thuyết dù thiếu hiểu biết lớn về lịch sử kể chuyện. Ý lý thuyết phát triển thiếu nền bằng chứng là F.",
+        "E": "Phương án E — were originally spoken rather than written. không diễn đạt đúng thông tin cần ghép ở câu này. Giới học thuật đặt nhiều lý thuyết dù thiếu hiểu biết lớn về lịch sử kể chuyện. Ý lý thuyết phát triển thiếu nền bằng chứng là F.",
+        "F": "Giới học thuật đặt nhiều lý thuyết dù thiếu hiểu biết lớn về lịch sử kể chuyện. Ý lý thuyết phát triển thiếu nền bằng chứng là F."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para3",
+          "start": 427,
+          "end": 597,
+          "quote": "‘We have this huge gap in our knowledge about the history and prehistory of storytelling, despite the fact that we know this genre is an incredibly ancient one,’ he says.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam15-t3-p3-g1",
+      "explanation": "Phân tích phát sinh chủng loại của sinh học được mượn để theo dõi truyện tiến hóa và chi tiết tồn tại lâu. Thấu hiểu phát triển truyện có thể đến từ phương pháp sinh học: A.",
+      "optionExplanations": {
+        "A": "Phân tích phát sinh chủng loại của sinh học được mượn để theo dõi truyện tiến hóa và chi tiết tồn tại lâu. Thấu hiểu phát triển truyện có thể đến từ phương pháp sinh học: A.",
+        "B": "Phương án B — are the reason for their survival. không diễn đạt đúng thông tin cần ghép ở câu này. Phân tích phát sinh chủng loại của sinh học được mượn để theo dõi truyện tiến hóa và chi tiết tồn tại lâu. Thấu hiểu phát triển truyện có thể đến từ phương pháp sinh học: A.",
+        "C": "Phương án C — show considerable global variation. không diễn đạt đúng thông tin cần ghép ở câu này. Phân tích phát sinh chủng loại của sinh học được mượn để theo dõi truyện tiến hóa và chi tiết tồn tại lâu. Thấu hiểu phát triển truyện có thể đến từ phương pháp sinh học: A.",
+        "D": "Phương án D — contain animals which transform to become humans. không diễn đạt đúng thông tin cần ghép ở câu này. Phân tích phát sinh chủng loại của sinh học được mượn để theo dõi truyện tiến hóa và chi tiết tồn tại lâu. Thấu hiểu phát triển truyện có thể đến từ phương pháp sinh học: A.",
+        "E": "Phương án E — were originally spoken rather than written. không diễn đạt đúng thông tin cần ghép ở câu này. Phân tích phát sinh chủng loại của sinh học được mượn để theo dõi truyện tiến hóa và chi tiết tồn tại lâu. Thấu hiểu phát triển truyện có thể đến từ phương pháp sinh học: A.",
+        "F": "Phương án F — have been developed without factual basis. không diễn đạt đúng thông tin cần ghép ở câu này. Phân tích phát sinh chủng loại của sinh học được mượn để theo dõi truyện tiến hóa và chi tiết tồn tại lâu. Thấu hiểu phát triển truyện có thể đến từ phương pháp sinh học: A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para4",
+          "start": 0,
+          "end": 350,
+          "quote": "To work out the evolutionary history, development and relationships among groups of organisms, biologists compare the characteristics of living species in a process called ‘phylogenetic analysis’. Tehrani has used the same approach to compare related versions of fairy tales to discover how they have evolved and which elements have survived longest.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam15-t3-p3-g1",
+      "explanation": "58 truyện phân tích được ghi lại từ truyền thống truyền miệng. Vì vậy chúng vốn được kể bằng lời thay vì bắt đầu bằng văn bản: E.",
+      "optionExplanations": {
+        "A": "Phương án A — may be provided through methods used in biological research. không diễn đạt đúng thông tin cần ghép ở câu này. 58 truyện phân tích được ghi lại từ truyền thống truyền miệng. Vì vậy chúng vốn được kể bằng lời thay vì bắt đầu bằng văn bản: E.",
+        "B": "Phương án B — are the reason for their survival. không diễn đạt đúng thông tin cần ghép ở câu này. 58 truyện phân tích được ghi lại từ truyền thống truyền miệng. Vì vậy chúng vốn được kể bằng lời thay vì bắt đầu bằng văn bản: E.",
+        "C": "Phương án C — show considerable global variation. không diễn đạt đúng thông tin cần ghép ở câu này. 58 truyện phân tích được ghi lại từ truyền thống truyền miệng. Vì vậy chúng vốn được kể bằng lời thay vì bắt đầu bằng văn bản: E.",
+        "D": "Phương án D — contain animals which transform to become humans. không diễn đạt đúng thông tin cần ghép ở câu này. 58 truyện phân tích được ghi lại từ truyền thống truyền miệng. Vì vậy chúng vốn được kể bằng lời thay vì bắt đầu bằng văn bản: E.",
+        "E": "58 truyện phân tích được ghi lại từ truyền thống truyền miệng. Vì vậy chúng vốn được kể bằng lời thay vì bắt đầu bằng văn bản: E.",
+        "F": "Phương án F — have been developed without factual basis. không diễn đạt đúng thông tin cần ghép ở câu này. 58 truyện phân tích được ghi lại từ truyền thống truyền miệng. Vì vậy chúng vốn được kể bằng lời thay vì bắt đầu bằng văn bản: E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para5",
+          "start": 145,
+          "end": 306,
+          "quote": "Checking for variants of these two tales and similar stories from Africa, East Asia and other regions, he ended up with 58 stories recorded from oral traditions.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam15-t3-p3-g2",
+      "explanation": "Bước phân tích đầu xác nhận các truyện có quan hệ họ hàng trước khi xem biến đổi. Thứ cần tìm giữa 58 truyện là links: D.",
+      "optionExplanations": {
+        "A": "Phương án A — ending không diễn đạt đúng thông tin cần ghép ở câu này. Bước phân tích đầu xác nhận các truyện có quan hệ họ hàng trước khi xem biến đổi. Thứ cần tìm giữa 58 truyện là links: D.",
+        "B": "Phương án B — events không diễn đạt đúng thông tin cần ghép ở câu này. Bước phân tích đầu xác nhận các truyện có quan hệ họ hàng trước khi xem biến đổi. Thứ cần tìm giữa 58 truyện là links: D.",
+        "C": "Phương án C — warning không diễn đạt đúng thông tin cần ghép ở câu này. Bước phân tích đầu xác nhận các truyện có quan hệ họ hàng trước khi xem biến đổi. Thứ cần tìm giữa 58 truyện là links: D.",
+        "D": "Bước phân tích đầu xác nhận các truyện có quan hệ họ hàng trước khi xem biến đổi. Thứ cần tìm giữa 58 truyện là links: D.",
+        "E": "Phương án E — records không diễn đạt đúng thông tin cần ghép ở câu này. Bước phân tích đầu xác nhận các truyện có quan hệ họ hàng trước khi xem biến đổi. Thứ cần tìm giữa 58 truyện là links: D.",
+        "F": "Phương án F — variations không diễn đạt đúng thông tin cần ghép ở câu này. Bước phân tích đầu xác nhận các truyện có quan hệ họ hàng trước khi xem biến đổi. Thứ cần tìm giữa 58 truyện là links: D.",
+        "G": "Phương án G — horror không diễn đạt đúng thông tin cần ghép ở câu này. Bước phân tích đầu xác nhận các truyện có quan hệ họ hàng trước khi xem biến đổi. Thứ cần tìm giữa 58 truyện là links: D.",
+        "H": "Phương án H — people không diễn đạt đúng thông tin cần ghép ở câu này. Bước phân tích đầu xác nhận các truyện có quan hệ họ hàng trước khi xem biến đổi. Thứ cần tìm giữa 58 truyện là links: D.",
+        "I": "Phương án I — plot không diễn đạt đúng thông tin cần ghép ở câu này. Bước phân tích đầu xác nhận các truyện có quan hệ họ hàng trước khi xem biến đổi. Thứ cần tìm giữa 58 truyện là links: D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para5",
+          "start": 307,
+          "end": 467,
+          "quote": "Once his phylogenetic analysis had established that they were indeed related, he used the same methods to explore how they have developed and altered over time.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam15-t3-p3-g2",
+      "explanation": "Ông dự đoán yếu tố ít biến đổi sẽ quan trọng nhất. Danh từ sau fewest là variations: F.",
+      "optionExplanations": {
+        "A": "Phương án A — ending không diễn đạt đúng thông tin cần ghép ở câu này. Ông dự đoán yếu tố ít biến đổi sẽ quan trọng nhất. Danh từ sau fewest là variations: F.",
+        "B": "Phương án B — events không diễn đạt đúng thông tin cần ghép ở câu này. Ông dự đoán yếu tố ít biến đổi sẽ quan trọng nhất. Danh từ sau fewest là variations: F.",
+        "C": "Phương án C — warning không diễn đạt đúng thông tin cần ghép ở câu này. Ông dự đoán yếu tố ít biến đổi sẽ quan trọng nhất. Danh từ sau fewest là variations: F.",
+        "D": "Phương án D — links không diễn đạt đúng thông tin cần ghép ở câu này. Ông dự đoán yếu tố ít biến đổi sẽ quan trọng nhất. Danh từ sau fewest là variations: F.",
+        "E": "Phương án E — records không diễn đạt đúng thông tin cần ghép ở câu này. Ông dự đoán yếu tố ít biến đổi sẽ quan trọng nhất. Danh từ sau fewest là variations: F.",
+        "F": "Ông dự đoán yếu tố ít biến đổi sẽ quan trọng nhất. Danh từ sau fewest là variations: F.",
+        "G": "Phương án G — horror không diễn đạt đúng thông tin cần ghép ở câu này. Ông dự đoán yếu tố ít biến đổi sẽ quan trọng nhất. Danh từ sau fewest là variations: F.",
+        "H": "Phương án H — people không diễn đạt đúng thông tin cần ghép ở câu này. Ông dự đoán yếu tố ít biến đổi sẽ quan trọng nhất. Danh từ sau fewest là variations: F.",
+        "I": "Phương án I — plot không diễn đạt đúng thông tin cần ghép ở câu này. Ông dự đoán yếu tố ít biến đổi sẽ quan trọng nhất. Danh từ sau fewest là variations: F."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para6",
+          "start": 0,
+          "end": 121,
+          "quote": "First he tested some assumptions about which aspects of the story alter least as it evolves, indicating their importance.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam15-t3-p3-g2",
+      "explanation": "Một số sự kiện ổn định nhưng nhiều chi tiết sự kiện vẫn đổi tự do; tốc độ không khác nhân vật đáng kể. Từ chỉ các sự việc là events: B.",
+      "optionExplanations": {
+        "A": "Phương án A — ending không diễn đạt đúng thông tin cần ghép ở câu này. Một số sự kiện ổn định nhưng nhiều chi tiết sự kiện vẫn đổi tự do; tốc độ không khác nhân vật đáng kể. Từ chỉ các sự việc là events: B.",
+        "B": "Một số sự kiện ổn định nhưng nhiều chi tiết sự kiện vẫn đổi tự do; tốc độ không khác nhân vật đáng kể. Từ chỉ các sự việc là events: B.",
+        "C": "Phương án C — warning không diễn đạt đúng thông tin cần ghép ở câu này. Một số sự kiện ổn định nhưng nhiều chi tiết sự kiện vẫn đổi tự do; tốc độ không khác nhân vật đáng kể. Từ chỉ các sự việc là events: B.",
+        "D": "Phương án D — links không diễn đạt đúng thông tin cần ghép ở câu này. Một số sự kiện ổn định nhưng nhiều chi tiết sự kiện vẫn đổi tự do; tốc độ không khác nhân vật đáng kể. Từ chỉ các sự việc là events: B.",
+        "E": "Phương án E — records không diễn đạt đúng thông tin cần ghép ở câu này. Một số sự kiện ổn định nhưng nhiều chi tiết sự kiện vẫn đổi tự do; tốc độ không khác nhân vật đáng kể. Từ chỉ các sự việc là events: B.",
+        "F": "Phương án F — variations không diễn đạt đúng thông tin cần ghép ở câu này. Một số sự kiện ổn định nhưng nhiều chi tiết sự kiện vẫn đổi tự do; tốc độ không khác nhân vật đáng kể. Từ chỉ các sự việc là events: B.",
+        "G": "Phương án G — horror không diễn đạt đúng thông tin cần ghép ở câu này. Một số sự kiện ổn định nhưng nhiều chi tiết sự kiện vẫn đổi tự do; tốc độ không khác nhân vật đáng kể. Từ chỉ các sự việc là events: B.",
+        "H": "Phương án H — people không diễn đạt đúng thông tin cần ghép ở câu này. Một số sự kiện ổn định nhưng nhiều chi tiết sự kiện vẫn đổi tự do; tốc độ không khác nhân vật đáng kể. Từ chỉ các sự việc là events: B.",
+        "I": "Phương án I — plot không diễn đạt đúng thông tin cần ghép ở câu này. Một số sự kiện ổn định nhưng nhiều chi tiết sự kiện vẫn đổi tự do; tốc độ không khác nhân vật đáng kể. Từ chỉ các sự việc là events: B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para7",
+          "start": 0,
+          "end": 120,
+          "quote": "However, Tehrani found no significant difference in the rate of evolution of incidents compared with that of characters.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam15-t3-p3-g2",
+      "explanation": "Các chi tiết tưởng có cảnh báo sinh tồn lại linh hoạt như chi tiết vụn. Cautionary tương đương warning, chọn C.",
+      "optionExplanations": {
+        "A": "Phương án A — ending không diễn đạt đúng thông tin cần ghép ở câu này. Các chi tiết tưởng có cảnh báo sinh tồn lại linh hoạt như chi tiết vụn. Cautionary tương đương warning, chọn C.",
+        "B": "Phương án B — events không diễn đạt đúng thông tin cần ghép ở câu này. Các chi tiết tưởng có cảnh báo sinh tồn lại linh hoạt như chi tiết vụn. Cautionary tương đương warning, chọn C.",
+        "C": "Các chi tiết tưởng có cảnh báo sinh tồn lại linh hoạt như chi tiết vụn. Cautionary tương đương warning, chọn C.",
+        "D": "Phương án D — links không diễn đạt đúng thông tin cần ghép ở câu này. Các chi tiết tưởng có cảnh báo sinh tồn lại linh hoạt như chi tiết vụn. Cautionary tương đương warning, chọn C.",
+        "E": "Phương án E — records không diễn đạt đúng thông tin cần ghép ở câu này. Các chi tiết tưởng có cảnh báo sinh tồn lại linh hoạt như chi tiết vụn. Cautionary tương đương warning, chọn C.",
+        "F": "Phương án F — variations không diễn đạt đúng thông tin cần ghép ở câu này. Các chi tiết tưởng có cảnh báo sinh tồn lại linh hoạt như chi tiết vụn. Cautionary tương đương warning, chọn C.",
+        "G": "Phương án G — horror không diễn đạt đúng thông tin cần ghép ở câu này. Các chi tiết tưởng có cảnh báo sinh tồn lại linh hoạt như chi tiết vụn. Cautionary tương đương warning, chọn C.",
+        "H": "Phương án H — people không diễn đạt đúng thông tin cần ghép ở câu này. Các chi tiết tưởng có cảnh báo sinh tồn lại linh hoạt như chi tiết vụn. Cautionary tương đương warning, chọn C.",
+        "I": "Phương án I — plot không diễn đạt đúng thông tin cần ghép ở câu này. Các chi tiết tưởng có cảnh báo sinh tồn lại linh hoạt như chi tiết vụn. Cautionary tương đương warning, chọn C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 88,
+          "quote": "But the really big surprise came when he looked at the cautionary elements of the story.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam15-t3-p3-g2",
+      "explanation": "Phần kinh hãi, đẫm máu được bảo tồn tốt nhất và làm truyện cuốn hút dù người kể dở. Đặc tính quan trọng nhất là horror: G.",
+      "optionExplanations": {
+        "A": "Phương án A — ending không diễn đạt đúng thông tin cần ghép ở câu này. Phần kinh hãi, đẫm máu được bảo tồn tốt nhất và làm truyện cuốn hút dù người kể dở. Đặc tính quan trọng nhất là horror: G.",
+        "B": "Phương án B — events không diễn đạt đúng thông tin cần ghép ở câu này. Phần kinh hãi, đẫm máu được bảo tồn tốt nhất và làm truyện cuốn hút dù người kể dở. Đặc tính quan trọng nhất là horror: G.",
+        "C": "Phương án C — warning không diễn đạt đúng thông tin cần ghép ở câu này. Phần kinh hãi, đẫm máu được bảo tồn tốt nhất và làm truyện cuốn hút dù người kể dở. Đặc tính quan trọng nhất là horror: G.",
+        "D": "Phương án D — links không diễn đạt đúng thông tin cần ghép ở câu này. Phần kinh hãi, đẫm máu được bảo tồn tốt nhất và làm truyện cuốn hút dù người kể dở. Đặc tính quan trọng nhất là horror: G.",
+        "E": "Phương án E — records không diễn đạt đúng thông tin cần ghép ở câu này. Phần kinh hãi, đẫm máu được bảo tồn tốt nhất và làm truyện cuốn hút dù người kể dở. Đặc tính quan trọng nhất là horror: G.",
+        "F": "Phương án F — variations không diễn đạt đúng thông tin cần ghép ở câu này. Phần kinh hãi, đẫm máu được bảo tồn tốt nhất và làm truyện cuốn hút dù người kể dở. Đặc tính quan trọng nhất là horror: G.",
+        "G": "Phần kinh hãi, đẫm máu được bảo tồn tốt nhất và làm truyện cuốn hút dù người kể dở. Đặc tính quan trọng nhất là horror: G.",
+        "H": "Phương án H — people không diễn đạt đúng thông tin cần ghép ở câu này. Phần kinh hãi, đẫm máu được bảo tồn tốt nhất và làm truyện cuốn hút dù người kể dở. Đặc tính quan trọng nhất là horror: G.",
+        "I": "Phương án I — plot không diễn đạt đúng thông tin cần ghép ở câu này. Phần kinh hãi, đẫm máu được bảo tồn tốt nhất và làm truyện cuốn hút dù người kể dở. Đặc tính quan trọng nhất là horror: G."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para9",
+          "start": 0,
+          "end": 182,
+          "quote": "The answer, it would appear, is fear — blood-thirsty and gruesome aspects of the story, such as the eating of the grandmother by the wolf, turned out to be the best preserved of all.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam15-t3-p3-g3",
+      "explanation": "Tehrani so 58 phiên bản có liên hệ của cùng nhóm truyện căn bản từ nhiều vùng. Đó là so nhiều dạng cùng cốt truyện: B.",
+      "optionExplanations": {
+        "A": "Mẫu được ghi từ truyền khẩu; không so hai hình thức nói và viết.",
+        "B": "Variants of these two tales mô tả nhiều dạng truyện cùng gốc.",
+        "C": "Ông kiểm tra và xác nhận truyện có liên hệ, không chọn truyện không liên quan.",
+        "D": "Mượn phương pháp sinh học, không đối chiếu sự phát triển truyện với loài sống làm dữ liệu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 467,
+          "quote": "Tehrani’s analysis focused on Little Red Riding Hood in its many forms, which include another Western fairy tale known as The Wolf and the Kids. Checking for variants of these two tales and similar stories from Africa, East Asia and other regions, he ended up with 58 stories recorded from oral traditions. Once his phylogenetic analysis had established that they were indeed related, he used the same methods to explore how they have developed and altered over time.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam15-t3-p3-g3",
+      "explanation": "Zipes nói chi tiết dù rùng rợn không tồn tại lâu nếu không có ý nghĩa, rồi nêu chủ đề phụ nữ nạn nhân. Điều kiện là ý nghĩa sâu hơn: D.",
+      "optionExplanations": {
+        "A": "Ông nhấn chủ đề phụ nữ nạn nhân bền lâu, không nói Tehrani bỏ qua thay đổi vai trò.",
+        "B": "Không khẳng định người nghe không coi truyện quá kinh dị là nghiêm túc.",
+        "C": "Có bất đồng về vai trò kinh dị, nhưng phát biểu cụ thể là cần ý nghĩa, không đo mức bạo lực quá nhiều.",
+        "D": "Won’t stick unless they matter nêu điều kiện ý nghĩa của yếu tố tồn tại."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para10",
+          "start": 106,
+          "end": 179,
+          "quote": "‘Even if they’re gruesome, they won’t stick unless they matter,’ he says.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam15-t3-p3-g3",
+      "explanation": "Bản Trung/Nhật có nữ phản diện, bản Iran/Nigeria có nạn nhân nam, phản ví dụ cho giải thích phụ nữ luôn nạn nhân của Zipes. Tác dụng là A.",
+      "optionExplanations": {
+        "A": "Các biến thể bác tính phổ quát của chủ đề phụ nữ nạn nhân.",
+        "B": "Đây là so cấu trúc truyện, không thống kê tội phạm thế giới.",
+        "C": "Ví dụ nhấn ý nghĩa/nhân vật khác nhau chứ không chứng minh truyện nào cũng cùng nghĩa.",
+        "D": "Phản ví dụ làm yếu, không bổ sung chứng cứ cho Zipes."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para10",
+          "start": 430,
+          "end": 576,
+          "quote": "In Chinese and Japanese versions, often known as The Tiger Grandmother, the villain is a woman, and in both Iran and Nigeria, the victim is a boy.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam15-t3-p3-g3",
+      "explanation": "Clasen cho rằng truyện đáng sợ cho trải nghiệm sợ mà không gặp nguy hiểm thật, giúp tăng sức chịu cảm xúc tiêu cực. Đó là cách an toàn học đối phó nỗi sợ: A.",
+      "optionExplanations": {
+        "A": "Trải nghiệm sợ an toàn giúp tăng sức chống chịu cảm xúc tiêu cực.",
+        "B": "Không bàn một nhóm người tránh thể loại này.",
+        "C": "Ông đối lập đạo đức thay đổi với điều gây sợ bền vững; không lấy thay đổi giá trị làm trọng tâm.",
+        "D": "Truyện giúp tăng đề kháng, trái việc giảm năng lực đối phó."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test3-p3",
+          "paragraphId": "p3-para11",
+          "start": 247,
+          "end": 413,
+          "quote": "Clasen believes that scary stories teach us what it feels like to be afraid without having to experience real danger, and so build up resistance to negative emotions.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

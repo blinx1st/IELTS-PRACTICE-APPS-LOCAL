@@ -1,0 +1,910 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam16-test2",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "cfbe23225f0f403b69c9999bdbeafb89b24d9418601f6dc145bfa12b9f109243",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam16-t2-p1-g1",
+      "explanation": "Phần lớn hình nằm ở vùng đồi phấn các hạt phía nam, dù tổng thể rải khắp Anh. Nhận định tập trung một vùng là TRUE.",
+      "optionExplanations": {
+        "TRUE": "Phần lớn hình nằm ở vùng đồi phấn các hạt phía nam, dù tổng thể rải khắp Anh. Nhận định tập trung một vùng là TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Phần lớn hình nằm ở vùng đồi phấn các hạt phía nam, dù tổng thể rải khắp Anh. Nhận định tập trung một vùng là TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Phần lớn hình nằm ở vùng đồi phấn các hạt phía nam, dù tổng thể rải khắp Anh. Nhận định tập trung một vùng là TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para1",
+          "start": 122,
+          "end": 255,
+          "quote": "There are 56 hill figures scattered around England, with the vast majority on the chalk downlands of the country’s southern counties.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam16-t2-p1-g1",
+      "explanation": "Bài liệt kê người khổng lồ, ngựa, thập tự và huy hiệu, không cho số lượng từng hình động vật.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài liệt kê người khổng lồ, ngựa, thập tự và huy hiệu, không cho số lượng từng hình động vật.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài liệt kê người khổng lồ, ngựa, thập tự và huy hiệu, không cho số lượng từng hình động vật.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài liệt kê người khổng lồ, ngựa, thập tự và huy hiệu, không cho số lượng từng hình động vật."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para1",
+          "start": 256,
+          "end": 322,
+          "quote": "The figures include giants, horses, crosses and regimental badges.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Số hình ngựa so với số hình các sinh vật khác."
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam16-t2-p1-g1",
+      "explanation": "Định tuổi mới cho thấy White Horse còn cổ hơn mốc Iron Age từng gán. Ước tính tuổi trước đã sai, nên TRUE.",
+      "optionExplanations": {
+        "TRUE": "Định tuổi mới cho thấy White Horse còn cổ hơn mốc Iron Age từng gán. Ước tính tuổi trước đã sai, nên TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Định tuổi mới cho thấy White Horse còn cổ hơn mốc Iron Age từng gán. Ước tính tuổi trước đã sai, nên TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Định tuổi mới cho thấy White Horse còn cổ hơn mốc Iron Age từng gán. Ước tính tuổi trước đã sai, nên TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 113,
+          "end": 245,
+          "quote": "The White Horse has recently been re-dated and shown to be even older than its previously assigned ancient pre-Roman Iron Age* date.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam16-t2-p1-g1",
+      "explanation": "Có sử gia cho Long Man tiền sử, người khác gán cho tu sĩ thế kỷ 11–15. Chưa đồng thuận về nguồn gốc: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Có sử gia cho Long Man tiền sử, người khác gán cho tu sĩ thế kỷ 11–15. Chưa đồng thuận về nguồn gốc: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Có sử gia cho Long Man tiền sử, người khác gán cho tu sĩ thế kỷ 11–15. Chưa đồng thuận về nguồn gốc: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Có sử gia cho Long Man tiền sử, người khác gán cho tu sĩ thế kỷ 11–15. Chưa đồng thuận về nguồn gốc: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 328,
+          "end": 520,
+          "quote": "While many historians are convinced the figure is prehistoric, others believe that it was the work of an artistic monk from a nearby priory and was created between the 11th and 15th centuries.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam16-t2-p1-g1",
+      "explanation": "Người làm bỏ cỏ phía trên để lộ phấn trắng bên dưới, không đặt phấn lên sườn đồi. Nhận định đảo cách tạo hình: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Người làm bỏ cỏ phía trên để lộ phấn trắng bên dưới, không đặt phấn lên sườn đồi. Nhận định đảo cách tạo hình: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Người làm bỏ cỏ phía trên để lộ phấn trắng bên dưới, không đặt phấn lên sườn đồi. Nhận định đảo cách tạo hình: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Người làm bỏ cỏ phía trên để lộ phấn trắng bên dưới, không đặt phấn lên sườn đồi. Nhận định đảo cách tạo hình: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para3",
+          "start": 0,
+          "end": 123,
+          "quote": "The method of cutting these huge figures was simply to remove the overlying grass to reveal the gleaming white chalk below.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam16-t2-p1-g1",
+      "explanation": "Khi không còn dọn cỏ, phần lớn hình biến mất khỏi tầm nhìn. Nhận định nhiều geoglyph không còn thấy được là TRUE.",
+      "optionExplanations": {
+        "TRUE": "Khi không còn dọn cỏ, phần lớn hình biến mất khỏi tầm nhìn. Nhận định nhiều geoglyph không còn thấy được là TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Khi không còn dọn cỏ, phần lớn hình biến mất khỏi tầm nhìn. Nhận định nhiều geoglyph không còn thấy được là TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Khi không còn dọn cỏ, phần lớn hình biến mất khỏi tầm nhìn. Nhận định nhiều geoglyph không còn thấy được là TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para3",
+          "start": 260,
+          "end": 482,
+          "quote": "One reason that the vast majority of hill figures have disappeared is that when the traditions associated with the figures faded, people no longer bothered or remembered to clear away the grass to expose the chalk outline.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam16-t2-p1-g1",
+      "explanation": "Qua hàng thế kỷ người dọn không cắt đúng cùng vị trí nên đường viền biến đổi so bản gốc. Hình dạng một số hình đã thay đổi: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Qua hàng thế kỷ người dọn không cắt đúng cùng vị trí nên đường viền biến đổi so bản gốc. Hình dạng một số hình đã thay đổi: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Qua hàng thế kỷ người dọn không cắt đúng cùng vị trí nên đường viền biến đổi so bản gốc. Hình dạng một số hình đã thay đổi: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Qua hàng thế kỷ người dọn không cắt đúng cùng vị trí nên đường viền biến đổi so bản gốc. Hình dạng một số hình đã thay đổi: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para3",
+          "start": 483,
+          "end": 672,
+          "quote": "Furthermore, over hundreds of years the outlines would sometimes change due to people not always cutting in exactly the same place, thus creating a different shape to the original geoglyph.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam16-t2-p1-g1",
+      "explanation": "Bài gọi White Horse nổi tiếng và bí ẩn nhưng không nói kích thước là nguyên nhân nổi tiếng.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài gọi White Horse nổi tiếng và bí ẩn nhưng không nói kích thước là nguyên nhân nổi tiếng.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài gọi White Horse nổi tiếng và bí ẩn nhưng không nói kích thước là nguyên nhân nổi tiếng.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài gọi White Horse nổi tiếng và bí ẩn nhưng không nói kích thước là nguyên nhân nổi tiếng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 0,
+          "end": 112,
+          "quote": "The most famous of these figures is perhaps also the most mysterious — the Uffington White Horse in Oxfordshire.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Nguyên nhân danh tiếng White Horse có phải do kích cỡ hay không."
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam16-t2-p1-g2",
+      "explanation": "Con đường cổ dài có từ Neolithic gần hình ngựa tên Ridgeway. Không nhầm Uffington Castle là pháo đài gần đó.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para4",
+          "start": 231,
+          "end": 438,
+          "quote": "The horse is situated 2.5 km from Uffington village on a steep slope close to the Late Bronze Age* (c. 7th century BCE) hillfort of Uffington Castle and below the Ridgeway, a long-distance Neolithic** track.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam16-t2-p1-g2",
+      "explanation": "White Horse Hill xuất hiện trong tài liệu Abbey of Abingdon thập niên 1070. Loại nguồn ghi chép cần điền là documents.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para6",
+          "start": 0,
+          "end": 222,
+          "quote": "The earliest evidence of a horse at Uffington is from the 1070s CE when ‘White Horse Hill’ is mentioned in documents from the nearby Abbey of Abingdon, and the first reference to the horse itself is soon after, in 1190 CE.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam16-t2-p1-g2",
+      "explanation": "Phép OSL năm 1995 phân tích đất ở các lớp thấp và vết cắt gần chân hình. Vật liệu cho định tuổi Bronze/Iron là soil.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para7",
+          "start": 0,
+          "end": 208,
+          "quote": "However, in 1995 Optically Stimulated Luminescence (OSL) testing was carried out by the Oxford Archaeological Unit on soil from two of the lower layers of the horse’s body, and from another cut near the base.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam16-t2-p1-g2",
+      "explanation": "Epona được thờ như người bảo vệ ngựa và gắn với sinh sản/phì nhiêu. Thuộc tính cạnh protection cần điền là fertility.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para8",
+          "start": 313,
+          "end": 480,
+          "quote": "Some researchers see the horse as representing the Celtic*** horse goddess Epona, who was worshipped as a protector of horses, and for her associations with fertility.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam16-t2-p1-g2",
+      "explanation": "Rhiannon là nữ thần trong thần thoại Wales được mô tả cưỡi ngựa trắng. Tên cần điền là Rhiannon; đây là giả thuyết chứ không kết luận chắc nguồn hình.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p1",
+          "paragraphId": "p1-para9",
+          "start": 168,
+          "end": 357,
+          "quote": "It is possible that the carving represents a goddess in native mythology, such as Rhiannon, described in later Welsh mythology as a beautiful woman dressed in gold and riding a white horse.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam16-t2-p2-g1",
+      "explanation": "Microbe có trước động vật và sẽ tồn tại lâu hơn con người. Outlive us khớp D.",
+      "optionExplanations": {
+        "A": "Không bàn tốc độ thích nghi trong đoạn đầu.",
+        "B": "Đoạn cảnh báo can thiệp liều lĩnh, không cho rằng rủi ro bị thổi phồng.",
+        "C": "Liệt kê cả thực vật lẫn động vật, không so lượng.",
+        "D": "They will outlive us nêu trực tiếp tiếp tục sau loài người."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para2",
+          "start": 0,
+          "end": 125,
+          "quote": "Microbes, most of them bacteria, have populated this planet since long before animal life developed and they will outlive us.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam16-t2-p2-g1",
+      "explanation": "Cơ thể trung bình có khoảng 30 nghìn tỷ tế bào người nhưng 39 nghìn tỷ tế bào vi sinh. Điều làm tác giả ngạc nhiên là vi sinh nhiều hơn: C.",
+      "optionExplanations": {
+        "A": "Khác biệt giữa loài có được nêu nhưng What is amazing dẫn vào phép đếm tế bào.",
+        "B": "Không so phần cơ thể ít vi sinh.",
+        "C": "39 nghìn tỷ lớn hơn 30 nghìn tỷ, đúng đối chiếu tác giả nhấn.",
+        "D": "Đoạn không đưa hạn chế hiểu hành vi tế bào làm điều ấn tượng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 194,
+          "end": 353,
+          "quote": "What is amazing is that while the number of human cells in the average person is about 30 trillion, the number of microbial ones is higher — about 39 trillion.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam16-t2-p2-g1",
+      "explanation": "Đoạn kể Leeuwenhoek chế kính hiển vi, nhìn giọt nước rồi thấy sinh vật nhỏ, sau đó Pasteur xác định vai trò bệnh. Chức năng là giải thích quá trình phát hiện: A.",
+      "optionExplanations": {
+        "A": "Có người, dụng cụ, vật quan sát và điều tìm ra.",
+        "B": "Kể hai mốc khám phá không phải đối chiếu lý thuyết cạnh tranh.",
+        "C": "Không mô tả giới khoa học bối rối.",
+        "D": "Không giải thích cơ chế vi sinh gây bệnh, chỉ nêu phát hiện mối liên hệ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para6",
+          "start": 0,
+          "end": 604,
+          "quote": "For most of human history we had no idea that microbes existed. The first man to see these extraordinarily potent creatures was a Dutch lens-maker called Antony van Leeuwenhoek in the 1670s. Using microscopes of his own design that could magnify up to 270 times, he examined a drop of water from a nearby lake and found it teeming with tiny creatures he called ‘animalcules’. It wasn’t until nearly two hundred years later that the research of French biologist Louis Pasteur indicated that some microbes caused disease. It was Pasteur’s ‘germ theory’ that gave bacteria the poor image that endures today.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam16-t2-p2-g2",
+      "explanation": "Dưới trăm loài vi khuẩn gây bệnh trong khi hàng nghìn loại giữ sức khỏe. Từ tương đương disease là G. illness.",
+      "optionExplanations": {
+        "A": "Phương án A — solution không diễn đạt đúng thông tin cần ghép ở câu này. Dưới trăm loài vi khuẩn gây bệnh trong khi hàng nghìn loại giữ sức khỏe. Từ tương đương disease là G. illness.",
+        "B": "Phương án B — partnership không diễn đạt đúng thông tin cần ghép ở câu này. Dưới trăm loài vi khuẩn gây bệnh trong khi hàng nghìn loại giữ sức khỏe. Từ tương đương disease là G. illness.",
+        "C": "Phương án C — destruction không diễn đạt đúng thông tin cần ghép ở câu này. Dưới trăm loài vi khuẩn gây bệnh trong khi hàng nghìn loại giữ sức khỏe. Từ tương đương disease là G. illness.",
+        "D": "Phương án D — exaggeration không diễn đạt đúng thông tin cần ghép ở câu này. Dưới trăm loài vi khuẩn gây bệnh trong khi hàng nghìn loại giữ sức khỏe. Từ tương đương disease là G. illness.",
+        "E": "Phương án E — cleanliness không diễn đạt đúng thông tin cần ghép ở câu này. Dưới trăm loài vi khuẩn gây bệnh trong khi hàng nghìn loại giữ sức khỏe. Từ tương đương disease là G. illness.",
+        "F": "Phương án F — regulations không diễn đạt đúng thông tin cần ghép ở câu này. Dưới trăm loài vi khuẩn gây bệnh trong khi hàng nghìn loại giữ sức khỏe. Từ tương đương disease là G. illness.",
+        "G": "Dưới trăm loài vi khuẩn gây bệnh trong khi hàng nghìn loại giữ sức khỏe. Từ tương đương disease là G. illness.",
+        "H": "Phương án H — nutrition không diễn đạt đúng thông tin cần ghép ở câu này. Dưới trăm loài vi khuẩn gây bệnh trong khi hàng nghìn loại giữ sức khỏe. Từ tương đương disease là G. illness."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para7",
+          "start": 0,
+          "end": 206,
+          "quote": "Yong’s book is in many ways a plea for microbial tolerance, pointing out that while fewer than one hundred species of bacteria bring disease, many thousands more play a vital role in maintaining our health.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam16-t2-p2-g2",
+      "explanation": "Không nên chia vi sinh thành bạn/thù cố định; ta có quan hệ cộng sinh với chúng. Ngân hàng diễn đạt quan hệ cùng tồn tại này là B. partnership.",
+      "optionExplanations": {
+        "A": "Phương án A — solution không diễn đạt đúng thông tin cần ghép ở câu này. Không nên chia vi sinh thành bạn/thù cố định; ta có quan hệ cộng sinh với chúng. Ngân hàng diễn đạt quan hệ cùng tồn tại này là B. partnership.",
+        "B": "Không nên chia vi sinh thành bạn/thù cố định; ta có quan hệ cộng sinh với chúng. Ngân hàng diễn đạt quan hệ cùng tồn tại này là B. partnership.",
+        "C": "Phương án C — destruction không diễn đạt đúng thông tin cần ghép ở câu này. Không nên chia vi sinh thành bạn/thù cố định; ta có quan hệ cộng sinh với chúng. Ngân hàng diễn đạt quan hệ cùng tồn tại này là B. partnership.",
+        "D": "Phương án D — exaggeration không diễn đạt đúng thông tin cần ghép ở câu này. Không nên chia vi sinh thành bạn/thù cố định; ta có quan hệ cộng sinh với chúng. Ngân hàng diễn đạt quan hệ cùng tồn tại này là B. partnership.",
+        "E": "Phương án E — cleanliness không diễn đạt đúng thông tin cần ghép ở câu này. Không nên chia vi sinh thành bạn/thù cố định; ta có quan hệ cộng sinh với chúng. Ngân hàng diễn đạt quan hệ cùng tồn tại này là B. partnership.",
+        "F": "Phương án F — regulations không diễn đạt đúng thông tin cần ghép ở câu này. Không nên chia vi sinh thành bạn/thù cố định; ta có quan hệ cộng sinh với chúng. Ngân hàng diễn đạt quan hệ cùng tồn tại này là B. partnership.",
+        "G": "Phương án G — illness không diễn đạt đúng thông tin cần ghép ở câu này. Không nên chia vi sinh thành bạn/thù cố định; ta có quan hệ cộng sinh với chúng. Ngân hàng diễn đạt quan hệ cùng tồn tại này là B. partnership.",
+        "H": "Phương án H — nutrition không diễn đạt đúng thông tin cần ghép ở câu này. Không nên chia vi sinh thành bạn/thù cố định; ta có quan hệ cộng sinh với chúng. Ngân hàng diễn đạt quan hệ cùng tồn tại này là B. partnership."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para7",
+          "start": 534,
+          "end": 650,
+          "quote": "Instead we should realise we have a symbiotic relationship, that can be mutually beneficial or mutually destructive.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam16-t2-p2-g2",
+      "explanation": "Chế độ ăn kém, ít chất xơ làm rối cân bằng vi khuẩn cùng kháng sinh và vệ sinh quá mức. Poor nutrition là H.",
+      "optionExplanations": {
+        "A": "Phương án A — solution không diễn đạt đúng thông tin cần ghép ở câu này. Chế độ ăn kém, ít chất xơ làm rối cân bằng vi khuẩn cùng kháng sinh và vệ sinh quá mức. Poor nutrition là H.",
+        "B": "Phương án B — partnership không diễn đạt đúng thông tin cần ghép ở câu này. Chế độ ăn kém, ít chất xơ làm rối cân bằng vi khuẩn cùng kháng sinh và vệ sinh quá mức. Poor nutrition là H.",
+        "C": "Phương án C — destruction không diễn đạt đúng thông tin cần ghép ở câu này. Chế độ ăn kém, ít chất xơ làm rối cân bằng vi khuẩn cùng kháng sinh và vệ sinh quá mức. Poor nutrition là H.",
+        "D": "Phương án D — exaggeration không diễn đạt đúng thông tin cần ghép ở câu này. Chế độ ăn kém, ít chất xơ làm rối cân bằng vi khuẩn cùng kháng sinh và vệ sinh quá mức. Poor nutrition là H.",
+        "E": "Phương án E — cleanliness không diễn đạt đúng thông tin cần ghép ở câu này. Chế độ ăn kém, ít chất xơ làm rối cân bằng vi khuẩn cùng kháng sinh và vệ sinh quá mức. Poor nutrition là H.",
+        "F": "Phương án F — regulations không diễn đạt đúng thông tin cần ghép ở câu này. Chế độ ăn kém, ít chất xơ làm rối cân bằng vi khuẩn cùng kháng sinh và vệ sinh quá mức. Poor nutrition là H.",
+        "G": "Phương án G — illness không diễn đạt đúng thông tin cần ghép ở câu này. Chế độ ăn kém, ít chất xơ làm rối cân bằng vi khuẩn cùng kháng sinh và vệ sinh quá mức. Poor nutrition là H.",
+        "H": "Chế độ ăn kém, ít chất xơ làm rối cân bằng vi khuẩn cùng kháng sinh và vệ sinh quá mức. Poor nutrition là H."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para8",
+          "start": 359,
+          "end": 602,
+          "quote": "Our obsession with hygiene, our overuse of antibiotics and our unhealthy, low-fibre diets are disrupting the bacterial balance and may be responsible for soaring rates of allergies and immune problems, such as inflammatory bowel disease (IBD).",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam16-t2-p2-g2",
+      "explanation": "Ám ảnh vệ sinh quá mức là một yếu tố phá cân bằng vi khuẩn. Hygiene tương đương E. cleanliness trong tóm tắt.",
+      "optionExplanations": {
+        "A": "Phương án A — solution không diễn đạt đúng thông tin cần ghép ở câu này. Ám ảnh vệ sinh quá mức là một yếu tố phá cân bằng vi khuẩn. Hygiene tương đương E. cleanliness trong tóm tắt.",
+        "B": "Phương án B — partnership không diễn đạt đúng thông tin cần ghép ở câu này. Ám ảnh vệ sinh quá mức là một yếu tố phá cân bằng vi khuẩn. Hygiene tương đương E. cleanliness trong tóm tắt.",
+        "C": "Phương án C — destruction không diễn đạt đúng thông tin cần ghép ở câu này. Ám ảnh vệ sinh quá mức là một yếu tố phá cân bằng vi khuẩn. Hygiene tương đương E. cleanliness trong tóm tắt.",
+        "D": "Phương án D — exaggeration không diễn đạt đúng thông tin cần ghép ở câu này. Ám ảnh vệ sinh quá mức là một yếu tố phá cân bằng vi khuẩn. Hygiene tương đương E. cleanliness trong tóm tắt.",
+        "E": "Ám ảnh vệ sinh quá mức là một yếu tố phá cân bằng vi khuẩn. Hygiene tương đương E. cleanliness trong tóm tắt.",
+        "F": "Phương án F — regulations không diễn đạt đúng thông tin cần ghép ở câu này. Ám ảnh vệ sinh quá mức là một yếu tố phá cân bằng vi khuẩn. Hygiene tương đương E. cleanliness trong tóm tắt.",
+        "G": "Phương án G — illness không diễn đạt đúng thông tin cần ghép ở câu này. Ám ảnh vệ sinh quá mức là một yếu tố phá cân bằng vi khuẩn. Hygiene tương đương E. cleanliness trong tóm tắt.",
+        "H": "Phương án H — nutrition không diễn đạt đúng thông tin cần ghép ở câu này. Ám ảnh vệ sinh quá mức là một yếu tố phá cân bằng vi khuẩn. Hygiene tương đương E. cleanliness trong tóm tắt."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para8",
+          "start": 359,
+          "end": 602,
+          "quote": "Our obsession with hygiene, our overuse of antibiotics and our unhealthy, low-fibre diets are disrupting the bacterial balance and may be responsible for soaring rates of allergies and immune problems, such as inflammatory bowel disease (IBD).",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam16-t2-p2-g3",
+      "explanation": "Dùng quá nhiều chất tẩy/kháng khuẩn có thể giết vi sinh vốn kìm mầm nguy hiểm. Vì thế hiệu quả có thể ngược mục đích bảo vệ: YES.",
+      "optionExplanations": {
+        "YES": "Dùng quá nhiều chất tẩy/kháng khuẩn có thể giết vi sinh vốn kìm mầm nguy hiểm. Vì thế hiệu quả có thể ngược mục đích bảo vệ: YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Dùng quá nhiều chất tẩy/kháng khuẩn có thể giết vi sinh vốn kìm mầm nguy hiểm. Vì thế hiệu quả có thể ngược mục đích bảo vệ: YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Dùng quá nhiều chất tẩy/kháng khuẩn có thể giết vi sinh vốn kìm mầm nguy hiểm. Vì thế hiệu quả có thể ngược mục đích bảo vệ: YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para9",
+          "start": 68,
+          "end": 266,
+          "quote": "For example, there are studies indicating that the excessive use of household detergents and antibacterial products actually destroys the microbes that normally keep the more dangerous germs at bay.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam16-t2-p2-g3",
+      "explanation": "Tiếp xúc sớm vi khuẩn đa dạng nhờ nuôi chó có thể giảm dị ứng về sau. Khuyên trẻ tiếp xúc càng ít vi khuẩn càng tốt trái minh họa này: NO.",
+      "optionExplanations": {
+        "NO": "Tiếp xúc sớm vi khuẩn đa dạng nhờ nuôi chó có thể giảm dị ứng về sau. Khuyên trẻ tiếp xúc càng ít vi khuẩn càng tốt trái minh họa này: NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Tiếp xúc sớm vi khuẩn đa dạng nhờ nuôi chó có thể giảm dị ứng về sau. Khuyên trẻ tiếp xúc càng ít vi khuẩn càng tốt trái minh họa này: NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tiếp xúc sớm vi khuẩn đa dạng nhờ nuôi chó có thể giảm dị ứng về sau. Khuyên trẻ tiếp xúc càng ít vi khuẩn càng tốt trái minh họa này: NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para9",
+          "start": 267,
+          "end": 428,
+          "quote": "Other studies show that keeping a dog as a pet gives children early exposure to a diverse range of bacteria, which may help protect them against allergies later.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam16-t2-p2-g3",
+      "explanation": "Tác giả nói vài nghiên cứu có thể gây ghê và kể ví dụ, không đánh giá số nghiên cứu tình huống là thừa.",
+      "optionExplanations": {
+        "NOT GIVEN": "Tác giả nói vài nghiên cứu có thể gây ghê và kể ví dụ, không đánh giá số nghiên cứu tình huống là thừa.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Tác giả nói vài nghiên cứu có thể gây ghê và kể ví dụ, không đánh giá số nghiên cứu tình huống là thừa.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Tác giả nói vài nghiên cứu có thể gây ghê và kể ví dụ, không đánh giá số nghiên cứu tình huống là thừa."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para10",
+          "start": 79,
+          "end": 239,
+          "quote": "Among the less appealing case studies is one about a fungus that is wiping out entire populations of frogs and that can be halted by a rare microbial bacterium.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Số lượng case study cần thiết và việc sách có vượt số đó hay không."
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam16-t2-p2-g3",
+      "explanation": "Ví dụ mực mang vi khuẩn phát sáng được đưa trong phần thế giới không hấp dẫn và cần vượt cảm giác ghê. Nhận định sức hút có giới hạn là YES.",
+      "optionExplanations": {
+        "YES": "Ví dụ mực mang vi khuẩn phát sáng được đưa trong phần thế giới không hấp dẫn và cần vượt cảm giác ghê. Nhận định sức hút có giới hạn là YES.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Ví dụ mực mang vi khuẩn phát sáng được đưa trong phần thế giới không hấp dẫn và cần vượt cảm giác ghê. Nhận định sức hút có giới hạn là YES.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Ví dụ mực mang vi khuẩn phát sáng được đưa trong phần thế giới không hấp dẫn và cần vượt cảm giác ghê. Nhận định sức hút có giới hạn là YES."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para10",
+          "start": 79,
+          "end": 239,
+          "quote": "Among the less appealing case studies is one about a fungus that is wiping out entire populations of frogs and that can be halted by a rare microbial bacterium.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam16-t2-p2-g3",
+      "explanation": "Bài kể đang nạp vi khuẩn vào muỗi để chặn dengue, không báo mức thành công hay so kết quả với kỳ vọng.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài kể đang nạp vi khuẩn vào muỗi để chặn dengue, không báo mức thành công hay so kết quả với kỳ vọng.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Bài kể đang nạp vi khuẩn vào muỗi để chặn dengue, không báo mức thành công hay so kết quả với kỳ vọng.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Bài kể đang nạp vi khuẩn vào muỗi để chặn dengue, không báo mức thành công hay so kết quả với kỳ vọng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para10",
+          "start": 497,
+          "end": 681,
+          "quote": "Already, in an attempt to stop mosquitoes spreading dengue fever — a disease that infects 400 million people a year — mosquitoes are being loaded with a bacterium to block the disease.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Hiệu quả thực tế của biện pháp chống dengue có thành công bất ngờ hay không."
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam16-t2-p2-g3",
+      "explanation": "Tường chứa vi sinh chống nhiễm trùng được nêu như khả năng tương lai, kèm lời mời tưởng tượng phòng sơ sinh. Nói đã triển khai là sai thời điểm: NO.",
+      "optionExplanations": {
+        "NO": "Tường chứa vi sinh chống nhiễm trùng được nêu như khả năng tương lai, kèm lời mời tưởng tượng phòng sơ sinh. Nói đã triển khai là sai thời điểm: NO.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Tường chứa vi sinh chống nhiễm trùng được nêu như khả năng tương lai, kèm lời mời tưởng tượng phòng sơ sinh. Nói đã triển khai là sai thời điểm: NO.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Tường chứa vi sinh chống nhiễm trùng được nêu như khả năng tương lai, kèm lời mời tưởng tượng phòng sơ sinh. Nói đã triển khai là sai thời điểm: NO."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p2",
+          "paragraphId": "p2-para10",
+          "start": 682,
+          "end": 835,
+          "quote": "In the future, our ability to manipulate microbes means we could construct buildings with useful microbes built into their walls to fight off infections.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam16-t2-p3-g1",
+      "explanation": "Nghiên cứu mới bác quan niệm khôn ngoan chỉ thuộc ít triết gia, gợi ý đa số có thể quyết định khôn khi đúng bối cảnh. Giả định căn bản có thể sai: B.",
+      "optionExplanations": {
+        "A": "Không so khôn ngoan giữa người với động vật.",
+        "B": "Đối chiếu niềm tin phẩm chất hiếm với khả năng phổ biến theo bối cảnh.",
+        "C": "Mở đầu nhắc văn hóa nhưng trọng tâm là ai có thể khôn ngoan.",
+        "D": "Đoạn đưa phát hiện mới cụ thể, không chỉ nói còn nhiều điều chưa biết."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para1",
+          "start": 0,
+          "end": 401,
+          "quote": "Across cultures, wisdom has been considered one of the most revered human qualities. Although the truly wise may seem few and far between, empirical research examining wisdom suggests that it isn’t an exceptional trait possessed by a small handful of bearded philosophers after all — in fact, the latest studies suggest that most of us have the ability to make wise decisions, given the right context.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam16-t2-p3-g1",
+      "explanation": "Grossmann nói kinh nghiệm, tình huống, văn hóa mạnh hơn từng tưởng trong định hình khôn ngoan. Vai trò các ảnh hưởng trước bị đánh giá thấp: C.",
+      "optionExplanations": {
+        "A": "Trọng tâm biến đổi theo hoàn cảnh, không phải chỉ khác giữa người.",
+        "B": "Không cáo buộc dữ liệu nghiên cứu trước thiếu tin cậy.",
+        "C": "More powerful ... than previously imagined cho thấy từng đánh giá thấp.",
+        "D": "Các ngành tâm lý đưa kết quả cộng dồn, không được mô tả dùng định nghĩa riêng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 222,
+          "quote": "‘It appears that experiential, situational, and cultural factors are even more powerful in shaping wisdom than previously imagined,’ says Associate Professor Igor Grossmann of the University of Waterloo in Ontario, Canada.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam16-t2-p3-g1",
+      "explanation": "Khôn ngoan không chỉ phẩm chất bên trong mà phụ thuộc tình huống; có hoàn cảnh thuận lợi hơn. Vì thế cùng người thể hiện khác tùy điều kiện: B.",
+      "optionExplanations": {
+        "A": "Không bàn người đó tự ước tính khả năng thấp.",
+        "B": "Some situations ... promote wisdom nêu sự thay đổi theo hoàn cảnh.",
+        "C": "Đoạn nhấn yếu tố bên ngoài hơn một đặc điểm tính cách cố định.",
+        "D": "Không trình bày lộ trình nhất thiết tăng theo tuổi hay trải nghiệm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para3",
+          "start": 0,
+          "end": 507,
+          "quote": "It seems that it’s not so much that some people simply possess wisdom and others lack it, but that our ability to reason wisely depends on a variety of external factors. ‘It is impossible to characterize thought processes attributed to wisdom without considering the role of contextual factors,’ explains Grossmann. ‘In other words, wisdom is not solely an “inner quality” but rather unfolds as a function of situations people happen to be in. Some situations are more likely to promote wisdom than others.”",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam16-t2-p3-g1",
+      "explanation": "Đoạn 5 khuyến nghị nhìn vấn đề như người thứ ba đang khuyên bạn để suy xét rộng, công bằng hơn. Đây là chiến lược hỗ trợ suy luận khôn: D.",
+      "optionExplanations": {
+        "A": "Đoạn đưa cách hỗ trợ, không trọng tâm trở ngại.",
+        "B": "Không mô tả một mẫu tính cách người khôn ngoan.",
+        "C": "Không nêu tranh luận về ích lợi của suy luận khôn.",
+        "D": "Góc nhìn người quan sát là phương pháp được khuyến nghị."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 617,
+          "quote": "Grossmann and his colleagues have also found that one of the most reliable ways to support wisdom in our own day-to-day decisions is to look at scenarios from a third-party perspective, as though giving advice to a friend. Research suggests that when adopting a first-person viewpoint we focus on ‘the focal features of the environment’ and when we adopt a third-person, ‘observer’ viewpoint we reason more broadly and focus more on interpersonal and moral ideals such as justice and impartiality. Looking at problems from this more expansive viewpoint appears to foster cognitive processes related to wise decisions.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam16-t2-p3-g2",
+      "explanation": "Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence.",
+      "optionExplanations": {
+        "A": "Phương án A — opinions không diễn đạt đúng thông tin cần ghép ở câu này. Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence.",
+        "B": "Phương án B — confidence không diễn đạt đúng thông tin cần ghép ở câu này. Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence.",
+        "C": "Phương án C — view không diễn đạt đúng thông tin cần ghép ở câu này. Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence.",
+        "D": "Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence.",
+        "E": "Phương án E — problems không diễn đạt đúng thông tin cần ghép ở câu này. Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence.",
+        "F": "Phương án F — objectivity không diễn đạt đúng thông tin cần ghép ở câu này. Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence.",
+        "G": "Phương án G — fairness không diễn đạt đúng thông tin cần ghép ở câu này. Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence.",
+        "H": "Phương án H — experiences không diễn đạt đúng thông tin cần ghép ở câu này. Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence.",
+        "I": "Phương án I — range không diễn đạt đúng thông tin cần ghép ở câu này. Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence.",
+        "J": "Phương án J — reasons không diễn đạt đúng thông tin cần ghép ở câu này. Nhận giới hạn hiểu biết là khiêm tốn trí tuệ. Humility tương đương D. modesty, không phải confidence."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para4",
+          "start": 170,
+          "end": 323,
+          "quote": "One is intellectual humility or recognition of the limits of our own knowledge, and another is appreciation of perspectives wider than the issue at hand.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam16-t2-p3-g2",
+      "explanation": "Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions.",
+      "optionExplanations": {
+        "A": "Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions.",
+        "B": "Phương án B — confidence không diễn đạt đúng thông tin cần ghép ở câu này. Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions.",
+        "C": "Phương án C — view không diễn đạt đúng thông tin cần ghép ở câu này. Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions.",
+        "D": "Phương án D — modesty không diễn đạt đúng thông tin cần ghép ở câu này. Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions.",
+        "E": "Phương án E — problems không diễn đạt đúng thông tin cần ghép ở câu này. Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions.",
+        "F": "Phương án F — objectivity không diễn đạt đúng thông tin cần ghép ở câu này. Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions.",
+        "G": "Phương án G — fairness không diễn đạt đúng thông tin cần ghép ở câu này. Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions.",
+        "H": "Phương án H — experiences không diễn đạt đúng thông tin cần ghép ở câu này. Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions.",
+        "I": "Phương án I — range không diễn đạt đúng thông tin cần ghép ở câu này. Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions.",
+        "J": "Phương án J — reasons không diễn đạt đúng thông tin cần ghép ở câu này. Suy luận khôn có khả năng dung hòa thái độ và niềm tin khác mình. Thứ cần xem xét trong tóm tắt là A. opinions."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para4",
+          "start": 324,
+          "end": 470,
+          "quote": "Sensitivity to the possibility of change in social relations is also key, along with compromise or integration of different attitudes and beliefs.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam16-t2-p3-g2",
+      "explanation": "Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C.",
+      "optionExplanations": {
+        "A": "Phương án A — opinions không diễn đạt đúng thông tin cần ghép ở câu này. Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C.",
+        "B": "Phương án B — confidence không diễn đạt đúng thông tin cần ghép ở câu này. Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C.",
+        "C": "Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C.",
+        "D": "Phương án D — modesty không diễn đạt đúng thông tin cần ghép ở câu này. Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C.",
+        "E": "Phương án E — problems không diễn đạt đúng thông tin cần ghép ở câu này. Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C.",
+        "F": "Phương án F — objectivity không diễn đạt đúng thông tin cần ghép ở câu này. Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C.",
+        "G": "Phương án G — fairness không diễn đạt đúng thông tin cần ghép ở câu này. Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C.",
+        "H": "Phương án H — experiences không diễn đạt đúng thông tin cần ghép ở câu này. Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C.",
+        "I": "Phương án I — range không diễn đạt đúng thông tin cần ghép ở câu này. Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C.",
+        "J": "Phương án J — reasons không diễn đạt đúng thông tin cần ghép ở câu này. Cần đánh giá góc nhìn rộng hơn vấn đề trước mắt. Cụm broad view phù hợp cấu trúc và nghĩa, chọn C."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para4",
+          "start": 170,
+          "end": 323,
+          "quote": "One is intellectual humility or recognition of the limits of our own knowledge, and another is appreciation of perspectives wider than the issue at hand.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam16-t2-p3-g2",
+      "explanation": "Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F.",
+      "optionExplanations": {
+        "A": "Phương án A — opinions không diễn đạt đúng thông tin cần ghép ở câu này. Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F.",
+        "B": "Phương án B — confidence không diễn đạt đúng thông tin cần ghép ở câu này. Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F.",
+        "C": "Phương án C — view không diễn đạt đúng thông tin cần ghép ở câu này. Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F.",
+        "D": "Phương án D — modesty không diễn đạt đúng thông tin cần ghép ở câu này. Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F.",
+        "E": "Phương án E — problems không diễn đạt đúng thông tin cần ghép ở câu này. Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F.",
+        "F": "Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F.",
+        "G": "Phương án G — fairness không diễn đạt đúng thông tin cần ghép ở câu này. Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F.",
+        "H": "Phương án H — experiences không diễn đạt đúng thông tin cần ghép ở câu này. Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F.",
+        "I": "Phương án I — range không diễn đạt đúng thông tin cần ghép ở câu này. Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F.",
+        "J": "Phương án J — reasons không diễn đạt đúng thông tin cần ghép ở câu này. Nhìn như người thứ ba giúp giảm thiên vị bản thân. Phẩm chất diễn đạt cách nhìn này là objectivity: F."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 222,
+          "quote": "Grossmann and his colleagues have also found that one of the most reliable ways to support wisdom in our own day-to-day decisions is to look at scenarios from a third-party perspective, as though giving advice to a friend.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam16-t2-p3-g2",
+      "explanation": "Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G.",
+      "optionExplanations": {
+        "A": "Phương án A — opinions không diễn đạt đúng thông tin cần ghép ở câu này. Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G.",
+        "B": "Phương án B — confidence không diễn đạt đúng thông tin cần ghép ở câu này. Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G.",
+        "C": "Phương án C — view không diễn đạt đúng thông tin cần ghép ở câu này. Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G.",
+        "D": "Phương án D — modesty không diễn đạt đúng thông tin cần ghép ở câu này. Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G.",
+        "E": "Phương án E — problems không diễn đạt đúng thông tin cần ghép ở câu này. Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G.",
+        "F": "Phương án F — objectivity không diễn đạt đúng thông tin cần ghép ở câu này. Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G.",
+        "G": "Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G.",
+        "H": "Phương án H — experiences không diễn đạt đúng thông tin cần ghép ở câu này. Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G.",
+        "I": "Phương án I — range không diễn đạt đúng thông tin cần ghép ở câu này. Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G.",
+        "J": "Phương án J — reasons không diễn đạt đúng thông tin cần ghép ở câu này. Từ góc quan sát, ta chú ý công lý và vô tư hơn. Fairness tương đương hai lý tưởng đạo đức này: G."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para5",
+          "start": 223,
+          "end": 497,
+          "quote": "Research suggests that when adopting a first-person viewpoint we focus on ‘the focal features of the environment’ and when we adopt a third-person, ‘observer’ viewpoint we reason more broadly and focus more on interpersonal and moral ideals such as justice and impartiality.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam16-t2-p3-g3",
+      "explanation": "Sinh viên được hướng dẫn vào nhóm góc nhìn người ngoài hoặc bản thân, không tự chọn góc nhìn muốn nhận. Could choose trái cách phân nhóm: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Sinh viên được hướng dẫn vào nhóm góc nhìn người ngoài hoặc bản thân, không tự chọn góc nhìn muốn nhận. Could choose trái cách phân nhóm: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Sinh viên được hướng dẫn vào nhóm góc nhìn người ngoài hoặc bản thân, không tự chọn góc nhìn muốn nhận. Could choose trái cách phân nhóm: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Sinh viên được hướng dẫn vào nhóm góc nhìn người ngoài hoặc bản thân, không tự chọn góc nhìn muốn nhận. Could choose trái cách phân nhóm: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para7",
+          "start": 168,
+          "end": 317,
+          "quote": "The students were instructed to imagine their career either ‘as if you were a distant observer’ or ‘before your own eyes as if you were right there’.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam16-t2-p3-g3",
+      "explanation": "Bài mô tả yêu cầu hình dung, thảo luận và viết suy nghĩ, không nêu người tham gia biết mục đích nghiên cứu về suy luận khôn.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài mô tả yêu cầu hình dung, thảo luận và viết suy nghĩ, không nêu người tham gia biết mục đích nghiên cứu về suy luận khôn.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài mô tả yêu cầu hình dung, thảo luận và viết suy nghĩ, không nêu người tham gia biết mục đích nghiên cứu về suy luận khôn.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài mô tả yêu cầu hình dung, thảo luận và viết suy nghĩ, không nêu người tham gia biết mục đích nghiên cứu về suy luận khôn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 543,
+          "quote": "In another study, couples in long-term romantic relationships were instructed to visualize an unresolved relationship conflict either through the eyes of an outsider or from their own perspective. Participants then discussed the incident with their partner for 10 minutes, after which they wrote down their thoughts about it. Couples in the ‘other’s eyes’ condition were significantly more likely to rely on wise reasoning — recognizing others’ perspectives and searching for a compromise — compared to the couples in the egocentric condition.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Người tham gia thí nghiệm cặp đôi có biết chủ đề nghiên cứu khôn ngoan hay không."
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam16-t2-p3-g3",
+      "explanation": "Các cặp có quan hệ lâu dài nhưng không có phân tích thời gian quen tác động kết quả. Đặc điểm mẫu không chứng minh ảnh hưởng của độ dài quan hệ.",
+      "optionExplanations": {
+        "NOT GIVEN": "Các cặp có quan hệ lâu dài nhưng không có phân tích thời gian quen tác động kết quả. Đặc điểm mẫu không chứng minh ảnh hưởng của độ dài quan hệ.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Các cặp có quan hệ lâu dài nhưng không có phân tích thời gian quen tác động kết quả. Đặc điểm mẫu không chứng minh ảnh hưởng của độ dài quan hệ.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Các cặp có quan hệ lâu dài nhưng không có phân tích thời gian quen tác động kết quả. Đặc điểm mẫu không chứng minh ảnh hưởng của độ dài quan hệ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 196,
+          "quote": "In another study, couples in long-term romantic relationships were instructed to visualize an unresolved relationship conflict either through the eyes of an outsider or from their own perspective.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Quan hệ lâu/ngắn khác nhau có làm thay đổi kết quả thí nghiệm hay không."
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam16-t2-p3-g3",
+      "explanation": "Cả nhóm sinh viên và cặp đôi nhìn như người ngoài đều dùng nhiều suy luận khôn hơn nhóm góc nhìn bản thân. Nhận định tổng hợp hai thí nghiệm là TRUE.",
+      "optionExplanations": {
+        "TRUE": "Cả nhóm sinh viên và cặp đôi nhìn như người ngoài đều dùng nhiều suy luận khôn hơn nhóm góc nhìn bản thân. Nhận định tổng hợp hai thí nghiệm là TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Cả nhóm sinh viên và cặp đôi nhìn như người ngoài đều dùng nhiều suy luận khôn hơn nhóm góc nhìn bản thân. Nhận định tổng hợp hai thí nghiệm là TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Cả nhóm sinh viên và cặp đôi nhìn như người ngoài đều dùng nhiều suy luận khôn hơn nhóm góc nhìn bản thân. Nhận định tổng hợp hai thí nghiệm là TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para7",
+          "start": 318,
+          "end": 517,
+          "quote": "Participants in the group assigned to the ‘distant observer’ role displayed more wisdom-related reasoning (intellectual humility and recognition of change) than did participants in the control group.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para8",
+          "start": 326,
+          "end": 543,
+          "quote": "Couples in the ‘other’s eyes’ condition were significantly more likely to rely on wise reasoning — recognizing others’ perspectives and searching for a compromise — compared to the couples in the egocentric condition.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam16-t2-p3-g3",
+      "explanation": "Mối liên hệ khôn ngoan với trí thông minh kết tinh chỉ nhỏ; ảnh hưởng hoàn cảnh mạnh hơn. Nói trí thông minh quyết định rất hạn chế phù hợp quan điểm: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Mối liên hệ khôn ngoan với trí thông minh kết tinh chỉ nhỏ; ảnh hưởng hoàn cảnh mạnh hơn. Nói trí thông minh quyết định rất hạn chế phù hợp quan điểm: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Mối liên hệ khôn ngoan với trí thông minh kết tinh chỉ nhỏ; ảnh hưởng hoàn cảnh mạnh hơn. Nói trí thông minh quyết định rất hạn chế phù hợp quan điểm: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Mối liên hệ khôn ngoan với trí thông minh kết tinh chỉ nhỏ; ảnh hưởng hoàn cảnh mạnh hơn. Nói trí thông minh quyết định rất hạn chế phù hợp quan điểm: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam16-test2-p3",
+          "paragraphId": "p3-para10",
+          "start": 0,
+          "end": 241,
+          "quote": "We might associate wisdom with intelligence or particular personality traits, but research shows only a small positive relationship between wise thinking and crystallized intelligence and the personality traits of openness and agreeableness.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

@@ -153,7 +153,7 @@ def test_audio_range_and_streamed_archive(listening):
     data=c.get('/api/backup');assert data.status_code==200
     with zipfile.ZipFile(io.BytesIO(data.content)) as z:
         manifest=json.loads(z.read('reading-room-backup.json'))
-        assert manifest['version']==2 and any(n.startswith('audio/') for n in z.namelist())
+        assert manifest['version']==3 and any(n.startswith('audio/') for n in z.namelist())
     with server.connect() as db: db.execute('DELETE FROM attempts')
     r=c.post('/api/restore',files={'file':('backup.zip',data.content,'application/zip')})
     assert r.status_code==200 and r.json()['restored']==1

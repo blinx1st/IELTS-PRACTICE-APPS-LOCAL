@@ -70,6 +70,9 @@ import "./experience.css";
 import "./ux-upgrade.css";
 import "./book-layout.css";
 import { appLogoUrl } from './brand';
+import {ReadingReviewPanel} from './ReadingReview';
+import type {ReadingReview,ReviewEvidence} from './types';
+import './review.css';
 import { Modal } from "./Dialog";
 import { ExamNavigation } from "./ExamNavigation";
 import {
@@ -550,6 +553,7 @@ function App() {
                                 ? "Listening"
                                 : "Academic Reading"}
                             </h3>
+                            {skill==='reading'&&<small className="muted">{t.hasReview?'Có lời giải và dẫn chứng · 40/40 câu':'Có chấm điểm · lời giải chi tiết đang bổ sung'}</small>}
                             <div className="test-meta">
                               <span>
                                 <Clock3 size={14} />
@@ -1181,6 +1185,9 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
   const [noteEditing, setNoteEditing] = useState<Annotation | null>(null),
     [noteText, setNoteText] = useState("");
   const [focused, setFocused] = useState<number | null>(null);
+  const [reviewTab,setReviewTab]=useState<'questions'|'review'>('questions');
+  const [reviewData,setReviewData]=useState<ReadingReview|null>(null),[reviewError,setReviewError]=useState(''),[reviewRetry,setReviewRetry]=useState(0);
+  const [evidenceTarget,setEvidenceTarget]=useState<ReviewEvidence|null>(null);
   const expiryRequested = useRef(false),
     panels = useRef<HTMLDivElement>(null),
     reading = useRef<HTMLDivElement>(null);
@@ -1190,6 +1197,31 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
   useEffect(() => {
     if (a) offset.current = a.serverNow - Date.now() / 1000;
   }, [a?.serverNow]);
+  useEffect(()=>{
+    if(a?.status!=='graded'||listening)return;
+    let cancelled=false;
+    setReviewData(null);setReviewError('');
+    void api<ReadingReview>('/attempts/'+id+'/review').then(data=>{if(!cancelled)setReviewData(data);}).catch(e=>{if(!cancelled)setReviewError(e.message);});
+    return()=>{cancelled=true;};
+  },[id,a?.status,listening,reviewRetry]);
+  useEffect(()=>{
+    if(a?.status!=='graded'||listening)return;
+    const row=a.result?.rows.find(r=>r.status!=='correct')||a.result?.rows[0];
+    if(row){setFocused(row.number);setDisplayPassage(row.passage);setReviewTab('review');}
+  },[id,a?.status,listening]);
+  useEffect(()=>{setEvidenceTarget(null);},[focused]);
+  const reviewEntry=reviewTab==='review'&&a?.status==='graded'&&!listening?reviewData?.entries[focused??a.numbers[0]]:undefined;
+  useEffect(()=>{
+    if(!reviewEntry)return;
+    const target=evidenceTarget||reviewEntry.evidence[0];
+    const timer=setTimeout(()=>{
+      const paragraph=Array.from(reading.current?.querySelectorAll<HTMLElement>('[data-review-paragraph]')||[]).find(el=>el.dataset.reviewParagraph===target?.paragraphId);
+      const marks=Array.from(paragraph?.querySelectorAll<HTMLElement>('[data-review-evidence]')||[]);
+      const mark=marks.find(el=>Number(el.dataset.reviewStart)>=target.start&&Number(el.dataset.reviewStart)<target.end)||marks[0];
+      mark?.scrollIntoView({block:'center',behavior:'auto'});
+    },0);
+    return()=>clearTimeout(timer);
+  },[reviewEntry,evidenceTarget,displayPassage]);
   useEffect(() => {
     const t = setInterval(
       () => setNow(Date.now() / 1000 + offset.current),
@@ -1226,7 +1258,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
     setBusy(true);
     try {
       await action(name);
-      if (name === "grade") setResultsOpen(true);
+      if (name === "grade" && listening) setResultsOpen(true);
       if (name === "submit") setSubmitOpen(false);
     } catch (e) {
       setError((e as Error).message);
@@ -1258,8 +1290,9 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
     editable =
       isActive &&
       (remaining === undefined || remaining === null || remaining > 0);
-  const jump = (n: number) => {
+  const jump = (n: number, showQuestion=false) => {
     if (!a) return;
+    if(showQuestion)setReviewTab('questions');
     const passage = a.test.passages.find((p) =>
       p.groups.some((g) => g.questions.some((q) => q.number === n))
     );
@@ -1270,6 +1303,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
       const target = group?.type === "multi" ? group.questions[0].number : n;
       changePassage(passage.number);
       setFocused(n);
+      if(!showQuestion&&reviewTab==='review'&&a.status==='graded'&&!listening){questions.current?.scrollTo({top:0});return;}
       setTimeout(() => {
         const el = document.querySelector<HTMLElement>(
           '[data-question="' + target + '"]'
@@ -1593,7 +1627,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
               disabled={busy}
               onClick={() => perform("grade")}
             >
-              Chấm bài
+              {listening?'Chấm bài':'Chấm và chữa bài'}
               <CheckCircle2 size={16} />
             </button>
           )}
@@ -1645,13 +1679,13 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
               {a.result.band !== null && (
                 <span>Band tham khảo {a.result.band}</span>
               )}
-              <span>Đối chiếu đáp án của bạn bên dưới.</span>
+              <span>{listening?'Đối chiếu đáp án của bạn bên dưới.':'Chọn câu để xem lời giải và dẫn chứng trong bài đọc.'}</span>
             </>
           ) : (
             <>
               <strong>Đã nộp bài{a.autoSubmitted ? " do hết giờ" : ""}.</strong>
               <span>
-                Đây là đáp án bạn đã điền. Khi sẵn sàng, bấm “Chấm bài” để xem
+                Đây là đáp án bạn đã điền. Khi sẵn sàng, bấm “{listening?'Chấm bài':'Chấm và chữa bài'}” để xem
                 kết quả.
               </span>
             </>
@@ -1768,7 +1802,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
             </p>
             <div className="passage-text">
               {p.paragraphs.map((par) => (
-                <p key={par.id} className={par.kind}>
+                <p key={par.id} className={par.kind} data-review-paragraph={par.id}>
                   {par.label && (
                     <strong className="paragraph-label">{par.label}</strong>
                   )}
@@ -1777,6 +1811,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
                     text={par.text}
                     annotations={a.annotations}
                     onEdit={displayNote}
+                    evidence={reviewEntry?.evidence.filter(e=>e.passageId===p.id&&e.paragraphId===par.id)}
                   />
                 </p>
               ))}
@@ -1828,6 +1863,9 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
               {listening ? "Part" : "Passage"} {p.number}
             </span>
           </div>
+          {!listening&&a.status==='graded'&&<div className="review-tabs" role="tablist" aria-label="Chế độ xem bài đã chấm" onKeyDown={e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();const next=reviewTab==='review'?'questions':'review';setReviewTab(next);e.currentTarget.querySelector<HTMLButtonElement>('[data-review-tab="'+next+'"]')?.focus();}}}><button role="tab" data-review-tab="questions" tabIndex={reviewTab==='questions'?0:-1} aria-selected={reviewTab==='questions'} onClick={()=>setReviewTab('questions')}>Đề bài</button><button role="tab" data-review-tab="review" tabIndex={reviewTab==='review'?0:-1} aria-selected={reviewTab==='review'} onClick={()=>setReviewTab('review')}>Chữa bài</button></div>}
+          {!listening&&a.status==='graded'&&reviewTab==='review'&&<ReadingReviewPanel attempt={a} data={reviewData} error={reviewError} number={focused??a.numbers[0]} onQuestion={jump} onShowQuestion={()=>jump(focused??a.numbers[0],true)} onSummary={()=>setResultsOpen(true)} onRetry={()=>setReviewRetry(x=>x+1)} onEvidence={e=>{setEvidenceTarget({...e});setDisplayPassage(a.test.passages.find(p=>p.id===e.passageId)?.number??p.number);}}/>}
+          <div hidden={!listening&&a.status==='graded'&&reviewTab==='review'}>
           {p.groups.map((g) => (
             <QuestionGroup
               key={g.id}
@@ -1878,6 +1916,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
               onAnnotation={displayNote}
             />
           ))}
+          </div>
         </section>
         {a.status === "paused" && (
           <div className="pause-overlay">

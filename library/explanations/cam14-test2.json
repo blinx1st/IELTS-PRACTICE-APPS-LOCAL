@@ -1,0 +1,895 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam14-test2",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "d2308d852f90409803effe54dd0a7b21f4e2e750063f7a520f3783fa4ab93365",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam14-t2-p1-g1",
+      "explanation": "Henderson ở khu Press phần lớn thời thơ ấu và còn về cuối tuần khi đi học. Rarely trong nhận định trái tần suất thường xuyên này: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Henderson ở khu Press phần lớn thời thơ ấu và còn về cuối tuần khi đi học. Rarely trong nhận định trái tần suất thường xuyên này: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Henderson ở khu Press phần lớn thời thơ ấu và còn về cuối tuần khi đi học. Rarely trong nhận định trái tần suất thường xuyên này: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Henderson ở khu Press phần lớn thời thơ ấu và còn về cuối tuần khi đi học. Rarely trong nhận định trái tần suất thường xuyên này: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 404,
+          "end": 624,
+          "quote": "The family often stayed at Press Castle, the large mansion on the northern edge of the property, and Alexander spent much of his childhood in the area, playing on the beach near Eyemouth or fishing in the streams nearby.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para3",
+          "start": 0,
+          "end": 122,
+          "quote": "Even after he went to school at Murcheston Academy on the outskirts of Edinburgh, Henderson returned to Press at weekends.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam14-t2-p1-g1",
+      "explanation": "Ông không thích triển vọng nghề kinh doanh nhưng tiếp tục để làm gia đình hài lòng. Động cơ đúng là mong muốn gia đình: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Ông không thích triển vọng nghề kinh doanh nhưng tiếp tục để làm gia đình hài lòng. Động cơ đúng là mong muốn gia đình: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Ông không thích triển vọng nghề kinh doanh nhưng tiếp tục để làm gia đình hài lòng. Động cơ đúng là mong muốn gia đình: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Ông không thích triển vọng nghề kinh doanh nhưng tiếp tục để làm gia đình hài lòng. Động cơ đúng là mong muốn gia đình: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para3",
+          "start": 193,
+          "end": 291,
+          "quote": "Although he never liked the prospect of a business career, he stayed with it to please his family.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam14-t2-p1-g1",
+      "explanation": "Có thông tin hợp tác thử ánh sáng magnesium năm 1865, nhưng không kể cảm xúc ngạc nhiên hay kỳ vọng của hai người.",
+      "optionExplanations": {
+        "NOT GIVEN": "Có thông tin hợp tác thử ánh sáng magnesium năm 1865, nhưng không kể cảm xúc ngạc nhiên hay kỳ vọng của hai người.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Có thông tin hợp tác thử ánh sáng magnesium năm 1865, nhưng không kể cảm xúc ngạc nhiên hay kỳ vọng của hai người.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Có thông tin hợp tác thử ánh sáng magnesium năm 1865, nhưng không kể cảm xúc ngạc nhiên hay kỳ vọng của hai người."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para4",
+          "start": 204,
+          "end": 368,
+          "quote": "The two men made a photographic excursion to Niagara Falls in 1860 and they cooperated on experiments with magnesium flares as a source of artificial light in 1865.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Hai người có bất ngờ trước kết quả thí nghiệm 1865 hay không."
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam14-t2-p1-g1",
+      "explanation": "Notman thiên hiện thực mạnh, Henderson ban đầu thiên lãng mạn truyền thống Anh. Bài nói phong cách khác hẳn, trái nhận định nhiều tương đồng: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Notman thiên hiện thực mạnh, Henderson ban đầu thiên lãng mạn truyền thống Anh. Bài nói phong cách khác hẳn, trái nhận định nhiều tương đồng: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Notman thiên hiện thực mạnh, Henderson ban đầu thiên lãng mạn truyền thống Anh. Bài nói phong cách khác hẳn, trái nhận định nhiều tương đồng: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Notman thiên hiện thực mạnh, Henderson ban đầu thiên lãng mạn truyền thống Anh. Bài nói phong cách khác hẳn, trái nhận định nhiều tương đồng: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para5",
+          "start": 0,
+          "end": 79,
+          "quote": "In spite of their friendship, their styles of photography were quite different.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam14-t2-p1-g1",
+      "explanation": "Bài nêu thời điểm mở studio và lĩnh vực chụp nhưng không cho khoảng cách tới nhà ông.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài nêu thời điểm mở studio và lĩnh vực chụp nhưng không cho khoảng cách tới nhà ông.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài nêu thời điểm mở studio và lĩnh vực chụp nhưng không cho khoảng cách tới nhà ông.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài nêu thời điểm mở studio và lĩnh vực chụp nhưng không cho khoảng cách tới nhà ông."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para7",
+          "start": 0,
+          "end": 125,
+          "quote": "In 1866, he gave up his business to open a photographic studio, advertising himself as a portrait and landscape photographer.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Vị trí studio năm 1866 so với nơi ở Henderson."
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam14-t2-p1-g1",
+      "explanation": "Từ khoảng 1870 ông bỏ chân dung để chuyên phong cảnh và quang cảnh. Nhận định nêu đúng thay đổi chuyên môn: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Từ khoảng 1870 ông bỏ chân dung để chuyên phong cảnh và quang cảnh. Nhận định nêu đúng thay đổi chuyên môn: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Từ khoảng 1870 ông bỏ chân dung để chuyên phong cảnh và quang cảnh. Nhận định nêu đúng thay đổi chuyên môn: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Từ khoảng 1870 ông bỏ chân dung để chuyên phong cảnh và quang cảnh. Nhận định nêu đúng thay đổi chuyên môn: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para7",
+          "start": 126,
+          "end": 220,
+          "quote": "From about 1870 he dropped portraiture to specialize in landscape photography and other views.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam14-t2-p1-g1",
+      "explanation": "Khi nhận nhiệm vụ năm 1875, đường Montreal–Halifax chỉ gần hoàn tất. Nói đã hoàn thành bỏ mất almost và thành sai: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Khi nhận nhiệm vụ năm 1875, đường Montreal–Halifax chỉ gần hoàn tất. Nói đã hoàn thành bỏ mất almost và thành sai: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Khi nhận nhiệm vụ năm 1875, đường Montreal–Halifax chỉ gần hoàn tất. Nói đã hoàn thành bỏ mất almost và thành sai: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Khi nhận nhiệm vụ năm 1875, đường Montreal–Halifax chỉ gần hoàn tất. Nói đã hoàn thành bỏ mất almost và thành sai: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para9",
+          "start": 574,
+          "end": 734,
+          "quote": "This undertaking led in 1875 to a commission from the railway to record the principal structures along the almost-completed line connecting Montreal to Halifax.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam14-t2-p1-g1",
+      "explanation": "Ông làm cho CPR đến 1897 rồi nghỉ nhiếp ảnh hoàn toàn. Vì thế công việc nhiếp ảnh cuối cùng ở CPR: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Ông làm cho CPR đến 1897 rồi nghỉ nhiếp ảnh hoàn toàn. Vì thế công việc nhiếp ảnh cuối cùng ở CPR: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Ông làm cho CPR đến 1897 rồi nghỉ nhiếp ảnh hoàn toàn. Vì thế công việc nhiếp ảnh cuối cùng ở CPR: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Ông làm cho CPR đến 1897 rồi nghỉ nhiếp ảnh hoàn toàn. Vì thế công việc nhiếp ảnh cuối cùng ở CPR: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para10",
+          "start": 316,
+          "end": 398,
+          "quote": "He continued in this post until 1897, when he retired completely from photography.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam14-t2-p1-g2",
+      "explanation": "Cha Henderson được giới thiệu là thương nhân thành đạt. Nghề nghiệp cần điền là merchant, không phải chức vụ của ông nội.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 0,
+          "end": 90,
+          "quote": "Alexander Henderson was born in Scotland in 1831 and was the son of a successful merchant.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam14-t2-p1-g2",
+      "explanation": "Chụp ảnh nghiệp dư ít cạnh tranh vì kỹ thuật tốn thời gian và thiết bị nặng. Sau the cần equipment.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para7",
+          "start": 683,
+          "end": 843,
+          "quote": "There was little competing hobby or amateur photography before the late 1880s because of the time-consuming techniques involved and the weight of the equipment.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam14-t2-p1-g2",
+      "explanation": "Khách mua ảnh làm kỷ niệm chuyến đi hoặc quà tặng. Từ ghép với souvenirs là gifts.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para7",
+          "start": 844,
+          "end": 1045,
+          "quote": "People wanted to buy photographs as souvenirs of a trip or as gifts, and catering to this market, Henderson had stock photographs on display at his studio for mounting, framing, or inclusion in albums.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam14-t2-p1-g2",
+      "explanation": "Ông thường đi dọc những con sông miền đông bằng xuồng. Sau in a cần canoe.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para9",
+          "start": 178,
+          "end": 306,
+          "quote": "He was especially fond of the wilderness and often travelled by canoe on the Blanche, du Lièvre, and other noted eastern rivers.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam14-t2-p1-g2",
+      "explanation": "Ở Rogers Pass năm 1885 ông chụp núi và tiến độ xây đường sắt. Chủ thể phong cảnh đi cùng railway là mountains.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p1",
+          "paragraphId": "p1-para9",
+          "start": 893,
+          "end": 1074,
+          "quote": "In 1885 he went west along the Canadian Pacific Railway (CPR) as far as Rogers Pass in British Columbia, where he took photographs of the mountains and the progress of construction.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam14-t2-p2-g1",
+      "explanation": "Đoạn F kể niềm tin khí độc gây bệnh và chết trong bệnh viện, nên người khá giả tránh nơi này. Đây là lý do tránh bệnh viện thế kỷ 19.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F kể niềm tin khí độc gây bệnh và chết trong bệnh viện, nên người khá giả tránh nơi này. Đây là lý do tránh bệnh viện thế kỷ 19.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F kể niềm tin khí độc gây bệnh và chết trong bệnh viện, nên người khá giả tránh nơi này. Đây là lý do tránh bệnh viện thế kỷ 19.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F kể niềm tin khí độc gây bệnh và chết trong bệnh viện, nên người khá giả tránh nơi này. Đây là lý do tránh bệnh viện thế kỷ 19.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F kể niềm tin khí độc gây bệnh và chết trong bệnh viện, nên người khá giả tránh nơi này. Đây là lý do tránh bệnh viện thế kỷ 19.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F kể niềm tin khí độc gây bệnh và chết trong bệnh viện, nên người khá giả tránh nơi này. Đây là lý do tránh bệnh viện thế kỷ 19.",
+        "F": "Đoạn F kể niềm tin khí độc gây bệnh và chết trong bệnh viện, nên người khá giả tránh nơi này. Đây là lý do tránh bệnh viện thế kỷ 19.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F kể niềm tin khí độc gây bệnh và chết trong bệnh viện, nên người khá giả tránh nơi này. Đây là lý do tránh bệnh viện thế kỷ 19.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F kể niềm tin khí độc gây bệnh và chết trong bệnh viện, nên người khá giả tránh nơi này. Đây là lý do tránh bệnh viện thế kỷ 19.",
+        "I": "Phương án I — I không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F kể niềm tin khí độc gây bệnh và chết trong bệnh viện, nên người khá giả tránh nơi này. Đây là lý do tránh bệnh viện thế kỷ 19."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para13",
+          "start": 599,
+          "end": 641,
+          "quote": "The prosperous steered clear of hospitals.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam14-t2-p2-g1",
+      "explanation": "Đoạn C gọi cao ốc kính, thép và điều hòa là biểu tượng địa vị hơn giải pháp thực dụng. Status tương đương prestige trong câu hỏi.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C gọi cao ốc kính, thép và điều hòa là biểu tượng địa vị hơn giải pháp thực dụng. Status tương đương prestige trong câu hỏi.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C gọi cao ốc kính, thép và điều hòa là biểu tượng địa vị hơn giải pháp thực dụng. Status tương đương prestige trong câu hỏi.",
+        "C": "Đoạn C gọi cao ốc kính, thép và điều hòa là biểu tượng địa vị hơn giải pháp thực dụng. Status tương đương prestige trong câu hỏi.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C gọi cao ốc kính, thép và điều hòa là biểu tượng địa vị hơn giải pháp thực dụng. Status tương đương prestige trong câu hỏi.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C gọi cao ốc kính, thép và điều hòa là biểu tượng địa vị hơn giải pháp thực dụng. Status tương đương prestige trong câu hỏi.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C gọi cao ốc kính, thép và điều hòa là biểu tượng địa vị hơn giải pháp thực dụng. Status tương đương prestige trong câu hỏi.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C gọi cao ốc kính, thép và điều hòa là biểu tượng địa vị hơn giải pháp thực dụng. Status tương đương prestige trong câu hỏi.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C gọi cao ốc kính, thép và điều hòa là biểu tượng địa vị hơn giải pháp thực dụng. Status tương đương prestige trong câu hỏi.",
+        "I": "Phương án I — I không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C gọi cao ốc kính, thép và điều hòa là biểu tượng địa vị hơn giải pháp thực dụng. Status tương đương prestige trong câu hỏi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para6",
+          "start": 372,
+          "end": 508,
+          "quote": "Short regards glass, steel and air-conditioned skyscrapers as symbols of status, rather than practical ways of meeting our requirements.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam14-t2-p2-g1",
+      "explanation": "Đoạn E so 24 lần thay khí mỗi giờ của phòng bệnh xưa với phòng mổ điều khiển máy tính hiện đại. Đây là đối chiếu chuẩn thông khí.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so 24 lần thay khí mỗi giờ của phòng bệnh xưa với phòng mổ điều khiển máy tính hiện đại. Đây là đối chiếu chuẩn thông khí.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so 24 lần thay khí mỗi giờ của phòng bệnh xưa với phòng mổ điều khiển máy tính hiện đại. Đây là đối chiếu chuẩn thông khí.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so 24 lần thay khí mỗi giờ của phòng bệnh xưa với phòng mổ điều khiển máy tính hiện đại. Đây là đối chiếu chuẩn thông khí.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so 24 lần thay khí mỗi giờ của phòng bệnh xưa với phòng mổ điều khiển máy tính hiện đại. Đây là đối chiếu chuẩn thông khí.",
+        "E": "Đoạn E so 24 lần thay khí mỗi giờ của phòng bệnh xưa với phòng mổ điều khiển máy tính hiện đại. Đây là đối chiếu chuẩn thông khí.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so 24 lần thay khí mỗi giờ của phòng bệnh xưa với phòng mổ điều khiển máy tính hiện đại. Đây là đối chiếu chuẩn thông khí.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so 24 lần thay khí mỗi giờ của phòng bệnh xưa với phòng mổ điều khiển máy tính hiện đại. Đây là đối chiếu chuẩn thông khí.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so 24 lần thay khí mỗi giờ của phòng bệnh xưa với phòng mổ điều khiển máy tính hiện đại. Đây là đối chiếu chuẩn thông khí.",
+        "I": "Phương án I — I không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn E so 24 lần thay khí mỗi giờ của phòng bệnh xưa với phòng mổ điều khiển máy tính hiện đại. Đây là đối chiếu chuẩn thông khí."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para10",
+          "start": 0,
+          "end": 183,
+          "quote": "‘We discovered that 19th-century hospital wards could generate up to 24 air changes an hour — that’s similar to the performance of a modern-day, computer-controlled operating theatre.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam14-t2-p2-g1",
+      "explanation": "Trong phần D, Short mô hình hóa số thiết kế Billings rồi đưa tác nhân bệnh vào luồng khí để thử an toàn. Đây là cách kiểm nghiệm tuần hoàn khí.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần D, Short mô hình hóa số thiết kế Billings rồi đưa tác nhân bệnh vào luồng khí để thử an toàn. Đây là cách kiểm nghiệm tuần hoàn khí.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần D, Short mô hình hóa số thiết kế Billings rồi đưa tác nhân bệnh vào luồng khí để thử an toàn. Đây là cách kiểm nghiệm tuần hoàn khí.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần D, Short mô hình hóa số thiết kế Billings rồi đưa tác nhân bệnh vào luồng khí để thử an toàn. Đây là cách kiểm nghiệm tuần hoàn khí.",
+        "D": "Trong phần D, Short mô hình hóa số thiết kế Billings rồi đưa tác nhân bệnh vào luồng khí để thử an toàn. Đây là cách kiểm nghiệm tuần hoàn khí.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần D, Short mô hình hóa số thiết kế Billings rồi đưa tác nhân bệnh vào luồng khí để thử an toàn. Đây là cách kiểm nghiệm tuần hoàn khí.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần D, Short mô hình hóa số thiết kế Billings rồi đưa tác nhân bệnh vào luồng khí để thử an toàn. Đây là cách kiểm nghiệm tuần hoàn khí.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần D, Short mô hình hóa số thiết kế Billings rồi đưa tác nhân bệnh vào luồng khí để thử an toàn. Đây là cách kiểm nghiệm tuần hoàn khí.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần D, Short mô hình hóa số thiết kế Billings rồi đưa tác nhân bệnh vào luồng khí để thử an toàn. Đây là cách kiểm nghiệm tuần hoàn khí.",
+        "I": "Phương án I — I không diễn đạt đúng thông tin cần ghép ở câu này. Trong phần D, Short mô hình hóa số thiết kế Billings rồi đưa tác nhân bệnh vào luồng khí để thử an toàn. Đây là cách kiểm nghiệm tuần hoàn khí."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para8",
+          "start": 0,
+          "end": 79,
+          "quote": "‘We spent three years digitally modelling Billings’ final designs,’ says Short.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam14-t2-p2-g1",
+      "explanation": "Phần B nhắc điều hòa được nhà phát minh quảng bá ráo riết trước khi trở nên phổ biến. Đó là liên hệ quảng cáo với sự lan rộng của điều hòa.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nhắc điều hòa được nhà phát minh quảng bá ráo riết trước khi trở nên phổ biến. Đó là liên hệ quảng cáo với sự lan rộng của điều hòa.",
+        "B": "Phần B nhắc điều hòa được nhà phát minh quảng bá ráo riết trước khi trở nên phổ biến. Đó là liên hệ quảng cáo với sự lan rộng của điều hòa.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nhắc điều hòa được nhà phát minh quảng bá ráo riết trước khi trở nên phổ biến. Đó là liên hệ quảng cáo với sự lan rộng của điều hòa.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nhắc điều hòa được nhà phát minh quảng bá ráo riết trước khi trở nên phổ biến. Đó là liên hệ quảng cáo với sự lan rộng của điều hòa.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nhắc điều hòa được nhà phát minh quảng bá ráo riết trước khi trở nên phổ biến. Đó là liên hệ quảng cáo với sự lan rộng của điều hòa.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nhắc điều hòa được nhà phát minh quảng bá ráo riết trước khi trở nên phổ biến. Đó là liên hệ quảng cáo với sự lan rộng của điều hòa.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nhắc điều hòa được nhà phát minh quảng bá ráo riết trước khi trở nên phổ biến. Đó là liên hệ quảng cáo với sự lan rộng của điều hòa.",
+        "H": "Phương án H — H không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nhắc điều hòa được nhà phát minh quảng bá ráo riết trước khi trở nên phổ biến. Đó là liên hệ quảng cáo với sự lan rộng của điều hòa.",
+        "I": "Phương án I — I không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nhắc điều hòa được nhà phát minh quảng bá ráo riết trước khi trở nên phổ biến. Đó là liên hệ quảng cáo với sự lan rộng của điều hòa."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para5",
+          "start": 0,
+          "end": 269,
+          "quote": "Instead, he shows it is entirely possible to accommodate natural ventilation and cooling in large buildings by looking into the past, before the widespread introduction of air conditioning systems, which were ‘relentlessly and aggressively marketed’ by their inventors.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam14-t2-p2-g2",
+      "explanation": "Billings ảnh hưởng thiết kế kiến trúc các bệnh viện thông khí tốt. Khóa chấp nhận design hoặc designs; chọn một biến thể, không viết cả hai.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para7",
+          "start": 199,
+          "end": 360,
+          "quote": "Of particular interest were those built to the designs of John Shaw Billings, including the first Johns Hopkins Hospital in the US city of Baltimore (1873-1889).",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam14-t2-p2-g2",
+      "explanation": "Short đưa tác nhân gây bệnh vào dòng khí mô phỏng và thấy hệ thông gió bảo vệ người khác. Điền pathogens, không nhầm tên bệnh tuberculosis.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para8",
+          "start": 80,
+          "end": 279,
+          "quote": "‘We put pathogens* in the airstreams, modelled for someone with tuberculosis (TB) coughing in the wards and we found the ventilation systems in the room would have kept other patients safe from harm.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam14-t2-p2-g2",
+      "explanation": "Nguồn tác nhân bệnh được mô phỏng là người bệnh lao ho trong phòng. Tên bệnh cần điền là tuberculosis.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para8",
+          "start": 80,
+          "end": 279,
+          "quote": "‘We put pathogens* in the airstreams, modelled for someone with tuberculosis (TB) coughing in the wards and we found the ventilation systems in the room would have kept other patients safe from harm.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam14-t2-p2-g2",
+      "explanation": "Không khí tại phòng bệnh có thể đổi 24 lần mỗi giờ, tương tự phòng mổ hiện đại. Không gian được hỏi là wards.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para10",
+          "start": 0,
+          "end": 183,
+          "quote": "‘We discovered that 19th-century hospital wards could generate up to 24 air changes an hour — that’s similar to the performance of a modern-day, computer-controlled operating theatre.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam14-t2-p2-g2",
+      "explanation": "Một số nhóm người bệnh phù hợp phòng chung và tiêu thụ ít năng lượng hơn. Đề đã có wards nên chỉ điền tính từ communal.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para11",
+          "start": 51,
+          "end": 223,
+          "quote": "Communal wards appropriate for certain patients — older people with dementia, for example — would work just as well in today’s hospitals, at a fraction of the energy cost.’",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam14-t2-p2-g2",
+      "explanation": "Động lực cải tiến thông khí là công chúng sợ bệnh yêu cầu tòa nhà bảo vệ họ. Nhóm gây áp lực là public.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para13",
+          "start": 0,
+          "end": 243,
+          "quote": "Much of the ingenuity present in 19th-century hospital and building design was driven by a panicked public clamouring for buildings that could protect against what was thought to be the lethal threat of miasmas — toxic air that spread disease.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam14-t2-p2-g2",
+      "explanation": "Miasmas là tên người xưa đặt cho khí độc bị tin gây bệnh. Cần tên gọi số nhiều miasmas, không dùng pathogens của mô hình hiện đại.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para13",
+          "start": 0,
+          "end": 243,
+          "quote": "Much of the ingenuity present in 19th-century hospital and building design was driven by a panicked public clamouring for buildings that could protect against what was thought to be the lethal threat of miasmas — toxic air that spread disease.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam14-t2-p2-g2",
+      "explanation": "Bài dùng dịch tả ở London và Paris thập niên 1850 làm ví dụ niềm tin khí độc gây lây bệnh. Tên dịch là cholera.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p2",
+          "paragraphId": "p2-para13",
+          "start": 244,
+          "end": 474,
+          "quote": "Miasmas were feared as the principal agents of disease and epidemics for centuries, and were used to explain the spread of infection from the Middle Ages right through to the cholera outbreaks in London and Paris during the 1850s.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam14-t2-p3-g1",
+      "explanation": "Phần A liệt kê kỳ vọng phải sắp xếp công việc, gia đình, cả giấc ngủ để tăng năng suất. Heading vi nói đúng điều con người ngày càng được kỳ vọng làm.",
+      "optionExplanations": {
+        "i": "Phương án i — Complaints about the impact of a certain approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần A liệt kê kỳ vọng phải sắp xếp công việc, gia đình, cả giấc ngủ để tăng năng suất. Heading vi nói đúng điều con người ngày càng được kỳ vọng làm.",
+        "ii": "Phương án ii — Fundamental beliefs that are in fact incorrect không diễn đạt đúng thông tin cần ghép ở câu này. Phần A liệt kê kỳ vọng phải sắp xếp công việc, gia đình, cả giấc ngủ để tăng năng suất. Heading vi nói đúng điều con người ngày càng được kỳ vọng làm.",
+        "iii": "Phương án iii — Early recommendations concerning business activities không diễn đạt đúng thông tin cần ghép ở câu này. Phần A liệt kê kỳ vọng phải sắp xếp công việc, gia đình, cả giấc ngủ để tăng năng suất. Heading vi nói đúng điều con người ngày càng được kỳ vọng làm.",
+        "iv": "Phương án iv — Organisations that put a new approach into practice không diễn đạt đúng thông tin cần ghép ở câu này. Phần A liệt kê kỳ vọng phải sắp xếp công việc, gia đình, cả giấc ngủ để tăng năng suất. Heading vi nói đúng điều con người ngày càng được kỳ vọng làm.",
+        "v": "Phương án v — Companies that have suffered from changing their approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần A liệt kê kỳ vọng phải sắp xếp công việc, gia đình, cả giấc ngủ để tăng năng suất. Heading vi nói đúng điều con người ngày càng được kỳ vọng làm.",
+        "vi": "Phần A liệt kê kỳ vọng phải sắp xếp công việc, gia đình, cả giấc ngủ để tăng năng suất. Heading vi nói đúng điều con người ngày càng được kỳ vọng làm.",
+        "vii": "Phương án vii — How to achieve outcomes that are currently impossible không diễn đạt đúng thông tin cần ghép ở câu này. Phần A liệt kê kỳ vọng phải sắp xếp công việc, gia đình, cả giấc ngủ để tăng năng suất. Heading vi nói đúng điều con người ngày càng được kỳ vọng làm.",
+        "viii": "Phương án viii — Neither approach guarantees continuous improvement không diễn đạt đúng thông tin cần ghép ở câu này. Phần A liệt kê kỳ vọng phải sắp xếp công việc, gia đình, cả giấc ngủ để tăng năng suất. Heading vi nói đúng điều con người ngày càng được kỳ vọng làm.",
+        "ix": "Phương án ix — Evidence that a certain approach can have more disadvantages than advantages không diễn đạt đúng thông tin cần ghép ở câu này. Phần A liệt kê kỳ vọng phải sắp xếp công việc, gia đình, cả giấc ngủ để tăng năng suất. Heading vi nói đúng điều con người ngày càng được kỳ vọng làm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 438,
+          "quote": "We have more strategies for time management, project management and self-organisation than at any other time in human history. We are told that we ought to organise our company, our home life, our week, our day and even our sleep, all as a means to becoming more productive. Every week, countless seminars and workshops take place around the world to tell a paying public that they ought to structure their lives in order to achieve this.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam14-t2-p3-g1",
+      "explanation": "Phần B nêu doanh nghiệp thất bại, căng thẳng và nhân viên bất mãn dù tổ chức chặt chẽ. Trọng tâm là phàn nàn về hệ quả cách tiếp cận: i.",
+      "optionExplanations": {
+        "i": "Phần B nêu doanh nghiệp thất bại, căng thẳng và nhân viên bất mãn dù tổ chức chặt chẽ. Trọng tâm là phàn nàn về hệ quả cách tiếp cận: i.",
+        "ii": "Phương án ii — Fundamental beliefs that are in fact incorrect không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu doanh nghiệp thất bại, căng thẳng và nhân viên bất mãn dù tổ chức chặt chẽ. Trọng tâm là phàn nàn về hệ quả cách tiếp cận: i.",
+        "iii": "Phương án iii — Early recommendations concerning business activities không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu doanh nghiệp thất bại, căng thẳng và nhân viên bất mãn dù tổ chức chặt chẽ. Trọng tâm là phàn nàn về hệ quả cách tiếp cận: i.",
+        "iv": "Phương án iv — Organisations that put a new approach into practice không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu doanh nghiệp thất bại, căng thẳng và nhân viên bất mãn dù tổ chức chặt chẽ. Trọng tâm là phàn nàn về hệ quả cách tiếp cận: i.",
+        "v": "Phương án v — Companies that have suffered from changing their approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu doanh nghiệp thất bại, căng thẳng và nhân viên bất mãn dù tổ chức chặt chẽ. Trọng tâm là phàn nàn về hệ quả cách tiếp cận: i.",
+        "vi": "Phương án vi — What people are increasingly expected to do không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu doanh nghiệp thất bại, căng thẳng và nhân viên bất mãn dù tổ chức chặt chẽ. Trọng tâm là phàn nàn về hệ quả cách tiếp cận: i.",
+        "vii": "Phương án vii — How to achieve outcomes that are currently impossible không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu doanh nghiệp thất bại, căng thẳng và nhân viên bất mãn dù tổ chức chặt chẽ. Trọng tâm là phàn nàn về hệ quả cách tiếp cận: i.",
+        "viii": "Phương án viii — Neither approach guarantees continuous improvement không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu doanh nghiệp thất bại, căng thẳng và nhân viên bất mãn dù tổ chức chặt chẽ. Trọng tâm là phàn nàn về hệ quả cách tiếp cận: i.",
+        "ix": "Phương án ix — Evidence that a certain approach can have more disadvantages than advantages không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu doanh nghiệp thất bại, căng thẳng và nhân viên bất mãn dù tổ chức chặt chẽ. Trọng tâm là phàn nàn về hệ quả cách tiếp cận: i."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para4",
+          "start": 0,
+          "end": 264,
+          "quote": "Ironically, however, the number of businesses that fail has also steadily increased. Work-related stress has increased. A large proportion of workers from all demographics claim to be dissatisfied with the way their work is structured and the way they are managed.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 195,
+          "quote": "This begs the question: what has gone wrong? Why is it that on paper the drive for organisation seems a sure shot for increasing productivity, but in reality falls well short of what is expected?",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam14-t2-p3-g1",
+      "explanation": "Phần C quay về nguyên tắc quản lý khoa học của Taylor đầu thế kỷ 20. Đây là các khuyến nghị ban đầu về hoạt động kinh doanh: iii.",
+      "optionExplanations": {
+        "i": "Phương án i — Complaints about the impact of a certain approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần C quay về nguyên tắc quản lý khoa học của Taylor đầu thế kỷ 20. Đây là các khuyến nghị ban đầu về hoạt động kinh doanh: iii.",
+        "ii": "Phương án ii — Fundamental beliefs that are in fact incorrect không diễn đạt đúng thông tin cần ghép ở câu này. Phần C quay về nguyên tắc quản lý khoa học của Taylor đầu thế kỷ 20. Đây là các khuyến nghị ban đầu về hoạt động kinh doanh: iii.",
+        "iii": "Phần C quay về nguyên tắc quản lý khoa học của Taylor đầu thế kỷ 20. Đây là các khuyến nghị ban đầu về hoạt động kinh doanh: iii.",
+        "iv": "Phương án iv — Organisations that put a new approach into practice không diễn đạt đúng thông tin cần ghép ở câu này. Phần C quay về nguyên tắc quản lý khoa học của Taylor đầu thế kỷ 20. Đây là các khuyến nghị ban đầu về hoạt động kinh doanh: iii.",
+        "v": "Phương án v — Companies that have suffered from changing their approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần C quay về nguyên tắc quản lý khoa học của Taylor đầu thế kỷ 20. Đây là các khuyến nghị ban đầu về hoạt động kinh doanh: iii.",
+        "vi": "Phương án vi — What people are increasingly expected to do không diễn đạt đúng thông tin cần ghép ở câu này. Phần C quay về nguyên tắc quản lý khoa học của Taylor đầu thế kỷ 20. Đây là các khuyến nghị ban đầu về hoạt động kinh doanh: iii.",
+        "vii": "Phương án vii — How to achieve outcomes that are currently impossible không diễn đạt đúng thông tin cần ghép ở câu này. Phần C quay về nguyên tắc quản lý khoa học của Taylor đầu thế kỷ 20. Đây là các khuyến nghị ban đầu về hoạt động kinh doanh: iii.",
+        "viii": "Phương án viii — Neither approach guarantees continuous improvement không diễn đạt đúng thông tin cần ghép ở câu này. Phần C quay về nguyên tắc quản lý khoa học của Taylor đầu thế kỷ 20. Đây là các khuyến nghị ban đầu về hoạt động kinh doanh: iii.",
+        "ix": "Phương án ix — Evidence that a certain approach can have more disadvantages than advantages không diễn đạt đúng thông tin cần ghép ở câu này. Phần C quay về nguyên tắc quản lý khoa học của Taylor đầu thế kỷ 20. Đây là các khuyến nghị ban đầu về hoạt động kinh doanh: iii."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para6",
+          "start": 0,
+          "end": 340,
+          "quote": "This has been a problem for a while now. Frederick Taylor was one of the forefathers of scientific management. Writing in the first half of the 20th century, he designed a number of principles to improve the efficiency of the work process, which have since become widespread in modern companies. So the approach has been around for a while.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam14-t2-p3-g1",
+      "explanation": "Phần D chất vấn niềm tin trật tự là điều kiện cần cho năng suất và hỗn loạn luôn có hại. Heading ii phù hợp các giả định nền tảng sai.",
+      "optionExplanations": {
+        "i": "Phương án i — Complaints about the impact of a certain approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần D chất vấn niềm tin trật tự là điều kiện cần cho năng suất và hỗn loạn luôn có hại. Heading ii phù hợp các giả định nền tảng sai.",
+        "ii": "Phần D chất vấn niềm tin trật tự là điều kiện cần cho năng suất và hỗn loạn luôn có hại. Heading ii phù hợp các giả định nền tảng sai.",
+        "iii": "Phương án iii — Early recommendations concerning business activities không diễn đạt đúng thông tin cần ghép ở câu này. Phần D chất vấn niềm tin trật tự là điều kiện cần cho năng suất và hỗn loạn luôn có hại. Heading ii phù hợp các giả định nền tảng sai.",
+        "iv": "Phương án iv — Organisations that put a new approach into practice không diễn đạt đúng thông tin cần ghép ở câu này. Phần D chất vấn niềm tin trật tự là điều kiện cần cho năng suất và hỗn loạn luôn có hại. Heading ii phù hợp các giả định nền tảng sai.",
+        "v": "Phương án v — Companies that have suffered from changing their approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần D chất vấn niềm tin trật tự là điều kiện cần cho năng suất và hỗn loạn luôn có hại. Heading ii phù hợp các giả định nền tảng sai.",
+        "vi": "Phương án vi — What people are increasingly expected to do không diễn đạt đúng thông tin cần ghép ở câu này. Phần D chất vấn niềm tin trật tự là điều kiện cần cho năng suất và hỗn loạn luôn có hại. Heading ii phù hợp các giả định nền tảng sai.",
+        "vii": "Phương án vii — How to achieve outcomes that are currently impossible không diễn đạt đúng thông tin cần ghép ở câu này. Phần D chất vấn niềm tin trật tự là điều kiện cần cho năng suất và hỗn loạn luôn có hại. Heading ii phù hợp các giả định nền tảng sai.",
+        "viii": "Phương án viii — Neither approach guarantees continuous improvement không diễn đạt đúng thông tin cần ghép ở câu này. Phần D chất vấn niềm tin trật tự là điều kiện cần cho năng suất và hỗn loạn luôn có hại. Heading ii phù hợp các giả định nền tảng sai.",
+        "ix": "Phương án ix — Evidence that a certain approach can have more disadvantages than advantages không diễn đạt đúng thông tin cần ghép ở câu này. Phần D chất vấn niềm tin trật tự là điều kiện cần cho năng suất và hỗn loạn luôn có hại. Heading ii phù hợp các giả định nền tảng sai."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para7",
+          "start": 72,
+          "end": 232,
+          "quote": "The problem is not necessarily the management theories or strategies we use to organise our work; it’s the basic assumptions we hold in approaching how we work.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam14-t2-p3-g1",
+      "explanation": "Phần E cho thấy tổ chức quá mức làm lợi ích giảm, thậm chí giảm năng suất và chi phí vượt lợi ích. Heading ix bao quát bằng chứng bất lợi hơn lợi thế.",
+      "optionExplanations": {
+        "i": "Phương án i — Complaints about the impact of a certain approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần E cho thấy tổ chức quá mức làm lợi ích giảm, thậm chí giảm năng suất và chi phí vượt lợi ích. Heading ix bao quát bằng chứng bất lợi hơn lợi thế.",
+        "ii": "Phương án ii — Fundamental beliefs that are in fact incorrect không diễn đạt đúng thông tin cần ghép ở câu này. Phần E cho thấy tổ chức quá mức làm lợi ích giảm, thậm chí giảm năng suất và chi phí vượt lợi ích. Heading ix bao quát bằng chứng bất lợi hơn lợi thế.",
+        "iii": "Phương án iii — Early recommendations concerning business activities không diễn đạt đúng thông tin cần ghép ở câu này. Phần E cho thấy tổ chức quá mức làm lợi ích giảm, thậm chí giảm năng suất và chi phí vượt lợi ích. Heading ix bao quát bằng chứng bất lợi hơn lợi thế.",
+        "iv": "Phương án iv — Organisations that put a new approach into practice không diễn đạt đúng thông tin cần ghép ở câu này. Phần E cho thấy tổ chức quá mức làm lợi ích giảm, thậm chí giảm năng suất và chi phí vượt lợi ích. Heading ix bao quát bằng chứng bất lợi hơn lợi thế.",
+        "v": "Phương án v — Companies that have suffered from changing their approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần E cho thấy tổ chức quá mức làm lợi ích giảm, thậm chí giảm năng suất và chi phí vượt lợi ích. Heading ix bao quát bằng chứng bất lợi hơn lợi thế.",
+        "vi": "Phương án vi — What people are increasingly expected to do không diễn đạt đúng thông tin cần ghép ở câu này. Phần E cho thấy tổ chức quá mức làm lợi ích giảm, thậm chí giảm năng suất và chi phí vượt lợi ích. Heading ix bao quát bằng chứng bất lợi hơn lợi thế.",
+        "vii": "Phương án vii — How to achieve outcomes that are currently impossible không diễn đạt đúng thông tin cần ghép ở câu này. Phần E cho thấy tổ chức quá mức làm lợi ích giảm, thậm chí giảm năng suất và chi phí vượt lợi ích. Heading ix bao quát bằng chứng bất lợi hơn lợi thế.",
+        "viii": "Phương án viii — Neither approach guarantees continuous improvement không diễn đạt đúng thông tin cần ghép ở câu này. Phần E cho thấy tổ chức quá mức làm lợi ích giảm, thậm chí giảm năng suất và chi phí vượt lợi ích. Heading ix bao quát bằng chứng bất lợi hơn lợi thế.",
+        "ix": "Phần E cho thấy tổ chức quá mức làm lợi ích giảm, thậm chí giảm năng suất và chi phí vượt lợi ích. Heading ix bao quát bằng chứng bất lợi hơn lợi thế."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para8",
+          "start": 0,
+          "end": 528,
+          "quote": "What’s more, recent studies show that order actually has diminishing returns. Order does increase productivity to a certain extent, but eventually the usefulness of the process of organisation, and the benefit it yields, reduce until the point where any further increase in order reduces productivity. Some argue that in a business, if the cost of formally structuring something outweighs the benefit of doing it, then that thing ought not to be formally structured. Instead, the resources involved can be better used elsewhere.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam14-t2-p3-g1",
+      "explanation": "Phần F đề xuất bỏ cấu trúc và phân cấp để đạt giải pháp không thể có trong mô hình thông thường. Trọng tâm cách đạt kết quả hiện chưa thể: vii.",
+      "optionExplanations": {
+        "i": "Phương án i — Complaints about the impact of a certain approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần F đề xuất bỏ cấu trúc và phân cấp để đạt giải pháp không thể có trong mô hình thông thường. Trọng tâm cách đạt kết quả hiện chưa thể: vii.",
+        "ii": "Phương án ii — Fundamental beliefs that are in fact incorrect không diễn đạt đúng thông tin cần ghép ở câu này. Phần F đề xuất bỏ cấu trúc và phân cấp để đạt giải pháp không thể có trong mô hình thông thường. Trọng tâm cách đạt kết quả hiện chưa thể: vii.",
+        "iii": "Phương án iii — Early recommendations concerning business activities không diễn đạt đúng thông tin cần ghép ở câu này. Phần F đề xuất bỏ cấu trúc và phân cấp để đạt giải pháp không thể có trong mô hình thông thường. Trọng tâm cách đạt kết quả hiện chưa thể: vii.",
+        "iv": "Phương án iv — Organisations that put a new approach into practice không diễn đạt đúng thông tin cần ghép ở câu này. Phần F đề xuất bỏ cấu trúc và phân cấp để đạt giải pháp không thể có trong mô hình thông thường. Trọng tâm cách đạt kết quả hiện chưa thể: vii.",
+        "v": "Phương án v — Companies that have suffered from changing their approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần F đề xuất bỏ cấu trúc và phân cấp để đạt giải pháp không thể có trong mô hình thông thường. Trọng tâm cách đạt kết quả hiện chưa thể: vii.",
+        "vi": "Phương án vi — What people are increasingly expected to do không diễn đạt đúng thông tin cần ghép ở câu này. Phần F đề xuất bỏ cấu trúc và phân cấp để đạt giải pháp không thể có trong mô hình thông thường. Trọng tâm cách đạt kết quả hiện chưa thể: vii.",
+        "vii": "Phần F đề xuất bỏ cấu trúc và phân cấp để đạt giải pháp không thể có trong mô hình thông thường. Trọng tâm cách đạt kết quả hiện chưa thể: vii.",
+        "viii": "Phương án viii — Neither approach guarantees continuous improvement không diễn đạt đúng thông tin cần ghép ở câu này. Phần F đề xuất bỏ cấu trúc và phân cấp để đạt giải pháp không thể có trong mô hình thông thường. Trọng tâm cách đạt kết quả hiện chưa thể: vii.",
+        "ix": "Phương án ix — Evidence that a certain approach can have more disadvantages than advantages không diễn đạt đúng thông tin cần ghép ở câu này. Phần F đề xuất bỏ cấu trúc và phân cấp để đạt giải pháp không thể có trong mô hình thông thường. Trọng tâm cách đạt kết quả hiện chưa thể: vii."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para9",
+          "start": 0,
+          "end": 401,
+          "quote": "In fact, research shows that, when innovating, the best approach is to create an environment devoid of structure and hierarchy and enable everyone involved to engage as one organic group. These environments can lead to new solutions that, under conventionally structured environments (filled with bottlenecks in terms of information flow, power structures, rules, and routines) would never be reached.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam14-t2-p3-g1",
+      "explanation": "Phần G đưa Oticon, GE và Google làm ví dụ tổ chức đã áp dụng linh hoạt, giảm rào cản. Heading iv nói về triển khai cách tiếp cận mới.",
+      "optionExplanations": {
+        "i": "Phương án i — Complaints about the impact of a certain approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đưa Oticon, GE và Google làm ví dụ tổ chức đã áp dụng linh hoạt, giảm rào cản. Heading iv nói về triển khai cách tiếp cận mới.",
+        "ii": "Phương án ii — Fundamental beliefs that are in fact incorrect không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đưa Oticon, GE và Google làm ví dụ tổ chức đã áp dụng linh hoạt, giảm rào cản. Heading iv nói về triển khai cách tiếp cận mới.",
+        "iii": "Phương án iii — Early recommendations concerning business activities không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đưa Oticon, GE và Google làm ví dụ tổ chức đã áp dụng linh hoạt, giảm rào cản. Heading iv nói về triển khai cách tiếp cận mới.",
+        "iv": "Phần G đưa Oticon, GE và Google làm ví dụ tổ chức đã áp dụng linh hoạt, giảm rào cản. Heading iv nói về triển khai cách tiếp cận mới.",
+        "v": "Phương án v — Companies that have suffered from changing their approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đưa Oticon, GE và Google làm ví dụ tổ chức đã áp dụng linh hoạt, giảm rào cản. Heading iv nói về triển khai cách tiếp cận mới.",
+        "vi": "Phương án vi — What people are increasingly expected to do không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đưa Oticon, GE và Google làm ví dụ tổ chức đã áp dụng linh hoạt, giảm rào cản. Heading iv nói về triển khai cách tiếp cận mới.",
+        "vii": "Phương án vii — How to achieve outcomes that are currently impossible không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đưa Oticon, GE và Google làm ví dụ tổ chức đã áp dụng linh hoạt, giảm rào cản. Heading iv nói về triển khai cách tiếp cận mới.",
+        "viii": "Phương án viii — Neither approach guarantees continuous improvement không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đưa Oticon, GE và Google làm ví dụ tổ chức đã áp dụng linh hoạt, giảm rào cản. Heading iv nói về triển khai cách tiếp cận mới.",
+        "ix": "Phương án ix — Evidence that a certain approach can have more disadvantages than advantages không diễn đạt đúng thông tin cần ghép ở câu này. Phần G đưa Oticon, GE và Google làm ví dụ tổ chức đã áp dụng linh hoạt, giảm rào cản. Heading iv nói về triển khai cách tiếp cận mới."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para11",
+          "start": 0,
+          "end": 419,
+          "quote": "For example, Oticon, a large Danish manufacturer of hearing aids, used what it called a ‘spaghetti’ structure in order to reduce the organisation’s rigid hierarchies. This involved scrapping formal job titles and giving staff huge amounts of ownership over their own time and projects. This approach proved to be highly successful initially, with clear improvements in worker productivity in all facets of the business.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para12",
+          "start": 0,
+          "end": 482,
+          "quote": "In similar fashion, the former chairman of General Electric embraced disorganisation, putting forward the idea of the ‘boundaryless’ organisation. Again, it involves breaking down the barriers between different parts of a company and encouraging virtual collaboration and flexible working. Google and a number of other tech companies have embraced (at least in part) these kinds of flexible structures, facilitated by technology and strong company values which glue people together.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam14-t2-p3-g1",
+      "explanation": "Phần H cảnh báo hỗn loạn cũng có lợi ích giảm dần và gây hại khi quá mức, giống trật tự. Không cách nào bảo đảm cải thiện mãi: viii.",
+      "optionExplanations": {
+        "i": "Phương án i — Complaints about the impact of a certain approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần H cảnh báo hỗn loạn cũng có lợi ích giảm dần và gây hại khi quá mức, giống trật tự. Không cách nào bảo đảm cải thiện mãi: viii.",
+        "ii": "Phương án ii — Fundamental beliefs that are in fact incorrect không diễn đạt đúng thông tin cần ghép ở câu này. Phần H cảnh báo hỗn loạn cũng có lợi ích giảm dần và gây hại khi quá mức, giống trật tự. Không cách nào bảo đảm cải thiện mãi: viii.",
+        "iii": "Phương án iii — Early recommendations concerning business activities không diễn đạt đúng thông tin cần ghép ở câu này. Phần H cảnh báo hỗn loạn cũng có lợi ích giảm dần và gây hại khi quá mức, giống trật tự. Không cách nào bảo đảm cải thiện mãi: viii.",
+        "iv": "Phương án iv — Organisations that put a new approach into practice không diễn đạt đúng thông tin cần ghép ở câu này. Phần H cảnh báo hỗn loạn cũng có lợi ích giảm dần và gây hại khi quá mức, giống trật tự. Không cách nào bảo đảm cải thiện mãi: viii.",
+        "v": "Phương án v — Companies that have suffered from changing their approach không diễn đạt đúng thông tin cần ghép ở câu này. Phần H cảnh báo hỗn loạn cũng có lợi ích giảm dần và gây hại khi quá mức, giống trật tự. Không cách nào bảo đảm cải thiện mãi: viii.",
+        "vi": "Phương án vi — What people are increasingly expected to do không diễn đạt đúng thông tin cần ghép ở câu này. Phần H cảnh báo hỗn loạn cũng có lợi ích giảm dần và gây hại khi quá mức, giống trật tự. Không cách nào bảo đảm cải thiện mãi: viii.",
+        "vii": "Phương án vii — How to achieve outcomes that are currently impossible không diễn đạt đúng thông tin cần ghép ở câu này. Phần H cảnh báo hỗn loạn cũng có lợi ích giảm dần và gây hại khi quá mức, giống trật tự. Không cách nào bảo đảm cải thiện mãi: viii.",
+        "viii": "Phần H cảnh báo hỗn loạn cũng có lợi ích giảm dần và gây hại khi quá mức, giống trật tự. Không cách nào bảo đảm cải thiện mãi: viii.",
+        "ix": "Phương án ix — Evidence that a certain approach can have more disadvantages than advantages không diễn đạt đúng thông tin cần ghép ở câu này. Phần H cảnh báo hỗn loạn cũng có lợi ích giảm dần và gây hại khi quá mức, giống trật tự. Không cách nào bảo đảm cải thiện mãi: viii."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para13",
+          "start": 0,
+          "end": 465,
+          "quote": "A word of warning to others thinking of jumping on this bandwagon: the evidence so far suggests disorder, much like order, also seems to have diminishing utility, and can also have detrimental effects on performance if overused. Like order, disorder should be embraced only so far as it is useful. But we should not fear it — nor venerate one over the other. This research also shows that we should continually question whether or not our existing assumptions work.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam14-t2-p3-g2",
+      "explanation": "Các khóa hướng dẫn tổ chức cuộc sống hứa tăng năng suất. Người dự cảm thấy chưa đủ productive; sau not ... enough cần tính từ này.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 127,
+          "end": 274,
+          "quote": "We are told that we ought to organise our company, our home life, our week, our day and even our sleep, all as a means to becoming more productive.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam14-t2-p3-g2",
+      "explanation": "Tổ chức chặt chẽ thu hút người tự xem là cầu toàn, muốn mọi thứ đúng. Danh từ chỉ nhóm này là perfectionists.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para3",
+          "start": 0,
+          "end": 178,
+          "quote": "This rhetoric has also crept into the thinking of business leaders and entrepreneurs, much to the delight of self-proclaimed perfectionists with the need to get everything right.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam14-t2-p3-g2",
+      "explanation": "Nhiều nhân viên không hài lòng với cấu trúc công việc và quản lý. Sau feel cần tính từ dissatisfied, giữ nghĩa phủ định.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para4",
+          "start": 120,
+          "end": 264,
+          "quote": "A large proportion of workers from all demographics claim to be dissatisfied with the way their work is structured and the way they are managed.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam14-t2-p3-g3",
+      "explanation": "Đoạn D nói người và doanh nghiệp bỏ tiền, thời gian tổ chức chỉ để tổ chức, không xét mục tiêu hay ích lợi. Nhận định đúng: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Đoạn D nói người và doanh nghiệp bỏ tiền, thời gian tổ chức chỉ để tổ chức, không xét mục tiêu hay ích lợi. Nhận định đúng: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Đoạn D nói người và doanh nghiệp bỏ tiền, thời gian tổ chức chỉ để tổ chức, không xét mục tiêu hay ích lợi. Nhận định đúng: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Đoạn D nói người và doanh nghiệp bỏ tiền, thời gian tổ chức chỉ để tổ chức, không xét mục tiêu hay ích lợi. Nhận định đúng: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para7",
+          "start": 421,
+          "end": 611,
+          "quote": "The result is that businesses and people spend time and money organising themselves for the sake of organising, rather than actually looking at the end goal and usefulness of such an effort.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam14-t2-p3-g3",
+      "explanation": "Đổi mới tốt nhất trong môi trường không phân cấp và cùng tham gia như nhóm hữu cơ. Vai trò tách biệt trong nhận định trái đề xuất ấy: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Đổi mới tốt nhất trong môi trường không phân cấp và cùng tham gia như nhóm hữu cơ. Vai trò tách biệt trong nhận định trái đề xuất ấy: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Đổi mới tốt nhất trong môi trường không phân cấp và cùng tham gia như nhóm hữu cơ. Vai trò tách biệt trong nhận định trái đề xuất ấy: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Đổi mới tốt nhất trong môi trường không phân cấp và cùng tham gia như nhóm hữu cơ. Vai trò tách biệt trong nhận định trái đề xuất ấy: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para9",
+          "start": 0,
+          "end": 187,
+          "quote": "In fact, research shows that, when innovating, the best approach is to create an environment devoid of structure and hierarchy and enable everyone involved to engage as one organic group.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam14-t2-p3-g3",
+      "explanation": "Bài kể GE rồi Google cùng áp dụng cấu trúc linh hoạt nhưng không nêu Google lấy cảm hứng từ thành công GE. Thứ tự kể không chứng minh quan hệ nguyên nhân.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài kể GE rồi Google cùng áp dụng cấu trúc linh hoạt nhưng không nêu Google lấy cảm hứng từ thành công GE. Thứ tự kể không chứng minh quan hệ nguyên nhân.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài kể GE rồi Google cùng áp dụng cấu trúc linh hoạt nhưng không nêu Google lấy cảm hứng từ thành công GE. Thứ tự kể không chứng minh quan hệ nguyên nhân.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài kể GE rồi Google cùng áp dụng cấu trúc linh hoạt nhưng không nêu Google lấy cảm hứng từ thành công GE. Thứ tự kể không chứng minh quan hệ nguyên nhân."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam14-test2-p3",
+          "paragraphId": "p3-para12",
+          "start": 290,
+          "end": 482,
+          "quote": "Google and a number of other tech companies have embraced (at least in part) these kinds of flexible structures, facilitated by technology and strong company values which glue people together.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Nguồn cảm hứng cụ thể khiến Google chọn mô hình linh hoạt."
+    }
+  }
+}

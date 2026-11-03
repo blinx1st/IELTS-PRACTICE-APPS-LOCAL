@@ -1,0 +1,839 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam15-test1",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "3c45c28d7f1dd74b9324f40933123a6df0f4013d630e1278b67545c25fe03292",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam15-t1-p1-g1",
+      "explanation": "Lá có dạng bầu dục, còn hoa hình chuông và quả hình lê. Chỗ hỏi hình lá cần oval.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para1",
+          "start": 270,
+          "end": 435,
+          "quote": "The tree is thickly branched with dense foliage of tough, dark green oval leaves, and produces small, yellow, bell-shaped flowers and pale yellow pear-shaped fruits.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam15-t1-p1-g1",
+      "explanation": "Lớp vỏ thịt bao quả tách đôi khi chín là husk, không phải aril vốn bọc hạt bên trong.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para1",
+          "start": 436,
+          "end": 474,
+          "quote": "The fruit is encased in a fleshy husk.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam15-t1-p1-g1",
+      "explanation": "Nutmeg làm từ hạt khô; mace làm từ màng aril. Bộ phận tạo nutmeg là seed.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para1",
+          "start": 711,
+          "end": 843,
+          "quote": "These are the sources of the two spices nutmeg and mace, the former being produced from the dried seed and the latter from the aril.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam15-t1-p1-g1",
+      "explanation": "Hai gia vị theo thứ tự nutmeg và mace: the latter chỉ mace, được tạo từ aril.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para1",
+          "start": 711,
+          "end": 843,
+          "quote": "These are the sources of the two spices nutmeg and mace, the former being produced from the dried seed and the latter from the aril.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam15-t1-p1-g2",
+      "explanation": "Thương nhân Arab giữ kín vị trí nguồn nhục đậu khấu với châu Âu. Nói phần lớn châu Âu biết nơi trồng trái thông tin giữ bí mật: FALSE.",
+      "optionExplanations": {
+        "FALSE": "Thương nhân Arab giữ kín vị trí nguồn nhục đậu khấu với châu Âu. Nói phần lớn châu Âu biết nơi trồng trái thông tin giữ bí mật: FALSE.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Thương nhân Arab giữ kín vị trí nguồn nhục đậu khấu với châu Âu. Nói phần lớn châu Âu biết nơi trồng trái thông tin giữ bí mật: FALSE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Thương nhân Arab giữ kín vị trí nguồn nhục đậu khấu với châu Âu. Nói phần lớn châu Âu biết nơi trồng trái thông tin giữ bí mật: FALSE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para2",
+          "start": 241,
+          "end": 398,
+          "quote": "They sold nutmeg for high prices to merchants based in Venice, but they never revealed the exact location of the source of this extremely valuable commodity.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam15-t1-p1-g2",
+      "explanation": "VOC được gọi là hoạt động thương mại giàu nhất năm 1617, không phải công ty lớn đầu tiên lịch sử.",
+      "optionExplanations": {
+        "NOT GIVEN": "VOC được gọi là hoạt động thương mại giàu nhất năm 1617, không phải công ty lớn đầu tiên lịch sử.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. VOC được gọi là hoạt động thương mại giàu nhất năm 1617, không phải công ty lớn đầu tiên lịch sử.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. VOC được gọi là hoạt động thương mại giàu nhất năm 1617, không phải công ty lớn đầu tiên lịch sử."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 110,
+          "end": 177,
+          "quote": "By 1617, the VOC was the richest commercial operation in the world.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Có công ty thương mại lớn nào xuất hiện trước VOC hay không."
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam15-t1-p1-g2",
+      "explanation": "Đổi Manhattan lấy Run giúp Hà Lan nắm nốt đảo còn lại và độc quyền toàn bộ nơi sản xuất. Sau hiệp ước Breda họ kiểm soát mọi đảo trồng: TRUE.",
+      "optionExplanations": {
+        "TRUE": "Đổi Manhattan lấy Run giúp Hà Lan nắm nốt đảo còn lại và độc quyền toàn bộ nơi sản xuất. Sau hiệp ước Breda họ kiểm soát mọi đảo trồng: TRUE.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Đổi Manhattan lấy Run giúp Hà Lan nắm nốt đảo còn lại và độc quyền toàn bộ nơi sản xuất. Sau hiệp ước Breda họ kiểm soát mọi đảo trồng: TRUE.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Đổi Manhattan lấy Run giúp Hà Lan nắm nốt đảo còn lại và độc quyền toàn bộ nơi sản xuất. Sau hiệp ước Breda họ kiểm soát mọi đảo trồng: TRUE."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para5",
+          "start": 1135,
+          "end": 1367,
+          "quote": "Intent on securing their hold over every nutmeg-producing island, the Dutch offered a trade: if the British would give them the island of Run, they would in turn give Britain a distant and much less valuable island in North America.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam15-t1-p1-g3",
+      "explanation": "Thời Trung cổ người Arab độc quyền nhập nhục đậu khấu vào châu Âu. Nhóm đưa gia vị tới là Arabs.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para2",
+          "start": 154,
+          "end": 240,
+          "quote": "Throughout this period, the Arabs were the exclusive importers of the spice to Europe.",
+          "kind": "support"
+        }
+      ]
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam15-t1-p1-g3",
+      "explanation": "Bác sĩ tin nhục đậu khấu chữa dịch hạch khiến ai cũng muốn mua. Tên bệnh cần điền là plague, không khẳng định đây thực sự là thuốc chữa.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para4",
+          "start": 282,
+          "end": 399,
+          "quote": "At the same time, thousands of people across Europe were dying of the plague, a highly contagious and deadly disease.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam15-t1-p1-g3",
+      "explanation": "Hà Lan phủ vôi lên hạt xuất khẩu để hạt không còn nảy mầm ở nơi khác. Chất ngăn trồng ngoài đảo là lime.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para5",
+          "start": 651,
+          "end": 808,
+          "quote": "In addition, all exported nutmeg was covered with lime to make sure there was no chancea fertile seed which could be grown elsewhere would leave the islands.",
+          "kind": "support"
+        }
+      ]
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam15-t1-p1-g3",
+      "explanation": "Run là đảo Anh nắm giữ mà Hà Lan đổi lấy để hoàn tất độc quyền. Không nhầm với Manhattan được trao ngược cho Anh.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para5",
+          "start": 1135,
+          "end": 1367,
+          "quote": "Intent on securing their hold over every nutmeg-producing island, the Dutch offered a trade: if the British would give them the island of Run, they would in turn give Britain a distant and much less valuable island in North America.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam15-t1-p1-g3",
+      "explanation": "Năm 1770 Poivre đưa lén cây tới Mauritius. Đây là điểm đến đầu tiên, không phải Grenada nơi cây được gửi tiếp về sau.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 0,
+          "end": 141,
+          "quote": "Then, in 1770, a Frenchman named Pierre Poivre successfully smuggled nutmeg plants to safety in Mauritius, an island off the coast of Africa.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam15-t1-p1-g3",
+      "explanation": "Phun trào gây sóng thần năm 1778 và chính sóng thần phá nửa vườn cây. Đề có a và một từ nên điền tsunami.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p1",
+          "paragraphId": "p1-para6",
+          "start": 250,
+          "end": 360,
+          "quote": "Next, in 1778, a volcanic eruption in the Banda region caused a tsunami that wiped out half the nutmeg groves.",
+          "kind": "support"
+        }
+      ]
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam15-t1-p2-g1",
+      "explanation": "Phần C cho biết xe trung bình đỗ hơn 90% thời gian tồn tại. Đây là thời lượng xe không được sử dụng.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết xe trung bình đỗ hơn 90% thời gian tồn tại. Đây là thời lượng xe không được sử dụng.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết xe trung bình đỗ hơn 90% thời gian tồn tại. Đây là thời lượng xe không được sử dụng.",
+        "C": "Phần C cho biết xe trung bình đỗ hơn 90% thời gian tồn tại. Đây là thời lượng xe không được sử dụng.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết xe trung bình đỗ hơn 90% thời gian tồn tại. Đây là thời lượng xe không được sử dụng.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết xe trung bình đỗ hơn 90% thời gian tồn tại. Đây là thời lượng xe không được sử dụng.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết xe trung bình đỗ hơn 90% thời gian tồn tại. Đây là thời lượng xe không được sử dụng.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần C cho biết xe trung bình đỗ hơn 90% thời gian tồn tại. Đây là thời lượng xe không được sử dụng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para5",
+          "start": 163,
+          "end": 238,
+          "quote": "At present, the average car spends more than 90 percent of its life parked.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam15-t1-p2-g1",
+      "explanation": "Phần B nêu an toàn, thời gian rảnh khi di chuyển và khả năng tự đi của người già/khuyết tật. Đó là nhiều lợi ích trực tiếp cho cá nhân.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu an toàn, thời gian rảnh khi di chuyển và khả năng tự đi của người già/khuyết tật. Đó là nhiều lợi ích trực tiếp cho cá nhân.",
+        "B": "Phần B nêu an toàn, thời gian rảnh khi di chuyển và khả năng tự đi của người già/khuyết tật. Đó là nhiều lợi ích trực tiếp cho cá nhân.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu an toàn, thời gian rảnh khi di chuyển và khả năng tự đi của người già/khuyết tật. Đó là nhiều lợi ích trực tiếp cho cá nhân.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu an toàn, thời gian rảnh khi di chuyển và khả năng tự đi của người già/khuyết tật. Đó là nhiều lợi ích trực tiếp cho cá nhân.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu an toàn, thời gian rảnh khi di chuyển và khả năng tự đi của người già/khuyết tật. Đó là nhiều lợi ích trực tiếp cho cá nhân.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu an toàn, thời gian rảnh khi di chuyển và khả năng tự đi của người già/khuyết tật. Đó là nhiều lợi ích trực tiếp cho cá nhân.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần B nêu an toàn, thời gian rảnh khi di chuyển và khả năng tự đi của người già/khuyết tật. Đó là nhiều lợi ích trực tiếp cho cá nhân."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 0,
+          "end": 368,
+          "quote": "There are many reasons why technology is advancing so fast. One frequently cited motive is safety; indeed, research at the UK's Transport Research Laboratory has demonstrated that more than 90 percent of road collisions involve human error as a contributory factor, and it is the primary cause in the vast majority. Automation may help to reduce the incidence of this.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para4",
+          "start": 0,
+          "end": 458,
+          "quote": "Another aim is to free the time people spend driving for other purposes. If the vehicle can do some or all of the driving, it may be possible to be productive, to socialise or simply to relax while automation systems have responsibility for safe control of the vehicle. If the vehicle can do the driving, those who are challenged by existing mobility models — such as older or disabled travellers — may be able to enjoy significantly greater travel autonomy.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam15-t1-p2-g1",
+      "explanation": "Phần E nói mua quyền dùng nhiều xe cho phép chọn loại phù hợp từng chuyến thay vì thỏa hiệp một xe cho mọi nhu cầu.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần E nói mua quyền dùng nhiều xe cho phép chọn loại phù hợp từng chuyến thay vì thỏa hiệp một xe cho mọi nhu cầu.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần E nói mua quyền dùng nhiều xe cho phép chọn loại phù hợp từng chuyến thay vì thỏa hiệp một xe cho mọi nhu cầu.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần E nói mua quyền dùng nhiều xe cho phép chọn loại phù hợp từng chuyến thay vì thỏa hiệp một xe cho mọi nhu cầu.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần E nói mua quyền dùng nhiều xe cho phép chọn loại phù hợp từng chuyến thay vì thỏa hiệp một xe cho mọi nhu cầu.",
+        "E": "Phần E nói mua quyền dùng nhiều xe cho phép chọn loại phù hợp từng chuyến thay vì thỏa hiệp một xe cho mọi nhu cầu.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần E nói mua quyền dùng nhiều xe cho phép chọn loại phù hợp từng chuyến thay vì thỏa hiệp một xe cho mọi nhu cầu.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần E nói mua quyền dùng nhiều xe cho phép chọn loại phù hợp từng chuyến thay vì thỏa hiệp một xe cho mọi nhu cầu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para9",
+          "start": 60,
+          "end": 373,
+          "quote": "If we move to a model where consumers are tending not to own a single vehicle but to purchase access to a range of vehicles through a mobility provider, drivers will have the freedom to select one that best suits their needs for a particular journey, rather than making a compromise across all their requirements.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam15-t1-p2-g1",
+      "explanation": "Phần G ước tính nghiên cứu chắc chắn, có mục tiêu có thể vượt các trở ngại trong mười năm. Đây là thời hạn giải quyết vấn đề.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần G ước tính nghiên cứu chắc chắn, có mục tiêu có thể vượt các trở ngại trong mười năm. Đây là thời hạn giải quyết vấn đề.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần G ước tính nghiên cứu chắc chắn, có mục tiêu có thể vượt các trở ngại trong mười năm. Đây là thời hạn giải quyết vấn đề.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần G ước tính nghiên cứu chắc chắn, có mục tiêu có thể vượt các trở ngại trong mười năm. Đây là thời hạn giải quyết vấn đề.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Phần G ước tính nghiên cứu chắc chắn, có mục tiêu có thể vượt các trở ngại trong mười năm. Đây là thời hạn giải quyết vấn đề.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần G ước tính nghiên cứu chắc chắn, có mục tiêu có thể vượt các trở ngại trong mười năm. Đây là thời hạn giải quyết vấn đề.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần G ước tính nghiên cứu chắc chắn, có mục tiêu có thể vượt các trở ngại trong mười năm. Đây là thời hạn giải quyết vấn đề.",
+        "G": "Phần G ước tính nghiên cứu chắc chắn, có mục tiêu có thể vượt các trở ngại trong mười năm. Đây là thời hạn giải quyết vấn đề."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para12",
+          "start": 0,
+          "end": 173,
+          "quote": "It’s clear that there are many challenges that need to be addressed but, through robust and targeted research, these can most probably be conquered within the next 10 years.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam15-t1-p2-g1",
+      "explanation": "Phần D giải thích xe dùng nhiều hơn phải thay sớm, nên sản lượng xe không nhất thiết giảm dù sở hữu ít đi.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Phần D giải thích xe dùng nhiều hơn phải thay sớm, nên sản lượng xe không nhất thiết giảm dù sở hữu ít đi.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Phần D giải thích xe dùng nhiều hơn phải thay sớm, nên sản lượng xe không nhất thiết giảm dù sở hữu ít đi.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Phần D giải thích xe dùng nhiều hơn phải thay sớm, nên sản lượng xe không nhất thiết giảm dù sở hữu ít đi.",
+        "D": "Phần D giải thích xe dùng nhiều hơn phải thay sớm, nên sản lượng xe không nhất thiết giảm dù sở hữu ít đi.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Phần D giải thích xe dùng nhiều hơn phải thay sớm, nên sản lượng xe không nhất thiết giảm dù sở hữu ít đi.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Phần D giải thích xe dùng nhiều hơn phải thay sớm, nên sản lượng xe không nhất thiết giảm dù sở hữu ít đi.",
+        "G": "Phương án G — G không diễn đạt đúng thông tin cần ghép ở câu này. Phần D giải thích xe dùng nhiều hơn phải thay sớm, nên sản lượng xe không nhất thiết giảm dù sở hữu ít đi."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para8",
+          "start": 317,
+          "end": 409,
+          "quote": "This faster rate of turnover may mean that vehicle production will not necessarily decrease.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam15-t1-p2-g2",
+      "explanation": "Hơn 90% va chạm có lỗi con người góp phần, thường là nguyên nhân chính. Điền đủ cụm human error, không chỉ human.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para3",
+          "start": 60,
+          "end": 315,
+          "quote": "One frequently cited motive is safety; indeed, research at the UK's Transport Research Laboratory has demonstrated that more than 90 percent of road collisions involve human error as a contributory factor, and it is the primary cause in the vast majority.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam15-t1-p2-g2",
+      "explanation": "Tự động hóa làm mô hình chia sẻ xe khả thi hơn, nhất là đô thị. Khóa chấp nhận car sharing và car-sharing.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para5",
+          "start": 239,
+          "end": 373,
+          "quote": "Automation means that initiatives for car-sharing become much more viable, particularly in urban areas with significant travel demand.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam15-t1-p2-g2",
+      "explanation": "43% là mức giảm sở hữu xe, không phải mức giảm quãng đường. Danh từ trước of cars cần ownership.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para8",
+          "start": 0,
+          "end": 220,
+          "quote": "Modelling work by the University of Michigan Transportation Research Institute suggests automated vehicles might reduce vehicle ownership by 43 percent, but that vehicles’ average annual mileage would double as a result.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam15-t1-p2-g2",
+      "explanation": "Quãng đường xe đi mỗi năm tăng gấp đôi do mỗi xe được dùng tích cực hơn. Đại lượng yearly cần điền là mileage.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para8",
+          "start": 0,
+          "end": 220,
+          "quote": "Modelling work by the University of Michigan Transportation Research Institute suggests automated vehicles might reduce vehicle ownership by 43 percent, but that vehicles’ average annual mileage would double as a result.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam15-t1-p2-g3",
+      "explanation": "Người ngồi xe có thể làm việc, giao tiếp hoặc nghỉ; người khó lái có thể đi độc lập. Cặp 23–24 chọn C/D.",
+      "optionExplanations": {
+        "A": "Tiết kiệm chi phí sản xuất không được chuyển thành khẳng định giảm tiền cho hành khách.",
+        "B": "Không nêu lợi ích tìm chỗ đỗ dễ hơn.",
+        "C": "Xe tự lái giải phóng thời gian để làm việc khác.",
+        "D": "Người già hoặc khuyết tật có thêm tự chủ đi lại.",
+        "E": "Không nêu giảm ô nhiễm như hệ quả được bảo đảm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para4",
+          "start": 0,
+          "end": 458,
+          "quote": "Another aim is to free the time people spend driving for other purposes. If the vehicle can do some or all of the driving, it may be possible to be productive, to socialise or simply to relax while automation systems have responsibility for safe control of the vehicle. If the vehicle can do the driving, those who are challenged by existing mobility models — such as older or disabled travellers — may be able to enjoy significantly greater travel autonomy.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam15-t1-p2-g3",
+      "explanation": "Hai lợi ích cá nhân nêu trực tiếp là làm việc khác trên xe và tăng độc lập cho người gặp khó khăn đi lại. Chọn D/C không xét thứ tự.",
+      "optionExplanations": {
+        "A": "Không có kết luận hành khách tiết kiệm đáng kể chi phí.",
+        "B": "Không bàn khả năng tìm chỗ đỗ.",
+        "C": "Có thể productive, socialise hoặc relax khi hệ thống lái.",
+        "D": "Greater travel autonomy là lợi ích cho người khó tự lái.",
+        "E": "Giảm khí thải không nằm trong các lợi ích tác giả nêu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para4",
+          "start": 0,
+          "end": 458,
+          "quote": "Another aim is to free the time people spend driving for other purposes. If the vehicle can do some or all of the driving, it may be possible to be productive, to socialise or simply to relax while automation systems have responsibility for safe control of the vehicle. If the vehicle can do the driving, those who are challenged by existing mobility models — such as older or disabled travellers — may be able to enjoy significantly greater travel autonomy.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam15-t1-p2-g4",
+      "explanation": "Đoạn F nêu cần xe hoạt động đáng tin ở vô số điều kiện và cần cộng đồng tin, chấp nhận xe tự lái. Cặp 25–26 là A/E.",
+      "optionExplanations": {
+        "A": "Trust and accept nêu trực tiếp thách thức niềm tin công chúng.",
+        "B": "Không nêu quản tốc độ chuyển đổi làm một trở ngại riêng.",
+        "C": "Không đề cập bồi thường tài xế mất nghề.",
+        "D": "Độ tin cậy trên đường không đồng nghĩa bài nêu phải xây hạ tầng mới.",
+        "E": "Infinite range of traffic, weather and road situations là yêu cầu thích ứng điều kiện."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para11",
+          "start": 0,
+          "end": 554,
+          "quote": "There are a number of hurdles to overcome in delivering automated vehicles to our roads. These include the technical difficulties in ensuring that the vehicle works reliably in the infinite range of traffic, weather and road situations it might encounter; the regulatory challenges in understanding how liability and enforcement might change when drivers are no longer essential for vehicle operation; and the societal changes that may be required for communities to trust and accept automated vehicles as being a valuable part of the mobility landscape.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam15-t1-p2-g4",
+      "explanation": "Cặp 25–26 cần cả khả năng thích ứng điều kiện lái khác nhau và lòng tin cộng đồng. A/E mỗi lựa chọn chỉ tính một lần.",
+      "optionExplanations": {
+        "A": "Cộng đồng phải coi xe tự lái là thành phần có giá trị và đáng tin.",
+        "B": "Không có bàn luận về nhịp độ thay xe truyền thống.",
+        "C": "Không đề xuất chế độ đền bù tài xế.",
+        "D": "Bài nêu thách thức công nghệ xe, không mô tả dự án nâng cấp đường.",
+        "E": "Xe phải xử lý đáng tin điều kiện thời tiết, giao thông và mặt đường khác nhau."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p2",
+          "paragraphId": "p2-para11",
+          "start": 0,
+          "end": 554,
+          "quote": "There are a number of hurdles to overcome in delivering automated vehicles to our roads. These include the technical difficulties in ensuring that the vehicle works reliably in the infinite range of traffic, weather and road situations it might encounter; the regulatory challenges in understanding how liability and enforcement might change when drivers are no longer essential for vehicle operation; and the societal changes that may be required for communities to trust and accept automated vehicles as being a valuable part of the mobility landscape.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam15-t1-p3-g1",
+      "explanation": "Ví dụ người đi tàu điện New York đặt cạnh tổ tiên và dân du mục để cho thấy khám phá là bản tính chung của con người: A.",
+      "optionExplanations": {
+        "A": "Mở đoạn We are all explorers và bản năng khám phá nối các ví dụ.",
+        "B": "Không có thống kê đa số nhiệt tình thích khám phá.",
+        "C": "Ví dụ không nhấn kết quả bất ngờ.",
+        "D": "Không mô tả sự e ngại của khách New York."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para1",
+          "start": 0,
+          "end": 653,
+          "quote": "We are all explorers. Our desire to discover, and then share that new-found knowledge, is part of what makes us human — indeed, this has played an important part in our success as a species. Long before the first caveman slumped down beside the fire and grunted news that there were plenty of wildebeest over yonder, our ancestors had learnt the value of sending out scouts to investigate the unknown. This questing nature of ours undoubtedly helped our species spread around the globe, just as it nowadays no doubt helps the last nomadic Penan maintain their existence in the depleted forests of Borneo, and a visitor negotiate the subways of New York.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam15-t1-p3-g1",
+      "explanation": "Dù một số người thích mạo hiểm hơn, tác giả khẳng định ai cũng có bản năng tìm hiểu. Người thám hiểm hành động theo thôi thúc chung: C.",
+      "optionExplanations": {
+        "A": "Không đánh giá hai mặt lợi/hại của phát hiện ở đoạn này.",
+        "B": "Không xếp việc dạy người khác là giá trị chính.",
+        "C": "All have this enquiring instinct khẳng định động lực phổ biến.",
+        "D": "Ví dụ ngành nghề cho thấy khám phá ở nhiều nghề, không thống kê sở thích chọn nghề."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para2",
+          "start": 297,
+          "end": 535,
+          "quote": "That, however, doesn’t take away from the fact that we all have this enquiring instinct, even today; and that in all sorts of professions — whether artist, marine biologist or astronomer — borders of the unknown are being tested each day.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam15-t1-p3-g1",
+      "explanation": "Hardy dùng phong cảnh hư cấu để khám phá ham muốn và nỗi sợ của nhân vật. Đây là tìm hiểu trạng thái cảm xúc, không phải chuyến đi thực: C.",
+      "optionExplanations": {
+        "A": "Egdon Heath hư cấu không phải tường thuật hành trình của Hardy.",
+        "B": "Tác giả xem đây thực sự là khám phá, không chê Hardy hiểu sai.",
+        "C": "Desires and fears chỉ đời sống cảm xúc nhân vật.",
+        "D": "Sự cô lập không phải mục tiêu được giải thích của ví dụ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para3",
+          "start": 0,
+          "end": 165,
+          "quote": "Thomas Hardy set some of his novels in Egdon Heath, a fictional area of uncultivated land, and used the landscape to suggest the desires and fears of his characters.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam15-t1-p3-g1",
+      "explanation": "Tác giả phản bác ý khám phá đã đạt đỉnh quá khứ bằng số loài, đáy biển và não còn chưa hiểu. Vẫn cần khám phá rất nhiều: D.",
+      "optionExplanations": {
+        "A": "Không chứng minh lượng thông tin hữu ích giảm; đoạn nêu còn nhiều điều chưa biết.",
+        "B": "Không so số người quan tâm hiện nay với thế kỷ 19.",
+        "C": "Không nói công nghệ làm khám phá bớt thú vị.",
+        "D": "Các lĩnh vực ít được biết bác bỏ quan niệm khám phá đã hết cần thiết."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para4",
+          "start": 0,
+          "end": 779,
+          "quote": "In this book about the exploration of the earth’s surface, I have confined myself to those whose travels were real and who also aimed at more than personal discovery. But that still left me with another problem: the word ‘explorer’ has become associated with a past era. We think back to a golden age, as ifexploration peaked somehow in the 19th century — as if the process of discovery is now on the decline, though the truth is that we have named only one and a half million of this planet’s species, and there may be more than 10 million — and that’s not including bacteria. We have studied only 5 per cent of the species we know. We have scarcely mapped the ocean floors, and know even less about ourselves; we fully understand the workings of only 10 per cent of our brains.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam15-t1-p3-g1",
+      "explanation": "Mỗi người định nghĩa khám phá theo lĩnh vực của mình: sử gia nhìn quá khứ, nhà khoa học nhìn hiện tại. A bao quát sự lệ thuộc vào quan tâm nghề nghiệp.",
+      "optionExplanations": {
+        "A": "Định nghĩa phản ánh field of endeavour của mỗi người.",
+        "B": "Đoạn không xếp ai hiểu nhầm bản chất; nó mô tả các tiêu chí khác nhau.",
+        "C": "So sánh người khác nghề, không trình bày thay đổi định nghĩa chung qua thời gian.",
+        "D": "Không coi định nghĩa sử gia hay khoa học có giá trị hơn công chúng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para6",
+          "start": 0,
+          "end": 100,
+          "quote": "Each definition is slightly different — and tends to reflect the field of endeavour of each pioneer.",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam15-t1-p3-g1",
+      "explanation": "Tác giả quan tâm cách diễn giải mới đem hiểu biết mới về cả tuyến đường quen thuộc. Đó là khả năng con người soi sáng lại địa điểm: B.",
+      "optionExplanations": {
+        "A": "Không phân tích lựa chọn địa điểm phản ánh tính cách.",
+        "B": "Fresh interpretation và well-travelled route khớp góc nhìn mới về nơi quen.",
+        "C": "Không viết lịch sử biến đổi thể loại du ký.",
+        "D": "Trọng tâm là ý tưởng chuyển tới độc giả, không phải cảm xúc riêng của nhà văn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 795,
+          "end": 1006,
+          "quote": "However, this is to disregard the role the human mind has in conveying remote places; and this is what interests me: how a fresh interpretation, even of a well-travelled route, can give its readers new insights.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam15-t1-p3-g2",
+      "explanation": "Thesiger nói dùng lạc đà khi đã có xe hơi sẽ chỉ là màn biểu diễn. Ông trực tiếp bàn ý nghĩa phương tiện đi lại: E.",
+      "optionExplanations": {
+        "A": "Phương án A — Peter Fleming không diễn đạt đúng thông tin cần ghép ở câu này. Thesiger nói dùng lạc đà khi đã có xe hơi sẽ chỉ là màn biểu diễn. Ông trực tiếp bàn ý nghĩa phương tiện đi lại: E.",
+        "B": "Phương án B — Ran Fiennes không diễn đạt đúng thông tin cần ghép ở câu này. Thesiger nói dùng lạc đà khi đã có xe hơi sẽ chỉ là màn biểu diễn. Ông trực tiếp bàn ý nghĩa phương tiện đi lại: E.",
+        "C": "Phương án C — Chris Bonington không diễn đạt đúng thông tin cần ghép ở câu này. Thesiger nói dùng lạc đà khi đã có xe hơi sẽ chỉ là màn biểu diễn. Ông trực tiếp bàn ý nghĩa phương tiện đi lại: E.",
+        "D": "Phương án D — Robin Hanbury-Tenison không diễn đạt đúng thông tin cần ghép ở câu này. Thesiger nói dùng lạc đà khi đã có xe hơi sẽ chỉ là màn biểu diễn. Ông trực tiếp bàn ý nghĩa phương tiện đi lại: E.",
+        "E": "Thesiger nói dùng lạc đà khi đã có xe hơi sẽ chỉ là màn biểu diễn. Ông trực tiếp bàn ý nghĩa phương tiện đi lại: E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 57,
+          "end": 960,
+          "quote": "Ran Fiennes, dubbed the ‘greatest living explorer’, said, ‘An explorer is someone who has done something that no human has done before ~ and also done something scientifically useful.’ Chris Bonington, a leading mountaineer, felt exploration was to be found in the act of physically touching the unknown: ‘You have to have gone somewhere new.’ Then Robin Hanbury-Tenison, a campaigner on behalf of remote so-called ‘tribal’ peoples, said, ‘A traveller simply records information about some far-off world, and reports back; but an explorer changes the world.’ Wilfred Thesiger, who crossed Arabia’s Empty Quarter in 1946, and belongs to an era of unmechanised travel now lost to the rest of us, told me, ‘If I’d gone across by camel when I could have gone by car, it would have been a stunt.’ To him, exploration meant bringing back information from a remote place regardless of any great self-discovery.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam15-t1-p3-g2",
+      "explanation": "Fleming mô tả người đi trở về gặp lại bản thân có vị trí trong tâm trí người thân. Đó là cảm giác hồi hương sau hành trình: A.",
+      "optionExplanations": {
+        "A": "Fleming mô tả người đi trở về gặp lại bản thân có vị trí trong tâm trí người thân. Đó là cảm giác hồi hương sau hành trình: A.",
+        "B": "Phương án B — Ran Fiennes không diễn đạt đúng thông tin cần ghép ở câu này. Fleming mô tả người đi trở về gặp lại bản thân có vị trí trong tâm trí người thân. Đó là cảm giác hồi hương sau hành trình: A.",
+        "C": "Phương án C — Chris Bonington không diễn đạt đúng thông tin cần ghép ở câu này. Fleming mô tả người đi trở về gặp lại bản thân có vị trí trong tâm trí người thân. Đó là cảm giác hồi hương sau hành trình: A.",
+        "D": "Phương án D — Robin Hanbury-Tenison không diễn đạt đúng thông tin cần ghép ở câu này. Fleming mô tả người đi trở về gặp lại bản thân có vị trí trong tâm trí người thân. Đó là cảm giác hồi hương sau hành trình: A.",
+        "E": "Phương án E — Wilfred Thesiger không diễn đạt đúng thông tin cần ghép ở câu này. Fleming mô tả người đi trở về gặp lại bản thân có vị trí trong tâm trí người thân. Đó là cảm giác hồi hương sau hành trình: A."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para3",
+          "start": 335,
+          "end": 759,
+          "quote": "Explorer and travel writer Peter Fleming talks of the moment when the explorer returns to the existence he has left behind with his loved ones, The traveller ‘who has for weeks or months seen himself only as a puny and irrelevant alien crawling laboriously over a country in which he has no roots and no background, suddenly encounters his other self, a relatively solid figure, with a place in the minds of certain people’.",
+          "kind": "support"
+        }
+      ]
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam15-t1-p3-g2",
+      "explanation": "Hanbury-Tenison được giới thiệu là người vận động vì các cộng đồng bộ lạc xa xôi. Làm việc vì lợi ích nhóm cụ thể thuộc D.",
+      "optionExplanations": {
+        "A": "Phương án A — Peter Fleming không diễn đạt đúng thông tin cần ghép ở câu này. Hanbury-Tenison được giới thiệu là người vận động vì các cộng đồng bộ lạc xa xôi. Làm việc vì lợi ích nhóm cụ thể thuộc D.",
+        "B": "Phương án B — Ran Fiennes không diễn đạt đúng thông tin cần ghép ở câu này. Hanbury-Tenison được giới thiệu là người vận động vì các cộng đồng bộ lạc xa xôi. Làm việc vì lợi ích nhóm cụ thể thuộc D.",
+        "C": "Phương án C — Chris Bonington không diễn đạt đúng thông tin cần ghép ở câu này. Hanbury-Tenison được giới thiệu là người vận động vì các cộng đồng bộ lạc xa xôi. Làm việc vì lợi ích nhóm cụ thể thuộc D.",
+        "D": "Hanbury-Tenison được giới thiệu là người vận động vì các cộng đồng bộ lạc xa xôi. Làm việc vì lợi ích nhóm cụ thể thuộc D.",
+        "E": "Phương án E — Wilfred Thesiger không diễn đạt đúng thông tin cần ghép ở câu này. Hanbury-Tenison được giới thiệu là người vận động vì các cộng đồng bộ lạc xa xôi. Làm việc vì lợi ích nhóm cụ thể thuộc D."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 57,
+          "end": 960,
+          "quote": "Ran Fiennes, dubbed the ‘greatest living explorer’, said, ‘An explorer is someone who has done something that no human has done before ~ and also done something scientifically useful.’ Chris Bonington, a leading mountaineer, felt exploration was to be found in the act of physically touching the unknown: ‘You have to have gone somewhere new.’ Then Robin Hanbury-Tenison, a campaigner on behalf of remote so-called ‘tribal’ peoples, said, ‘A traveller simply records information about some far-off world, and reports back; but an explorer changes the world.’ Wilfred Thesiger, who crossed Arabia’s Empty Quarter in 1946, and belongs to an era of unmechanised travel now lost to the rest of us, told me, ‘If I’d gone across by camel when I could have gone by car, it would have been a stunt.’ To him, exploration meant bringing back information from a remote place regardless of any great self-discovery.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam15-t1-p3-g2",
+      "explanation": "Với Thesiger, khám phá là đem thông tin nơi xa về, không cần khám phá sâu bản thân. Quan điểm không coi tự hiểu mình là thiết yếu thuộc E.",
+      "optionExplanations": {
+        "A": "Phương án A — Peter Fleming không diễn đạt đúng thông tin cần ghép ở câu này. Với Thesiger, khám phá là đem thông tin nơi xa về, không cần khám phá sâu bản thân. Quan điểm không coi tự hiểu mình là thiết yếu thuộc E.",
+        "B": "Phương án B — Ran Fiennes không diễn đạt đúng thông tin cần ghép ở câu này. Với Thesiger, khám phá là đem thông tin nơi xa về, không cần khám phá sâu bản thân. Quan điểm không coi tự hiểu mình là thiết yếu thuộc E.",
+        "C": "Phương án C — Chris Bonington không diễn đạt đúng thông tin cần ghép ở câu này. Với Thesiger, khám phá là đem thông tin nơi xa về, không cần khám phá sâu bản thân. Quan điểm không coi tự hiểu mình là thiết yếu thuộc E.",
+        "D": "Phương án D — Robin Hanbury-Tenison không diễn đạt đúng thông tin cần ghép ở câu này. Với Thesiger, khám phá là đem thông tin nơi xa về, không cần khám phá sâu bản thân. Quan điểm không coi tự hiểu mình là thiết yếu thuộc E.",
+        "E": "Với Thesiger, khám phá là đem thông tin nơi xa về, không cần khám phá sâu bản thân. Quan điểm không coi tự hiểu mình là thiết yếu thuộc E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 57,
+          "end": 960,
+          "quote": "Ran Fiennes, dubbed the ‘greatest living explorer’, said, ‘An explorer is someone who has done something that no human has done before ~ and also done something scientifically useful.’ Chris Bonington, a leading mountaineer, felt exploration was to be found in the act of physically touching the unknown: ‘You have to have gone somewhere new.’ Then Robin Hanbury-Tenison, a campaigner on behalf of remote so-called ‘tribal’ peoples, said, ‘A traveller simply records information about some far-off world, and reports back; but an explorer changes the world.’ Wilfred Thesiger, who crossed Arabia’s Empty Quarter in 1946, and belongs to an era of unmechanised travel now lost to the rest of us, told me, ‘If I’d gone across by camel when I could have gone by car, it would have been a stunt.’ To him, exploration meant bringing back information from a remote place regardless of any great self-discovery.",
+          "kind": "support"
+        }
+      ]
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam15-t1-p3-g2",
+      "explanation": "Fiennes yêu cầu việc chưa ai làm và có ích khoa học. Hai tiêu chí độc đáo và giá trị cho người khác thuộc B.",
+      "optionExplanations": {
+        "A": "Phương án A — Peter Fleming không diễn đạt đúng thông tin cần ghép ở câu này. Fiennes yêu cầu việc chưa ai làm và có ích khoa học. Hai tiêu chí độc đáo và giá trị cho người khác thuộc B.",
+        "B": "Fiennes yêu cầu việc chưa ai làm và có ích khoa học. Hai tiêu chí độc đáo và giá trị cho người khác thuộc B.",
+        "C": "Phương án C — Chris Bonington không diễn đạt đúng thông tin cần ghép ở câu này. Fiennes yêu cầu việc chưa ai làm và có ích khoa học. Hai tiêu chí độc đáo và giá trị cho người khác thuộc B.",
+        "D": "Phương án D — Robin Hanbury-Tenison không diễn đạt đúng thông tin cần ghép ở câu này. Fiennes yêu cầu việc chưa ai làm và có ích khoa học. Hai tiêu chí độc đáo và giá trị cho người khác thuộc B.",
+        "E": "Phương án E — Wilfred Thesiger không diễn đạt đúng thông tin cần ghép ở câu này. Fiennes yêu cầu việc chưa ai làm và có ích khoa học. Hai tiêu chí độc đáo và giá trị cho người khác thuộc B."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para5",
+          "start": 57,
+          "end": 960,
+          "quote": "Ran Fiennes, dubbed the ‘greatest living explorer’, said, ‘An explorer is someone who has done something that no human has done before ~ and also done something scientifically useful.’ Chris Bonington, a leading mountaineer, felt exploration was to be found in the act of physically touching the unknown: ‘You have to have gone somewhere new.’ Then Robin Hanbury-Tenison, a campaigner on behalf of remote so-called ‘tribal’ peoples, said, ‘A traveller simply records information about some far-off world, and reports back; but an explorer changes the world.’ Wilfred Thesiger, who crossed Arabia’s Empty Quarter in 1946, and belongs to an era of unmechanised travel now lost to the rest of us, told me, ‘If I’d gone across by camel when I could have gone by car, it would have been a stunt.’ To him, exploration meant bringing back information from a remote place regardless of any great self-discovery.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam15-t1-p3-g3",
+      "explanation": "Tác giả từng tham gia nhiều cuộc thám hiểm, mỗi cuộc riêng biệt. Khóa chấp nhận expeditions hoặc unique expeditions.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 87,
+          "end": 146,
+          "quote": "I’ve done a great many expeditions and each one was unique.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam15-t1-p3-g3",
+      "explanation": "Ông sống cùng cộng đồng biệt lập, kể cả hai bộ lạc chưa tiếp xúc. Điền uncontacted hoặc isolated theo biến thể khóa; không viết cả hai.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 147,
+          "end": 258,
+          "quote": "I’ve lived for months alone with isolated groups of people all around the world, even two ‘uncontacted tribes’.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam15-t1-p3-g3",
+      "explanation": "Bề mặt đất liền đã được biết hình dạng nên khám phá giờ tập trung chi tiết như thói quen vi sinh vật. Khóa chấp nhận surface hoặc land surface.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam15-test1-p3",
+          "paragraphId": "p3-para7",
+          "start": 558,
+          "end": 719,
+          "quote": "We know how the land surface of our planet lies; exploration of it is now down to the details — the habits of microbes, say, or the grazing behaviour of buffalo.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

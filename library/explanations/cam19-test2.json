@@ -1,0 +1,929 @@
+{
+  "schemaVersion": 1,
+  "testId": "cam19-test2",
+  "version": "2026-11-04.1",
+  "sourceFingerprint": "142d1b05f3d6d50f783caa641c4e596e39d753ab3d91dfb7cdb5cc667e205137",
+  "verification": {
+    "status": "verified",
+    "method": "editorial-rationale-and-evidence",
+    "note": "Lời giải do ứng dụng biên soạn từ bài đọc và khóa đáp án; không phải lời giải chính thức của Cambridge.",
+    "sourceConflicts": []
+  },
+  "entries": {
+    "1": {
+      "number": 1,
+      "groupId": "cam19-t2-p1-g1",
+      "explanation": "Động cơ Watt–Boulton được dẫn động bởi hành trình tới và lui của piston, nối với cơ cấu bánh răng tạo chuyển động quay. Bộ phận chuyển động cần điền là piston.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para2",
+          "start": 424,
+          "end": 648,
+          "quote": "Watt later worked with the English manufacturer Matthew Boulton to invent a new steam engine driven by both the forward and backward strokes of the piston, while the gear mechanism it was connected to produced rotary motion.",
+          "kind": "support"
+        }
+      ]
+    },
+    "2": {
+      "number": 2,
+      "groupId": "cam19-t2-p1-g1",
+      "explanation": "Than là nhiên liệu tương đối rẻ dùng cho nhà máy và phương tiện chạy hơi nước nên nhu cầu tăng nhanh. Đề hỏi nguồn cung cần tăng, chọn coal.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para3",
+          "start": 0,
+          "end": 233,
+          "quote": "The demand for coal, which was a relatively cheap energy source, grew rapidly during the Industrial Revolution, as it was needed to run not only the factories used to produce manufactured goods, but also steam-powered transportation.",
+          "kind": "support"
+        }
+      ]
+    },
+    "3": {
+      "number": 3,
+      "groupId": "cam19-t2-p1-g1",
+      "explanation": "Trước công nghiệp hóa, người kéo sợi và dệt làm ở xưởng nhỏ hoặc tại nhà. Đề đã có home, nên địa điểm còn lại là workshops ở số nhiều.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para4",
+          "start": 0,
+          "end": 281,
+          "quote": "Britain had produced textiles like wool, linen and cotton, for hundreds of years, but prior to the Industrial Revolution, the British textile business was a true ‘cottage industry’, with the work performed in small workshops or even homes by individual spinners, weavers and dyers.",
+          "kind": "support"
+        }
+      ]
+    },
+    "4": {
+      "number": 4,
+      "groupId": "cam19-t2-p1-g1",
+      "explanation": "Máy kéo sợi và máy dệt giúp sản xuất vải với ít nhân công hơn. Chỗ trống sau 'not as much' cần danh từ không đếm được labour; labor là cách viết Mỹ được chấp nhận.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para4",
+          "start": 425,
+          "end": 651,
+          "quote": "With these machines, relatively little labour was required to produce cloth, and the new, mechanised textile factories that opened around the country were quickly able to meet customer demand for cloth both at home and abroad.",
+          "kind": "support"
+        }
+      ]
+    },
+    "5": {
+      "number": 5,
+      "groupId": "cam19-t2-p1-g1",
+      "explanation": "Luyện quặng bằng coke rẻ hơn và tạo kim loại chất lượng cao hơn. Cụm 'better ...' diễn đạt lại 'higher quality', nên điền quality.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para6",
+          "start": 226,
+          "end": 468,
+          "quote": "This method was cheaper and produced metals that were of a higher quality, enabling Britain's iron and steel production to expand in response to demand created by the Napoleonic Wars (1803-15) and the expansion of the railways from the 1830s.",
+          "kind": "support"
+        }
+      ]
+    },
+    "6": {
+      "number": 6,
+      "groupId": "cam19-t2-p1-g1",
+      "explanation": "Nhu cầu sắt thép tăng cùng chiến tranh và việc mở rộng đường sắt từ thập niên 1830. Đề hỏi sự tăng trưởng của ngành nào, đáp án railway hoặc railways.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para6",
+          "start": 226,
+          "end": 468,
+          "quote": "This method was cheaper and produced metals that were of a higher quality, enabling Britain's iron and steel production to expand in response to demand created by the Napoleonic Wars (1803-15) and the expansion of the railways from the 1830s.",
+          "kind": "support"
+        }
+      ]
+    },
+    "7": {
+      "number": 7,
+      "groupId": "cam19-t2-p1-g1",
+      "explanation": "Đô thị đông đúc gặp ô nhiễm và vệ sinh không đủ. Sau 'lacked sufficient' cần sanitation, tương ứng inadequate sanitation, không phải tên một loại máy.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para8",
+          "start": 332,
+          "end": 460,
+          "quote": "This rapid urbanisation brought significant challenges, as overcrowded cities suffered from pollution and inadequate sanitation.",
+          "kind": "support"
+        }
+      ]
+    },
+    "8": {
+      "number": 8,
+      "groupId": "cam19-t2-p1-g2",
+      "explanation": "Bài nói tàu hơi nước chở hàng dọc kênh đào, nhưng không nêu mạng lưới kênh mở rộng nhanh hay nguyên nhân mở rộng.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài nói tàu hơi nước chở hàng dọc kênh đào, nhưng không nêu mạng lưới kênh mở rộng nhanh hay nguyên nhân mở rộng.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài nói tàu hơi nước chở hàng dọc kênh đào, nhưng không nêu mạng lưới kênh mở rộng nhanh hay nguyên nhân mở rộng.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài nói tàu hơi nước chở hàng dọc kênh đào, nhưng không nêu mạng lưới kênh mở rộng nhanh hay nguyên nhân mở rộng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para3",
+          "start": 444,
+          "end": 573,
+          "quote": "In addition, steam-powered boats and ships were widely used to carry goods along Britain's canals as well as across the Atlantic.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Tốc độ tăng trưởng của mạng lưới kênh đào và mục đích của sự tăng trưởng đó."
+    },
+    "9": {
+      "number": 9,
+      "groupId": "cam19-t2-p1-g2",
+      "explanation": "Kỹ thuật dùng coke được nói rõ là rẻ hơn phương pháp cũ. Khẳng định chi phí tăng lên đi ngược thông tin này.",
+      "optionExplanations": {
+        "FALSE": "Kỹ thuật dùng coke được nói rõ là rẻ hơn phương pháp cũ. Khẳng định chi phí tăng lên đi ngược thông tin này.",
+        "TRUE": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Kỹ thuật dùng coke được nói rõ là rẻ hơn phương pháp cũ. Khẳng định chi phí tăng lên đi ngược thông tin này.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Kỹ thuật dùng coke được nói rõ là rẻ hơn phương pháp cũ. Khẳng định chi phí tăng lên đi ngược thông tin này."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para6",
+          "start": 226,
+          "end": 468,
+          "quote": "This method was cheaper and produced metals that were of a higher quality, enabling Britain's iron and steel production to expand in response to demand created by the Napoleonic Wars (1803-15) and the expansion of the railways from the 1830s.",
+          "kind": "support"
+        }
+      ]
+    },
+    "10": {
+      "number": 10,
+      "groupId": "cam19-t2-p1-g2",
+      "explanation": "Bài cho biết Morse phát triển phiên bản riêng ở Mỹ và hệ Cooke–Wheatstone dùng cho tín hiệu đường sắt. Không có so sánh độ tin cậy giữa hai hệ thống.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài cho biết Morse phát triển phiên bản riêng ở Mỹ và hệ Cooke–Wheatstone dùng cho tín hiệu đường sắt. Không có so sánh độ tin cậy giữa hai hệ thống.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Bài cho biết Morse phát triển phiên bản riêng ở Mỹ và hệ Cooke–Wheatstone dùng cho tín hiệu đường sắt. Không có so sánh độ tin cậy giữa hai hệ thống.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Bài cho biết Morse phát triển phiên bản riêng ở Mỹ và hệ Cooke–Wheatstone dùng cho tín hiệu đường sắt. Không có so sánh độ tin cậy giữa hai hệ thống."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para7",
+          "start": 290,
+          "end": 397,
+          "quote": "In the 1830s and 1840s, Samuel Morse and other inventors worked on their own versions in the United States.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Hệ của Morse có đáng tin cậy hơn hệ Cooke–Wheatstone hay không."
+    },
+    "11": {
+      "number": 11,
+      "groupId": "cam19-t2-p1-g2",
+      "explanation": "Mức sống tầng lớp trung và thượng lưu được cải thiện, trong khi nhiều người nghèo vẫn chật vật với lương thấp và điều kiện nguy hiểm. Lợi ích kinh tế không trải đều mọi tầng lớp.",
+      "optionExplanations": {
+        "TRUE": "Mức sống tầng lớp trung và thượng lưu được cải thiện, trong khi nhiều người nghèo vẫn chật vật với lương thấp và điều kiện nguy hiểm. Lợi ích kinh tế không trải đều mọi tầng lớp.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Mức sống tầng lớp trung và thượng lưu được cải thiện, trong khi nhiều người nghèo vẫn chật vật với lương thấp và điều kiện nguy hiểm. Lợi ích kinh tế không trải đều mọi tầng lớp.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Mức sống tầng lớp trung và thượng lưu được cải thiện, trong khi nhiều người nghèo vẫn chật vật với lương thấp và điều kiện nguy hiểm. Lợi ích kinh tế không trải đều mọi tầng lớp."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para9",
+          "start": 0,
+          "end": 184,
+          "quote": "Although industrialisation increased the country’s economic output overall and improved the standard of living for the middle and upper classes, many poor people continued to struggle.",
+          "kind": "support"
+        }
+      ]
+    },
+    "12": {
+      "number": 12,
+      "groupId": "cam19-t2-p1-g2",
+      "explanation": "Những thợ dệt đã học nghề nhiều năm lo người vận hành máy ít kỹ năng sẽ lấy mất sinh kế. Đây chính là nỗi lo mất việc do máy mới.",
+      "optionExplanations": {
+        "TRUE": "Những thợ dệt đã học nghề nhiều năm lo người vận hành máy ít kỹ năng sẽ lấy mất sinh kế. Đây chính là nỗi lo mất việc do máy mới.",
+        "FALSE": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Những thợ dệt đã học nghề nhiều năm lo người vận hành máy ít kỹ năng sẽ lấy mất sinh kế. Đây chính là nỗi lo mất việc do máy mới.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Những thợ dệt đã học nghề nhiều năm lo người vận hành máy ít kỹ năng sẽ lấy mất sinh kế. Đây chính là nỗi lo mất việc do máy mới."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para9",
+          "start": 541,
+          "end": 671,
+          "quote": "Many had spent years learning their craft, and they feared that unskilled machine operators were robbing them of their livelihood.",
+          "kind": "support"
+        }
+      ]
+    },
+    "13": {
+      "number": 13,
+      "groupId": "cam19-t2-p1-g2",
+      "explanation": "Đoạn cuối kể việc bị bắn, bắt, treo cổ hoặc đày đi sau vụ tấn công gần Huddersfield. Không ghi cảm xúc hay sự đồng tình của dân địa phương.",
+      "optionExplanations": {
+        "NOT GIVEN": "Đoạn cuối kể việc bị bắn, bắt, treo cổ hoặc đày đi sau vụ tấn công gần Huddersfield. Không ghi cảm xúc hay sự đồng tình của dân địa phương.",
+        "TRUE": "Chưa đủ thông tin để khẳng định nhận định. Đoạn cuối kể việc bị bắn, bắt, treo cổ hoặc đày đi sau vụ tấn công gần Huddersfield. Không ghi cảm xúc hay sự đồng tình của dân địa phương.",
+        "FALSE": "Thiếu thông tin không phải bằng chứng phủ định. Đoạn cuối kể việc bị bắn, bắt, treo cổ hoặc đày đi sau vụ tấn công gần Huddersfield. Không ghi cảm xúc hay sự đồng tình của dân địa phương."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p1",
+          "paragraphId": "p1-para10",
+          "start": 443,
+          "end": 569,
+          "quote": "The unrest finally reached its peak in April 1812, when a few Luddites were shot during an attack on a mill near Huddersfield.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Người dân địa phương có cảm thông với các Luddites bị bắt hay không."
+    },
+    "14": {
+      "number": 14,
+      "groupId": "cam19-t2-p2-g1",
+      "explanation": "Đoạn D gọi adrenaline và cortisol là các hormone stress, rồi giải thích tác động trái nhau lên mạch máu và thành tích. Đây là hai hợp chất hóa học câu hỏi nhắc đến.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D gọi adrenaline và cortisol là các hormone stress, rồi giải thích tác động trái nhau lên mạch máu và thành tích. Đây là hai hợp chất hóa học câu hỏi nhắc đến.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D gọi adrenaline và cortisol là các hormone stress, rồi giải thích tác động trái nhau lên mạch máu và thành tích. Đây là hai hợp chất hóa học câu hỏi nhắc đến.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D gọi adrenaline và cortisol là các hormone stress, rồi giải thích tác động trái nhau lên mạch máu và thành tích. Đây là hai hợp chất hóa học câu hỏi nhắc đến.",
+        "D": "Đoạn D gọi adrenaline và cortisol là các hormone stress, rồi giải thích tác động trái nhau lên mạch máu và thành tích. Đây là hai hợp chất hóa học câu hỏi nhắc đến.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D gọi adrenaline và cortisol là các hormone stress, rồi giải thích tác động trái nhau lên mạch máu và thành tích. Đây là hai hợp chất hóa học câu hỏi nhắc đến.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn D gọi adrenaline và cortisol là các hormone stress, rồi giải thích tác động trái nhau lên mạch máu và thành tích. Đây là hai hợp chất hóa học câu hỏi nhắc đến."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para4",
+          "start": 0,
+          "end": 195,
+          "quote": "Our challenge and threat responses essentially influence how our body responds to stressful situations, as both affect the production of adrenaline and cortisol — also known as ‘stress hormones’.",
+          "kind": "support"
+        }
+      ]
+    },
+    "15": {
+      "number": 15,
+      "groupId": "cam19-t2-p2-g1",
+      "explanation": "Đoạn F đưa nhiều chiến lược: ngôn ngữ tích cực, diễn giải nhịp tim thành hứng khởi, hình dung thành công và mô phỏng áp lực khi tập. Các ví dụ đều nhằm giảm ảnh hưởng stress.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F đưa nhiều chiến lược: ngôn ngữ tích cực, diễn giải nhịp tim thành hứng khởi, hình dung thành công và mô phỏng áp lực khi tập. Các ví dụ đều nhằm giảm ảnh hưởng stress.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F đưa nhiều chiến lược: ngôn ngữ tích cực, diễn giải nhịp tim thành hứng khởi, hình dung thành công và mô phỏng áp lực khi tập. Các ví dụ đều nhằm giảm ảnh hưởng stress.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F đưa nhiều chiến lược: ngôn ngữ tích cực, diễn giải nhịp tim thành hứng khởi, hình dung thành công và mô phỏng áp lực khi tập. Các ví dụ đều nhằm giảm ảnh hưởng stress.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F đưa nhiều chiến lược: ngôn ngữ tích cực, diễn giải nhịp tim thành hứng khởi, hình dung thành công và mô phỏng áp lực khi tập. Các ví dụ đều nhằm giảm ảnh hưởng stress.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F đưa nhiều chiến lược: ngôn ngữ tích cực, diễn giải nhịp tim thành hứng khởi, hình dung thành công và mô phỏng áp lực khi tập. Các ví dụ đều nhằm giảm ảnh hưởng stress.",
+        "F": "Đoạn F đưa nhiều chiến lược: ngôn ngữ tích cực, diễn giải nhịp tim thành hứng khởi, hình dung thành công và mô phỏng áp lực khi tập. Các ví dụ đều nhằm giảm ảnh hưởng stress."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para6",
+          "start": 0,
+          "end": 1061,
+          "quote": "But there are many ways athletes can ensure they respond positively under pressure. Positive stress responses can be promoted through the language that they and others — such as coaches or parents — use. Psychologists can also help athletes change how they see their physiological responses — such as helping them see a higher heart rate as excitement, rather than nerves. Developing psychological skills, such as visualisation, can also help decrease physiological responses to threat. Visualisation may involve the athlete recreating a mental picture of a time when they performed well, or picturing themselves doing well in the future. This can help create a feeling of control over the stressful event. Recreating competitive pressure during training can also help athletes learn how to deal with stress. An example of this might be scoring athletes against their peers to create a sense of competition. This would increase the demands which players experience compared to a normal training session, while still allowing them to practise coping with stress.",
+          "kind": "support"
+        }
+      ]
+    },
+    "16": {
+      "number": 16,
+      "groupId": "cam19-t2-p2-g1",
+      "explanation": "Đoạn A kể Raducanu tự giải thích khó thở và nhịp tim bất thường là do sự tích tụ phấn khích và náo nhiệt. Câu hỏi yêu cầu lời giải thích của chính vận động viên.",
+      "optionExplanations": {
+        "A": "Đoạn A kể Raducanu tự giải thích khó thở và nhịp tim bất thường là do sự tích tụ phấn khích và náo nhiệt. Câu hỏi yêu cầu lời giải thích của chính vận động viên.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể Raducanu tự giải thích khó thở và nhịp tim bất thường là do sự tích tụ phấn khích và náo nhiệt. Câu hỏi yêu cầu lời giải thích của chính vận động viên.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể Raducanu tự giải thích khó thở và nhịp tim bất thường là do sự tích tụ phấn khích và náo nhiệt. Câu hỏi yêu cầu lời giải thích của chính vận động viên.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể Raducanu tự giải thích khó thở và nhịp tim bất thường là do sự tích tụ phấn khích và náo nhiệt. Câu hỏi yêu cầu lời giải thích của chính vận động viên.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể Raducanu tự giải thích khó thở và nhịp tim bất thường là do sự tích tụ phấn khích và náo nhiệt. Câu hỏi yêu cầu lời giải thích của chính vận động viên.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn A kể Raducanu tự giải thích khó thở và nhịp tim bất thường là do sự tích tụ phấn khích và náo nhiệt. Câu hỏi yêu cầu lời giải thích của chính vận động viên."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para1",
+          "start": 335,
+          "end": 562,
+          "quote": "Though the young player had been doing well in the tournament, she began having difficulty regulating her breathing and heart rate during a match, which she later attributed to ‘the accumulation of the excitement and the buzz’.",
+          "kind": "support"
+        }
+      ]
+    },
+    "17": {
+      "number": 17,
+      "groupId": "cam19-t2-p2-g1",
+      "explanation": "Đoạn C nêu nghiên cứu cho thấy trạng thái challenge gắn với thành tích tốt, còn threat gắn với thành tích kém. Đây là kết quả nghiên cứu về quan hệ stress–thành tích.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu nghiên cứu cho thấy trạng thái challenge gắn với thành tích tốt, còn threat gắn với thành tích kém. Đây là kết quả nghiên cứu về quan hệ stress–thành tích.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu nghiên cứu cho thấy trạng thái challenge gắn với thành tích tốt, còn threat gắn với thành tích kém. Đây là kết quả nghiên cứu về quan hệ stress–thành tích.",
+        "C": "Đoạn C nêu nghiên cứu cho thấy trạng thái challenge gắn với thành tích tốt, còn threat gắn với thành tích kém. Đây là kết quả nghiên cứu về quan hệ stress–thành tích.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu nghiên cứu cho thấy trạng thái challenge gắn với thành tích tốt, còn threat gắn với thành tích kém. Đây là kết quả nghiên cứu về quan hệ stress–thành tích.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu nghiên cứu cho thấy trạng thái challenge gắn với thành tích tốt, còn threat gắn với thành tích kém. Đây là kết quả nghiên cứu về quan hệ stress–thành tích.",
+        "F": "Phương án F — F không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn C nêu nghiên cứu cho thấy trạng thái challenge gắn với thành tích tốt, còn threat gắn với thành tích kém. Đây là kết quả nghiên cứu về quan hệ stress–thành tích."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 458,
+          "end": 572,
+          "quote": "Research shows that the challenge states lead to good performance, while threat states lead to poorer performance.",
+          "kind": "support"
+        }
+      ]
+    },
+    "18": {
+      "number": 18,
+      "groupId": "cam19-t2-p2-g1",
+      "explanation": "Đoạn F nhắc huấn luyện viên, phụ huynh và nhà tâm lý có thể tác động cách vận động viên diễn giải phản ứng cơ thể. Không chỉ mô tả triệu chứng như đoạn E.",
+      "optionExplanations": {
+        "A": "Phương án A — A không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nhắc huấn luyện viên, phụ huynh và nhà tâm lý có thể tác động cách vận động viên diễn giải phản ứng cơ thể. Không chỉ mô tả triệu chứng như đoạn E.",
+        "B": "Phương án B — B không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nhắc huấn luyện viên, phụ huynh và nhà tâm lý có thể tác động cách vận động viên diễn giải phản ứng cơ thể. Không chỉ mô tả triệu chứng như đoạn E.",
+        "C": "Phương án C — C không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nhắc huấn luyện viên, phụ huynh và nhà tâm lý có thể tác động cách vận động viên diễn giải phản ứng cơ thể. Không chỉ mô tả triệu chứng như đoạn E.",
+        "D": "Phương án D — D không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nhắc huấn luyện viên, phụ huynh và nhà tâm lý có thể tác động cách vận động viên diễn giải phản ứng cơ thể. Không chỉ mô tả triệu chứng như đoạn E.",
+        "E": "Phương án E — E không diễn đạt đúng thông tin cần ghép ở câu này. Đoạn F nhắc huấn luyện viên, phụ huynh và nhà tâm lý có thể tác động cách vận động viên diễn giải phản ứng cơ thể. Không chỉ mô tả triệu chứng như đoạn E.",
+        "F": "Đoạn F nhắc huấn luyện viên, phụ huynh và nhà tâm lý có thể tác động cách vận động viên diễn giải phản ứng cơ thể. Không chỉ mô tả triệu chứng như đoạn E."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para6",
+          "start": 84,
+          "end": 203,
+          "quote": "Positive stress responses can be promoted through the language that they and others — such as coaches or parents — use.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para6",
+          "start": 204,
+          "end": 372,
+          "quote": "Psychologists can also help athletes change how they see their physiological responses — such as helping them see a higher heart rate as excitement, rather than nerves.",
+          "kind": "support"
+        }
+      ]
+    },
+    "19": {
+      "number": 19,
+      "groupId": "cam19-t2-p2-g2",
+      "explanation": "Trong các yêu cầu gây stress có lo lắng về nguy hiểm tiềm tàng, ví dụ chấn thương. Sau 'risk of' cần danh từ injury.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para2",
+          "start": 386,
+          "end": 610,
+          "quote": "These demands include the high level of physical and mental effort required to succeed, and also the athlete’s concerns about the difficulty of the event, their chance of succeeding, and any potential dangers such as injury.",
+          "kind": "support"
+        }
+      ]
+    },
+    "20": {
+      "number": 20,
+      "groupId": "cam19-t2-p2-g2",
+      "explanation": "Cortisol liên quan tới nhiều lần giao bóng không thành công hơn. Đề đổi sang 'fewer good ...', nên danh từ số nhiều còn thiếu là serves.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para4",
+          "start": 893,
+          "end": 991,
+          "quote": "In tennis players, cortisol has been associated with more unsuccessful serves and greater anxiety.",
+          "kind": "support"
+        }
+      ]
+    },
+    "21": {
+      "number": 21,
+      "groupId": "cam19-t2-p2-g2",
+      "explanation": "Nhà tâm lý giúp xem nhịp tim tăng là hứng khởi thay vì lo sợ. Chỗ trống hỏi cảm xúc tích cực cụ thể, điền excitement.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para6",
+          "start": 204,
+          "end": 372,
+          "quote": "Psychologists can also help athletes change how they see their physiological responses — such as helping them see a higher heart rate as excitement, rather than nerves.",
+          "kind": "support"
+        }
+      ]
+    },
+    "22": {
+      "number": 22,
+      "groupId": "cam19-t2-p2-g2",
+      "explanation": "Visualisation là kỹ năng dựng hình ảnh bản thân thi tốt trong quá khứ hoặc tương lai, giúp giảm phản ứng threat. Cách viết Visualization cũng được chấp nhận.",
+      "optionExplanations": {},
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para6",
+          "start": 373,
+          "end": 486,
+          "quote": "Developing psychological skills, such as visualisation, can also help decrease physiological responses to threat.",
+          "kind": "support"
+        }
+      ]
+    },
+    "23": {
+      "number": 23,
+      "groupId": "cam19-t2-p2-g3",
+      "explanation": "Nhóm 23–24 chọn B và D: bài nêu triệu chứng khó điều hòa nhịp thở, nhịp tim và các sức ép như khán giả đông, kỳ vọng cao, đối thủ giỏi hơn.",
+      "optionExplanations": {
+        "A": "Không nêu vòng đấu cụ thể mà cô rút lui.",
+        "B": "Đúng: nhịp thở và nhịp tim khó kiểm soát được mô tả.",
+        "C": "Không kể biện pháp cô đã thực hiện để tự quản lý stress.",
+        "D": "Đúng: khán giả, kỳ vọng và đối thủ được nêu như sức ép gia tăng.",
+        "E": "Có bài đăng của cô nhưng không có phản ứng của người đọc."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para1",
+          "start": 335,
+          "end": 562,
+          "quote": "Though the young player had been doing well in the tournament, she began having difficulty regulating her breathing and heart rate during a match, which she later attributed to ‘the accumulation of the excitement and the buzz’.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 573,
+          "end": 822,
+          "quote": "So, in Emma Raducanu's case, a much larger audience, higher expectations and facing a more skilful opponent, may all have led her to feel there were greater demands being placed on her at Wimbledon — but she didn't have the resources to tackle them.",
+          "kind": "support"
+        }
+      ]
+    },
+    "24": {
+      "number": 24,
+      "groupId": "cam19-t2-p2-g3",
+      "explanation": "Cặp đáp án B–D không xét thứ tự. Phân biệt những yếu tố làm tăng áp lực và triệu chứng được nêu với vòng đấu hoặc phản hồi mạng xã hội không được cung cấp.",
+      "optionExplanations": {
+        "A": "Bài không cho biết rút ở vòng nào.",
+        "B": "Đúng: có khó thở và khó điều hòa nhịp tim.",
+        "C": "Các chiến lược ở F là gợi ý chung, không được nói là cô đã dùng.",
+        "D": "Đúng: đoạn C liệt kê những yêu cầu lớn hơn tại Wimbledon.",
+        "E": "Không có mô tả phản ứng đối với bài đăng."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para1",
+          "start": 335,
+          "end": 562,
+          "quote": "Though the young player had been doing well in the tournament, she began having difficulty regulating her breathing and heart rate during a match, which she later attributed to ‘the accumulation of the excitement and the buzz’.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para3",
+          "start": 573,
+          "end": 822,
+          "quote": "So, in Emma Raducanu's case, a much larger audience, higher expectations and facing a more skilful opponent, may all have led her to feel there were greater demands being placed on her at Wimbledon — but she didn't have the resources to tackle them.",
+          "kind": "support"
+        }
+      ]
+    },
+    "25": {
+      "number": 25,
+      "groupId": "cam19-t2-p2-g4",
+      "explanation": "Đoạn E cho biết mức độ lo âu phụ thuộc demands và resources; lo âu lặp lại kèm phản ứng tiêu cực tăng nguy cơ bệnh tim và trầm cảm. Do đó chọn A và E.",
+      "optionExplanations": {
+        "A": "Đúng: yêu cầu và nguồn lực quyết định cường độ lo âu.",
+        "B": "Không nêu thời gian từ lúc lo âu tới khi xuất hiện tác động.",
+        "C": "Danh sách triệu chứng không có xếp hạng triệu chứng thường gặp nhất.",
+        "D": "Không so sánh loại vận động viên nào dễ mắc nhất.",
+        "E": "Đúng: các đợt lặp lại có thể làm tăng nguy cơ bệnh tim và trầm cảm."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para5",
+          "start": 383,
+          "end": 484,
+          "quote": "The intensity with which a person experiences anxiety depends on the demands and resources they have.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para5",
+          "start": 593,
+          "end": 787,
+          "quote": "Negative stress responses can be damaging to both physical and mental health — and repeated episodes of anxiety coupled with negative responses can increase risk of heart disease and depression.",
+          "kind": "support"
+        }
+      ]
+    },
+    "26": {
+      "number": 26,
+      "groupId": "cam19-t2-p2-g4",
+      "explanation": "Hai thông tin cần chọn là yếu tố quyết định mức độ và tác hại của việc lặp lại thường xuyên. Không suy từ một danh sách triệu chứng ra tần suất hay thời gian xuất hiện.",
+      "optionExplanations": {
+        "A": "Đúng: demands và resources ảnh hưởng độ nặng của lo âu.",
+        "B": "Không có mốc thời gian tác động trở nên rõ.",
+        "C": "Không có triệu chứng nào được gọi là phổ biến nhất.",
+        "D": "Đoạn không phân loại vận động viên theo nguy cơ.",
+        "E": "Đúng: lo âu tái diễn và phản ứng tiêu cực có hại cho sức khỏe thể chất, tinh thần."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para5",
+          "start": 383,
+          "end": 484,
+          "quote": "The intensity with which a person experiences anxiety depends on the demands and resources they have.",
+          "kind": "support"
+        },
+        {
+          "passageId": "cam19-test2-p2",
+          "paragraphId": "p2-para5",
+          "start": 593,
+          "end": 787,
+          "quote": "Negative stress responses can be damaging to both physical and mental health — and repeated episodes of anxiety coupled with negative responses can increase risk of heart disease and depression.",
+          "kind": "support"
+        }
+      ]
+    },
+    "27": {
+      "number": 27,
+      "groupId": "cam19-t2-p3-g1",
+      "explanation": "Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+      "optionExplanations": {
+        "A": "Phương án A — appeal không diễn đạt đúng thông tin cần ghép ở câu này. Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+        "B": "Phương án B — determined không diễn đạt đúng thông tin cần ghép ở câu này. Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+        "C": "Phương án C — intrigued không diễn đạt đúng thông tin cần ghép ở câu này. Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+        "D": "Phương án D — single không diễn đạt đúng thông tin cần ghép ở câu này. Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+        "E": "Phương án E — achievement không diễn đạt đúng thông tin cần ghép ở câu này. Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+        "F": "Phương án F — devoted không diễn đạt đúng thông tin cần ghép ở câu này. Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+        "G": "Phương án G — involved không diễn đạt đúng thông tin cần ghép ở câu này. Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+        "H": "Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+        "I": "Phương án I — innovative không diễn đạt đúng thông tin cần ghép ở câu này. Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+        "J": "Phương án J — satisfaction không diễn đạt đúng thông tin cần ghép ở câu này. Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'.",
+        "K": "Phương án K — intent không diễn đạt đúng thông tin cần ghép ở câu này. Mirzakhani là người phụ nữ duy nhất giành Fields Medal khi bà qua đời, nên unique diễn đạt sự độc nhất trong thành tích đó. Single không có nghĩa tương đương trong cấu trúc 'regarded as ...'."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para1",
+          "start": 98,
+          "end": 192,
+          "quote": "She was the only woman to win the Fields Medal — the mathematical equivalent of a Nobel prize.",
+          "kind": "support"
+        }
+      ]
+    },
+    "28": {
+      "number": 28,
+      "groupId": "cam19-t2-p3-g1",
+      "explanation": "Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+      "optionExplanations": {
+        "A": "Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+        "B": "Phương án B — determined không diễn đạt đúng thông tin cần ghép ở câu này. Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+        "C": "Phương án C — intrigued không diễn đạt đúng thông tin cần ghép ở câu này. Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+        "D": "Phương án D — single không diễn đạt đúng thông tin cần ghép ở câu này. Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+        "E": "Phương án E — achievement không diễn đạt đúng thông tin cần ghép ở câu này. Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+        "F": "Phương án F — devoted không diễn đạt đúng thông tin cần ghép ở câu này. Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+        "G": "Phương án G — involved không diễn đạt đúng thông tin cần ghép ở câu này. Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+        "H": "Phương án H — unique không diễn đạt đúng thông tin cần ghép ở câu này. Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+        "I": "Phương án I — innovative không diễn đạt đúng thông tin cần ghép ở câu này. Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+        "J": "Phương án J — satisfaction không diễn đạt đúng thông tin cần ghép ở câu này. Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ.",
+        "K": "Phương án K — intent không diễn đạt đúng thông tin cần ghép ở câu này. Ban đầu toán không phải sở thích, bà thích đọc tiểu thuyết. 'Held little appeal' nghĩa là có ít sức hấp dẫn, đúng cả nghĩa lẫn cấu trúc danh từ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para1",
+          "start": 476,
+          "end": 565,
+          "quote": "She went to a highly selective girls’ school but maths wasn’t her interest — reading was.",
+          "kind": "support"
+        }
+      ]
+    },
+    "29": {
+      "number": 29,
+      "groupId": "cam19-t2-p3-g1",
+      "explanation": "Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+      "optionExplanations": {
+        "A": "Phương án A — appeal không diễn đạt đúng thông tin cần ghép ở câu này. Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+        "B": "Phương án B — determined không diễn đạt đúng thông tin cần ghép ở câu này. Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+        "C": "Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+        "D": "Phương án D — single không diễn đạt đúng thông tin cần ghép ở câu này. Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+        "E": "Phương án E — achievement không diễn đạt đúng thông tin cần ghép ở câu này. Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+        "F": "Phương án F — devoted không diễn đạt đúng thông tin cần ghép ở câu này. Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+        "G": "Phương án G — involved không diễn đạt đúng thông tin cần ghép ở câu này. Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+        "H": "Phương án H — unique không diễn đạt đúng thông tin cần ghép ở câu này. Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+        "I": "Phương án I — innovative không diễn đạt đúng thông tin cần ghép ở câu này. Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+        "J": "Phương án J — satisfaction không diễn đạt đúng thông tin cần ghép ở câu này. Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn.",
+        "K": "Phương án K — intent không diễn đạt đúng thông tin cần ghép ở câu này. Bài toán anh trai kể khiến bà bị cuốn hút. Intrigued là tính từ phù hợp sau 'was ... by', diễn đạt fascinated trong nguồn."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para1",
+          "start": 808,
+          "end": 898,
+          "quote": "He shared a famous maths problem from a magazine that fascinated her — and she was hooked.",
+          "kind": "support"
+        }
+      ]
+    },
+    "30": {
+      "number": 30,
+      "groupId": "cam19-t2-p3-g1",
+      "explanation": "Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+      "optionExplanations": {
+        "A": "Phương án A — appeal không diễn đạt đúng thông tin cần ghép ở câu này. Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+        "B": "Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+        "C": "Phương án C — intrigued không diễn đạt đúng thông tin cần ghép ở câu này. Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+        "D": "Phương án D — single không diễn đạt đúng thông tin cần ghép ở câu này. Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+        "E": "Phương án E — achievement không diễn đạt đúng thông tin cần ghép ở câu này. Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+        "F": "Phương án F — devoted không diễn đạt đúng thông tin cần ghép ở câu này. Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+        "G": "Phương án G — involved không diễn đạt đúng thông tin cần ghép ở câu này. Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+        "H": "Phương án H — unique không diễn đạt đúng thông tin cần ghép ở câu này. Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+        "I": "Phương án I — innovative không diễn đạt đúng thông tin cần ghép ở câu này. Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+        "J": "Phương án J — satisfaction không diễn đạt đúng thông tin cần ghép ở câu này. Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ.",
+        "K": "Phương án K — intent không diễn đạt đúng thông tin cần ghép ở câu này. Bà vẫn kiên định trước trở ngại. Determined tương đương resolute và phù hợp khi mọi việc không suôn sẻ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 0,
+          "end": 114,
+          "quote": "In adult life it is clear that she was curious, excited by what she did and also resolute in the face of setbacks.",
+          "kind": "support"
+        }
+      ]
+    },
+    "31": {
+      "number": 31,
+      "groupId": "cam19-t2-p3-g1",
+      "explanation": "Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+      "optionExplanations": {
+        "A": "Phương án A — appeal không diễn đạt đúng thông tin cần ghép ở câu này. Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+        "B": "Phương án B — determined không diễn đạt đúng thông tin cần ghép ở câu này. Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+        "C": "Phương án C — intrigued không diễn đạt đúng thông tin cần ghép ở câu này. Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+        "D": "Phương án D — single không diễn đạt đúng thông tin cần ghép ở câu này. Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+        "E": "Phương án E — achievement không diễn đạt đúng thông tin cần ghép ở câu này. Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+        "F": "Phương án F — devoted không diễn đạt đúng thông tin cần ghép ở câu này. Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+        "G": "Phương án G — involved không diễn đạt đúng thông tin cần ghép ở câu này. Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+        "H": "Phương án H — unique không diễn đạt đúng thông tin cần ghép ở câu này. Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+        "I": "Phương án I — innovative không diễn đạt đúng thông tin cần ghép ở câu này. Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+        "J": "Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ.",
+        "K": "Phương án K — intent không diễn đạt đúng thông tin cần ghép ở câu này. Khoảnh khắc khám phá và hiểu điều mới là phần đem lại sự mãn nguyện nhất. Sau 'got the greatest' cần danh từ satisfaction, không phải tính từ."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 147,
+          "end": 281,
+          "quote": "‘Of course, the most rewarding part is the “Aha” moment, the excitement of discovery and enjoyment of understanding something new .. .",
+          "kind": "support"
+        }
+      ]
+    },
+    "32": {
+      "number": 32,
+      "groupId": "cam19-t2-p3-g1",
+      "explanation": "Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+      "optionExplanations": {
+        "A": "Phương án A — appeal không diễn đạt đúng thông tin cần ghép ở câu này. Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+        "B": "Phương án B — determined không diễn đạt đúng thông tin cần ghép ở câu này. Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+        "C": "Phương án C — intrigued không diễn đạt đúng thông tin cần ghép ở câu này. Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+        "D": "Phương án D — single không diễn đạt đúng thông tin cần ghép ở câu này. Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+        "E": "Phương án E — achievement không diễn đạt đúng thông tin cần ghép ở câu này. Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+        "F": "Phương án F — devoted không diễn đạt đúng thông tin cần ghép ở câu này. Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+        "G": "Phương án G — involved không diễn đạt đúng thông tin cần ghép ở câu này. Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+        "H": "Phương án H — unique không diễn đạt đúng thông tin cần ghép ở câu này. Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+        "I": "Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+        "J": "Phương án J — satisfaction không diễn đạt đúng thông tin cần ghép ở câu này. Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies.",
+        "K": "Phương án K — intent không diễn đạt đúng thông tin cần ghép ở câu này. Con đường đó dẫn bà tới nghiên cứu toán học độc đáo, mới mẻ. Innovative diễn đạt original và bổ nghĩa cho mathematical studies."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para2",
+          "start": 282,
+          "end": 467,
+          "quote": "But most of the time, doing mathematics for me is like being on a long hike with no trail and no end in sight.’ That trail took her to the heights of original research into mathematics.",
+          "kind": "support"
+        }
+      ]
+    },
+    "33": {
+      "number": 33,
+      "groupId": "cam19-t2-p3-g2",
+      "explanation": "Phần lớn người đoạt Nobel không nổi bật khi nhỏ. Unexceptional phù hợp với nhận định nhiều người đoạt giải trí tuệ danh giá từng chỉ ở mức bình thường.",
+      "optionExplanations": {
+        "YES": "Phần lớn người đoạt Nobel không nổi bật khi nhỏ. Unexceptional phù hợp với nhận định nhiều người đoạt giải trí tuệ danh giá từng chỉ ở mức bình thường.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. Phần lớn người đoạt Nobel không nổi bật khi nhỏ. Unexceptional phù hợp với nhận định nhiều người đoạt giải trí tuệ danh giá từng chỉ ở mức bình thường.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Phần lớn người đoạt Nobel không nổi bật khi nhỏ. Unexceptional phù hợp với nhận định nhiều người đoạt giải trí tuệ danh giá từng chỉ ở mức bình thường."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para3",
+          "start": 43,
+          "end": 100,
+          "quote": "Most Nobel prize winners were unexceptional in childhood.",
+          "kind": "support"
+        }
+      ]
+    },
+    "34": {
+      "number": 34,
+      "groupId": "cam19-t2-p3-g2",
+      "explanation": "Bài kể Einstein thi trượt một phần và ban đầu chật vật ở công việc, nhưng không quy nguyên nhân cho sự thiếu tự tin.",
+      "optionExplanations": {
+        "NOT GIVEN": "Bài kể Einstein thi trượt một phần và ban đầu chật vật ở công việc, nhưng không quy nguyên nhân cho sự thiếu tự tin.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Bài kể Einstein thi trượt một phần và ban đầu chật vật ở công việc, nhưng không quy nguyên nhân cho sự thiếu tự tin.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Bài kể Einstein thi trượt một phần và ban đầu chật vật ở công việc, nhưng không quy nguyên nhân cho sự thiếu tự tin."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para3",
+          "start": 272,
+          "end": 415,
+          "quote": "He struggled at work initially, but he kept plugging away and eventually rewrote the laws of Newtonian mechanics with his theory of relativity.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Sự thiếu tự tin có gây ra những thất bại lúc trẻ của Einstein hay không."
+    },
+    "35": {
+      "number": 35,
+      "groupId": "cam19-t2-p3-g2",
+      "explanation": "'The jury is out' nghĩa là vấn đề chưa ngã ngũ: năng khiếu có bẩm sinh hay do yếu tố khác. Điều này phù hợp việc khó đạt đồng thuận về trẻ sinh ra đã có năng khiếu.",
+      "optionExplanations": {
+        "YES": "'The jury is out' nghĩa là vấn đề chưa ngã ngũ: năng khiếu có bẩm sinh hay do yếu tố khác. Điều này phù hợp việc khó đạt đồng thuận về trẻ sinh ra đã có năng khiếu.",
+        "NO": "Nhận định thực ra phù hợp với bài, không có mâu thuẫn ở điểm được hỏi. 'The jury is out' nghĩa là vấn đề chưa ngã ngũ: năng khiếu có bẩm sinh hay do yếu tố khác. Điều này phù hợp việc khó đạt đồng thuận về trẻ sinh ra đã có năng khiếu.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. 'The jury is out' nghĩa là vấn đề chưa ngã ngũ: năng khiếu có bẩm sinh hay do yếu tố khác. Điều này phù hợp việc khó đạt đồng thuận về trẻ sinh ra đã có năng khiếu."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para5",
+          "start": 0,
+          "end": 254,
+          "quote": "While the jury is out on giftedness being innate and other factors potentially making the difference, what is certain is that the behaviours associated with high levels of performance are replicable and most can be taught — even traits such as curiosity.",
+          "kind": "support"
+        }
+      ]
+    },
+    "36": {
+      "number": 36,
+      "groupId": "cam19-t2-p3-g2",
+      "explanation": "Einstein từng bị khước từ nhưng không nản. Không có đánh giá của công chúng về toàn bộ sự nghiệp và cũng không nói ông buồn vì đánh giá ấy.",
+      "optionExplanations": {
+        "NOT GIVEN": "Einstein từng bị khước từ nhưng không nản. Không có đánh giá của công chúng về toàn bộ sự nghiệp và cũng không nói ông buồn vì đánh giá ấy.",
+        "YES": "Chưa đủ thông tin để khẳng định nhận định. Einstein từng bị khước từ nhưng không nản. Không có đánh giá của công chúng về toàn bộ sự nghiệp và cũng không nói ông buồn vì đánh giá ấy.",
+        "NO": "Thiếu thông tin không phải bằng chứng phủ định. Einstein từng bị khước từ nhưng không nản. Không có đánh giá của công chúng về toàn bộ sự nghiệp và cũng không nói ông buồn vì đánh giá ấy."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para10",
+          "start": 106,
+          "end": 170,
+          "quote": "He struggled against rejection in early life but was undeterred.",
+          "kind": "context"
+        }
+      ],
+      "missingInformation": "Einstein cảm thấy thế nào trước cách công chúng nhìn nhận công trình cả đời của ông."
+    },
+    "37": {
+      "number": 37,
+      "groupId": "cam19-t2-p3-g2",
+      "explanation": "Einstein nhấn mạnh mình ở lại với vấn đề lâu hơn, không phải xử lý nhanh hơn. Ông coi tính cách và sự bền bỉ là then chốt, nên ý tốc độ trái lời ông.",
+      "optionExplanations": {
+        "NO": "Einstein nhấn mạnh mình ở lại với vấn đề lâu hơn, không phải xử lý nhanh hơn. Ông coi tính cách và sự bền bỉ là then chốt, nên ý tốc độ trái lời ông.",
+        "YES": "Nhận định mâu thuẫn với chi tiết bài cung cấp. Einstein nhấn mạnh mình ở lại với vấn đề lâu hơn, không phải xử lý nhanh hơn. Ông coi tính cách và sự bền bỉ là then chốt, nên ý tốc độ trái lời ông.",
+        "NOT GIVEN": "Bài có thông tin để quyết định nhận định này, nên không chọn NOT GIVEN. Einstein nhấn mạnh mình ở lại với vấn đề lâu hơn, không phải xử lý nhanh hơn. Ông coi tính cách và sự bền bỉ là then chốt, nên ý tốc độ trái lời ông."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para10",
+          "start": 216,
+          "end": 303,
+          "quote": "He once wrote: ‘It’s not that I’m so smart, it’s just that I stay with problems longer.",
+          "kind": "support"
+        }
+      ]
+    },
+    "38": {
+      "number": 38,
+      "groupId": "cam19-t2-p3-g3",
+      "explanation": "Eyre cho rằng trẻ cần học thái độ và cách tiếp cận của người thành tích cao, gồm sự tò mò. 'Spirit of inquiry' là tinh thần tìm hiểu, tương đương curiosity.",
+      "optionExplanations": {
+        "A": "Không nêu kỷ luật nghiêm từ giáo viên là điều kiện chủ chốt.",
+        "B": "Có hỗ trợ ở nhà và trường, nhưng không xác định trợ giúp từ bạn học.",
+        "C": "Đúng: cần nuôi dưỡng tò mò và cách học chủ động tìm hiểu.",
+        "D": "Bền bỉ không đồng nghĩa quyết tâm vượt thành tích của mọi người khác."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para6",
+          "start": 279,
+          "end": 512,
+          "quote": "However, they must be taught the right attitudes and approaches to their learning and develop the attributes of high performers — curiosity, persistence and hard work, for example — an approach Eyre calls ‘high performance learning’.",
+          "kind": "support"
+        }
+      ]
+    },
+    "39": {
+      "number": 39,
+      "groupId": "cam19-t2-p3-g3",
+      "explanation": "Ericsson không coi tài năng bẩm sinh đặc biệt là trung tâm. Luyện tập có chủ đích giúp cả sinh viên chọn ngẫu nhiên vượt người tưởng có trí nhớ thiên phú.",
+      "optionExplanations": {
+        "A": "Nghiên cứu nhấn mạnh rèn kỹ năng, không miễn luyện trí nhớ cho người có năng khiếu.",
+        "B": "Đúng: món quà bẩm sinh không phải yếu tố quyết định thành chuyên gia.",
+        "C": "Thể thao là lĩnh vực được nghiên cứu, không phải khuyến cáo bắt buộc tập thể dục.",
+        "D": "10.000 giờ không phải con số thần kỳ hoặc bảo đảm tạo ra thiên tài."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para7",
+          "start": 0,
+          "end": 773,
+          "quote": "Prof Anders Ericsson, an eminent education psychologist at Florida State University, US, is the co-author of Peak: Secrets from the New Science of Expertise. After research going back to 1980 into diverse achievements, from music to memory to sport, he doesn’t think unique and innate talents are at the heart of performance. Deliberate practice, that stretches you every step of the way, and around 10,000 hours of it, is what produces the goods. It’s not a magic number — the highest performers move on to doing a whole lot more, of course. Ericsson’s memory research is particularly interesting because random students, trained in memory techniques for the study, went on to outperform others thought to have innately superior memories — those who you might call gifted.",
+          "kind": "support"
+        }
+      ]
+    },
+    "40": {
+      "number": 40,
+      "groupId": "cam19-t2-p3-g3",
+      "explanation": "Những trẻ vượt khó đều có một hoặc nhiều người lớn coi trọng và hỗ trợ giáo dục, có thể trong gia đình hoặc cộng đồng. Vai trò cốt lõi là người hướng dẫn coi trọng việc học.",
+      "optionExplanations": {
+        "A": "Bữa ăn miễn phí phản ánh nghèo khó; không phải kết luận về chế độ ăn ở nhà tạo thành công.",
+        "B": "Hơn nửa sống với cha hoặc mẹ đơn thân, nên không cần nhiều hơn một phụ huynh.",
+        "C": "Không có thông tin cơ sở vật chất cộng đồng được tài trợ tốt.",
+        "D": "Đúng: người lớn coi trọng giáo dục hỗ trợ trẻ và khuyến khích nỗ lực."
+      },
+      "paraphrases": [],
+      "evidence": [
+        {
+          "passageId": "cam19-test2-p3",
+          "paragraphId": "p3-para9",
+          "start": 514,
+          "end": 706,
+          "quote": "Interviews uncovered strong evidence of an adult or adults in the child’s life who valued and supported education, either in the immediate or extended family or in the child’s wider community.",
+          "kind": "support"
+        }
+      ]
+    }
+  }
+}

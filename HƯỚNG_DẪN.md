@@ -137,3 +137,12 @@ Sau khi cập nhật: dừng app bằng `DUNG_UNG_DUNG.cmd`, chạy `git pull --
 Nếu vẫn lỗi, chạy `CHAN_DOAN.cmd` ngay trong thư mục máy đang lỗi và gửi nội dung hiển thị. Công cụ chỉ kiểm tra môi trường/build/tài nguyên/dịch vụ, không mở bài thi và không thay đổi đáp án hay đồng hồ.
 
 Ô ngân hàng từ có danh sách mở trong trang: bấm ô để chọn, dùng mũi tên và Enter để chọn bằng bàn phím; Escape hủy, Tab sang ô/cờ tiếp theo. Chọn “Select an answer” để xóa câu trả lời.
+## Chữa bài Reading bằng dẫn chứng
+
+Sau khi nộp, chọn **Chấm và chữa bài**. Tab **Chữa bài** mở câu sai/bỏ trống đầu tiên; đổi bộ lọc sang **Tất cả** để ôn cả câu đúng. Bấm trích dẫn để đến đúng vùng chữ trong bài đọc. Dùng **Phân tích thêm** để xem cách diễn đạt tương đương và các lựa chọn khác. Tab **Đề bài** vẫn giữ bố cục bảng và các ô trả lời đã khóa.
+
+Dẫn chứng có viền/gạch chân xanh riêng, không sửa highlight hoặc Note của bạn. Với Not Given, phần chữa nêu thông tin còn thiếu; ngữ cảnh không phải bằng chứng khẳng định/phủ định. Lời giải do ứng dụng biên soạn và chạy offline.
+
+Hiện có lời giải cho cả 32 đề Reading Cambridge 13–20 (1.280 câu). Với Cambridge 20 Test 2 câu 30, app hiện cảnh báo vì khóa nguồn ghi NOT GIVEN nhưng đoạn văn hỗ trợ NO; điểm vẫn theo khóa cũ. Lượt cũ khác nội dung/khóa có thể hiện “Chưa có lời giải phù hợp”; điểm cũ vẫn giữ nguyên. Listening giữ phần chấm và transcript hiện tại.
+
+Sao lưu ZIP mới có phiên bản 3, mang cả lời giải đã gắn vào lượt làm. App mới đọc được ZIP 1–2; muốn mở ZIP 3 trên máy khác hãy cập nhật app trước. Xem thêm `docs/READING_REVIEW.md`.
