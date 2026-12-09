@@ -193,6 +193,30 @@
       "status": "verified",
       "error": null,
       "sourceConflicts": []
+    },
+    {
+      "id": "cam21-test1",
+      "status": "missing",
+      "error": null,
+      "sourceConflicts": []
+    },
+    {
+      "id": "cam21-test2",
+      "status": "missing",
+      "error": null,
+      "sourceConflicts": []
+    },
+    {
+      "id": "cam21-test3",
+      "status": "missing",
+      "error": null,
+      "sourceConflicts": []
+    },
+    {
+      "id": "cam21-test4",
+      "status": "missing",
+      "error": null,
+      "sourceConflicts": []
     }
   ],
   "questions": [
@@ -11715,12 +11739,1452 @@
       "sourceWarning": null,
       "evidenceCount": 1,
       "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 1,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 2,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 3,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 4,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 5,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 6,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 7,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 8,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 9,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 10,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 11,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 12,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 13,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 14,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 15,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 16,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 17,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 18,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 19,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 20,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 21,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 22,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 23,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 24,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 25,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 26,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 27,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 28,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 29,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 30,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 31,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 32,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 33,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 34,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 35,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 36,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 37,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 38,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 39,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test1",
+      "number": 40,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 1,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 2,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 3,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 4,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 5,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 6,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 7,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 8,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 9,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 10,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 11,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 12,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 13,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 14,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 15,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 16,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 17,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 18,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 19,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 20,
+      "type": "multi",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 21,
+      "type": "multi",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 22,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 23,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 24,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 25,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 26,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 27,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 28,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 29,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 30,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 31,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 32,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 33,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 34,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 35,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 36,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 37,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 38,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 39,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test2",
+      "number": 40,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 1,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 2,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 3,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 4,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 5,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 6,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 7,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 8,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 9,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 10,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 11,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 12,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 13,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 14,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 15,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 16,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 17,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 18,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 19,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 20,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 21,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 22,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 23,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 24,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 25,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 26,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 27,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 28,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 29,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 30,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 31,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 32,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 33,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 34,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 35,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 36,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 37,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 38,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 39,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test3",
+      "number": 40,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 1,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 2,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 3,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 4,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 5,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 6,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 7,
+      "type": "tfng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 8,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 9,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 10,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 11,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 12,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 13,
+      "type": "completion",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 14,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 15,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 16,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 17,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 18,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 19,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 20,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 21,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 22,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 23,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 24,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 25,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 26,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 27,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 28,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 29,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 30,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 31,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 32,
+      "type": "matching",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 33,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 34,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 35,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 36,
+      "type": "ynng",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 37,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 38,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 39,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
+    },
+    {
+      "testId": "cam21-test4",
+      "number": 40,
+      "type": "choice",
+      "status": "missing",
+      "sourceWarning": null,
+      "evidenceCount": 0,
+      "optionAnalysisCount": 0
     }
   ],
-  "total": 1280,
+  "total": 1440,
   "verified": 1279,
   "sourceConflict": 1,
-  "missing": 0,
+  "missing": 160,
   "invalid": 0,
   "note": "Range/structure checks do not establish semantic correctness; editorial verification is recorded separately."
 }

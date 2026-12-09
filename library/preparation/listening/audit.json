@@ -1,19 +1,19 @@
 {
-  "tests": 32,
-  "parts": 128,
-  "questions": 1280,
-  "uniqueAudioFiles": 128,
+  "tests": 36,
+  "parts": 144,
+  "questions": 1440,
+  "uniqueAudioFiles": 132,
   "groups": {
-    "completion": 75,
-    "choice": 48,
-    "matching": 52,
-    "multi": 63
+    "completion": 84,
+    "choice": 51,
+    "matching": 60,
+    "multi": 76
   },
   "layouts": {
-    "table": 11,
-    "standard": 153,
+    "table": 13,
+    "standard": 177,
     "diagram": 10,
-    "flow": 64
+    "flow": 71
   },
   "errors": [],
   "records": [
@@ -205,6 +205,30 @@
     },
     {
       "id": "cam20-listening-test4",
+      "questions": 40,
+      "parts": 4,
+      "canonicalScore": 40
+    },
+    {
+      "id": "cam21-listening-test1",
+      "questions": 40,
+      "parts": 4,
+      "canonicalScore": 40
+    },
+    {
+      "id": "cam21-listening-test2",
+      "questions": 40,
+      "parts": 4,
+      "canonicalScore": 40
+    },
+    {
+      "id": "cam21-listening-test3",
+      "questions": 40,
+      "parts": 4,
+      "canonicalScore": 40
+    },
+    {
+      "id": "cam21-listening-test4",
       "questions": 40,
       "parts": 4,
       "canonicalScore": 40

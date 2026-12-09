@@ -185,8 +185,8 @@ def test_corrupt_pack_never_blocks_grading_or_leaks_as_static(review_setup):
 def test_all_reading_explanations_rebuild_and_report_source_conflict():
     from scripts.audit_reading_explanations import audit
     report=audit(ROOT)
-    assert (report['total'],report['verified'],report['sourceConflict'],report['missing'],report['invalid']) == (1280,1279,1,0,0)
-    assert len(report['tests'])==32
+    assert (report['total'],report['verified'],report['sourceConflict'],report['missing'],report['invalid']) == (1440,1279,1,160,0)
+    assert len(report['tests'])==36
     for path in sorted((ROOT/'library/preparation/reading-explanations').glob('*.json')):
         t=json.loads((ROOT/'library/tests'/path.name).read_text(encoding='utf-8'))
         k=json.loads((ROOT/'library/keys'/path.name).read_text(encoding='utf-8'))

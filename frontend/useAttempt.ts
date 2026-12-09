@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { api, ApiError, post } from './api';
 import type { Attempt } from './types';
 import { normalizeAnnotations } from './annotations';
+import {acceptsPlayback} from './listeningAudio';
 
 type Draft = Pick<Attempt,'answers'|'answerParts'|'flags'|'annotations'|'currentPassage'>;
 const fields = (a:Attempt):Draft => ({answers:a.answers,answerParts:a.answerParts||{},flags:a.flags,annotations:normalizeAnnotations(a.annotations),currentPassage:a.currentPassage});
@@ -98,6 +99,7 @@ export function useAttempt(id:string) {
   },[id,apply]);
   const receivePlayback=useCallback((remote:Attempt)=>{
     const c=current.current;if(!c)return;
+    if(!acceptsPlayback(c,remote))return;
     if(['submitted','graded'].includes(remote.status)){
       saved.current=generation.current;apply(normalizeAttempt(remote));
       localStorage.removeItem(draftKey);setSaveState('saved');

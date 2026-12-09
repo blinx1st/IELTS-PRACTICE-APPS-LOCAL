@@ -31,12 +31,12 @@ def missing_resources(root=ROOT):
                 path=library/'explanations'/name;require(path)
                 if path.is_file() and hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest()!=item['sha256']:missing.add(str(path.relative_to(root)))
         except (ValueError,KeyError,TypeError):missing.add(str(review_index.relative_to(root)))
-    for book in range(13,21):
+    for book in range(13,22):
         for test in range(1,5):
             for listening in [False,True]:
                 base=library/'listening' if listening else library
                 name=f'cam{book}-'+('listening-' if listening else '')+f'test{test}.json'
-                if not listening:require(library/'explanations'/name)
+                if not listening and book<=20:require(library/'explanations'/name)
                 for folder in (['tests','keys','transcripts'] if listening else ['tests','keys']):
                     path=base/folder/name;require(path)
                     if path.is_file():
@@ -59,4 +59,4 @@ def ensure_library(root=ROOT):
 
 if __name__=='__main__':
     ensure_library()
-    print('Library ready: 32 Reading tests, 32 Listening tests; all referenced assets present.')
+    print('Library ready: 36 Reading tests, 36 Listening tests; all referenced assets present.')

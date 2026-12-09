@@ -2531,6 +2531,262 @@
           "Final embedded check pause and paper-transfer directions removed; app supplies exactly 120 seconds."
         ]
       }
+    },
+    {
+      "book": 21,
+      "test": 1,
+      "part": 1,
+      "url": "/library-audio/66b385f8efc554640bcb24088b2031a213277e11ee3056650a03ab9e4fc84655.mp3",
+      "sha256": "66b385f8efc554640bcb24088b2031a213277e11ee3056650a03ab9e4fc84655",
+      "duration": 1856.34,
+      "start": 49.2,
+      "end": 458.5,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 1.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test1-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 1,
+      "part": 2,
+      "url": "/library-audio/66b385f8efc554640bcb24088b2031a213277e11ee3056650a03ab9e4fc84655.mp3",
+      "sha256": "66b385f8efc554640bcb24088b2031a213277e11ee3056650a03ab9e4fc84655",
+      "duration": 1856.34,
+      "start": 458.5,
+      "end": 898.5,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 1.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test1-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 1,
+      "part": 3,
+      "url": "/library-audio/66b385f8efc554640bcb24088b2031a213277e11ee3056650a03ab9e4fc84655.mp3",
+      "sha256": "66b385f8efc554640bcb24088b2031a213277e11ee3056650a03ab9e4fc84655",
+      "duration": 1856.34,
+      "start": 898.5,
+      "end": 1309,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 1.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test1-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 1,
+      "part": 4,
+      "url": "/library-audio/66b385f8efc554640bcb24088b2031a213277e11ee3056650a03ab9e4fc84655.mp3",
+      "sha256": "66b385f8efc554640bcb24088b2031a213277e11ee3056650a03ab9e4fc84655",
+      "duration": 1856.34,
+      "start": 1309,
+      "end": 1772.3,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 1.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test1-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 2,
+      "part": 1,
+      "url": "/library-audio/5fd7d47a6cfdcc6d43d7da7d5fd285a672bd71b77e61362830114a4a4a9445c4.mp3",
+      "sha256": "5fd7d47a6cfdcc6d43d7da7d5fd285a672bd71b77e61362830114a4a4a9445c4",
+      "duration": 1760.94,
+      "start": 43,
+      "end": 498.5,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 2.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test2-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 2,
+      "part": 2,
+      "url": "/library-audio/5fd7d47a6cfdcc6d43d7da7d5fd285a672bd71b77e61362830114a4a4a9445c4.mp3",
+      "sha256": "5fd7d47a6cfdcc6d43d7da7d5fd285a672bd71b77e61362830114a4a4a9445c4",
+      "duration": 1760.94,
+      "start": 498.5,
+      "end": 861,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 2.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test2-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 2,
+      "part": 3,
+      "url": "/library-audio/5fd7d47a6cfdcc6d43d7da7d5fd285a672bd71b77e61362830114a4a4a9445c4.mp3",
+      "sha256": "5fd7d47a6cfdcc6d43d7da7d5fd285a672bd71b77e61362830114a4a4a9445c4",
+      "duration": 1760.94,
+      "start": 861,
+      "end": 1301,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 2.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test2-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 2,
+      "part": 4,
+      "url": "/library-audio/5fd7d47a6cfdcc6d43d7da7d5fd285a672bd71b77e61362830114a4a4a9445c4.mp3",
+      "sha256": "5fd7d47a6cfdcc6d43d7da7d5fd285a672bd71b77e61362830114a4a4a9445c4",
+      "duration": 1760.94,
+      "start": 1301,
+      "end": 1681,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 2.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test2-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 3,
+      "part": 1,
+      "url": "/library-audio/52180061c0e84e02dc316226a587be4b89cae5037d592c4cac4ee18c0d2a7158.mp3",
+      "sha256": "52180061c0e84e02dc316226a587be4b89cae5037d592c4cac4ee18c0d2a7158",
+      "duration": 1781.029,
+      "start": 43,
+      "end": 425,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 3.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test3-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 3,
+      "part": 2,
+      "url": "/library-audio/52180061c0e84e02dc316226a587be4b89cae5037d592c4cac4ee18c0d2a7158.mp3",
+      "sha256": "52180061c0e84e02dc316226a587be4b89cae5037d592c4cac4ee18c0d2a7158",
+      "duration": 1781.029,
+      "start": 425,
+      "end": 832,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 3.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test3-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 3,
+      "part": 3,
+      "url": "/library-audio/52180061c0e84e02dc316226a587be4b89cae5037d592c4cac4ee18c0d2a7158.mp3",
+      "sha256": "52180061c0e84e02dc316226a587be4b89cae5037d592c4cac4ee18c0d2a7158",
+      "duration": 1781.029,
+      "start": 832,
+      "end": 1218,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 3.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test3-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 3,
+      "part": 4,
+      "url": "/library-audio/52180061c0e84e02dc316226a587be4b89cae5037d592c4cac4ee18c0d2a7158.mp3",
+      "sha256": "52180061c0e84e02dc316226a587be4b89cae5037d592c4cac4ee18c0d2a7158",
+      "duration": 1781.029,
+      "start": 1218,
+      "end": 1701.8,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 3.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test3-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 4,
+      "part": 1,
+      "url": "/library-audio/d74c4b167cdfb4298a3ad661166d8bdb4ccba8ed51929bbf2fb62c059dc4208f.mp3",
+      "sha256": "d74c4b167cdfb4298a3ad661166d8bdb4ccba8ed51929bbf2fb62c059dc4208f",
+      "duration": 1679.151,
+      "start": 38,
+      "end": 421.5,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 4.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test4-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 4,
+      "part": 2,
+      "url": "/library-audio/d74c4b167cdfb4298a3ad661166d8bdb4ccba8ed51929bbf2fb62c059dc4208f.mp3",
+      "sha256": "d74c4b167cdfb4298a3ad661166d8bdb4ccba8ed51929bbf2fb62c059dc4208f",
+      "duration": 1679.151,
+      "start": 421.5,
+      "end": 848.5,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 4.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test4-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 4,
+      "part": 3,
+      "url": "/library-audio/d74c4b167cdfb4298a3ad661166d8bdb4ccba8ed51929bbf2fb62c059dc4208f.mp3",
+      "sha256": "d74c4b167cdfb4298a3ad661166d8bdb4ccba8ed51929bbf2fb62c059dc4208f",
+      "duration": 1679.151,
+      "start": 848.5,
+      "end": 1232.5,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 4.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test4-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
+    },
+    {
+      "book": 21,
+      "test": 4,
+      "part": 4,
+      "url": "/library-audio/d74c4b167cdfb4298a3ad661166d8bdb4ccba8ed51929bbf2fb62c059dc4208f.mp3",
+      "sha256": "d74c4b167cdfb4298a3ad661166d8bdb4ccba8ed51929bbf2fb62c059dc4208f",
+      "duration": 1679.151,
+      "start": 1232.5,
+      "end": 1600.5,
+      "source": "Tài liệu Cambridge/CAMBRIDGE-21/Cambridge IELTS 21 Audio/Cambridge 21 - Test 4.mp3",
+      "verification": {
+        "status": "verified",
+        "proof": "preparation/listening/cam21-test4-timeline.json",
+        "method": "Full recording ASR compared with supplied PDF audioscript; Part timeline retained, paper transfer instructions excluded."
+      }
     }
   ]
 }

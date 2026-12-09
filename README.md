@@ -44,6 +44,8 @@ Lưu ý transcript: Cambridge 13 có nhiều dòng gạch chân bị OCR bỏ s�
 Bản cập nhật bố cục: 18 bảng có tỷ lệ cột riêng và 146 nhóm điền văn bản giữ tiêu đề, đoạn, cấp bullet theo sách; ô đáp án nằm ngay trong nội dung và theo cỡ chữ Display. Xem [biên bản và ảnh trước/sau](docs/BOOK_LAYOUT_REVIEW.md).
 # Chữa bài Reading có dẫn chứng
 
+Đã bổ sung **Cambridge 21** cho cả Reading và Listening: 4 đề mỗi kỹ năng, 320 câu mới. Tổng thư viện 36 đề mỗi kỹ năng. Cambridge 21 có chấm điểm và transcript Listening; lời giải Reading tiếng Việt riêng chưa được biên soạn. Xem [ghi chú nhập Cambridge 21](docs/CAMBRIDGE_21.md).
+
 Sau khi nộp, bấm **Chấm và chữa bài** để xem lý do, đối chiếu đáp án và cuộn tới dẫn chứng trong bài đọc. Dùng offline, giữ nguyên highlight/Note và lịch sử cũ. Các đề có lời giải được ghi rõ trong thư viện.
 
 Nội dung hiện có: **32 đề Reading Cambridge 13–20, 1.280 câu**. Có lý do chọn đáp án, phân tích lựa chọn và dẫn chứng trong bài đọc. Riêng Cambridge 20 Test 2 câu 30 có cảnh báo xung đột giữa khóa nguồn và bài đọc; app giữ khóa/điểm cũ và trình bày rõ vấn đề. Xem [hướng dẫn và phạm vi kiểm tra](docs/READING_REVIEW.md).

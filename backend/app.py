@@ -26,6 +26,7 @@ from backend.presentation import present, part_counts
 from backend.listening import units, initial_player, control, stale, duration
 from backend import backups
 from backend.reviews import pin_review, review_payload, has_review
+from backend.media import audio_media_type
 from scripts.build_state import runtime_fingerprint, build_info
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -159,7 +160,7 @@ async def shutdown(request: Request):
 @app.get("/api/library")
 def library(skill: Literal['reading', 'listening'] = 'reading'):
     books = []
-    for book in range(13, 21):
+    for book in range(13, 22):
         tests = []
         for n in range(1, 5):
             tid = f"cam{book}-{'listening-' if skill == 'listening' else ''}test{n}"
@@ -380,6 +381,7 @@ class PlayerCommand(BaseModel):
     action: Literal['claim', 'play', 'pause', 'checkpoint', 'seek', 'next', 'interrupt', 'practice', 'release']
     clientId: str = Field(min_length=8, max_length=100)
     part: int | None = Field(default=None, ge=1, le=4)
+    sourcePart: int | None = Field(default=None, ge=1, le=4)
     position: float | None = None
     rate: float | None = None
     loopA: float | None = None
@@ -411,7 +413,7 @@ def audio_asset(name: str):
     target = (root / name).resolve()
     if not target.is_relative_to(root) or not target.is_file() or target.suffix.lower() not in ('.mp3', '.m4a', '.wav', '.ogg'):
         raise HTTPException(404, 'Không tìm thấy audio.')
-    return FileResponse(target, media_type='audio/mp4' if target.suffix == '.m4a' else 'audio/mpeg')
+    return FileResponse(target, media_type=audio_media_type(target), headers={'Cache-Control':'no-cache'})
 
 
 @app.get('/api/backup')

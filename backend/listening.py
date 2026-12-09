@@ -46,6 +46,8 @@ def control(a, body, now=None):
     if a['status'] not in ('active', 'paused'):
         raise HTTPException(409, 'This attempt has been submitted. Use the review player.')
     p = a['player']
+    if getattr(body, 'sourcePart', None) is not None and body.sourcePart != p['part']:
+        raise HTTPException(409, 'The audio Part has changed. Retry using the current track.')
     stale(a, now)
     if p.get('leaseOwner') not in (None, body.clientId) and p.get('leaseUntil', 0) > now:
         raise HTTPException(409, 'Audio is controlled in another tab. Close that tab and retry in 8 seconds.')

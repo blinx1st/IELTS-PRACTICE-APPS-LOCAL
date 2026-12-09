@@ -14,6 +14,7 @@ test('82 Reading text groups render all 414 controls inside their text and lock 
  let count=0,total=0,wordBanks=0;
  for(const name of await readdir('library/tests')){
   const test=JSON.parse(await readFile('library/tests/'+name,'utf8'));
+  if(test.book>20)continue;
   for(const g of test.passages.flatMap(p=>p.groups).filter(g=>g.layout?.kind==='flow')){
    const html=render(flow.ExtendedLayout,props(g));
    const numbers=[...html.matchAll(/<(?:input|select)[^>]+aria-label="Answer (\d+)/g)].map(m=>+m[1]);

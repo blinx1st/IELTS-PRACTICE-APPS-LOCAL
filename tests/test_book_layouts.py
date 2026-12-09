@@ -45,7 +45,7 @@ def test_source_structures_and_answer_coverage_are_reproducible():
                 for group in unit['groups']:
                     layout = group.get('layout', {})
                     if layout.get('kind') not in counts: continue
-                    counts[layout['kind']] += 1
+                    if test['book']<=20:counts[layout['kind']] += 1
                     assert layout.get('presentationVersion') == 3
                     assert upgrade(group) == layout
                     validate(group, layout, layout)

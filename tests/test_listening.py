@@ -166,3 +166,34 @@ def test_listening_band_thresholds():
     for score,band in [(15,4.5),(16,5),(18,5.5),(23,6),(26,6.5),(30,7),(32,7.5),(35,8),(37,8.5),(39,9),(40,9)]:
         assert band_for(score,'listening')==band
     assert band_for(15)==5 and band_for(32)==7
+
+
+def test_stale_media_checkpoint_cannot_overwrite_new_part(listening):
+    c,t,k,lib,clock=listening
+    a=begin(c,mode='practice')
+    player(c,a,'claim')
+    a=player(c,a,'seek',part=2,sourcePart=1).json()
+    original=copy.deepcopy(a['player'])
+    delayed=player(c,a,'checkpoint',position=4,sourcePart=1)
+    assert delayed.status_code==409
+    a=c.get('/api/attempts/'+a['id']).json()
+    assert a['player']==original
+    assert player(c,a,'play',position=0,sourcePart=2).status_code==200
+
+
+def test_reconnect_discovers_new_part_after_lost_next_response(listening):
+    c,t,k,lib,clock=listening
+    a=begin(c);player(c,a,'play');clock[0]+=5
+    assert player(c,a,'next',position=5,sourcePart=1).status_code==200
+    assert player(c,a,'checkpoint',position=5,sourcePart=1).status_code==409
+    recovered=player(c,a,'claim').json()
+    assert recovered['player']['part']==2 and recovered['player']['position']==0
+    assert not recovered['player']['running'] and recovered['player']['interrupted']
+
+
+def test_natural_practice_end_keeps_questions_editable(listening):
+    c,t,k,lib,clock=listening
+    a=begin(c,mode='practice',part=1);player(c,a,'play');clock[0]+=5
+    a=player(c,a,'next',position=5,sourcePart=1).json()
+    assert a['status']=='active' and not a['player']['running'] and a['player']['part']==1
+    assert c.patch('/api/attempts/'+a['id'],json={'revision':a['revision'],'answers':{'1':'answer'},'currentPassage':1}).status_code==200

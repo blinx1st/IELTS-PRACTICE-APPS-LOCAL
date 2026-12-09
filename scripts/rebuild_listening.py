@@ -8,7 +8,7 @@ def main():
     base=LIB/'preparation/listening/overrides';count=0
     for kind in ('tests','keys','transcripts'):
         files=sorted((base/kind).glob('*.json'))
-        if len(files)!=32:raise SystemExit(f'Missing reviewed {kind}: expected32, found{len(files)}. Copy your local library first.')
+        if len(files)!=36:raise SystemExit(f'Missing reviewed {kind}: expected36, found{len(files)}. Copy your local library first.')
         (LIB/'listening'/kind).mkdir(parents=True,exist_ok=True)
         for source in files:
             target=LIB/'listening'/kind/source.name;data=source.read_bytes();json.loads(data)

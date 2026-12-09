@@ -443,7 +443,7 @@ function App() {
                   icon={<FolderOpen size={20} />}
                   value={library?.readyCount || 0}
                   label="Đề sẵn sàng luyện tập"
-                  detail="Cambridge 13–20"
+                  detail="Cambridge 13–21"
                 />
                 <Stat
                   icon={<CheckCircle2 size={20} />}
@@ -1866,6 +1866,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
           {!listening&&a.status==='graded'&&<div className="review-tabs" role="tablist" aria-label="Chế độ xem bài đã chấm" onKeyDown={e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();const next=reviewTab==='review'?'questions':'review';setReviewTab(next);e.currentTarget.querySelector<HTMLButtonElement>('[data-review-tab="'+next+'"]')?.focus();}}}><button role="tab" data-review-tab="questions" tabIndex={reviewTab==='questions'?0:-1} aria-selected={reviewTab==='questions'} onClick={()=>setReviewTab('questions')}>Đề bài</button><button role="tab" data-review-tab="review" tabIndex={reviewTab==='review'?0:-1} aria-selected={reviewTab==='review'} onClick={()=>setReviewTab('review')}>Chữa bài</button></div>}
           {!listening&&a.status==='graded'&&reviewTab==='review'&&<ReadingReviewPanel attempt={a} data={reviewData} error={reviewError} number={focused??a.numbers[0]} onQuestion={jump} onShowQuestion={()=>jump(focused??a.numbers[0],true)} onSummary={()=>setResultsOpen(true)} onRetry={()=>setReviewRetry(x=>x+1)} onEvidence={e=>{setEvidenceTarget({...e});setDisplayPassage(a.test.passages.find(p=>p.id===e.passageId)?.number??p.number);}}/>}
           <div hidden={!listening&&a.status==='graded'&&reviewTab==='review'}>
+          {listening&&<div className="listening-part-context"><h1>{p.title}</h1><p>Questions {p.groups[0]?.questions[0]?.number}–{p.groups.at(-1)?.questions.at(-1)?.number}</p></div>}
           {p.groups.map((g) => (
             <QuestionGroup
               key={g.id}

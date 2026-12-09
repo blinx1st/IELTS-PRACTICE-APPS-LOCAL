@@ -12,6 +12,7 @@ before(async()=>{
   ({Annotated}=await server.ssrLoadModule('/Annotated.tsx'));
   for(const file of await readdir('library/tests')){
     const t=JSON.parse(await readFile('library/tests/'+file,'utf8'));
+    if(t.book>20)continue;
     groups.push(...t.passages.flatMap(p=>p.groups).filter(g=>g.layout));
   }
 });

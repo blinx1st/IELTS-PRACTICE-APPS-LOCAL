@@ -91,3 +91,10 @@ Cambridge 16 chưa có nguồn, đúng phạm vi bản đầu. Band là tham kh�
 - 62 kiểm thử backend và 38 frontend đạt; production build đạt. Kiểm thử mới bao gồm API chữa bài, khóa trước chấm, dữ liệu lỗi, snapshot bất biến, ZIP 3/ZIP cũ, nhóm không xét thứ tự/chọn trùng, UTF-16, Note/highlight chồng dẫn chứng và nội dung SSR của panel chữa bài. Luồng chữa passage khi chặn kết nối ngoài và mở lại phiên giữ đáp án, cờ, ghi chú và lời giải. Nhập ZIP cùng lịch sử không thay lời giải đã gắn bằng phiên bản khác.
 - Audit cấu trúc đề: 32 đề/96 passages/1.280 câu, 0 lỗi và 0 cảnh báo cấu trúc. Dựng lại 32 đề từ overrides không đổi byte. Audit lời giải riêng có đủ 32 bộ/1.280 câu: 1.279 câu đã đối chiếu, một câu xung đột nguồn (Cambridge 20 Test 2 câu 30), không thiếu hoặc sai cấu trúc. Không coi kiểm tra vị trí là xác minh ý nghĩa lời giải; xem cảnh báo trong `docs/READING_REVIEW.md`.
 - `npm audit --omit=dev`: 0 lỗ hổng được báo. Chưa xác nhận giao diện trực tiếp Chrome/Edge hoặc ảnh 1280 × 720 do công cụ trình duyệt lỗi lúc mở/đọc tab, kể cả sau khi khởi tạo lại. SSR/API đạt không thay thế nghiệm thu trực quan; xem `docs/READING_REVIEW.md`.
+
+## Sửa Listening audio — 12/11/2026
+
+- 67 kiểm thử backend và 44 frontend đạt. Bao gồm HTTP Range/MIME thực của toàn bộ 128 track, checkpoint cũ sau đổi Part, phản hồi trễ sau nộp, phục hồi nháp, kết nối lại sau mất phản hồi chuyển Part và kết thúc luyện tập vẫn cho điền đáp án.
+- Audit thư viện Listening: 32 đề/128 Parts/1.280 câu, 128 file đúng hash và không có lỗi cấu trúc. File audio gồm 80 MPEG và 48 MP4/AAC; 16 file Cambridge 14 mang đuôi mp3 được phục vụ lại đúng `audio/mp4`. Giải mã toàn bộ khoảng 16,14 giờ audio bằng PyAV không gặp lỗi.
+- UI mới nhóm Play/Pause, tiến trình, tốc độ, âm lượng và A–B; có trạng thái lỗi và thao tác phục hồi ngay trong bộ phát. Không đổi đề, khóa hoặc lịch sử học. Build và npm audit đạt.
+- Chưa xác nhận nghe/phát trực tiếp hoặc hình ảnh Chrome/Edge vì browser access host/native pipe không khả dụng. Xem [nguyên nhân, phạm vi và cách dùng](docs/LISTENING_AUDIO_REVIEW.md).

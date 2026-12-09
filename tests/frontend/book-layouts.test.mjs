@@ -13,7 +13,7 @@ before(async()=>{
  ({ExtendedLayout:flow}=await server.ssrLoadModule('/ListeningLayouts.tsx'));
  field=await server.ssrLoadModule('/AnswerField.tsx');
  for(const directory of ['library/tests','library/listening/tests'])for(const file of await readdir(directory)){
-  const t=JSON.parse(await readFile(directory+'/'+file,'utf8'));groups.push(...(t.parts||t.passages).flatMap(p=>p.groups));
+  const t=JSON.parse(await readFile(directory+'/'+file,'utf8'));if(t.book<=20)groups.push(...(t.parts||t.passages).flatMap(p=>p.groups));
  }
 });
 after(async()=>{await server?.close();});

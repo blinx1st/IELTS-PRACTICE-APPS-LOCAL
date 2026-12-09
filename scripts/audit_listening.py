@@ -17,7 +17,7 @@ def audit():
     issues=[];records=[];hashes={};kinds=Counter();layout_counts=Counter()
     def check(ok,where,problem):
         if not ok:issues.append({'at':where,'problem':problem})
-    for b in range(13,21):
+    for b in range(13,22):
         for tn in range(1,5):
             ident=f'cam{b}-listening-test{tn}';path=LIB/'listening/tests'/f'{ident}.json'
             if not path.exists():issues.append({'at':ident,'problem':'Missing test'});continue

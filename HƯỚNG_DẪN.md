@@ -146,3 +146,11 @@ Dẫn chứng có viền/gạch chân xanh riêng, không sửa highlight hoặc
 Hiện có lời giải cho cả 32 đề Reading Cambridge 13–20 (1.280 câu). Với Cambridge 20 Test 2 câu 30, app hiện cảnh báo vì khóa nguồn ghi NOT GIVEN nhưng đoạn văn hỗ trợ NO; điểm vẫn theo khóa cũ. Lượt cũ khác nội dung/khóa có thể hiện “Chưa có lời giải phù hợp”; điểm cũ vẫn giữ nguyên. Listening giữ phần chấm và transcript hiện tại.
 
 Sao lưu ZIP mới có phiên bản 3, mang cả lời giải đã gắn vào lượt làm. App mới đọc được ZIP 1–2; muốn mở ZIP 3 trên máy khác hãy cập nhật app trước. Xem thêm `docs/READING_REVIEW.md`.
+
+## Audio Listening và xử lý lỗi
+
+Thanh audio hiển thị **Part đang nghe** độc lập với Part đang xem khi thi sát thật. Ở chế độ luyện, thả thanh tua để chọn vị trí; dùng **Speed**, **Volume** và **Loop A–B** để luyện lại. Hết audio vẫn có thể điền đáp án, chỉ bấm Pause mới che nội dung. Bài đã nộp vẫn nghe lại được; transcript chỉ mở sau Chấm bài.
+
+Khi audio lỗi, bấm **Retry audio** để tải lại; khi mất quyền điều khiển hoặc dịch vụ vừa mở lại, bấm **Reconnect**, sau đó **Resume**. Chỉ một tab điều khiển audio của cùng lượt làm. Nếu nghe trên tab khác, đóng tab đó trước khi kết nối lại. Vị trí và bài làm được giữ; bài thi bị gián đoạn vẫn có nhãn ghi nhận.
+
+Bản sửa 12/11/2026 nhận diện đúng định dạng audio Cambridge 14 dù file mang đuôi mp3. Sau cập nhật, dừng/mở lại app; dùng Ctrl+F5 nếu còn giao diện cũ. Xem [chi tiết sửa và phạm vi kiểm tra](docs/LISTENING_AUDIO_REVIEW.md).

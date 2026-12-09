@@ -43,6 +43,14 @@ test('Start screen distinguishes simulation, full practice and Part practice',()
  for(const label of ['Thi sát thật','Luyện cả đề','Luyện từng Part','nghe một lần','2 phút'])assert.ok(html.includes(label),label);
 });
 
+test('review audio remains playable even when the attempt was submitted before starting',()=>{
+ const attempt={id:'review',status:'graded',mode:'exam',player:{phase:'ready',part:1,position:3,rate:1,sequence:0,loopA:null,loopB:null},test:{passages:[{number:1,title:'Part 1',audio:{url:'/library-audio/a.mp3',start:3,end:13,duration:13}}]}};
+ const html=render(player.ListeningPlayer,{attempt,displayPart:1,receive:noop,flush:async()=>{},error:noop,onClock:noop,onTranscript:noop,onPlayingPart:noop});
+ assert.match(html,/data-audio-resume/);assert.match(html,/aria-label="Play audio"/);
+ assert.match(html,/delivery=2/);assert.match(html,/Playback speed/);assert.match(html,/Transcript/);
+ assert.ok(!html.includes('class="audio-ready"'));
+});
+
 test('all local Listening completions and diagrams render their numbered controls, with no grading feedback',async()=>{
  let count=0;
  for(const file of await readdir('library/listening/tests')){
@@ -59,5 +67,5 @@ test('all local Listening completions and diagrams render their numbered control
    count++;
   }
  }
- assert.equal(count,127);
+ assert.equal(count,144);
 });
