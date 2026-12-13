@@ -55,6 +55,14 @@ export function ListeningTranscript({attempt,transcript,part,visibleParts,change
   const notice=transcript.provenance?.transcriptNotice||(
     transcript.provenance?.reconstructedFromProvidedAudio?.parts.includes(part.number)
       ?'Một phần transcript được khôi phục từ audio và có thể khác bản in.' : '');
+  const messages={
+    'transcript-version':'Bản chép của lượt làm này khác bản dùng để đánh dấu dẫn chứng.',
+    'question-version':'Bộ dẫn chứng dùng phiên bản câu hỏi hoặc khóa đáp án khác lượt làm này.',
+    unavailable:'App chưa tải được dữ liệu dẫn chứng của đề này.',
+  };
+  const studyNotice=transcript.studyIssue?messages[transcript.studyIssue]:!transcript.study
+    ?'Dịch vụ đang chạy chưa trả dữ liệu dẫn chứng. Hãy dừng rồi mở lại app để nạp bản cập nhật.'
+    :'';
 
   return <div className="listening-study">
     <div className="transcript-player">{player}</div>
@@ -67,6 +75,7 @@ export function ListeningTranscript({attempt,transcript,part,visibleParts,change
     <nav className="transcript-question-nav" aria-label="Chọn câu để chữa">
       {rows.map(r=><button key={r.number} className={r.status} aria-pressed={r.number===row?.number} aria-label={`Câu ${r.number}, ${r.status==='correct'?'đúng':r.status==='blank'?'bỏ trống':'sai'}`} onClick={()=>{setSelected(r.number);if(r.number===row?.number&&evidence.length)goToLine(evidence[0]);}}>{r.number}</button>)}
     </nav>
+    {studyNotice&&<p className="info-box" role="status">{studyNotice}</p>}
     <div className="listening-study-grid">
       <div ref={pane} className="transcript-lines" tabIndex={0} aria-label="Lời thoại bài nghe">
         {notice&&<p className="info-box">{notice}</p>}
@@ -89,7 +98,7 @@ export function ListeningTranscript({attempt,transcript,part,visibleParts,change
         {entry?.note&&<section><h4>{entry.kind==='explained'?'Vì sao đúng?':'Cách nhận ra đáp án'}</h4><p>{entry.note}</p></section>}
         {!!entry?.keywords?.length&&<section><h4>{entry.kind==='explained'||hasSource?'Từ khóa trong lời thoại':'Từ khớp trong lời thoại'}</h4><div className="transcript-keywords">{entry.keywords.map(word=><span key={word} lang="en">{word}</span>)}</div></section>}
         {!!evidence.length&&<div className="transcript-jumps">{evidence.map((index,i)=><button key={index} onClick={()=>goToLine(index)}><ArrowDownToLine size={13}/> Đến đoạn {evidence.length>1?i+1:'được đánh dấu'}</button>)}</div>}
-        {!entry?.note&&<p className="muted">{entry?.kind==='exact'?'Đoạn đánh dấu chứa từ hoặc số trùng đáp án. Hãy đọc cả lượt thoại để đối chiếu ngữ cảnh.':entry?.kind==='suggested'?'Đoạn gợi ý dựa trên từ trùng với lựa chọn đúng. Đối chiếu ngữ cảnh trước khi kết luận.':'Câu này chưa có đoạn dẫn chứng được xác định.'}</p>}
+        {!studyNotice&&!entry?.note&&<p className="muted">{entry?.kind==='exact'?'Đoạn đánh dấu chứa từ hoặc số trùng đáp án. Hãy đọc cả lượt thoại để đối chiếu ngữ cảnh.':entry?.kind==='suggested'?'Đoạn gợi ý dựa trên từ trùng với lựa chọn đúng. Đối chiếu ngữ cảnh trước khi kết luận.':'Câu này chưa có đoạn dẫn chứng được xác định.'}</p>}
         {!!meanings.length&&<section><h4>Nghĩa tiếng Việt</h4><dl className="transcript-meanings">{meanings.map(({en,vi})=><div key={en}><dt lang="en">{en}</dt><dd>{vi}</dd></div>)}</dl></section>}
         {entry?.reference&&<a className="transcript-reference" href={entry.reference} target="_blank" rel="noreferrer">Nguồn đối chiếu (mở trang web)</a>}
       </aside>}

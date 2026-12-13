@@ -26,6 +26,7 @@ export type ListeningTranscript = {
   parts:Record<string,string>;
   provenance?:{transcriptNotice?:string;reconstructedFromProvidedAudio?:{parts:number[]}};
   study?:{parts:Record<string,TranscriptSegment[]>;entries:Record<string,ListeningStudyEntry>};
+  studyIssue?:'transcript-version'|'question-version'|'unavailable';
 };
 export type Attempt = { id: string; testId: string; title: string; book: number; testNumber: number; mode: string; passage: number | null; numbers: number[]; startedAt: number; updatedAt: number; deadline: number | null; duration: number | null; remaining: number | null; status: string; revision: number; answers: Record<string,string>; answerParts:Record<string,string[]>; flags: number[]; annotations: Annotation[]; currentPassage: number; test: Test; result: Result | null; serverNow: number; autoSubmitted?: boolean; examTiming?:'timed'|'untimed'; elapsedSeconds?:number;elapsedStartedAt?:number|null;skill?:Skill;part?:number|null;player?:PlayerState;convertedFromExam?:boolean };
 export type TestCard = { id: string; book: number; test: number; title: string; ready: boolean; hasReview?:boolean; passages: {number: number; title: string; questions: number}[]; verification?: {status:string;note?:string};skill?:Skill };

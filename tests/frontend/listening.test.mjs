@@ -71,6 +71,10 @@ test('Transcript shows the first missed answer, its evidence and Vietnamese expl
  const old=render(transcript.ListeningTranscript,{...p,transcript:snapshot});
  assert.match(old,/Oyster Bay Sailing Club/);
  assert.doesNotMatch(old,/Vì sao đúng\?/);
+ assert.match(old,/Dịch vụ đang chạy chưa trả dữ liệu dẫn chứng/);
+ const mismatch=render(transcript.ListeningTranscript,{...p,transcript:{...snapshot,studyIssue:'question-version'}});
+ assert.match(mismatch,/Bộ dẫn chứng dùng phiên bản câu hỏi hoặc khóa đáp án khác lượt làm này/);
+ assert.doesNotMatch(mismatch,/Câu này chưa có đoạn dẫn chứng được xác định/);
 });
 
 test('all local Listening completions and diagrams render their numbered controls, with no grading feedback',async()=>{

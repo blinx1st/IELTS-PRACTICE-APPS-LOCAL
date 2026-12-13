@@ -9,6 +9,7 @@ import pytest
 from fastapi.testclient import TestClient
 import backend.app as server
 from backend.listening_review import fingerprint, question_fingerprint
+from backend.presentation import layout_signature, signature
 from backend.scoring import band_for, grade
 
 
@@ -95,10 +96,14 @@ def test_transcript_study_after_grade_and_snapshot_matching(listening):
 
     pack['questions'] = 'different key'
     save()
-    assert client.get(review_url).json()['study']['entries'] == {}
+    mismatch = client.get(review_url).json()
+    assert mismatch['study']['entries'] == {}
+    assert mismatch['studyIssue'] == 'question-version'
     pack['source'] = 'different transcript'
     save()
-    assert 'study' not in client.get(review_url).json()
+    mismatch = client.get(review_url).json()
+    assert 'study' not in mismatch
+    assert mismatch['studyIssue'] == 'transcript-version'
     assert client.get(attempt_url).json()['result'] == graded['result']
 
     # A deliberately corrected transcript can upgrade the review display for an
@@ -115,6 +120,45 @@ def test_transcript_study_after_grade_and_snapshot_matching(listening):
     assert upgraded['study']['parts']['1'][0]['en'] == 'Corrected transcript'
     assert upgraded['study']['entries'] == {'1': pack['entries']['1']}
     assert client.get(attempt_url).json()['result'] == graded['result']
+
+
+def test_transcript_attaches_after_a_verified_layout_upgrade(listening):
+    client, original, key, library, _ = listening
+    name = original['id'] + '.json'
+    old_group = original['parts'][0]['groups'][0]
+    old_group['layout'] = {'kind': 'flow', 'blocks': [{'tag': 'p', 'content': ['– Item ', {'number': 1}]}]}
+    (library/'listening/tests'/name).write_text(json.dumps(original), encoding='utf8')
+
+    attempt = begin(client, mode='practice', part=1)
+    url = '/api/attempts/' + attempt['id']
+    client.post(url + '/submit')
+    previously_graded = client.post(url + '/grade').json()
+
+    refreshed = copy.deepcopy(original)
+    group = refreshed['parts'][0]['groups'][0]
+    group['layout'] = {'kind': 'flow', 'blocks': [{'tag': 'li', 'marker': 'dash', 'content': ['Item ', {'number': 1}]}]}
+    source = json.loads((library/'listening/transcripts'/name).read_text(encoding='utf8'))['parts']
+    pack = {'version': 1, 'source': fingerprint(source), 'questions': question_fingerprint(refreshed, key),
+            'parts': {'1': [{'en': source['1'], 'vi': 'Bản dịch'}]},
+            'entries': {'1': {'meanings': [], 'note': 'Lời giải', 'evidence': [0]}}}
+    folder = library/'listening/review'
+    folder.mkdir()
+    (folder/name).write_text(json.dumps(pack), encoding='utf8')
+    registry = library/'presentation.json'
+    review_url = url + '/transcript'
+    assert client.get(review_url).json()['studyIssue'] == 'question-version'
+
+    entry = {'baseSha256': signature(old_group), 'previousLayoutSha256': [layout_signature(old_group['layout'])],
+             'layout': group['layout']}
+    registry.write_text(json.dumps({'groups': {group['id']: entry}}), encoding='utf8')
+    assert client.get(review_url).json()['study']['entries'] == pack['entries']
+    assert client.get(url).json()['result'] == previously_graded['result']
+
+    changed_key = copy.deepcopy(key)
+    changed_key['answers']['1'] = ['changed']
+    pack['questions'] = question_fingerprint(refreshed, changed_key)
+    (folder/name).write_text(json.dumps(pack), encoding='utf8')
+    assert client.get(review_url).json()['studyIssue'] == 'question-version'
 
 
 def test_packaged_transcript_study_matches_the_library():
