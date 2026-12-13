@@ -10,6 +10,7 @@ import {
   ChevronRight,
   Clock3,
   Download,
+  FileText,
   Flag,
   FolderOpen,
   HelpCircle,
@@ -92,6 +93,8 @@ import {
   clockText,
   listeningRemaining,
 } from "./ListeningPlayer";
+import { ListeningTranscript } from "./ListeningTranscript";
+import type { ListeningTranscript as ListeningTranscriptData } from "./types";
 
 const date = (n: number) =>
   new Date(n * 1000).toLocaleString("vi-VN", {
@@ -1163,13 +1166,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
   );
   const [displayPassage, setDisplayPassage] = useState<number | null>(null);
   const [listeningClock, setListeningClock] = useState<number | null>(null),
-    [transcript, setTranscript] = useState<{
-      parts: Record<string, string>;
-      provenance?: {
-        transcriptNotice?: string;
-        reconstructedFromProvidedAudio?: { parts: number[] };
-      };
-    } | null>(null);
+    [transcript, setTranscript] = useState<ListeningTranscriptData | null>(null);
   const [now, setNow] = useState(Date.now() / 1000),
     [split, setSplit] = useState(50),
     [submitOpen, setSubmitOpen] = useState(false),
@@ -1477,6 +1474,18 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
     listening && a.mode === "exam"
       ? listeningClock ?? listeningRemaining(a)
       : remaining;
+  const openTranscript = (fromResults = false) => {
+    void api<ListeningTranscriptData>("/attempts/" + id + "/transcript")
+      .then((data) => {
+        if (fromResults) {
+          const firstToReview = a.result?.rows.find((row) => row.status !== "correct") ?? a.result?.rows[0];
+          if (firstToReview) changePassage(firstToReview.passage);
+          setResultsOpen(false);
+        }
+        setTranscript(data);
+      })
+      .catch((e) => setError(e.message));
+  };
   const playerView = listening ? (
     <ListeningPlayer
       attempt={a}
@@ -1486,13 +1495,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
       error={setError}
       onClock={setListeningClock}
       onPlayingPart={changePassage}
-      onTranscript={() => {
-        void api<NonNullable<typeof transcript>>(
-          "/attempts/" + id + "/transcript"
-        )
-          .then((t) => setTranscript(t))
-          .catch((e) => setError(e.message));
-      }}
+      onTranscript={transcript ? undefined : () => openTranscript()}
     />
   ) : null;
   const displayNote = (ann: Annotation) => {
@@ -2106,8 +2109,11 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
           <p className="muted">
             {a.result.band !== null
               ? "Band là mức quy đổi tham khảo; ngưỡng điểm chính thức có thể thay đổi theo đề."
+              : listening
+              ? "Bài luyện một Part chỉ tính số câu đúng."
               : "Bài luyện một passage chỉ tính số câu đúng, không quy đổi band."}
           </p>
+          {listening&&<button className="button" onClick={()=>openTranscript(true)}><FileText size={16}/> Chữa bài với Transcript</button>}
           <PassageBreakdown result={a.result} listening={listening} />
           <TypeBreakdown results={[a.result]} />
           <div className="answer-table">
@@ -2154,31 +2160,8 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
           onClose={() => setTranscript(null)}
           wide
         >
-          <div className="transcript-player">{playerView}</div>
-          <div className="transcript-parts">
-            {visibleUnits(a).map((u) => (
-              <button
-                className={p.number === u.number ? "selected" : ""}
-                key={u.number}
-                onClick={() => changePassage(u.number)}
-              >
-                Part {u.number}
-              </button>
-            ))}
-          </div>
-          <div className="transcript-text">
-            {(transcript.provenance?.transcriptNotice ||
-              transcript.provenance?.reconstructedFromProvidedAudio?.parts.includes(
-                p.number
-              )) && (
-              <p className="info-box">
-                {transcript.provenance?.transcriptNotice ||
-                  "PDF nguồn thiếu đoạn audioscript. Đoạn thiếu được khôi phục từ audio đã cung cấp; bản chép có thể còn sai khác nhỏ về từ ngữ."}
-              </p>
-            )}
-            {transcript.parts[String(p.number)] ||
-              "Transcript chưa có cho Part này."}
-          </div>
+          <ListeningTranscript attempt={a} transcript={transcript} part={p}
+            visibleParts={visibleUnits(a)} changePart={changePassage} player={playerView}/>
         </Modal>
       )}
       {source && (

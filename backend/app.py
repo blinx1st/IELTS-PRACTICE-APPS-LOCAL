@@ -27,6 +27,7 @@ from backend.listening import units, initial_player, control, stale, duration
 from backend import backups
 from backend.reviews import pin_review, review_payload, has_review
 from backend.media import audio_media_type
+from backend.listening_review import transcript_review
 from scripts.build_state import runtime_fingerprint, build_info
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -404,7 +405,7 @@ def transcript(attempt_id: str):
         a = get_attempt(db, attempt_id)
         if a.get('skill') != 'listening' or a['status'] != 'graded':
             raise HTTPException(409, 'Chỉ mở transcript sau khi chấm bài.')
-        return a['transcriptSnapshot']
+        return transcript_review(a, LIBRARY)
 
 
 @app.get('/library-audio/{name}')

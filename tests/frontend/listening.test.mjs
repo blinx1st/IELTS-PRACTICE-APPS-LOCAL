@@ -5,11 +5,12 @@ import {createElement} from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {readFile,readdir} from 'node:fs/promises';
 
-let server,layouts,player,table,matching;
+let server,layouts,player,table,matching,transcript;
 before(async()=>{
  server=await createServer({server:{middlewareMode:true,hmr:false},appType:'custom',optimizeDeps:{noDiscovery:true,include:[],entries:[]}});
  layouts=await server.ssrLoadModule('/ListeningLayouts.tsx');player=await server.ssrLoadModule('/ListeningPlayer.tsx');
  table=await server.ssrLoadModule('/QuestionLayouts.tsx');matching=await server.ssrLoadModule('/ListeningMatching.tsx');
+ transcript=await server.ssrLoadModule('/ListeningTranscript.tsx');
 });
 after(async()=>{await server?.close();});
 const noop=()=>{};
@@ -49,6 +50,27 @@ test('review audio remains playable even when the attempt was submitted before s
  assert.match(html,/data-audio-resume/);assert.match(html,/aria-label="Play audio"/);
  assert.match(html,/delivery=2/);assert.match(html,/Playback speed/);assert.match(html,/Transcript/);
  assert.ok(!html.includes('class="audio-ready"'));
+});
+
+test('Transcript shows the first missed answer, its evidence and Vietnamese explanations',async()=>{
+ const name='cam21-listening-test1.json';
+ const [test,snapshot,study]=await Promise.all(['tests','transcripts','review'].map(async folder=>
+  JSON.parse(await readFile(`library/listening/${folder}/${name}`,'utf8'))));
+ const attempt={result:{rows:[
+  {number:1,passage:1,status:'correct',answer:'10',accepted:['10','ten']},
+  {number:2,passage:1,status:'incorrect',answer:'tides',accepted:['weather']},
+ ]}};
+ const p={attempt,part:test.parts[0],visibleParts:test.parts,changePart:noop,player:'Local audio'};
+ const html=render(transcript.ListeningTranscript,{...p,transcript:{...snapshot,study}});
+ assert.match(html,/Câu 2 · Dẫn chứng/);
+ assert.match(html,/<mark>the weather, which is obviously really important<\/mark>/);
+ assert.match(html,/Vì sao đúng\?/);
+ assert.match(html,/thủy triều/);
+ assert.match(html,/tides/);
+ assert.match(html,/Đến đoạn được đánh dấu/);
+ const old=render(transcript.ListeningTranscript,{...p,transcript:snapshot});
+ assert.match(old,/Oyster Bay Sailing Club/);
+ assert.doesNotMatch(old,/Vì sao đúng\?/);
 });
 
 test('all local Listening completions and diagrams render their numbered controls, with no grading feedback',async()=>{

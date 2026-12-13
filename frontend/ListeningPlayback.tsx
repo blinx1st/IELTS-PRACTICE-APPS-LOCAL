@@ -6,7 +6,7 @@ import {Modal} from './Dialog';
 import {acceptsPlayback,audioBounds,audioFailureMessage,audioSource,clampPosition,clockText,listeningRemaining,PlayerCommandQueue,restorePosition} from './listeningAudio';
 import './listening-player.css';
 
-type Props={attempt:Attempt;displayPart:number;receive:(a:Attempt)=>void;flush:()=>Promise<void>;error:(s:string)=>void;onClock:(s:number)=>void;onTranscript:()=>void;onPlayingPart:(part:number)=>void};
+type Props={attempt:Attempt;displayPart:number;receive:(a:Attempt)=>void;flush:()=>Promise<void>;error:(s:string)=>void;onClock:(s:number)=>void;onTranscript?:()=>void;onPlayingPart:(part:number)=>void};
 type Command=Record<string,unknown>;
 
 async function playerRequest(id:string,payload:Command){
@@ -260,7 +260,7 @@ export function ListeningPlayer(props:Props){
         {state.phase==='ready'&&!readonly&&<button className="text-button" onClick={()=>{const tone=new Audio('/audio-check.wav');tone.volume=volume;void tone.play().catch(e=>setIssue(e.message));}}>Test sound</button>}
         {!strict&&<div className="audio-loop" aria-label="Repeat audio segment"><span>Loop A–B</span><button disabled={!canControl} className={settings.loopA!=null?'set':''} aria-label="Set loop start A" title="Set loop start A" onClick={()=>command(update({loopA:position,clearLoop:settings.loopB!=null&&position>=settings.loopB}))}>A{settings.loopA!=null&&<small>{clockText(settings.loopA-start)}</small>}</button><button className={settings.loopB!=null?'set':''} title="Set loop end B" aria-label="Set loop end B" disabled={!canControl||settings.loopA==null||position<=settings.loopA+.25} onClick={()=>command(update({loopB:position}))}>B{settings.loopB!=null&&<small>{clockText(settings.loopB-start)}</small>}</button><button aria-label="Clear A–B loop" disabled={!canControl||settings.loopA==null} onClick={()=>command(update({clearLoop:true}))}><RotateCcw size={14}/></button></div>}
         {strict&&<button className="text-button" disabled={busy||!owned} onClick={()=>setConfirmPractice(true)}>Switch to practice</button>}
-        {a.status==='graded'&&<button className="text-button" onClick={props.onTranscript}><FileText size={15}/>Transcript</button>}
+        {a.status==='graded'&&props.onTranscript&&<button className="text-button" onClick={props.onTranscript}><FileText size={15}/>Transcript</button>}
         {state.interrupted&&<span className="interruption-label">Đã gián đoạn ({state.interruptions})</span>}
       </div>
     </div>

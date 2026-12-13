@@ -1,0 +1,37 @@
+.modal.wide:has(.listening-study){width:min(1180px,96vw);max-width:none}
+.listening-study .transcript-player{position:static;margin:0 0 12px}
+.listening-study-toolbar,.transcript-question-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.listening-study-toolbar{justify-content:space-between}
+.listening-study-toolbar .transcript-parts{margin:0}
+.transcript-language{display:flex;align-items:center;gap:8px;color:#155786}
+.transcript-language select{padding:8px;border:1px solid #b9d1e6;border-radius:6px;background:#fff;color:#203d55}
+.transcript-question-nav{margin:14px 0}
+.transcript-question-nav button{min-width:35px;min-height:34px;border:1px solid #c9daea;border-radius:6px;background:#f4f8fc;font-weight:650;color:#254b67}
+.transcript-question-nav .correct{background:#e7f6ed;color:#246146}
+.transcript-question-nav .incorrect{background:#fceee8;color:#863c29}
+.transcript-question-nav button[aria-pressed=true]{outline:2px solid #1476d4;outline-offset:1px}
+.listening-study-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(240px,1fr);gap:14px;align-items:stretch}
+.transcript-lines,.transcript-explanation{max-height:min(52vh,520px);overflow:auto;min-width:0;border:1px solid #cbddeb;border-radius:8px;background:#fff;line-height:1.55;overscroll-behavior:contain}
+.transcript-lines{padding:10px}
+.transcript-line{padding:9px 12px;border-bottom:1px solid #e6edf4}
+.transcript-line p{margin:5px 0}
+.transcript-line.evidence{background:#eaf5ff;border-left:3px solid #1476d4;border-radius:5px}
+.transcript-evidence-label{font-size:12px;font-weight:700;color:#145c9a}
+.transcript-line mark{background:#ffea9b;color:#222}
+.transcript-translation{color:#405f77}
+.transcript-explanation{padding:14px;background:#f8fbff;font-size:14px}
+.transcript-explanation h3,.transcript-explanation h4{margin:0 0 6px;color:#18547d}
+.transcript-explanation section{margin-top:14px}
+.transcript-explanation p{margin:6px 0}
+.transcript-question-text{white-space:pre-line}
+.transcript-answers,.transcript-meanings{margin:10px 0}
+.transcript-answers div,.transcript-meanings div{padding:6px 0;border-bottom:1px solid #d9e7f2}
+.transcript-answers dt{color:#526f87;font-size:12px;display:flex;align-items:center;gap:4px}
+.transcript-answers dd,.transcript-meanings dd{margin:4px 0 0}
+.transcript-meanings dt{font-weight:650}
+.transcript-keywords,.transcript-jumps{display:flex;flex-wrap:wrap;gap:6px}
+.transcript-keywords span{padding:3px 7px;border-radius:4px;background:#ffefb6;color:#58420b}
+.transcript-jumps button{display:flex;align-items:center;gap:5px;margin:8px 0 0;padding:5px 8px;color:#145c9a;border:1px solid #bad4ea;border-radius:5px;background:#fff}
+.transcript-study-notice{font-size:12px;color:#526b80;margin:10px 0 0}
+.transcript-reference{display:inline-block;color:#145c9a;font-size:12px;margin:8px 0 0}
+@media(max-width:720px){.listening-study-grid{grid-template-columns:1fr}.transcript-lines{max-height:44vh}.transcript-explanation{max-height:none}}

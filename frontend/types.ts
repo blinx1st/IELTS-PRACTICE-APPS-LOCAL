@@ -20,6 +20,13 @@ export type Result = { score: number; total: number; band: number | null; blank:
 export type ReviewEvidence = {passageId:string;paragraphId:string;start:number;end:number;quote:string;kind:'support'|'context'};
 export type ReviewEntry = {number:number;groupId:string;explanation:string;missingInformation?:string;sourceWarning?:string;optionExplanations:Record<string,string>;paraphrases:{question:string;passage:string}[];evidence:ReviewEvidence[];answerFeedback:string;multiFeedback?:{numbers:number[];selected:string[];correct:string[];incorrect:string[];missing:string[];duplicate:boolean}};
 export type ReadingReview = {available:boolean;version?:string;message?:string;verification?:{status:string};entries:Record<string,ReviewEntry>};
+export type TranscriptSegment = {en:string;vi:string};
+export type ListeningStudyEntry = {meanings:TranscriptSegment[];glossary?:TranscriptSegment[];note?:string;evidence?:number[];keywords?:string[];reference?:string;kind?:'explained'|'referenced'|'exact'|'suggested'};
+export type ListeningTranscript = {
+  parts:Record<string,string>;
+  provenance?:{transcriptNotice?:string;reconstructedFromProvidedAudio?:{parts:number[]}};
+  study?:{parts:Record<string,TranscriptSegment[]>;entries:Record<string,ListeningStudyEntry>};
+};
 export type Attempt = { id: string; testId: string; title: string; book: number; testNumber: number; mode: string; passage: number | null; numbers: number[]; startedAt: number; updatedAt: number; deadline: number | null; duration: number | null; remaining: number | null; status: string; revision: number; answers: Record<string,string>; answerParts:Record<string,string[]>; flags: number[]; annotations: Annotation[]; currentPassage: number; test: Test; result: Result | null; serverNow: number; autoSubmitted?: boolean; examTiming?:'timed'|'untimed'; elapsedSeconds?:number;elapsedStartedAt?:number|null;skill?:Skill;part?:number|null;player?:PlayerState;convertedFromExam?:boolean };
 export type TestCard = { id: string; book: number; test: number; title: string; ready: boolean; hasReview?:boolean; passages: {number: number; title: string; questions: number}[]; verification?: {status:string;note?:string};skill?:Skill };
 export type Library = { books: {number:number;available:boolean;tests:TestCard[]}[]; readyCount: number };

@@ -37,6 +37,7 @@ def missing_resources(root=ROOT):
                 base=library/'listening' if listening else library
                 name=f'cam{book}-'+('listening-' if listening else '')+f'test{test}.json'
                 if not listening and book<=20:require(library/'explanations'/name)
+                if listening:require(base/'review'/name)
                 for folder in (['tests','keys','transcripts'] if listening else ['tests','keys']):
                     path=base/folder/name;require(path)
                     if path.is_file():

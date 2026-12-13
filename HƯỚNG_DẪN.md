@@ -58,7 +58,11 @@ App lưu vị trí mỗi **2 giây** và khi tua, Pause, đổi tốc độ/Part
 
 Notes/form/summary/sentence có ô nhập trong câu; bảng dùng ô gộp. Matching có câu dẫn trái và lựa chọn phải; dùng Tab và phím mũi tên cho dropdown. Map/diagram có điều khiển trên ảnh; **Zoom diagram** phóng to, cuộn trong vùng hình. **Source** mở trang nguồn local.
 
-Sau nộp chỉ xem bài đã làm. Sau **Chấm bài**, **Transcript** mở bản chép theo Part; player cho nghe lại, đổi tốc độ và lặp A–B. Cambridge 13 Test 3 Parts 1–2 có đoạn khôi phục từ audio do PDF thiếu một trang; app thông báo và bản chép có thể còn sai khác nhỏ về từ ngữ. Cambridge 20 Test 3 lấy lại map từ PDF gốc khác; Test 4 câu 11–12 dùng cặp B/C đối chiếu với audio vì bản gõ khóa thiếu câu 12.
+Sau khi nộp, bấm **Chấm bài → Chữa bài với Transcript**. Chọn Part và số câu để xem đáp án đã nộp, đáp án chấp nhận, nghĩa tiếng Việt và lời thoại liên quan. App cuộn đến đoạn đánh dấu xanh và tô vàng từ khóa. Mục **Vì sao đúng?** hiển thị lời giải đã biên soạn. **Đoạn đối chiếu** dùng cụm từ tìm được trong bản chép local và mốc từ lời giải tham khảo. Ở một số câu điền, **Đoạn gợi ý** đánh dấu từ trùng với đáp án để bạn nghe lại chỗ đó.
+
+Chọn **Anh – Việt**, **Tiếng Anh** hoặc **Tiếng Việt** để đổi cách đọc bản chép. Thanh audio hỗ trợ nghe lại, đổi tốc độ và lặp A–B. Bản dịch tham khảo và vị trí dẫn chứng cho 1.440 câu Cambridge 13–21 được đóng gói sẵn để học offline. Cambridge 13 Test 1 và Cambridge 21 Test 1 có lời giải theo ngữ cảnh cho đủ 40 câu. Liên kết nguồn là tùy chọn và cần Internet khi mở. [Nguồn đối chiếu mốc lời thoại](https://mocktest.live/answers/cambridge-ielts-13/listening-test-1) · [Mô hình dịch Anh–Việt dùng trên máy](https://huggingface.co/vinai/vinai-translate-en2vi-v2)
+
+Cambridge 13 Test 3 Parts 1–2 có đoạn khôi phục từ audio do PDF thiếu một trang. App thông báo khi bản chép có thể còn sai khác nhỏ về từ ngữ. Cambridge 20 Test 3 lấy lại map từ PDF gốc khác. Test 4 câu 11–12 dùng cặp B/C đối chiếu với audio vì bản gõ khóa thiếu câu 12.
 
 Listening có thang band riêng: 16/18/23/26/30/32/35/37/39 câu tương ứng band 5/5,5/6/6,5/7/7,5/8/8,5/9. Chỉ bài 40 câu có band tham khảo.
 
@@ -143,7 +147,7 @@ Sau khi nộp, chọn **Chấm và chữa bài**. Tab **Chữa bài** mở câu 
 
 Dẫn chứng có viền/gạch chân xanh riêng, không sửa highlight hoặc Note của bạn. Với Not Given, phần chữa nêu thông tin còn thiếu; ngữ cảnh không phải bằng chứng khẳng định/phủ định. Lời giải do ứng dụng biên soạn và chạy offline.
 
-Hiện có lời giải cho cả 32 đề Reading Cambridge 13–20 (1.280 câu). Với Cambridge 20 Test 2 câu 30, app hiện cảnh báo vì khóa nguồn ghi NOT GIVEN nhưng đoạn văn hỗ trợ NO; điểm vẫn theo khóa cũ. Lượt cũ khác nội dung/khóa có thể hiện “Chưa có lời giải phù hợp”; điểm cũ vẫn giữ nguyên. Listening giữ phần chấm và transcript hiện tại.
+Hiện có lời giải cho cả 32 đề Reading Cambridge 13–20 (1.280 câu). Với Cambridge 20 Test 2 câu 30, app hiện cảnh báo vì khóa nguồn ghi NOT GIVEN nhưng đoạn văn hỗ trợ NO; điểm vẫn theo khóa cũ. Lượt cũ khác nội dung/khóa có thể hiện “Chưa có lời giải phù hợp” và vẫn xem được điểm.
 
 Sao lưu ZIP mới có phiên bản 3, mang cả lời giải đã gắn vào lượt làm. App mới đọc được ZIP 1–2; muốn mở ZIP 3 trên máy khác hãy cập nhật app trước. Xem thêm `docs/READING_REVIEW.md`.
 

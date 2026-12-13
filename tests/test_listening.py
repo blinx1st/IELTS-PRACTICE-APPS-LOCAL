@@ -2,11 +2,13 @@ import copy
 import hashlib
 import io
 import json
+from pathlib import Path
 import zipfile
 
 import pytest
 from fastapi.testclient import TestClient
 import backend.app as server
+from backend.listening_review import fingerprint, question_fingerprint
 from backend.scoring import band_for, grade
 
 
@@ -55,6 +57,93 @@ def test_skill_library_and_private_transcript(listening):
     assert c.get('/api/attempts/'+a['id']+'/transcript').status_code==409
     c.post('/api/attempts/'+a['id']+'/grade')
     assert c.get('/api/attempts/'+a['id']+'/transcript').json()['parts']['1']=='Private transcript'
+
+
+def test_transcript_study_after_grade_and_snapshot_matching(listening):
+    client, test, key, library, _ = listening
+    name = test['id'] + '.json'
+    source = json.loads((library/'listening/transcripts'/name).read_text(encoding='utf8'))['parts']
+    pack = {
+        'version': 1,
+        'source': fingerprint(source),
+        'questions': question_fingerprint(test, key),
+        'parts': {number: [{'en': text, 'vi': 'Vietnamese translation'}] for number, text in source.items()},
+        'entries': {
+            '1': {'meanings': [], 'note': 'Private explanation', 'evidence': [0]},
+            '11': {'meanings': [], 'note': 'Other part'},
+        },
+    }
+    folder = library/'listening/review'
+    folder.mkdir()
+    path = folder/name
+    def save():
+        path.write_text(json.dumps(pack), encoding='utf8')
+    save()
+
+    started = begin(client, mode='practice', part=1)
+    attempt_url = '/api/attempts/' + started['id']
+    review_url = attempt_url + '/transcript'
+    assert 'Private explanation' not in json.dumps(started)
+    assert client.get(review_url).status_code == 409
+    client.post(attempt_url + '/submit')
+    assert client.get(review_url).status_code == 409
+    graded = client.post(attempt_url + '/grade').json()
+    assert 'Private explanation' not in json.dumps(graded)
+    study = client.get(review_url).json()['study']
+    assert study['parts'] == {'1': pack['parts']['1']}
+    assert study['entries'] == {'1': pack['entries']['1']}
+
+    pack['questions'] = 'different key'
+    save()
+    assert client.get(review_url).json()['study']['entries'] == {}
+    pack['source'] = 'different transcript'
+    save()
+    assert 'study' not in client.get(review_url).json()
+    assert client.get(attempt_url).json()['result'] == graded['result']
+
+    # A deliberately corrected transcript can upgrade the review display for an
+    # already graded attempt without changing its stored question/answer data.
+    corrected = {**source, '1': 'Corrected transcript'}
+    (library/'listening/transcripts'/name).write_text(json.dumps({'parts': corrected}), encoding='utf8')
+    pack['source'] = fingerprint(corrected)
+    pack['legacySources'] = [fingerprint(source)]
+    pack['questions'] = question_fingerprint(test, key)
+    pack['parts']['1'][0]['en'] = corrected['1']
+    save()
+    upgraded = client.get(review_url).json()
+    assert upgraded['parts']['1'] == 'Corrected transcript'
+    assert upgraded['study']['parts']['1'][0]['en'] == 'Corrected transcript'
+    assert upgraded['study']['entries'] == {'1': pack['entries']['1']}
+    assert client.get(attempt_url).json()['result'] == graded['result']
+
+
+def test_packaged_transcript_study_matches_the_library():
+    library = Path(__file__).resolve().parents[1]/'library/listening'
+    def read(folder, name):
+        return json.loads((library/folder/name).read_text(encoding='utf8'))
+    source_files = sorted((library/'transcripts').glob('*.json'))
+    assert len(source_files) == 36
+    for source_file in source_files:
+        name = source_file.name
+        pack = read('review', name)
+        assert pack['source'] == fingerprint(read('transcripts', name)['parts']), name
+        assert pack['questions'] == question_fingerprint(read('tests', name), read('keys', name)), name
+        assert set(pack['parts']) == set('1234'), name
+        assert set(pack['entries']) == {str(n) for n in range(1, 41)}, name
+        for number, lines in pack['parts'].items():
+            assert lines and sum(bool(line['vi']) for line in lines) >= .98 * len(lines), (name, number)
+        for number, entry in pack['entries'].items():
+            lines = pack['parts'][str((int(number)-1)//10+1)]
+            assert entry['note'] and entry['evidence'] and entry['keywords'], (name, number)
+            assert all(0 <= i < len(lines) for i in entry['evidence']), (name, number)
+            assert all(any(word.casefold() in lines[i]['en'].casefold() for i in entry['evidence'])
+                       for word in entry['keywords']), (name, number)
+    pilot = read('review', 'cam21-listening-test1.json')
+    assert all(entry.get('note') and entry.get('glossary') for entry in pilot['entries'].values())
+    fixed = read('review', 'cam13-listening-test1.json')
+    assert all(entry['kind'] == 'explained' for entry in fixed['entries'].values())
+    assert 'forbidding parking for 25 metres' in fixed['entries']['17']['keywords']
+    assert 'for bidding' not in read('transcripts', 'cam13-listening-test1.json')['parts']['2']
 
 
 def test_practice_all_or_part_and_no_reading_pause_route(listening):
