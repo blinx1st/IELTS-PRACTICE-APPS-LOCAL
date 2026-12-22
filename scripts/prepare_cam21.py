@@ -3,6 +3,10 @@ from pathlib import Path
 import hashlib,json,re,shutil,sys
 import pymupdf
 from mutagen import File
+if __package__:
+ from .cam21_reading import passage, VERSION
+else:
+ from cam21_reading import passage, VERSION
 
 ROOT=Path(__file__).resolve().parents[1];LIB=ROOT/'library'
 SOURCE=next(ROOT.glob('*/CAMBRIDGE-21/*.pdf'))
@@ -103,17 +107,10 @@ def groups(pages,ident,keys):
 def reading():
  for tn,config in enumerate(READING,1):
   ident=f'cam21-test{tn}';answers={str(n):v.split('/') for n,v in enumerate(RKEY[tn-1].split('|'),1)}
-  test={'id':ident,'book':21,'test':tn,'skill':'reading','title':f'Cambridge 21 · Test {tn}','version':'2026-11-18.1','verification':{'status':'draft','note':'Source extraction awaiting editorial audit'},'passages':[]}
+  test={'id':ident,'book':21,'test':tn,'skill':'reading','title':f'Cambridge 21 · Test {tn}','version':VERSION,'verification':{'status':'draft','note':'Source extraction awaiting editorial audit'},'passages':[]}
   multi=[]
   for pn,(first,last,qs) in enumerate(config,1):
-   text=tidy(page(first));body=re.split(r'(?:below\.|below:)',text,maxsplit=1)[-1].strip();title=body.splitlines()[0].strip();body=body[len(title):].strip()+'\n'+tidy(page(last))
-   pars=[]
-   for segment in re.split(r'\n(?=[A-G](?:\s*\n| [A-Z]))',body):
-    label=re.match(r'^([A-G])(?:\s*\n| (?=[A-Z]))',segment)
-    if label:segment=segment[label.end():]
-    par={'id':f'p{pn}-para{len(pars)+1}','text':re.sub(r'\s+',' ',segment).strip()}
-    if label:par['label']=label[1]
-    pars.append(par)
+   title,pars=passage(DOC,first,pn)
    gs=groups(qs,f'cam21-t{tn}-p{pn}',answers)
    for g in gs:
     if g['type']=='multi':multi.append({'numbers':[q['number'] for q in g['questions']],'answers':[answers[str(q['number'])][0] for q in g['questions']]})

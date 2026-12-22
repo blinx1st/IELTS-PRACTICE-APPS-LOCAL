@@ -306,6 +306,11 @@ def main():
                     digest=text_digest(old,layout.get('variant'))
                     assert digest==text_digest(layout,layout.get('variant')),(group['id'],'visible text changed')
                     previous=registry['groups'].get(group['id'],{})
+                    # The dated 18-table/146-flow report covers Cambridge 13–20.
+                    # Cambridge 21 is published by review_cam21, including its own overrides.
+                    if test['book']==21:
+                        assert old==layout==previous.get('layout') and signature(group)==previous.get('baseSha256'),group['id']
+                        continue
                     hashes=set(previous.get('previousLayoutSha256',[]))
                     if old!=layout: hashes.add(layout_signature(old))
                     if previous.get('baseSha256')==signature(group) and previous.get('layout')!=layout:

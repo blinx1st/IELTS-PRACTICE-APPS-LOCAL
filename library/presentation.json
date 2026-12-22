@@ -40960,86 +40960,280 @@
       }
     },
     "cam21-t1-p1-q1-7": {
-      "baseSha256": "a4b545228a87a8a455cf7d593b142ceaa1a79ebc389a0269a537c823b15a75d8",
+      "baseSha256": "d3158ee73fb7dc498da0e6ff832e23a582eb646f5f9b530ee3504a1e6b1c8e57",
       "layout": {
         "kind": "flow",
         "variant": "notes",
         "blocks": [
           {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "Gwendoline and Margaret Davies"
+            ],
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
             "tag": "p",
             "content": [
-              "Write your answers in boxes 1-7 on your answer sheet. \nGwendoline and Margaret Davies \nFamily and early life \n• \ntheir grandfather's wealth came from ",
+              "Family and early life"
+            ],
+            "role": "section",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-1-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "their grandfather's wealth came from ",
               {
                 "number": 1
               },
-              "and transportation \nbusinesses \n• \ntheir upbringing gave them a sense of social responsibility \n• \ntheir ",
-              {
-                "number": 2
-              },
-              "was designed to give them an interest in activities \nsuch as collecting art \n• \ntheir governess took them on trips to art galleries \n• \nthey took lengthy ",
-              {
-                "number": 3
-              },
-              "about the things they saw in art \ngalleries \nThe sisters as art collectors \n• \ntheir ",
-              {
-                "number": 4
-              },
-              "showed they liked Old Master paintings, but they \nwere expensive to buy \n• \ntheir early purchases were safe, popular paintings \n• \nthe first Impressionist paintings they bought showed places in \n",
-              {
-                "number": 5
-              },
-              "Impact of First World War \n• \nthey helped bring artists from Belgium to Wales \n• \nthey worked in a ",
-              {
-                "number": 6
-              },
-              "for soldiers in France \nOpinions about the sisters as art collectors \n• \nwere not considered typical collectors - they lived in isolation in the \ncountryside and did not have any ",
-              {
-                "number": 7
-              },
-              "who were artists"
+              " and transportation businesses"
             ],
+            "marker": "bullet",
             "anchors": [
-              "cam21-t1-p1-q1-7-flow-0-0",
+              "cam21-t1-p1-q1-7-flow-2-0",
               "",
-              "cam21-t1-p1-q1-7-flow-0-2",
-              "",
-              "cam21-t1-p1-q1-7-flow-0-4",
-              "",
-              "cam21-t1-p1-q1-7-flow-0-6",
-              "",
-              "cam21-t1-p1-q1-7-flow-0-8",
-              "",
-              "cam21-t1-p1-q1-7-flow-0-10",
-              "",
-              "cam21-t1-p1-q1-7-flow-0-12",
-              "",
-              "cam21-t1-p1-q1-7-flow-0-14"
+              "cam21-t1-p1-q1-7-flow-2-2"
             ],
             "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "their upbringing gave them a sense of social responsibility"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-3-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "their ",
+              {
+                "number": 2
+              },
+              " was designed to give them an interest in activities such as collecting art"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-4-0",
+              "",
+              "cam21-t1-p1-q1-7-flow-4-2"
+            ],
+            "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "their governess took them on trips to art galleries"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-5-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "they took lengthy ",
+              {
+                "number": 3
+              },
+              " about the things they saw in art galleries"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-6-0",
+              "",
+              "cam21-t1-p1-q1-7-flow-6-2"
+            ],
+            "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "The sisters as art collectors"
+            ],
+            "role": "section",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-7-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "their ",
+              {
+                "number": 4
+              },
+              " showed they liked Old Master paintings, but they were expensive to buy"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-8-0",
+              "",
+              "cam21-t1-p1-q1-7-flow-8-2"
+            ],
+            "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "their early purchases were safe, popular paintings"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-9-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "the first Impressionist paintings they bought showed places in ",
+              {
+                "number": 5
+              }
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-10-0",
+              ""
+            ],
+            "offsets": [
+              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "Impact of First World War"
+            ],
+            "role": "section",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-11-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "they helped bring artists from Belgium to Wales"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-12-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "they worked in a ",
+              {
+                "number": 6
+              },
+              " for soldiers in France"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-13-0",
+              "",
+              "cam21-t1-p1-q1-7-flow-13-2"
+            ],
+            "offsets": [
               0,
               0,
-              0,
-              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "Opinions about the sisters as art collectors"
+            ],
+            "role": "section",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-14-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "were not considered typical collectors – they lived in isolation in the countryside and did not have any ",
+              {
+                "number": 7
+              },
+              " who were artists"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t1-p1-q1-7-flow-15-0",
+              "",
+              "cam21-t1-p1-q1-7-flow-15-2"
+            ],
+            "offsets": [
               0,
               0,
               0
             ]
           }
         ],
+        "frame": "box",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
     },
     "cam21-t1-p2-q14-17": {
-      "baseSha256": "825d9b0ab07fa1fb46844a86390b2669ebdcb92f024bb17db2b5231c71b5b1c7",
+      "baseSha256": "875e1aec4c392451fd6f8e9a427caba83319893d0abc6e388c6af9d880be9714",
       "layout": {
         "kind": "matrix",
         "matchingKind": "paragraphs",
@@ -41066,56 +41260,94 @@
       "previousLayoutSha256": []
     },
     "cam21-t1-p2-q18-21": {
-      "baseSha256": "cee967874b7fc90a65f1b785f122943ba55149d7e2c9e1cac4f681f10985d905",
+      "baseSha256": "b5f9e30740fae2af14a477bc23f67438a079dea48384e7f271631dfa7413b5f9",
       "layout": {
         "kind": "flow",
-        "variant": "notes",
+        "variant": "summary",
         "blocks": [
+          {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "Flotation Tanks"
+            ],
+            "anchors": [
+              "cam21-t1-p2-q18-21-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
           {
             "tag": "p",
             "content": [
-              "Write your answers in boxes 18-21 on your answer sheet. \nFlotation Tanks \nAccording to Justin Feinstein, flotation tanks allow people to concentrate on their own \n",
+              "According to Justin Feinstein, flotation tanks allow people to concentrate on their own ",
               {
                 "number": 18
               },
-              ", which helps them relax and enables them to meditate. \nFeinstein and his colleagues conducted an experiment in which 50 people, who were \nall suffering from stress and related issues, were given a ",
+              ", which helps them relax and enables them to meditate."
+            ],
+            "anchors": [
+              "cam21-t1-p2-q18-21-flow-1-0",
+              "",
+              "cam21-t1-p2-q18-21-flow-1-2"
+            ],
+            "offsets": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "Feinstein and his colleagues conducted an experiment in which 50 people, who were all suffering from stress and related issues, were given a ",
               {
                 "number": 19
               },
-              "to \ncomplete before and after using a flotation tank. Participants reported a reduction \nin their symptoms after an hour in the tank, together with signs of relaxation and \nimproved general ",
+              " to complete before and after using a flotation tank. Participants reported a reduction in their symptoms after an hour in the tank, together with signs of relaxation and improved general ",
               {
                 "number": 20
               },
-              "In another experiment, the researchers had 48 people spend periods of 90 minutes \neither lying back in a chair or floating in a tank. Brain scans then revealed that those \npeople who had been in a tank had decreased activity in parts of the brain associated \nwith ",
-              {
-                "number": 21
-              },
-              ""
+              "."
             ],
             "anchors": [
-              "cam21-t1-p2-q18-21-flow-0-0",
+              "cam21-t1-p2-q18-21-flow-2-0",
               "",
-              "cam21-t1-p2-q18-21-flow-0-2",
+              "cam21-t1-p2-q18-21-flow-2-2",
               "",
-              "cam21-t1-p2-q18-21-flow-0-4",
-              "",
-              "cam21-t1-p2-q18-21-flow-0-6",
-              "",
-              "cam21-t1-p2-q18-21-flow-0-8"
+              "cam21-t1-p2-q18-21-flow-2-4"
             ],
             "offsets": [
               0,
               0,
               0,
               0,
-              0,
-              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "In another experiment, the researchers had 48 people spend periods of 90 minutes either lying back in a chair or floating in a tank. Brain scans then revealed that those people who had been in a tank had decreased activity in parts of the brain associated with ",
+              {
+                "number": 21
+              },
+              "."
+            ],
+            "anchors": [
+              "cam21-t1-p2-q18-21-flow-3-0",
+              "",
+              "cam21-t1-p2-q18-21-flow-3-2"
+            ],
+            "offsets": [
               0,
               0,
               0
             ]
           }
         ],
+        "frame": "none",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
@@ -41127,58 +41359,95 @@
         "variant": "summary",
         "blocks": [
           {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "Sugar cultivation and production"
+            ],
+            "anchors": [
+              "cam21-t1-p3-q31-36-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
             "tag": "p",
             "content": [
-              " \nComplete the summary using the list of words, A-I, below. \nWrite the correct letter, A-I, in boxes 31-36 on your answer sheet. \nSugar cultivation and production \nThe book The World of Sugar points out the similarities in the way that sugar was \ncultivated around the world. In the big industries in both Germany and the US, sugar \nfarming depended on ",
+              "The book The World of Sugar points out the similarities in the way that sugar was cultivated around the world. In the big industries in both Germany and the US, sugar farming depended on ",
               {
                 "number": 31
               },
-              "However, in other parts ofthe world such as South \nAsia and Latin America, ",
+              ". However, in other parts of the world such as South Asia and Latin America, ",
               {
                 "number": 32
               },
-              "continued. \nSugar production \nhas also involved ",
-              {
-                "number": 33
-              },
-              "who were eager to protect their \nmarkets. In countries such as Cuba the sugar industry therefore had a major influence \non ",
-              {
-                "number": 34
-              },
-              "To support the interests of sugar producers, ",
-              {
-                "number": 35
-              },
-              "were established. As a result \nof this, ",
-              {
-                "number": 36
-              },
-              "were penalised. \n"
+              " continued."
             ],
             "anchors": [
-              "cam21-t1-p3-q31-36-flow-0-0",
+              "cam21-t1-p3-q31-36-flow-1-0",
               "",
-              "cam21-t1-p3-q31-36-flow-0-2",
+              "cam21-t1-p3-q31-36-flow-1-2",
               "",
-              "cam21-t1-p3-q31-36-flow-0-4",
-              "",
-              "cam21-t1-p3-q31-36-flow-0-6",
-              "",
-              "cam21-t1-p3-q31-36-flow-0-8",
-              "",
-              "cam21-t1-p3-q31-36-flow-0-10",
-              "",
-              "cam21-t1-p3-q31-36-flow-0-12"
+              "cam21-t1-p3-q31-36-flow-1-4"
             ],
             "offsets": [
               0,
               0,
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "Sugar production has also involved ",
+              {
+                "number": 33
+              },
+              " who were eager to protect their markets. In countries such as Cuba the sugar industry therefore had a major influence on ",
+              {
+                "number": 34
+              },
+              "."
+            ],
+            "anchors": [
+              "cam21-t1-p3-q31-36-flow-2-0",
+              "",
+              "cam21-t1-p3-q31-36-flow-2-2",
+              "",
+              "cam21-t1-p3-q31-36-flow-2-4"
+            ],
+            "offsets": [
               0,
               0,
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "To support the interests of sugar producers, ",
+              {
+                "number": 35
+              },
+              " were established. As a result of this, ",
+              {
+                "number": 36
+              },
+              " were penalised."
+            ],
+            "anchors": [
+              "cam21-t1-p3-q31-36-flow-3-0",
+              "",
+              "cam21-t1-p3-q31-36-flow-3-2",
+              "",
+              "cam21-t1-p3-q31-36-flow-3-4"
+            ],
+            "offsets": [
               0,
               0,
               0,
@@ -41187,18 +41456,20 @@
             ]
           }
         ],
+        "frame": "none",
+        "optionsPosition": "after",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
     },
     "cam21-t2-p1-q1-5": {
-      "baseSha256": "3bf2f0fa70832274018c4f0a3cf47978a2a202f512cc92c9ab7e34be747b55a1",
+      "baseSha256": "cabf6f59813d961ee3e0c6f3cbd3a45668e929d2e72150348e4e3154db7df447",
       "layout": {
         "kind": "table",
         "columnWidths": [
           24,
-          48,
-          28
+          44,
+          32
         ],
         "rows": [
           {
@@ -41282,20 +41553,38 @@
               {
                 "header": false,
                 "content": [
-                  "Humans experience REM and non-REM sleep. In REM sleep, eyes and muscles move."
+                  "humans experience REM sleep and non-REM sleep\n• in REM sleep, the eyes and muscles move"
                 ],
                 "blocks": [
                   {
-                    "tag": "p",
                     "content": [
-                      "Humans experience REM and non-REM sleep. In REM sleep, eyes and muscles move."
+                      "humans experience REM sleep and non-REM sleep"
                     ],
                     "anchors": [
                       "cam21-t2-p1-q1-5-cell-1-1-0"
                     ],
                     "offsets": [
                       0
-                    ]
+                    ],
+                    "tag": "li",
+                    "role": "body",
+                    "marker": "bullet",
+                    "depth": 0
+                  },
+                  {
+                    "content": [
+                      "in REM sleep, the eyes and muscles move"
+                    ],
+                    "anchors": [
+                      "cam21-t2-p1-q1-5-cell-1-1-0"
+                    ],
+                    "offsets": [
+                      48
+                    ],
+                    "tag": "li",
+                    "role": "body",
+                    "marker": "bullet",
+                    "depth": 0
                   }
                 ]
               },
@@ -41342,33 +41631,36 @@
               {
                 "header": false,
                 "content": [
-                  "Similar brain patterns observed when active and sleeping."
+                  "similar brain patterns were observed when active and sleeping"
                 ],
                 "blocks": [
                   {
-                    "tag": "p",
                     "content": [
-                      "Similar brain patterns observed when active and sleeping."
+                      "similar brain patterns were observed when active and sleeping"
                     ],
                     "anchors": [
                       "cam21-t2-p1-q1-5-cell-2-1-0"
                     ],
                     "offsets": [
                       0
-                    ]
+                    ],
+                    "tag": "li",
+                    "role": "body",
+                    "marker": "bullet",
+                    "depth": 0
                   }
                 ]
               },
               {
                 "header": false,
                 "content": [
-                  "Indicative of dreaming"
+                  "indicative of dreaming"
                 ],
                 "blocks": [
                   {
                     "tag": "p",
                     "content": [
-                      "Indicative of dreaming"
+                      "indicative of dreaming"
                     ],
                     "anchors": [
                       "cam21-t2-p1-q1-5-cell-2-2-0"
@@ -41406,21 +41698,20 @@
               {
                 "header": false,
                 "content": [
-                  "Activity in parts of the brain dealing with ",
+                  "when sleeping, pigeons displayed activity in parts of the brain that deal with ",
                   {
                     "number": 2
                   },
-                  " input."
+                  " input"
                 ],
                 "blocks": [
                   {
-                    "tag": "p",
                     "content": [
-                      "Activity in parts of the brain dealing with ",
+                      "when sleeping, pigeons displayed activity in parts of the brain that deal with ",
                       {
                         "number": 2
                       },
-                      " input."
+                      " input"
                     ],
                     "anchors": [
                       "cam21-t2-p1-q1-5-cell-3-1-0",
@@ -41431,20 +41722,24 @@
                       0,
                       0,
                       0
-                    ]
+                    ],
+                    "tag": "li",
+                    "role": "body",
+                    "marker": "bullet",
+                    "depth": 0
                   }
                 ]
               },
               {
                 "header": false,
                 "content": [
-                  "May have been dreaming of flying"
+                  "may have been dreaming of flying"
                 ],
                 "blocks": [
                   {
                     "tag": "p",
                     "content": [
-                      "May have been dreaming of flying"
+                      "may have been dreaming of flying"
                     ],
                     "anchors": [
                       "cam21-t2-p1-q1-5-cell-3-2-0"
@@ -41482,73 +41777,83 @@
               {
                 "header": false,
                 "content": [
-                  "Still have ",
+                  "still have ",
                   {
                     "number": 3
                   },
-                  " their brain awake when sleeping. No REM sleep as it could affect sensitivity to ",
+                  " their brain awake when they sleep\n• don't experience REM sleep, as this could affect their sensitivity to ",
                   {
                     "number": 4
-                  },
-                  "."
+                  }
                 ],
                 "blocks": [
                   {
-                    "tag": "p",
                     "content": [
-                      "Still have ",
+                      "still have ",
                       {
                         "number": 3
                       },
-                      " their brain awake when sleeping. No REM sleep as it could affect sensitivity to ",
-                      {
-                        "number": 4
-                      },
-                      "."
+                      " their brain awake when they sleep"
                     ],
                     "anchors": [
                       "cam21-t2-p1-q1-5-cell-4-1-0",
                       "",
-                      "cam21-t2-p1-q1-5-cell-4-1-2",
-                      "",
-                      "cam21-t2-p1-q1-5-cell-4-1-4"
+                      "cam21-t2-p1-q1-5-cell-4-1-2"
                     ],
                     "offsets": [
                       0,
                       0,
-                      0,
-                      0,
                       0
-                    ]
+                    ],
+                    "tag": "li",
+                    "role": "body",
+                    "marker": "bullet",
+                    "depth": 0
+                  },
+                  {
+                    "content": [
+                      "don't experience REM sleep, as this could affect their sensitivity to ",
+                      {
+                        "number": 4
+                      }
+                    ],
+                    "anchors": [
+                      "cam21-t2-p1-q1-5-cell-4-1-2",
+                      ""
+                    ],
+                    "offsets": [
+                      37,
+                      0
+                    ],
+                    "tag": "li",
+                    "role": "body",
+                    "marker": "bullet",
+                    "depth": 0
                   }
                 ]
               },
               {
                 "header": false,
                 "content": [
-                  "Dreams probably not very ",
+                  "their dreams are probably not very ",
                   {
                     "number": 5
-                  },
-                  "."
+                  }
                 ],
                 "blocks": [
                   {
                     "tag": "p",
                     "content": [
-                      "Dreams probably not very ",
+                      "their dreams are probably not very ",
                       {
                         "number": 5
-                      },
-                      "."
+                      }
                     ],
                     "anchors": [
                       "cam21-t2-p1-q1-5-cell-4-2-0",
-                      "",
-                      "cam21-t2-p1-q1-5-cell-4-2-2"
+                      ""
                     ],
                     "offsets": [
-                      0,
                       0,
                       0
                     ]
@@ -41559,6 +41864,11 @@
           }
         ],
         "caption": "Research into sleep and dreaming",
+        "minWidthCh": 67,
+        "answerWidths": {
+          "1": 7,
+          "5": 9
+        },
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
@@ -41599,48 +41909,61 @@
       "previousLayoutSha256": []
     },
     "cam21-t2-p2-q22-26": {
-      "baseSha256": "e88b79f37dd03d04f63a0597686b1c7f3b851dfef85b78916a96f41be0538689",
+      "baseSha256": "27502aeb841203723466a00fd5217c7d0c9e5e332db6ec48c7fb9708b6cfc907",
       "layout": {
         "kind": "flow",
-        "variant": "notes",
+        "variant": "summary",
         "blocks": [
+          {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "Archaeological discoveries"
+            ],
+            "anchors": [
+              "cam21-t2-p2-q22-26-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
           {
             "tag": "p",
             "content": [
-              "Write your answers in boxes 22-26 on your answer sheet. \nArchaeological discoveries \n\nThe Mapungubwe \ncommunity's ",
+              "The Mapungubwe community's ",
               {
                 "number": 22
               },
-              "is indicated by the amount of \nprofessionally made pottery discovered at the site. Many of these objects, such as \nbeakers and bowls, are highly decorated and have been marked with stamps. Other \nfinds include round ceramic objects, ",
+              " is indicated by the amount of professionally made pottery discovered at the site. Many of these objects, such as beakers and bowls, are highly decorated and have been marked with stamps. Other finds include round ceramic objects, ",
               {
                 "number": 23
               },
-              "and figures of various \nanimals, as well as models of people with stretched ",
+              " and figures of various animals, as well as models of people with stretched ",
               {
                 "number": 24
               },
-              "It is possible \nthat these had a role in ceremonies to honour ",
+              ". It is possible that these had a role in ceremonies to honour ",
               {
                 "number": 25
               },
-              "In addition, pieces \nof ",
+              ". In addition, pieces of ",
               {
                 "number": 26
               },
-              "made from a local metal have been found at the site."
+              " made from a local metal have been found at the site."
             ],
             "anchors": [
-              "cam21-t2-p2-q22-26-flow-0-0",
+              "cam21-t2-p2-q22-26-flow-1-0",
               "",
-              "cam21-t2-p2-q22-26-flow-0-2",
+              "cam21-t2-p2-q22-26-flow-1-2",
               "",
-              "cam21-t2-p2-q22-26-flow-0-4",
+              "cam21-t2-p2-q22-26-flow-1-4",
               "",
-              "cam21-t2-p2-q22-26-flow-0-6",
+              "cam21-t2-p2-q22-26-flow-1-6",
               "",
-              "cam21-t2-p2-q22-26-flow-0-8",
+              "cam21-t2-p2-q22-26-flow-1-8",
               "",
-              "cam21-t2-p2-q22-26-flow-0-10"
+              "cam21-t2-p2-q22-26-flow-1-10"
             ],
             "offsets": [
               0,
@@ -41657,6 +41980,7 @@
             ]
           }
         ],
+        "frame": "none",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
@@ -41668,48 +41992,63 @@
         "variant": "summary",
         "blocks": [
           {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "AI in government, medicine and the law"
+            ],
+            "anchors": [
+              "cam21-t2-p3-q30-35-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
             "tag": "p",
             "content": [
-              " \nComplete the summary using the list of words, A-I, below. \nWrite the correct letter, A-I, in boxes 30-35 on your answer sheet. \nAl in government, medicine and the law \nNeural networks are a promising area of Al technology for governments. However, \nmany politicians overestimate their capabilities, believing that the mere addition of a \nneural network will produce solutions and promote ",
+              "Neural networks are a promising area of AI technology for governments. However, many politicians overestimate their capabilities, believing that the mere addition of a neural network will produce solutions and promote ",
               {
                 "number": 30
               },
+              "."
+            ],
+            "anchors": [
+              "cam21-t2-p3-q30-35-flow-1-0",
+              "",
+              "cam21-t2-p3-q30-35-flow-1-2"
+            ],
+            "offsets": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
               "Most public sector organisations have not set up the necessary ",
               {
                 "number": 31
               },
-              "to manage the huge amount of data required to enable Al to function. Complex \nbureaucracy is another issue, as each person involved needs ",
+              " to manage the huge amount of data required to enable AI to function. Complex bureaucracy is another issue, as each person involved needs ",
               {
                 "number": 32
               },
-              "to \naccess the relevant data, which is often spread across different departments. But the \nmain problem is that few public sector employees have the ",
+              " to access the relevant data, which is often spread across different departments. But the main problem is that few public sector employees have the ",
               {
                 "number": 33
               },
-              "to take \nfull advantage of machine intelligence. \nThe medical profession experimented with an Al programme, but their experts had \nlittle faith in its ",
-              {
-                "number": 34
-              },
-              ", and the programme was abandoned. US courts also \nabandoned the use of algorithms when it was found that these reflected and magnified \nthe existing ",
-              {
-                "number": 35
-              },
-              "within the legal profession. \n"
+              " to take full advantage of machine intelligence."
             ],
             "anchors": [
-              "cam21-t2-p3-q30-35-flow-0-0",
+              "cam21-t2-p3-q30-35-flow-2-0",
               "",
-              "cam21-t2-p3-q30-35-flow-0-2",
+              "cam21-t2-p3-q30-35-flow-2-2",
               "",
-              "cam21-t2-p3-q30-35-flow-0-4",
+              "cam21-t2-p3-q30-35-flow-2-4",
               "",
-              "cam21-t2-p3-q30-35-flow-0-6",
-              "",
-              "cam21-t2-p3-q30-35-flow-0-8",
-              "",
-              "cam21-t2-p3-q30-35-flow-0-10",
-              "",
-              "cam21-t2-p3-q30-35-flow-0-12"
+              "cam21-t2-p3-q30-35-flow-2-6"
             ],
             "offsets": [
               0,
@@ -41718,8 +42057,30 @@
               0,
               0,
               0,
-              0,
-              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "The medical profession experimented with an AI programme, but their experts had little faith in its ",
+              {
+                "number": 34
+              },
+              ", and the programme was abandoned. US courts also abandoned the use of algorithms when it was found that these reflected and magnified the existing ",
+              {
+                "number": 35
+              },
+              " within the legal profession."
+            ],
+            "anchors": [
+              "cam21-t2-p3-q30-35-flow-3-0",
+              "",
+              "cam21-t2-p3-q30-35-flow-3-2",
+              "",
+              "cam21-t2-p3-q30-35-flow-3-4"
+            ],
+            "offsets": [
               0,
               0,
               0,
@@ -41728,319 +42089,742 @@
             ]
           }
         ],
+        "frame": "none",
+        "optionsPosition": "after",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
     },
     "cam21-t3-p1-q1-7": {
-      "baseSha256": "24a32b248042cabd42dd4b243d6d4edeaa56ec4b7587777fc4f9f2327b0e30c8",
+      "baseSha256": "c971e199f009dcb4696a7a6a266794a39a70b9345da5b00e8b0538f3fb7d3ba0",
       "layout": {
         "kind": "flow",
         "variant": "notes",
         "blocks": [
           {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "The saiga"
+            ],
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
             "tag": "p",
             "content": [
-              "Write your answers in boxes 1-7 on your answer sheet. \nThe saiga \nAdaptations \n• \nhas a large bulbous nose with swollen nostrils that \nkeep ",
+              "Adaptations"
+            ],
+            "role": "section",
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-1-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "has a large bulbous nose with swollen nostrils that"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-2-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "keep ",
               {
                 "number": 1
               },
-              "out \nlower the temperature of its ",
-              {
-                "number": 2
-              },
-              "in summer \nwarm the air entering its lungs in winter \n• \ngrows a thick ",
-              {
-                "number": 3
-              },
-              "in winter, which it loses in spring \nReasons for population decline \n• \npoaching, especially for the ",
-              {
-                "number": 4
-              },
-              "of male saiga \n• \nexpansion of farms and settlements, causing \nreduction in the size of the saiga's ",
-              {
-                "number": 5
-              },
-              "loss of access to the ",
-              {
-                "number": 6
-              },
-              "which they use for migration \n• \nvarious forms of disease, leading to mass mortality events \n• \nclimate change, causing the disappearance of ",
-              {
-                "number": 7
-              },
-              "which the saiga \nrelied on"
+              " out"
             ],
+            "marker": "dash",
+            "depth": 1,
             "anchors": [
-              "cam21-t3-p1-q1-7-flow-0-0",
+              "cam21-t3-p1-q1-7-flow-3-0",
               "",
-              "cam21-t3-p1-q1-7-flow-0-2",
-              "",
-              "cam21-t3-p1-q1-7-flow-0-4",
-              "",
-              "cam21-t3-p1-q1-7-flow-0-6",
-              "",
-              "cam21-t3-p1-q1-7-flow-0-8",
-              "",
-              "cam21-t3-p1-q1-7-flow-0-10",
-              "",
-              "cam21-t3-p1-q1-7-flow-0-12",
-              "",
-              "cam21-t3-p1-q1-7-flow-0-14"
+              "cam21-t3-p1-q1-7-flow-3-2"
             ],
             "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "lower the temperature of its ",
+              {
+                "number": 2
+              },
+              " in summer"
+            ],
+            "marker": "dash",
+            "depth": 1,
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-4-0",
+              "",
+              "cam21-t3-p1-q1-7-flow-4-2"
+            ],
+            "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "warm the air entering its lungs in winter"
+            ],
+            "marker": "dash",
+            "depth": 1,
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-5-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "grows a thick ",
+              {
+                "number": 3
+              },
+              " in winter, which it loses in spring"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-6-0",
+              "",
+              "cam21-t3-p1-q1-7-flow-6-2"
+            ],
+            "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "Reasons for population decline"
+            ],
+            "role": "section",
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-7-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "poaching, especially for the ",
+              {
+                "number": 4
+              },
+              " of male saiga"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-8-0",
+              "",
+              "cam21-t3-p1-q1-7-flow-8-2"
+            ],
+            "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "expansion of farms and settlements, causing"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-9-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "reduction in the size of the saiga's ",
+              {
+                "number": 5
+              }
+            ],
+            "marker": "dash",
+            "depth": 1,
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-10-0",
+              ""
+            ],
+            "offsets": [
+              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "loss of access to the ",
+              {
+                "number": 6
+              },
+              " which they use for migration"
+            ],
+            "marker": "dash",
+            "depth": 1,
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-11-0",
+              "",
+              "cam21-t3-p1-q1-7-flow-11-2"
+            ],
+            "offsets": [
               0,
               0,
-              0,
-              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "various forms of disease, leading to mass mortality events"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-12-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "climate change, causing the disappearance of ",
+              {
+                "number": 7
+              },
+              " which the saiga relied on"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p1-q1-7-flow-13-0",
+              "",
+              "cam21-t3-p1-q1-7-flow-13-2"
+            ],
+            "offsets": [
               0,
               0,
               0
             ]
           }
         ],
+        "frame": "none",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
     },
     "cam21-t3-p2-q19-26": {
-      "baseSha256": "93ae6a5a81366c5a4014f9100d61386ed9ae060e3885221d46ba17318e767dbc",
+      "baseSha256": "675a2962c55a40de4a483579477ba8008dadf4d605de39776ef3961a108f8181",
       "layout": {
         "kind": "flow",
         "variant": "notes",
         "blocks": [
           {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "Dar es Salaam's DART Bus Rapid Transit system"
+            ],
+            "anchors": [
+              "cam21-t3-p2-q19-26-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
             "tag": "p",
             "content": [
-              "Write your answers in boxes 19-26 on your answer sheet. \nDar es Salaam's DART Bus Rapid Transit system \nFeatures \n• \nthe buses use designated ",
+              "Features"
+            ],
+            "role": "section",
+            "anchors": [
+              "cam21-t3-p2-q19-26-flow-1-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "the buses use designated ",
               {
                 "number": 19
               },
-              "to cut down on delays \n• \npassengers pay fares before ",
-              {
-                "number": 20
-              },
-              "• \npassengers in ",
-              {
-                "number": 21
-              },
-              "can use every part of the system \nProblems \n• \nthe temperature \ncontrol is sometimes not activated in order to reduce \n",
-              {
-                "number": 22
-              },
-              "use \n• \ninsufficient number of vehicles are available due to the effects of a severe \n",
-              {
-                "number": 23
-              },
-              "• \npassengers are unable to use ",
-              {
-                "number": 24
-              },
-              "because some equipment is out \nof action \n• \ntickets have to be checked manually at station ",
-              {
-                "number": 25
-              },
-              "• \n",
-              {
-                "number": 26
-              },
-              "frequently build up during rush hours"
+              " to cut down on delays"
             ],
+            "marker": "bullet",
             "anchors": [
-              "cam21-t3-p2-q19-26-flow-0-0",
+              "cam21-t3-p2-q19-26-flow-2-0",
               "",
-              "cam21-t3-p2-q19-26-flow-0-2",
-              "",
-              "cam21-t3-p2-q19-26-flow-0-4",
-              "",
-              "cam21-t3-p2-q19-26-flow-0-6",
-              "",
-              "cam21-t3-p2-q19-26-flow-0-8",
-              "",
-              "cam21-t3-p2-q19-26-flow-0-10",
-              "",
-              "cam21-t3-p2-q19-26-flow-0-12",
-              "",
-              "cam21-t3-p2-q19-26-flow-0-14",
-              "",
-              "cam21-t3-p2-q19-26-flow-0-16"
+              "cam21-t3-p2-q19-26-flow-2-2"
             ],
             "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "passengers pay fares before ",
+              {
+                "number": 20
+              }
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p2-q19-26-flow-3-0",
+              ""
+            ],
+            "offsets": [
+              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "passengers in ",
+              {
+                "number": 21
+              },
+              " can use every part of the system"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p2-q19-26-flow-4-0",
+              "",
+              "cam21-t3-p2-q19-26-flow-4-2"
+            ],
+            "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "Problems"
+            ],
+            "role": "section",
+            "anchors": [
+              "cam21-t3-p2-q19-26-flow-5-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "the temperature control is sometimes not activated in order to reduce ",
+              {
+                "number": 22
+              },
+              " use"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p2-q19-26-flow-6-0",
+              "",
+              "cam21-t3-p2-q19-26-flow-6-2"
+            ],
+            "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "insufficient number of vehicles are available due to the effects of a severe ",
+              {
+                "number": 23
+              }
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p2-q19-26-flow-7-0",
+              ""
+            ],
+            "offsets": [
+              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "passengers are unable to use ",
+              {
+                "number": 24
+              },
+              " because some equipment is out of action"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p2-q19-26-flow-8-0",
+              "",
+              "cam21-t3-p2-q19-26-flow-8-2"
+            ],
+            "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "tickets have to be checked manually at station ",
+              {
+                "number": 25
+              }
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t3-p2-q19-26-flow-9-0",
+              ""
+            ],
+            "offsets": [
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              {
+                "number": 26
+              },
+              " frequently build up during rush hours"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "",
+              "cam21-t3-p2-q19-26-flow-10-1"
+            ],
+            "offsets": [
               0,
               0
             ]
           }
         ],
+        "frame": "none",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
     },
     "cam21-t4-p1-q8-10": {
-      "baseSha256": "d1ff4fe7b1d7abf625d4a988bfa774c784b4e5419117bd9ad058cfe498858c95",
+      "baseSha256": "1b9f0a296119ed84d233062797ddba44e716ae85a80056a904dc322dfa3cc9fe",
       "layout": {
         "kind": "flow",
         "variant": "notes",
         "blocks": [
           {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "Generating biogas for domestic use in Dunga"
+            ],
+            "anchors": [
+              "cam21-t4-p1-q8-10-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
             "tag": "p",
             "content": [
-              "Write your answers in boxes 8-10 on your answer sheet. \nGenerating biogas for domestic use in Dunga \nFirst, place water hyacinth together with some \n",
+              "First, place water hyacinth together with some ",
               {
                 "number": 8
               },
-              "into a digester \nLeave the mixture until the ",
-              {
-                "number": 9
-              },
-              "is completed \nCapture the gas emitted by the digester and \nuse ",
-              {
-                "number": 10
-              },
-              "to transport it to individual homes \nThen use the gas for cooking as well as making water fit for \nhuman consumption"
+              " into a digester"
             ],
             "anchors": [
-              "cam21-t4-p1-q8-10-flow-0-0",
+              "cam21-t4-p1-q8-10-flow-1-0",
               "",
-              "cam21-t4-p1-q8-10-flow-0-2",
-              "",
-              "cam21-t4-p1-q8-10-flow-0-4",
-              "",
-              "cam21-t4-p1-q8-10-flow-0-6"
+              "cam21-t4-p1-q8-10-flow-1-2"
             ],
             "offsets": [
               0,
               0,
-              0,
-              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "Leave the mixture until the ",
+              {
+                "number": 9
+              },
+              " is completed"
+            ],
+            "anchors": [
+              "cam21-t4-p1-q8-10-flow-2-0",
+              "",
+              "cam21-t4-p1-q8-10-flow-2-2"
+            ],
+            "offsets": [
               0,
               0,
               0
             ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "Capture the gas emitted by the digester and use ",
+              {
+                "number": 10
+              },
+              " to transport it to individual homes"
+            ],
+            "anchors": [
+              "cam21-t4-p1-q8-10-flow-3-0",
+              "",
+              "cam21-t4-p1-q8-10-flow-3-2"
+            ],
+            "offsets": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "Then use the gas for cooking as well as making water fit for human consumption"
+            ],
+            "anchors": [
+              "cam21-t4-p1-q8-10-flow-4-0"
+            ],
+            "offsets": [
+              0
+            ]
           }
         ],
+        "frame": "none",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
     },
     "cam21-t4-p1-q11-13": {
-      "baseSha256": "82d3b2697ca6784add9504eb129bacc55d48769d3cd749c34be1c7280cba9a2b",
+      "baseSha256": "d1496d407f89e62b8a7677d387737722d3e8d26737459db1c96e0f047ed55527",
       "layout": {
         "kind": "flow",
         "variant": "notes",
         "blocks": [
           {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "Cooking with biogas in Dunga"
+            ],
+            "anchors": [
+              "cam21-t4-p1-q11-13-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
             "tag": "p",
             "content": [
-              "Write your answers in boxes 11-13 on your answer sheet. \nCooking with biogas in Dunga \nBenefits for the women in the village of cooking with biogas \n• \nno need for them to spend so much ",
+              "Benefits for the women in the village of cooking with biogas"
+            ],
+            "role": "section",
+            "anchors": [
+              "cam21-t4-p1-q11-13-flow-1-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "no need for them to spend so much ",
               {
                 "number": 11
               },
-              "collecting fuel \n• \nthey can focus on different tasks that bring in ",
-              {
-                "number": 12
-              },
-              "• \nthey are less likely to experience certain diseases connected to burning wood \nDrawbacks of changing to biogas \n• \nthe ",
-              {
-                "number": 13
-              },
-              "of the digesters is beyond the reach of most villages"
+              " collecting fuel"
             ],
+            "marker": "bullet",
             "anchors": [
-              "cam21-t4-p1-q11-13-flow-0-0",
+              "cam21-t4-p1-q11-13-flow-2-0",
               "",
-              "cam21-t4-p1-q11-13-flow-0-2",
-              "",
-              "cam21-t4-p1-q11-13-flow-0-4",
-              "",
-              "cam21-t4-p1-q11-13-flow-0-6"
+              "cam21-t4-p1-q11-13-flow-2-2"
             ],
             "offsets": [
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "they can focus on different tasks that bring in ",
+              {
+                "number": 12
+              }
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t4-p1-q11-13-flow-3-0",
+              ""
+            ],
+            "offsets": [
               0,
-              0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "they are less likely to experience certain diseases connected to burning wood"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t4-p1-q11-13-flow-4-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "Drawbacks of changing to biogas"
+            ],
+            "role": "section",
+            "anchors": [
+              "cam21-t4-p1-q11-13-flow-5-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "the ",
+              {
+                "number": 13
+              },
+              " of the digesters is beyond the reach of most villages"
+            ],
+            "marker": "bullet",
+            "anchors": [
+              "cam21-t4-p1-q11-13-flow-6-0",
+              "",
+              "cam21-t4-p1-q11-13-flow-6-2"
+            ],
+            "offsets": [
               0,
               0,
               0
             ]
           }
         ],
+        "frame": "none",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
     },
     "cam21-t4-p2-q14-19": {
-      "baseSha256": "80183499fed2bca747e814910db081093d915ac2f086db2b59e67d32ff6c1541",
+      "baseSha256": "f19e0be47af18ed15916688aaa7fe39957f181bf544fd5c8497e112b28384c49",
       "layout": {
         "kind": "flow",
         "variant": "summary",
         "blocks": [
           {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "Multilingualism in Delhi"
+            ],
+            "anchors": [
+              "cam21-t4-p2-q14-19-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
             "tag": "p",
             "content": [
-              " \nComplete the summary using the list of words, A-J, below. \nWrite the correct letter, A-J, in boxes 14-19 on your answer sheet. \nMultilingualism in Delhi \nThe city of Delhi has a ",
+              "The city of Delhi has a ",
               {
                 "number": 14
               },
-              "and as you walk through its streets you \nhear people speaking a variety of languages. Some of them have spent their entire life \nin Delhi, while others are ",
+              " and as you walk through its streets you hear people speaking a variety of languages. Some of them have spent their entire life in Delhi, while others are ",
               {
                 "number": 15
               },
-              "Whether they have come from a \n",
+              ". Whether they have come from a ",
               {
                 "number": 16
               },
-              "or have travelled from the other side of India, they have all come \nin search of things such as improved ",
+              " or have travelled from the other side of India, they have all come in search of things such as improved ",
               {
                 "number": 17
               },
-              "A team of researchers led by Professor lanthi Tsimpli of Cambridge University is \ncollecting data on primary-age schoolchildren in Delhi and other Indian cities. \nThe ",
-              {
-                "number": 18
-              },
-              "of the research is to discover why multilingual Indian \nschoolchildren do not experience ",
-              {
-                "number": 19
-              },
-              "to those that multilingual \nschoolchildren in Europe experience. \n"
+              "."
             ],
             "anchors": [
-              "cam21-t4-p2-q14-19-flow-0-0",
+              "cam21-t4-p2-q14-19-flow-1-0",
               "",
-              "cam21-t4-p2-q14-19-flow-0-2",
+              "cam21-t4-p2-q14-19-flow-1-2",
               "",
-              "cam21-t4-p2-q14-19-flow-0-4",
+              "cam21-t4-p2-q14-19-flow-1-4",
               "",
-              "cam21-t4-p2-q14-19-flow-0-6",
+              "cam21-t4-p2-q14-19-flow-1-6",
               "",
-              "cam21-t4-p2-q14-19-flow-0-8",
-              "",
-              "cam21-t4-p2-q14-19-flow-0-10",
-              "",
-              "cam21-t4-p2-q14-19-flow-0-12"
+              "cam21-t4-p2-q14-19-flow-1-8"
             ],
             "offsets": [
               0,
@@ -42051,6 +42835,30 @@
               0,
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "A team of researchers led by Professor Ianthi Tsimpli of Cambridge University is collecting data on primary-age schoolchildren in Delhi and other Indian cities. The ",
+              {
+                "number": 18
+              },
+              " of the research is to discover why multilingual Indian schoolchildren do not experience ",
+              {
+                "number": 19
+              },
+              " to those that multilingual schoolchildren in Europe experience."
+            ],
+            "anchors": [
+              "cam21-t4-p2-q14-19-flow-2-0",
+              "",
+              "cam21-t4-p2-q14-19-flow-2-2",
+              "",
+              "cam21-t4-p2-q14-19-flow-2-4"
+            ],
+            "offsets": [
               0,
               0,
               0,
@@ -42059,65 +42867,92 @@
             ]
           }
         ],
+        "frame": "none",
+        "optionsPosition": "after",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
     },
     "cam21-t4-p3-q27-32": {
-      "baseSha256": "6493dbd793a5963ce594bb00b8c1d6372c6b64329bb9c75973ed0e71a94bd849",
+      "baseSha256": "3828482945ae120d081037c91c0826b17d467d221959350523f97dc78d4c89a9",
       "layout": {
         "kind": "flow",
         "variant": "summary",
         "blocks": [
           {
+            "tag": "h3",
+            "role": "title",
+            "content": [
+              "A birthday gift"
+            ],
+            "anchors": [
+              "cam21-t4-p3-q27-32-flow-0-0"
+            ],
+            "offsets": [
+              0
+            ]
+          },
+          {
             "tag": "p",
             "content": [
-              " \nComplete the summary using the list of words, A-J, below. \nWrite the correct letter, A-J, in boxes 27-32 on your answer sheet. \nA birthday gift \nPeter Bellerby's plan to give his father a globe for his birthday was an unexpectedly \n",
+              "Peter Bellerby's plan to give his father a globe for his birthday was an unexpectedly ",
               {
                 "number": 27
               },
-              "for which he had to overcome ",
+              " for which he had to overcome ",
               {
                 "number": 28
               },
-              "He soon learnt that a straightforward \n",
-              {
-                "number": 29
-              },
-              "would not be possible. \nSome ",
-              {
-                "number": 30
-              },
-              "that had been intended for ",
-              {
-                "number": 31
-              },
-              "were \navailable, as were some expensive antique globes, but these were beyond his budget. \nHe even travelled to places where people might still have the ",
-              {
-                "number": 32
-              },
-              ", \nbut Bellerby could not find what he wanted. \n"
+              "."
             ],
             "anchors": [
-              "cam21-t4-p3-q27-32-flow-0-0",
+              "cam21-t4-p3-q27-32-flow-1-0",
               "",
-              "cam21-t4-p3-q27-32-flow-0-2",
+              "cam21-t4-p3-q27-32-flow-1-2",
               "",
-              "cam21-t4-p3-q27-32-flow-0-4",
-              "",
-              "cam21-t4-p3-q27-32-flow-0-6",
-              "",
-              "cam21-t4-p3-q27-32-flow-0-8",
-              "",
-              "cam21-t4-p3-q27-32-flow-0-10",
-              "",
-              "cam21-t4-p3-q27-32-flow-0-12"
+              "cam21-t4-p3-q27-32-flow-1-4"
             ],
             "offsets": [
               0,
               0,
               0,
               0,
+              0
+            ]
+          },
+          {
+            "tag": "p",
+            "content": [
+              "He soon learnt that a straightforward ",
+              {
+                "number": 29
+              },
+              " would not be possible. Some ",
+              {
+                "number": 30
+              },
+              " that had been intended for ",
+              {
+                "number": 31
+              },
+              " were available, as were some expensive antique globes, but these were beyond his budget. He even travelled to places where people might still have the ",
+              {
+                "number": 32
+              },
+              ", but Bellerby could not find what he wanted."
+            ],
+            "anchors": [
+              "cam21-t4-p3-q27-32-flow-2-0",
+              "",
+              "cam21-t4-p3-q27-32-flow-2-2",
+              "",
+              "cam21-t4-p3-q27-32-flow-2-4",
+              "",
+              "cam21-t4-p3-q27-32-flow-2-6",
+              "",
+              "cam21-t4-p3-q27-32-flow-2-8"
+            ],
+            "offsets": [
               0,
               0,
               0,
@@ -42130,6 +42965,8 @@
             ]
           }
         ],
+        "frame": "none",
+        "optionsPosition": "after",
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
@@ -43894,6 +44731,24 @@
         "presentationVersion": 3
       },
       "previousLayoutSha256": []
+    }
+  },
+  "readingRevisions": {
+    "cam21-test1": {
+      "previousSha256": "6c14cc10ad971b77bab56a468f22f5f25a4ad0e5c91bf408b02aa218f1a81e1d",
+      "reviewedSha256": "d30c14d78645fc4e465cd500955533b32b333cc0899785d8fc142eb40e08d028"
+    },
+    "cam21-test2": {
+      "previousSha256": "d0b0da6baeec3fec4d5221a94e5d2f637b6f103585ba05111baa2947223a8aca",
+      "reviewedSha256": "3dbd1615bdc0bb33d462bb49798515889cd6fa33d04eba51616121b7f2228b8d"
+    },
+    "cam21-test3": {
+      "previousSha256": "32281ee5af1925c1d078373b0e5579ff4fbf0d249946e60ed31712f17a997c80",
+      "reviewedSha256": "ef5c0766c5ef0afd2057f4773187674ab6d8a9e7197079573823c0faf2ef5776"
+    },
+    "cam21-test4": {
+      "previousSha256": "8562cdc83619797309b93e88fb754c669785c1df5d7164243d3438f5bcc8cd14",
+      "reviewedSha256": "4f80d2458b7f2d9b3106903b297a8399e90d73431c8ecb01511878562071f99a"
     }
   }
 }

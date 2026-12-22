@@ -3,6 +3,8 @@ from pathlib import Path
 import hashlib,json,re,shutil,sys
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 from scripts.prepare_cam21 import DOC,SOURCE,LIB,dump
+from scripts.cam21_reading import review_group, passage, VERSION
+from scripts.prepare_book_layouts import blocks_for
 from mutagen import File
 from backend.scoring import grade
 from backend.presentation import signature
@@ -18,16 +20,21 @@ def rich(s):return [({'number':int(x[1:-1])} if re.fullmatch(r'\{\d+\}',x) else 
 def table(rows,widths):return {'kind':'table','columnWidths':widths,'rows':[{'cells':[{'header':i==0,'content':rich(cell)} for cell in row]} for i,row in enumerate(rows)]}
 TABLES={('l',1,1):table([['Name of course','What you learn','Cost','Other information'],['Taster day','Introduction to sailing','£120 if booking one place','Small groups (max {1} people)'],['Level 1','Basic theory e.g. understanding the {2} and tides\nBasic sailing skills including {3}','£200\n{4} available for club members\nAll inclusive (plus a useful {5})','A {6} at the end of the course for all participants']],[20,31,26,23]),
  ('l',2,1):table([['Course','Date','Cost','Notes'],['Vietnamese food','{1}','£59','Information on herbs. No places at present.'],['Bread making','20 March','£{2}','Extra charge for ingredients. Make white bread, sourdough and {3}.'],['Face massage','23 February','£35','Teacher trained in {4}. Bring a {5}.'],['Candle making','{6}','£52','Only {7} ingredients. Candles can be presents.'],['Silk painting','18 May','£{8}','Bring an apron or old {9}.'],['DIY for beginners','24 February','£125','Use a drill, saw and {10}. Put up a shelf.']],[24,17,14,45]),
- ('r',2,1):table([['','Research findings','Comment'],['Humans','Humans experience REM and non-REM sleep. In REM sleep, eyes and muscles move.',''],['{1}','Similar brain patterns observed when active and sleeping.','Indicative of dreaming'],['Pigeons','Activity in parts of the brain dealing with {2} input.','May have been dreaming of flying'],['Whales and dolphins','Still have {3} their brain awake when sleeping. No REM sleep as it could affect sensitivity to {4}.','Dreams probably not very {5}.']],[24,48,28])}
+ ('r',2,1):table([['','Research findings','Comment'],
+   ['Humans','humans experience REM sleep and non-REM sleep\n• in REM sleep, the eyes and muscles move',''],
+   ['{1}','similar brain patterns were observed when active and sleeping','indicative of dreaming'],
+   ['Pigeons','when sleeping, pigeons displayed activity in parts of the brain that deal with {2} input','may have been dreaming of flying'],
+   ['Whales and dolphins',"still have {3} their brain awake when they sleep\n• don't experience REM sleep, as this could affect their sensitivity to {4}",'their dreams are probably not very {5}']],[24,44,32])}
 
-def main():
- manifest=json.loads((LIB/'listening/audio-manifest.json').read_text(encoding='utf8'))
- manifest['tracks']=[t for t in manifest['tracks'] if t['book']!=21]
- scripts='\n'.join(DOC[i].get_text() for i in range(97,117))
- markers=list(re.finditer(r'(?m)^PART\s+([1-4])\s*$',scripts));assert len(markers)==16
+def main(reading_only=False):
+ if not reading_only:
+  manifest=json.loads((LIB/'listening/audio-manifest.json').read_text(encoding='utf8'))
+  manifest['tracks']=[t for t in manifest['tracks'] if t['book']!=21]
+  scripts='\n'.join(DOC[i].get_text() for i in range(97,117))
+  markers=list(re.finditer(r'(?m)^PART\s+([1-4])\s*$',scripts));assert len(markers)==16
  report=[]
  registry=json.loads((LIB/'presentation.json').read_text(encoding='utf8'))
- for skill in ('r','l'):
+ for skill in ('r',) if reading_only else ('r','l'):
   for tn in range(1,5):
    base=LIB if skill=='r' else LIB/'listening';ident=f'cam21-'+('listening-' if skill=='l' else '')+f'test{tn}';path=base/'tests'/f'{ident}.json'
    t=json.loads(path.read_text(encoding='utf8'));key=json.loads((base/'keys'/path.name).read_text(encoding='utf8'));key['id']=ident
@@ -35,7 +42,8 @@ def main():
     if skill=='r':
      from scripts.prepare_cam21 import image
      unit['sourceImages']=[image(p['page']) for p in unit['sourcePages']]
-     unit['title']={(1,3):'The World of Sugar',(3,2):'The problems of getting around the city of Dar es Salaam',(4,1):'The problems and benefits created by the spread of water hyacinth',(4,2):"How could multilingualism benefit India's poorest children?",(4,3):'The Globemakers: The Curious Story of an Ancient Craft'}.get((tn,unit['number']),unit['title'])
+     t['version']=VERSION
+     unit['title'],unit['paragraphs']=passage(DOC,unit['sourcePages'][0]['page'],unit['number'])
     for g in unit['groups']:
      lo=g['questions'][0]['number'];tag=(skill,tn,lo)
      if tag in BANKS:g['options']=[{'value':chr(65+i),'label':s} for i,s in enumerate(BANKS[tag])]
@@ -61,7 +69,7 @@ def main():
       for m in re.finditer(r'\b('+ '|'.join(str(q['number']) for q in g['questions'])+r')\s*(?:[.·…]\s*){3,}',s):
        content.extend([s[last:m.start()],{'number':int(m[1])}]);last=m.end()
       content.append(s[last:]);g['layout']={'kind':'flow','variant':'summary','blocks':[{'tag':'p','content':content}]}
-     if g['type']=='completion' and g.get('layout',{}).get('kind')=='flow':
+     if g['type']=='completion' and g.get('layout',{}).get('kind')=='flow' and len(g['layout']['blocks'])==1:
       # Preserve source words while removing duplicated instructions from the flow.
       content=g['layout']['blocks'][0]['content'];content[0]=re.sub(r'^.*?(?:answer sheet\.|for each answer\.)\s*','',content[0],flags=re.S)
      # Ensure statement text cannot contain a trailing option bank or source footer.
@@ -70,6 +78,7 @@ def main():
      if g['type'] in ('tfng','ynng','choice'):
       m=re.search(r'(?m)^\s*'+str(lo)+r'\s+',g['instructions'])
       if m:g['instructions']=g['instructions'][:m.start()].strip()
+     if skill=='r':review_group(g,rich)
      if g.get('layout'):
       g['layout']['presentationVersion']=3
       layout=g['layout']
@@ -80,6 +89,8 @@ def main():
        for ri,row in enumerate(layout['rows']):
         for ci,cell in enumerate(row['cells']):
          cell['blocks']=[{'tag':'p','content':cell['content'],'anchors':[f'{g["id"]}-cell-{ri}-{ci}-{j}' if isinstance(x,str) else '' for j,x in enumerate(cell['content'])],'offsets':[0]*len(cell['content'])}]
+         if tag==('r',2,1) and ri and ci==1:
+          cell['blocks']=blocks_for({'tag':'li','content':cell['content']},f"{g['id']}-cell-{ri}-{ci}",table=True)
       registry['groups'][g['id']]={'baseSha256':signature(g),'layout':g['layout'],'previousLayoutSha256':[]}
     if skill=='l':
      pn=unit['number'];f=next(ROOT.glob(f'*/CAMBRIDGE-21/*/*{tn}.mp3'));sha=hashlib.sha256(f.read_bytes()).hexdigest();dest=LIB/'audio'/(sha+'.mp3')
@@ -118,8 +129,10 @@ def main():
      ix=(tn-1)*4+pn-1;parts[str(pn)]=scripts[markers[ix].end():markers[ix+1].start() if ix+1<len(markers) else len(scripts)].strip()
     dump(base/'transcripts'/path.name,{'parts':parts,'provenance':{'source':SOURCE.relative_to(ROOT).as_posix(),'method':'embedded PDF audioscript'}})
     shutil.copyfile(base/'transcripts'/path.name,LIB/'preparation/listening/overrides/transcripts'/path.name)
- dump(LIB/'listening/audio-manifest.json',manifest)
+ if not reading_only:
+  dump(LIB/'listening/audio-manifest.json',manifest)
+  dump(LIB/'preparation/cam21-import-report.json',report)
  dump(LIB/'presentation.json',registry)
- dump(LIB/'preparation/cam21-import-report.json',report);print(json.dumps(report))
+ print(json.dumps(report))
 
-if __name__=='__main__':main()
+if __name__=='__main__':main('--reading-only' in sys.argv)

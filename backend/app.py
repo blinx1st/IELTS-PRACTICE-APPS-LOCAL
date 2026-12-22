@@ -130,7 +130,7 @@ def get_attempt(db, attempt_id):
 def public(a, include_test=True):
     result = {k: v for k, v in a.items() if k not in ("keySnapshot", "testSnapshot", "transcriptSnapshot")}
     if include_test:
-        result["test"] = present(a["testSnapshot"], LIBRARY)
+        result["test"] = present(a["testSnapshot"], LIBRARY, a.get("annotations", []))
     result.setdefault('answerParts', {})
     result.setdefault('skill', 'reading')
     if a['mode'] == 'exam':
