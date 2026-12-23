@@ -73,6 +73,7 @@ import "./book-layout.css";
 import "./vol.css";
 import { VolPage, VolFigure } from "./VolPage";
 import { appLogoUrl } from './brand';
+import { timeSpent } from './attemptTime';
 import {ReadingReviewPanel} from './ReadingReview';
 import type {ReadingReview,ReviewEvidence} from './types';
 import './review.css';
@@ -679,7 +680,12 @@ function App() {
                             : `Luyện Passage ${a.passage}`}
                         </small>
                       </div>
-                      <span>{date(a.startedAt)}</span>
+                      <span>
+                        {date(a.startedAt)}
+                        {(a.status === "submitted" || a.status === "graded") && (
+                          <small>Thời gian làm bài · {timeSpent(a)}</small>
+                        )}
+                      </span>
                       <span className={"status-pill " + a.status}>
                         {statusName[a.status]}
                       </span>
@@ -1459,24 +1465,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
     (a.result?.rows || []).map((r) => [r.number, r])
   );
   const untimed = a.mode === "exam" && a.examTiming === "untimed";
-  const elapsed = Math.max(
-    0,
-    Math.floor(
-      (a.elapsedSeconds || 0) +
-        (a.elapsedStartedAt == null ? 0 : now - a.elapsedStartedAt)
-    )
-  );
-  const elapsedClock =
-    (elapsed >= 3600
-      ? Math.floor(elapsed / 3600)
-          .toString()
-          .padStart(2, "0") + ":"
-      : "") +
-    Math.floor((elapsed / 60) % 60)
-      .toString()
-      .padStart(2, "0") +
-    ":" +
-    (elapsed % 60).toString().padStart(2, "0");
+  const elapsedClock = timeSpent(a, now);
   const clock = listening
     ? clockText(
         listeningClock ??
@@ -1567,14 +1556,14 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
           <div>
             <small>
               {readonly
-                ? "COMPLETED"
+                ? "THỜI GIAN LÀM BÀI"
                 : a.status === "paused"
                 ? "PAUSED"
                 : untimed || (listening && a.mode === "practice")
                 ? "TIME ELAPSED"
                 : "TIME REMAINING"}
             </small>
-            <strong>{readonly ? "Review" : clock}</strong>
+            <strong>{readonly ? elapsedClock : clock}</strong>
           </div>
         </div>
         <span className="sr-only" role="status">
@@ -2043,6 +2032,9 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
               {answered(a)} / {a.numbers.length}
             </strong>
             <span>questions answered</span>
+            <div className="submit-time">
+              <Clock3 size={17} /> Time spent <b>{elapsedClock}</b>
+            </div>
           </div>
           {answered(a) < a.numbers.length && (
             <div className="info-box">
@@ -2126,6 +2118,10 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
             <div>
               <span>CHƯA TRẢ LỜI</span>
               <strong>{a.result.blank}</strong>
+            </div>
+            <div className="result-time">
+              <span>THỜI GIAN LÀM BÀI</span>
+              <strong>{elapsedClock}</strong>
             </div>
           </div>
           <p className="muted">

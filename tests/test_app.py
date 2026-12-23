@@ -146,6 +146,24 @@ def test_practice_pause_resume_and_no_band(fixture_data):
     assert c.post(f"/api/attempts/{exam['id']}/pause").status_code == 409
 
 
+def test_unlimited_passage_excludes_pause_and_freezes_time(fixture_data, monkeypatch):
+    _, _, c = fixture_data
+    a = start(c, mode='practice', passage=2, minutes=0)
+    path = f"/api/attempts/{a['id']}"
+    now = a['startedAt']
+    monkeypatch.setattr(server.time, 'time', lambda: now)
+    now += 70
+    assert c.post(path + '/pause').json()['elapsedSeconds'] == 70
+    now += 180
+    assert c.post(path + '/resume').json()['elapsedStartedAt'] == now
+    now += 12
+    submitted = c.post(path + '/submit').json()
+    assert submitted['elapsedStartedAt'] is None and submitted['elapsedSeconds'] == 82
+    now += 600
+    assert c.post(path + '/grade').json()['elapsedSeconds'] == 82
+    assert c.get('/api/attempts').json()[0]['elapsedSeconds'] == 82
+
+
 def test_invalid_and_unverified(fixture_data):
     t, _, c = fixture_data
     assert c.post("/api/attempts", json={"testId": t["id"], "mode": "practice", "passage": 4}).status_code == 422

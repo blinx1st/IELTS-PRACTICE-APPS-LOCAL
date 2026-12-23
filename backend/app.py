@@ -239,9 +239,10 @@ def start(body: Start):
                  currentPassage=body.part or 1, player=initial_player(t, body.part if body.mode == 'practice' else None),
                  transcriptSnapshot=read_json(tp), duration=duration(t) if body.mode == 'exam' else None,
                  examTiming='timed' if body.mode == 'exam' else 'untimed')
-    elif body.mode == 'exam':
-        a['examTiming'] = body.examTiming
-        if body.examTiming == 'untimed':
+    else:
+        if body.mode == 'exam':
+            a['examTiming'] = body.examTiming
+        if not seconds:
             a.update(elapsedSeconds=0, elapsedStartedAt=now)
     with LOCK, connect() as db:
         save(db, a)
@@ -309,10 +310,11 @@ def pause(attempt_id: str):
         if a.get('skill') == 'listening': raise HTTPException(409, 'Use the Listening audio controls.')
         if a["status"] != "active" or not (a['mode'] == 'practice' or a.get('examTiming') == 'untimed'):
             raise HTTPException(409, "Chỉ có thể tạm dừng luyện tập hoặc thi thử không hạn giờ.")
-        if a.get('examTiming') == 'untimed':
-            a['elapsedSeconds'] += max(0, time.time() - a['elapsedStartedAt'])
+        now = time.time()
+        if a.get('elapsedStartedAt') is not None:
+            a['elapsedSeconds'] += max(0, now - a['elapsedStartedAt'])
             a['elapsedStartedAt'] = None
-        a.update(remaining=max(0, a["deadline"] - time.time()) if a["deadline"] else None,
+        a.update(remaining=max(0, a["deadline"] - now) if a["deadline"] else None,
                  deadline=None, status="paused", revision=a["revision"] + 1)
         save(db, a)
         return public(a)
@@ -325,7 +327,7 @@ def resume(attempt_id: str):
         if a.get('skill') == 'listening': raise HTTPException(409, 'Use the Listening audio controls.')
         if a["status"] != "paused":
             raise HTTPException(409, "Bài không ở trạng thái tạm dừng.")
-        if a.get('examTiming') == 'untimed':
+        if 'elapsedSeconds' in a:
             a['elapsedStartedAt'] = time.time()
         a.update(deadline=time.time() + a["remaining"] if a["remaining"] is not None else None,
                  status="active", revision=a["revision"] + 1)
@@ -353,11 +355,20 @@ def submit(attempt_id: str):
     with LOCK, connect() as db:
         a = get_attempt(db, attempt_id)
         if a["status"] in ("active", "paused"):
-            if a.get('player'): a['player'].update(running=False, phase='finished', leaseOwner=None, leaseUntil=0)
-            if a.get('examTiming') == 'untimed' and a.get('elapsedStartedAt') is not None:
-                a['elapsedSeconds'] += max(0, time.time() - a['elapsedStartedAt'])
+            now = time.time()
+            if a.get('player'):
+                player = a['player']
+                # Include the final interval between audio checkpoints, at any speed.
+                if player['running'] and player.get('lastCheckpointAt') is not None:
+                    delta = max(0, now - player['lastCheckpointAt'])
+                    if player['phase'] == 'check':
+                        delta = min(delta, player['reviewRemaining'])
+                    player['elapsed'] += delta
+                player.update(running=False, phase='finished', leaseOwner=None, leaseUntil=0)
+            if a.get('elapsedStartedAt') is not None:
+                a['elapsedSeconds'] += max(0, now - a['elapsedStartedAt'])
                 a['elapsedStartedAt'] = None
-            a.update(status="submitted", submittedAt=time.time(), revision=a["revision"] + 1)
+            a.update(status="submitted", submittedAt=now, revision=a["revision"] + 1)
             save(db, a)
         return public(a)
 

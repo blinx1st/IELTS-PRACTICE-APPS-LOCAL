@@ -88,9 +88,11 @@ Chỉ nên mở một tab cho mỗi lượt làm. Khi phát hiện hai tab cùng
 
 ## Nộp, xem lại và chấm
 
-1. Bấm **Finish test**, xem số câu còn trống, rồi **Submit answers**.
+1. Bấm **Finish test** để xem số câu đã trả lời và thời gian đã làm (**Time spent**). Đồng hồ vẫn chạy đến khi bạn bấm **Submit answers**.
 2. Bài được khóa chỉnh sửa. Trước tiên app hiển thị nguyên đáp án bạn đã điền; đáp án đúng và điểm chưa xuất hiện.
 3. Bấm **Chấm bài** khi đã sẵn sàng. App hiện đúng/sai/bỏ trống từng câu, thống kê theo passage và dạng câu hỏi. Bấm một dòng kết quả để quay về câu tương ứng.
+
+**Thời gian làm bài** được chốt khi nộp và hiện trên thanh đầu trang, bảng điểm và lịch sử. App hiển thị phút và giây, thêm giờ nếu làm từ một tiếng trở lên. Thời gian tạm dừng không tính vào kết quả. Listening tính theo đồng hồ phiên nghe, gồm cả thời gian kiểm tra cuối bài thi, không phụ thuộc tốc độ phát. Dấu **≈** chỉ thời gian ước tính của bài luyện Reading không giới hạn cũ chưa ghi nhận các lần tạm dừng.
 
 Chấm điểm bỏ qua hoa/thường và khoảng trắng thừa, chấp nhận các biến thể đã ghi trong khóa đáp án; vẫn yêu cầu đúng chính tả và giới hạn từ. Nhóm chọn nhiều không xét thứ tự và không cộng điểm lặp một lựa chọn.
 

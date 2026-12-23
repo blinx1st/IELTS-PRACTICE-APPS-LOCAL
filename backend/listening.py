@@ -59,6 +59,8 @@ def control(a, body, now=None):
     audio = unit['audio']; lo = audio.get('start', 0); hi = audio.get('end', audio['duration'])
     previous_running = p['running']
     delta = max(0, min(8, now - (p.get('lastCheckpointAt') or now)))
+    if p['phase'] == 'check':
+        delta = min(delta, p['reviewRemaining'])
     if previous_running and action != 'claim':
         p['elapsed'] += delta
     if action == 'claim' and previous_running:

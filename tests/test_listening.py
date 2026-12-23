@@ -263,6 +263,22 @@ def test_strict_controls_and_one_way_practice(listening):
     a=player(c,a,'seek',part=2).json();assert a['player']['part']==2 and a['player']['position']==0
 
 
+def test_listening_time_includes_last_interval_and_excludes_pause(listening):
+    c, _, _, _, clock = listening
+    a = begin(c, mode='practice', part=1)
+    path = '/api/attempts/' + a['id']
+    clock[0] += 10
+    player(c, a, 'play', rate=2)
+    clock[0] += 2
+    assert player(c, a, 'pause', position=4).json()['player']['elapsed'] == 2
+    clock[0] += 35
+    player(c, a, 'play')
+    clock[0] += .4
+    assert c.post(path + '/submit').json()['player']['elapsed'] == pytest.approx(2.4)
+    clock[0] += 15
+    assert c.post(path + '/grade').json()['player']['elapsed'] == pytest.approx(2.4)
+
+
 def test_four_parts_checking_and_autosubmit(listening):
     c,t,k,lib,clock=listening
     a=begin(c);player(c,a,'play')
@@ -270,8 +286,10 @@ def test_four_parts_checking_and_autosubmit(listening):
         clock[0]+=5;a=player(c,a,'next',position=5).json()
         if i<4: assert a['player']['part']==i+1 and a['player']['running']
     assert a['player']['phase']=='check' and a['player']['reviewRemaining']==120
-    for _ in range(60):
+    for _ in range(59):
         clock[0]+=2;a=player(c,a,'checkpoint',position=5).json()
+    clock[0]+=3;a=player(c,a,'checkpoint',position=5).json()
+    assert a['player']['elapsed'] == 140
     assert a['status']=='submitted' and a['autoSubmitted'] and a['player']['phase']=='finished'
     assert player(c,a,'play').status_code==409
 
