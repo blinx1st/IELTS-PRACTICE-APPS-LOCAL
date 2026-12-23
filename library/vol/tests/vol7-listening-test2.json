@@ -1,0 +1,1040 @@
+{
+  "id": "vol7-listening-test2",
+  "book": 7,
+  "test": 2,
+  "title": "VOL 7 · Test 2",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 7/vol 7/lis vol 7/7-2 Lis.docx",
+  "parts": [
+    {
+      "id": "vol7-listening-test2-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 lis test2.mp4",
+        "sourceSha256": "1cd87b72ddbd6a28e604d28d65a4c1146dba255b9790ae7c6a1527cd1a46aa4c",
+        "sha256": "c08743a5e8e06c2a4d45967a829fadcf49df0828ef06928f4d7191da02792bb2",
+        "start": 0,
+        "end": 441.024,
+        "duration": 441.024,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 441,
+        "url": "/library-audio/c08743a5e8e06c2a4d45967a829fadcf49df0828ef06928f4d7191da02792bb2.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test2-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Holiday Job"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Location ",
+                  {
+                    "number": 1
+                  },
+                  " Island"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Start date ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Available jobs"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Vacancy 1: Calypso Bistro"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "working as a ",
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "no experience needed"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Vacancy 2: Guest Liaison"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "must be able to ",
+                  {
+                    "number": 4
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Vacancy 3: Activities staff"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "help with games and water sports"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "need experience with ",
+                  {
+                    "number": 5
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Vacancy 4: In reception"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "as a porter"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "must be able to ",
+                  {
+                    "number": 6
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Benefits For all jobs,"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "there is free ",
+                  {
+                    "number": 7
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 8
+                  },
+                  " are provided"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Interview"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "to be held on ",
+                  {
+                    "number": 9
+                  },
+                  " at 2pm"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "bring a CV and a ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a16879dc1ffc15c421d94174.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test2-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 lis test2.mp4",
+        "sourceSha256": "1cd87b72ddbd6a28e604d28d65a4c1146dba255b9790ae7c6a1527cd1a46aa4c",
+        "sha256": "ac7a00b201471b4fefeafbdae56354661f79299290d2fb7332c1a39396fb9ec3",
+        "start": 0,
+        "end": 398.99733333333336,
+        "duration": 398.99733333333336,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 441,
+        "originalEnd": 840,
+        "url": "/library-audio/ac7a00b201471b4fefeafbdae56354661f79299290d2fb7332c1a39396fb9ec3.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test2-p2-printed-11",
+          "heading": "Questions 11–15",
+          "body": "",
+          "instructions": "ObjectsChoose the correct answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": "The walk is organised specfically for",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "extremely fit people."
+                },
+                {
+                  "value": "B",
+                  "label": "parents with their children."
+                },
+                {
+                  "value": "C",
+                  "label": "tourists unfamiliar with the local area."
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "The maximum number of people on the walk will be",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "220."
+                },
+                {
+                  "value": "B",
+                  "label": "250."
+                },
+                {
+                  "value": "C",
+                  "label": "280."
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "The organisers will stop walkers taking part if they",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "arrive without a waterproof coat."
+                },
+                {
+                  "value": "B",
+                  "label": "are causing a lot of trouble."
+                },
+                {
+                  "value": "C",
+                  "label": "are unable to answer basic safety questions."
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "The walk was cancelled two years previously because of",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "illness in the organising team."
+                },
+                {
+                  "value": "B",
+                  "label": "very stormy weather."
+                },
+                {
+                  "value": "C",
+                  "label": "problems getting people to help."
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "Badges can be obtained",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "only when they have been ordered before the walk."
+                },
+                {
+                  "value": "B",
+                  "label": "immediately people have completed the whole walk."
+                },
+                {
+                  "value": "C",
+                  "label": "one week after the walk has finished."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2ae8d5e3a659c4f839357102.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test2-p2-printed-16",
+          "heading": "Questions 16–20",
+          "body": "",
+          "instructions": "What advice does Peter give about the following objects?\nChoose the correct letter, A, B or C next to questions 16-20.\nA\nB\nC 16 a pair of thick trousers\n17 a mobile phone\n18 a torch\n19 something to drink\n20 a rucksack",
+          "questions": [
+            {
+              "number": 16,
+              "text": "Question 16"
+            },
+            {
+              "number": 17,
+              "text": "Question 17"
+            },
+            {
+              "number": 18,
+              "text": "Question 18"
+            },
+            {
+              "number": 19,
+              "text": "Question 19"
+            },
+            {
+              "number": 20,
+              "text": "Question 20"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "Walkers are advised to have this"
+            },
+            {
+              "value": "B",
+              "label": "Walkers can have this, if they wish"
+            },
+            {
+              "value": "C",
+              "label": "Walkers are advised NOT to have this"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-0031d7f5760255ba9d3f482f.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test2-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 lis test2.mp4",
+        "sourceSha256": "1cd87b72ddbd6a28e604d28d65a4c1146dba255b9790ae7c6a1527cd1a46aa4c",
+        "sha256": "fcf41f31623bd2465329428f9e34ec47b384cf99812a7bd57a0a544cc938f098",
+        "start": 0,
+        "end": 410.00533333333334,
+        "duration": 410.00533333333334,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 840,
+        "originalEnd": 1250,
+        "url": "/library-audio/fcf41f31623bd2465329428f9e34ec47b384cf99812a7bd57a0a544cc938f098.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test2-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "",
+          "questions": [
+            {
+              "number": 21,
+              "text": ""
+            },
+            {
+              "number": 22,
+              "text": ""
+            },
+            {
+              "number": 23,
+              "text": ""
+            },
+            {
+              "number": 24,
+              "text": ""
+            },
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "Information is not freely accessible"
+            },
+            {
+              "value": "B",
+              "label": "Too detailed for their purposes"
+            },
+            {
+              "value": "C",
+              "label": "Contains a useful tool for users"
+            },
+            {
+              "value": "D",
+              "label": "Convenient format"
+            },
+            {
+              "value": "E",
+              "label": "Up-to-date information"
+            },
+            {
+              "value": "F",
+              "label": "difficult to navigate"
+            },
+            {
+              "value": "G",
+              "label": "some information is missing"
+            },
+            {
+              "value": "H",
+              "label": "useful historical information"
+            }
+          ],
+          "type": "matching",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "What do the students say about each of the following websites?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Choose SIX correct answers, A-H, next to questions 21-26."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Comments"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Websites"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "National Geographic ",
+                  {
+                    "number": 21
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "United Nations ",
+                  {
+                    "number": 22
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Energy Information Administration ",
+                  {
+                    "number": 23
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "British Petroleum ",
+                  {
+                    "number": 24
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Central Intelligence Agency ",
+                  {
+                    "number": 25
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "World Bank ",
+                  {
+                    "number": 26
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e5cb330afec8c6360b6981e5.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test2-p3-printed-27",
+          "heading": "Questions 27–28",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n27-28 Which TWO decisions do the students reach about the subject\nmatter of their assignment?",
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "They will keep the assessment criteria in mind."
+            },
+            {
+              "value": "B",
+              "label": "They will limit the scale of their investigation."
+            },
+            {
+              "value": "C",
+              "label": "They will select countries from all over the world."
+            },
+            {
+              "value": "D",
+              "label": "They will collect data about two groups of countries."
+            },
+            {
+              "value": "E",
+              "label": "They will find figures for wind and nuclear power."
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-edf1250e659732344318b908.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test2-p3-printed-29",
+          "heading": "Questions 29–30",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n29-30 Which TWO tasks will Charley be responsible for?",
+          "questions": [
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "reviewing the final draft"
+            },
+            {
+              "value": "B",
+              "label": "collecting basic figures"
+            },
+            {
+              "value": "C",
+              "label": "producing the graphics"
+            },
+            {
+              "value": "D",
+              "label": "processing the raw data"
+            },
+            {
+              "value": "E",
+              "label": "drafting the written sections"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-edf1250e659732344318b908.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test2-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 lis test2.mp4",
+        "sourceSha256": "1cd87b72ddbd6a28e604d28d65a4c1146dba255b9790ae7c6a1527cd1a46aa4c",
+        "sha256": "6f5a03e3c10ac92e0f4f8d1ed05a4ad89dc0f3034bcb0a514ac6bbea92929c26",
+        "start": 0,
+        "end": 351.80766666666665,
+        "duration": 351.80766666666665,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1250,
+        "originalEnd": 1601.812,
+        "url": "/library-audio/6f5a03e3c10ac92e0f4f8d1ed05a4ad89dc0f3034bcb0a514ac6bbea92929c26.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test2-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Public Monument Assignment"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Section one"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "First, identify the monument and justify your choice"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Comment on the ",
+                  {
+                    "number": 31
+                  },
+                  " of the monument"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Add information about its:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "geographical location"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 32
+                  },
+                  " significance"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "historical context"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Illustrate assignment with:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "photos (with captions)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "End with: record of architect's achievements"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Section two: Design and construction"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Include information about"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The ",
+                  {
+                    "number": 34
+                  },
+                  " of any particular style on the design"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The ",
+                  {
+                    "number": 35
+                  },
+                  " used in construction"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Specialist ",
+                  {
+                    "number": 36
+                  },
+                  " required"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Section three: Assessment of design"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Content should include:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "personal assessment"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "results of your survey"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Use personal assessment and survey to consider:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "the ",
+                  {
+                    "number": 37
+                  },
+                  " for building the monument"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "the monument's ",
+                  {
+                    "number": 38
+                  },
+                  " effect on members of the public"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "how well the monument suits its ",
+                  {
+                    "number": 39
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Remember!"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Credit given for good ",
+                  {
+                    "number": 40
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c814b509e2b2750f7629e3ba.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,919 @@
+{
+  "id": "vol7-listening-test6",
+  "book": 7,
+  "test": 6,
+  "title": "VOL 7 · Test 6",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 7/vol 7/lis vol 7/7-6 Lis.docx",
+  "parts": [
+    {
+      "id": "vol7-listening-test6-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 LIS 6.mp4",
+        "sourceSha256": "df1543933fa22bf7d4da748659a6009400ec6a9f67f4d2eba7f87a1045c94d4a",
+        "sha256": "0def8323ad795420135e816e8b4c38e8f30351c51f99bba14eb5224e199e8cc8",
+        "start": 0,
+        "end": 364.032,
+        "duration": 364.032,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 364,
+        "url": "/library-audio/0def8323ad795420135e816e8b4c38e8f30351c51f99bba14eb5224e199e8cc8.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test6-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "The London Relocation Services"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Customer’s name Anna Woods"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Customer’s personal details"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Customer address 118 ",
+                  {
+                    "number": 1
+                  },
+                  " Park, Ballysillan"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Postcode: BT14 9BJ"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Phone no: ",
+                  {
+                    "number": 2
+                  },
+                  " (mobile)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Other information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Anna is hoping to find work as a ",
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "She needs to find a ",
+                  {
+                    "number": 4
+                  },
+                  " school for her son."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Requirements for the new property"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Location:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Her preferred location is in the ",
+                  {
+                    "number": 5
+                  },
+                  " of the city."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Her husband would like to be near a ",
+                  {
+                    "number": 6
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Her son would prefer to be close to a ",
+                  {
+                    "number": 7
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Property details:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "She would like to live in a ",
+                  {
+                    "number": 8
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "She would prefer ",
+                  {
+                    "number": 9
+                  },
+                  " bedrooms."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "A small ",
+                  {
+                    "number": 10
+                  },
+                  " is also desirable."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-89cdc879273da7a910cce4d0.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test6-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 LIS 6.mp4",
+        "sourceSha256": "df1543933fa22bf7d4da748659a6009400ec6a9f67f4d2eba7f87a1045c94d4a",
+        "sha256": "9fb11eed645e5a44e1655fe0c6ef83d6eb84b903beb4aeea32ae566d7fe3bb95",
+        "start": 0,
+        "end": 404.992,
+        "duration": 404.992,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 364,
+        "originalEnd": 769,
+        "url": "/library-audio/9fb11eed645e5a44e1655fe0c6ef83d6eb84b903beb4aeea32ae566d7fe3bb95.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test6-p2-printed-11",
+          "heading": "Questions 11–14",
+          "body": "",
+          "instructions": "Choose the correct answer.\nStarting work at Hollies supermarket",
+          "questions": [
+            {
+              "number": 11,
+              "text": "The supervisor starts her talk by explaining that employees have to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "be aware of the importance of teamwork."
+                },
+                {
+                  "value": "B",
+                  "label": "be flexible in terms of their availability."
+                },
+                {
+                  "value": "C",
+                  "label": "be capable of lifting heavy loads."
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "The supervisor says that when the supermarket is very busy, employees must",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "decide for themselves what needs doing."
+                },
+                {
+                  "value": "B",
+                  "label": "postpone their scheduled break."
+                },
+                {
+                  "value": "C",
+                  "label": "report minor accidents quickly."
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "The supervisor explains that when employees have a positive attitude, it",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "helps everyone in the supermarket to relax."
+                },
+                {
+                  "value": "B",
+                  "label": "encourages customers to spend more."
+                },
+                {
+                  "value": "C",
+                  "label": "improves work effectiveness."
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "The supervisor says it is essential to stay calm when a customer",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "reports an employee to the manager."
+                },
+                {
+                  "value": "B",
+                  "label": "delays other shoppers."
+                },
+                {
+                  "value": "C",
+                  "label": "refuses to wait their turn."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9050f29bd392070b016c80d8.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test6-p2-printed-15",
+          "heading": "Questions 15–20",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–J.",
+          "questions": [
+            {
+              "number": 15,
+              "text": "Staff entrance"
+            },
+            {
+              "number": 16,
+              "text": "Manager’s office"
+            },
+            {
+              "number": 17,
+              "text": "Storage and unpacking"
+            },
+            {
+              "number": 18,
+              "text": "Kitchen"
+            },
+            {
+              "number": 19,
+              "text": "Cleaning equipment"
+            },
+            {
+              "number": 20,
+              "text": "Staff relaxation area"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-57f314d5a295f2fe15eb3d5a.webp",
+            "top": 14,
+            "bottom": 48
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            },
+            {
+              "value": "I",
+              "label": "I"
+            },
+            {
+              "value": "J",
+              "label": "J"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 15,
+                "text": "Staff entrance"
+              },
+              {
+                "number": 16,
+                "text": "Manager’s office"
+              },
+              {
+                "number": 17,
+                "text": "Storage and unpacking"
+              },
+              {
+                "number": 18,
+                "text": "Kitchen"
+              },
+              {
+                "number": 19,
+                "text": "Cleaning equipment"
+              },
+              {
+                "number": 20,
+                "text": "Staff relaxation area"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-57f314d5a295f2fe15eb3d5a.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test6-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 LIS 6.mp4",
+        "sourceSha256": "df1543933fa22bf7d4da748659a6009400ec6a9f67f4d2eba7f87a1045c94d4a",
+        "sha256": "7a74f20eb07d52871a784c09425c13848b3b094fd7e92e414185d12d333c52c2",
+        "start": 0,
+        "end": 360.0,
+        "duration": 360.0,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 769,
+        "originalEnd": 1129,
+        "url": "/library-audio/7a74f20eb07d52871a784c09425c13848b3b094fd7e92e414185d12d333c52c2.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test6-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "What reason do teachers give for using each of the following\npicture books with children?\nChoose SIX correct answers, A-I, next to questions 21-26.\nReasons\nPicture books\nSpy Friends 21……\nGoodnight Little Rabbit 22…….\nThe Boat Party 23………\nPuppy and Friends 24……..\nHats and Socks 25……..",
+          "instructions": "",
+          "questions": [
+            {
+              "number": 21,
+              "text": ""
+            },
+            {
+              "number": 22,
+              "text": ""
+            },
+            {
+              "number": 23,
+              "text": ""
+            },
+            {
+              "number": 24,
+              "text": ""
+            },
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "Family Adventure 26…….. A The pictures show changing times of day."
+            },
+            {
+              "value": "B",
+              "label": "The words are fun to say out loud."
+            },
+            {
+              "value": "C",
+              "label": "It has an uncommon plot structure."
+            },
+            {
+              "value": "D",
+              "label": "The text can easily be turned into song."
+            },
+            {
+              "value": "E",
+              "label": "The pictures were done by a famous illustrator."
+            },
+            {
+              "value": "F",
+              "label": "There is a surprise at the end of the story."
+            },
+            {
+              "value": "G",
+              "label": "The pictures are simple line drawings."
+            },
+            {
+              "value": "H",
+              "label": "It was published very recently."
+            },
+            {
+              "value": "I",
+              "label": "It features well-known characters"
+            }
+          ],
+          "type": "matching",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d3f07a35f1c5b64dded3bd3f.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test6-p3-printed-27",
+          "heading": "Questions 27–28",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n27-28 Which TWO points from Smith's article about picture\nbooks did both speakers find surprising?",
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "their standard length how recent the genre is"
+            },
+            {
+              "value": "B",
+              "label": "the argument that they are not literature"
+            },
+            {
+              "value": "C",
+              "label": "the lack of research about this age group"
+            },
+            {
+              "value": "D",
+              "label": "the popularity of books from overseas"
+            },
+            {
+              "value": "E",
+              "label": "the variety of versions"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-17670fc067886a667c77a037.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test6-p3-printed-29",
+          "heading": "Questions 29–30",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n29-30 Which TWO aspects of picture books do the speakers\nagree to talk about in their presentation?",
+          "questions": [
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "the material they are made from"
+            },
+            {
+              "value": "B",
+              "label": "common characters in them"
+            },
+            {
+              "value": "C",
+              "label": "the variety of roles in them"
+            },
+            {
+              "value": "D",
+              "label": "cultural elements in them"
+            },
+            {
+              "value": "E",
+              "label": "the future of the genre"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-17670fc067886a667c77a037.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test6-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 LIS 6.mp4",
+        "sourceSha256": "df1543933fa22bf7d4da748659a6009400ec6a9f67f4d2eba7f87a1045c94d4a",
+        "sha256": "3de082d03ee6b57c651aa4e3ef0a783799b82a3ca0bbb85844dc3feb6b17450f",
+        "start": 0,
+        "end": 424.0,
+        "duration": 424.0,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1129,
+        "originalEnd": 1553,
+        "url": "/library-audio/3de082d03ee6b57c651aa4e3ef0a783799b82a3ca0bbb85844dc3feb6b17450f.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test6-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Geography – 331 Field Trip"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The James Bay Road"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "At the starting point of the road, everyone must stop for ",
+                  {
+                    "number": 31
+                  },
+                  " ."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "For safety reasons, there are ",
+                  {
+                    "number": 32
+                  },
+                  " on the highway."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Radisson Research Centre"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The Centre works with other institutes to research the region's ",
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Security is the responsibility of Hydro Quebec."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Lectures will discuss the effect of ",
+                  {
+                    "number": 34
+                  },
+                  " on the land."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Outpost stations gather and publish research related to variations in the ",
+                  {
+                    "number": 35
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The Trans-Taiga Road"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The road is unpaved."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Breakdowns are serious as car ",
+                  {
+                    "number": 36
+                  },
+                  " are expensive."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "At hydro stations, engineers will discuss hydro production and the impact of rainfall."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The Taiga"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "There are not many types of ",
+                  {
+                    "number": 37
+                  },
+                  " , but a good range of wildlife."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The area known as Muskeg is dangerous as it has hidden ",
+                  {
+                    "number": 38
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Photographs of birds should be taken for future ",
+                  {
+                    "number": 39
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Water samples will be checked for ",
+                  {
+                    "number": 40
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4ab3e6c5fb9ef804313c8112.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1051 @@
+{
+  "id": "vol1-listening-test1",
+  "book": 1,
+  "test": 1,
+  "title": "VOL 1 · Test 1",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 1/Test 1/Test 1.pdf",
+  "parts": [
+    {
+      "id": "vol1-listening-test1-p1",
+      "number": 1,
+      "title": "Beechen Festival",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 1/AudioTrack 01.mp3",
+        "sourceSha256": "dd491c17d062cd496ea7dd88083c91de95e597e342616aa92fe7a6c68158e169",
+        "sha256": "dd491c17d062cd496ea7dd88083c91de95e597e342616aa92fe7a6c68158e169",
+        "start": 0,
+        "end": 464.399,
+        "duration": 464.4,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/dd491c17d062cd496ea7dd88083c91de95e597e342616aa92fe7a6c68158e169.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test1-p1-g1",
+          "type": "completion",
+          "heading": "Questions 1–6",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            }
+          ],
+          "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-6115052d745c28de773a12a7.webp",
+              "page": 2
+            }
+          ],
+          "wordLimit": 1,
+          "allowNumber": true,
+          "layout": {
+            "kind": "table",
+            "variant": "grid",
+            "columnWidths": [
+              12,
+              19,
+              24,
+              22,
+              23
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "content": [
+                      "Date"
+                    ],
+                    "header": true
+                  },
+                  {
+                    "content": [
+                      "Time"
+                    ],
+                    "header": true
+                  },
+                  {
+                    "content": [
+                      "Activity"
+                    ],
+                    "header": true
+                  },
+                  {
+                    "content": [
+                      "Place"
+                    ],
+                    "header": true
+                  },
+                  {
+                    "content": [
+                      "Comments"
+                    ],
+                    "header": true
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "content": [
+                      "June 19th"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "7 p.m."
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "Example Concert"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "the ",
+                      {
+                        "number": 1
+                      }
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [],
+                    "header": false
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "content": [
+                      "June 20th"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      {
+                        "number": 2
+                      },
+                      " p.m."
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "tour"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "meet at the ",
+                      {
+                        "number": 3
+                      }
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "includes a visit to an old flour mill"
+                    ],
+                    "header": false
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "content": [
+                      "June 21st"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "all day"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "children’s ",
+                      {
+                        "number": 4
+                      },
+                      " competition"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "Beechen Community Centre"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "bring a ",
+                      {
+                        "number": 5
+                      }
+                    ],
+                    "header": false
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "content": [
+                      "June 21st"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "evening"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "fireworks"
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [
+                      "by the ",
+                      {
+                        "number": 6
+                      }
+                    ],
+                    "header": false
+                  },
+                  {
+                    "content": [],
+                    "header": false
+                  }
+                ]
+              }
+            ],
+            "caption": "Beechen Festival"
+          }
+        },
+        {
+          "id": "vol1-listening-test1-p1-g7",
+          "type": "completion",
+          "heading": "Questions 7–10",
+          "questions": [
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-6115052d745c28de773a12a7.webp",
+              "page": 2
+            }
+          ],
+          "wordLimit": 1,
+          "allowNumber": true,
+          "layout": {
+            "kind": "flow",
+            "blocks": [
+              {
+                "tag": "li",
+                "content": [
+                  "This year, activities end by ",
+                  {
+                    "number": 7
+                  },
+                  " p.m."
+                ]
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "There won’t be any ",
+                  {
+                    "number": 8
+                  },
+                  " in the town centre this year."
+                ]
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The festival’s web address is www.",
+                  {
+                    "number": 9
+                  },
+                  ".com."
+                ]
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Festival organisers would like to receive ",
+                  {
+                    "number": 10
+                  },
+                  " online."
+                ]
+              }
+            ],
+            "variant": "notes",
+            "frame": "none"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test1-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 1/AudioTrack 02.mp3",
+        "sourceSha256": "9770f08b9f985f123082dc78d27fedb1c4cb1557867a9e7d7ca308b786bf7f04",
+        "sha256": "9770f08b9f985f123082dc78d27fedb1c4cb1557867a9e7d7ca308b786bf7f04",
+        "start": 0,
+        "end": 396.065625,
+        "duration": 396.06666666666666,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/9770f08b9f985f123082dc78d27fedb1c4cb1557867a9e7d7ca308b786bf7f04.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test1-p2-printed-11",
+          "heading": "Questions 11–14",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.\nWalking Holiday",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Approximately how many passengers does the ferry hold?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "160"
+                },
+                {
+                  "value": "B",
+                  "label": "600"
+                },
+                {
+                  "value": "C",
+                  "label": "2000"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "Which items should the tourists pack in a separate bag?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "food"
+                },
+                {
+                  "value": "B",
+                  "label": "reading material"
+                },
+                {
+                  "value": "C",
+                  "label": "medicines"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "The hostel in La Vega de Liebana has",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "good washing facilities."
+                },
+                {
+                  "value": "B",
+                  "label": "a games room."
+                },
+                {
+                  "value": "C",
+                  "label": "a number of single bedroom"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "Residents at the hostel are not allowed to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "take furniture out of the hostel building."
+                },
+                {
+                  "value": "B",
+                  "label": "enter the hostel after a certain time"
+                },
+                {
+                  "value": "C",
+                  "label": "smoke in the hostel gardens."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-67da4b10e51226b17c69a61d.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test1-p2-printed-15",
+          "heading": "Questions 15–17",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite NO MORE THAN THREE WORDS for each answer.",
+          "questions": [
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            },
+            {
+              "number": 17,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Clothes and equipment"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Bring:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "boots with thick soles spare ",
+                  {
+                    "number": 15
+                  },
+                  " oo... light waterproofs suncream: strength - ",
+                  {
+                    "number": 16
+                  },
+                  " a ",
+                  {
+                    "number": 17
+                  },
+                  " folder for map, etc."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-67da4b10e51226b17c69a61d.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-c2ae3d7ec15c039b3154ea65.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test1-p2-printed-18",
+          "heading": "Questions 18–20",
+          "body": "",
+          "instructions": "Choose THREE letters. Which THREE of the following features of the area in Spain does the speaker talk about?",
+          "questions": [
+            {
+              "number": 18,
+              "text": ""
+            },
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 3,
+          "options": [
+            {
+              "value": "A",
+              "label": "altitude"
+            },
+            {
+              "value": "B",
+              "label": "coastline"
+            },
+            {
+              "value": "C",
+              "label": "economy"
+            },
+            {
+              "value": "E",
+              "label": "temperatures"
+            },
+            {
+              "value": "F",
+              "label": "vegetation"
+            },
+            {
+              "value": "G",
+              "label": "wildlife"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c2ae3d7ec15c039b3154ea65.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test1-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 1/AudioTrack 03.mp3",
+        "sourceSha256": "a847394fa77d08f4eaeab43fd085518854161d2e736f8227cabff4138e99f62a",
+        "sha256": "a847394fa77d08f4eaeab43fd085518854161d2e736f8227cabff4138e99f62a",
+        "start": 0,
+        "end": 402.6123125,
+        "duration": 402.61333333333334,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/a847394fa77d08f4eaeab43fd085518854161d2e736f8227cabff4138e99f62a.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test1-p3-printed-21",
+          "heading": "Questions 21–24",
+          "body": "",
+          "instructions": "Choose the correct letter, A. B or C.\nPeer Assessment",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Sally says many students see peer assessment as",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "a way for tutors to save time."
+                },
+                {
+                  "value": "B",
+                  "label": "a useful learning tool."
+                },
+                {
+                  "value": "C",
+                  "label": "a valuable form of assessment."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "What do Steve and Sally agree is an advantage of peer assessment?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It's more reliable than self-assessment."
+                },
+                {
+                  "value": "B",
+                  "label": "It increases students' self-awareness,"
+                },
+                {
+                  "value": "C",
+                  "label": "It builds rapport between students."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "If the peer assessment marks seem incorrect,",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "students should mark the assignments again."
+                },
+                {
+                  "value": "B",
+                  "label": "the tutor should check those assignments."
+                },
+                {
+                  "value": "C",
+                  "label": "the marking criteria should be rewritten."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "How were the presentations in the research project marked?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Students and lecturers marked all the presentations."
+                },
+                {
+                  "value": "B",
+                  "label": "Students chose which presentations they wanted to mark, C"
+                },
+                {
+                  "value": "C",
+                  "label": "Lecturers marked a selection of presentations."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-45269ea662cd160afc26eb5e.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test1-p3-printed-25",
+          "heading": "Questions 25–30",
+          "body": "",
+          "instructions": "How did the following categories of student markers compare with the rest of the group when marking student presentations?",
+          "questions": [
+            {
+              "number": 25,
+              "text": "male students marking female presenters"
+            },
+            {
+              "number": 26,
+              "text": "female students marking male presenters"
+            },
+            {
+              "number": 27,
+              "text": "female students marking female presenters"
+            },
+            {
+              "number": 28,
+              "text": "younger students marking older presenters"
+            },
+            {
+              "number": 29,
+              "text": "students marking presenters from a different university"
+            },
+            {
+              "number": 30,
+              "text": "students who had helped set criteria"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "They gave higher marks."
+            },
+            {
+              "value": "B",
+              "label": "They gave lower marks."
+            },
+            {
+              "value": "C",
+              "label": "Their marks were not significantly different."
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-45269ea662cd160afc26eb5e.webp",
+              "page": 5
+            },
+            {
+              "url": "/library-assets/vol-5925592a32e1f4f1951c7323.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test1-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 1/AudioTrack 04.mp3",
+        "sourceSha256": "a78c3568cfc8a915add547a39f12eac58b9e40879138389a767ab7eda8fff92a",
+        "sha256": "a78c3568cfc8a915add547a39f12eac58b9e40879138389a767ab7eda8fff92a",
+        "start": 0,
+        "end": 414.5,
+        "duration": 1034.2666666666667,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/a78c3568cfc8a915add547a39f12eac58b9e40879138389a767ab7eda8fff92a.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test1-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Bislama – The Pidgin English Language of Vanuatu"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Languages in Vanuatu"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Local languages:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Actively spoken languages: 81"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Declining languages: 17"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 31
+                  },
+                  " languages: 8"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Total: 106"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Foreign languages: English is used in the ",
+                  {
+                    "number": 32
+                  },
+                  " system."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Bislama"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "It is spoken by 90% of the population today."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "In the past this language was described as ",
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "History of Bislama"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Around 1800 it was used as a common language on many ships."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "After 1860 Vanuatu people worked in Australian ",
+                  {
+                    "number": 34
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "After 1950 people moved to the ",
+                  {
+                    "number": 35
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Description of Bislama"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "General:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Bislama should be called a ",
+                  {
+                    "number": 36
+                  },
+                  " pidgin."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Vocabulary:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Most words come from English."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Words such as “from” may have more ",
+                  {
+                    "number": 37
+                  },
+                  " in Bislama."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Less than 10% of words are of ",
+                  {
+                    "number": 38
+                  },
+                  " origin."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Pacific words describe the natural world and also local ",
+                  {
+                    "number": 39
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Grammar:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "It is based on Vanuatu languages."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The word “long” acts as an important ",
+                  {
+                    "number": 40
+                  },
+                  " in Bislama."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5925592a32e1f4f1951c7323.webp",
+              "page": 6
+            },
+            {
+              "url": "/library-assets/vol-ede32210824e1831660f9676.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

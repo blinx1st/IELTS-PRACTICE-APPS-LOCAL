@@ -1,0 +1,931 @@
+{
+  "id": "vol2-listening-test10",
+  "book": 2,
+  "test": 10,
+  "title": "VOL 2 · Test 10",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 2/Test 10/Test 10.pdf",
+  "parts": [
+    {
+      "id": "vol2-listening-test10-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/10/section 1.mp3",
+        "sourceSha256": "7949fbdb516c963cada5969d5e64d3528b8888ab9e6ddaad79c7f93ef7128ff4",
+        "sha256": "7949fbdb516c963cada5969d5e64d3528b8888ab9e6ddaad79c7f93ef7128ff4",
+        "start": 0,
+        "end": 421.069,
+        "duration": 421.069,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/7949fbdb516c963cada5969d5e64d3528b8888ab9e6ddaad79c7f93ef7128ff4.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test10-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Theatre booking"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Booking for Pirates"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Date: 8th December (afternoon)"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Name: Fenella ",
+                  {
+                    "number": 1
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Contact number: 07796892326"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Booking details"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Type of booking: ",
+                  {
+                    "number": 2
+                  },
+                  " with discount"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Tickets: 3 adults at £ ",
+                  {
+                    "number": 3
+                  },
+                  " each, children under-16 at £ ",
+                  {
+                    "number": 4
+                  },
+                  " each"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Requires seats on the ",
+                  {
+                    "number": 5
+                  },
+                  " row of the circle"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "One person uses a ",
+                  {
+                    "number": 6
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Need to have good access to the ",
+                  {
+                    "number": 7
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Will collect the tickets from the ",
+                  {
+                    "number": 8
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Meals"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Several people are ",
+                  {
+                    "number": 9
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Food: 10 ",
+                  {
+                    "number": 10
+                  },
+                  " (cheese and tomato)"
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c54afff1560d5f3e23aedaf7.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test10-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/10/section 2.mp3",
+        "sourceSha256": "0d7e7d9168a387c30b528cd3421a294f63fe6244629ca0a2e08bbdaedd508a3b",
+        "sha256": "0d7e7d9168a387c30b528cd3421a294f63fe6244629ca0a2e08bbdaedd508a3b",
+        "start": 0,
+        "end": 320.2950625,
+        "duration": 320.2960544217687,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/0d7e7d9168a387c30b528cd3421a294f63fe6244629ca0a2e08bbdaedd508a3b.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test10-p2-printed-11",
+          "heading": "Questions 11–15",
+          "body": "",
+          "instructions": "Which choir does each of the following statements apply to?\nWrite the correct letter, A, B or C, next to questions 11-15\nB \nThe Blackvale Male Voice Choir\nC The Caroline Singers\nStatements\n11. ~~‘They specialise in a particular type of music\ncoe eeeee eee\n12 ‘They organise social events\nceeseeseeeeeee\n13. ~~‘They have recently won a competition\n_.......\n14 They have recently recorded their first CD\nam.\\\n15‘\nThey participate in charity events",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Question 11"
+            },
+            {
+              "number": 12,
+              "text": "Question 12"
+            },
+            {
+              "number": 13,
+              "text": "Question 13"
+            },
+            {
+              "number": 14,
+              "text": "Question 14"
+            },
+            {
+              "number": 15,
+              "text": "Question 15"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-61c451dfa6d2fd6d5b1e7e1f.webp",
+              "page": 2
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 11,
+                "text": "Question 11"
+              },
+              {
+                "number": 12,
+                "text": "Question 12"
+              },
+              {
+                "number": 13,
+                "text": "Question 13"
+              },
+              {
+                "number": 14,
+                "text": "Question 14"
+              },
+              {
+                "number": 15,
+                "text": "Question 15"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vol2-listening-test10-p2-printed-16",
+          "heading": "Questions 16–20",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or\nC 16\nElizabeth Arnold thinks people join a choir at work because it gives them a\nchance to\nA havea\nbreak from work.\nB improve their singing.\nC make business contacts.\n17 How does a company benefit from setting up a choir?\nA improved relationships between co-workers\nB less sick leave taken by employees\nG increased commitment to the company\n18 How many members doés the John White choinhave?\nA5\nB12\n(S\n19\n19 When do the choir have their rehearsals?\nA before work\nB at lunch-time\nC after work\n20 How does the company support the choir\nA by providing concert clothes\nB by funding social events\nC by paying for singing classes",
+          "questions": [
+            {
+              "number": 16,
+              "text": "Question 16",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 17,
+              "text": "Question 17",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "Question 18",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "19 When do the choir have their rehearsals?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "before work"
+                },
+                {
+                  "value": "B",
+                  "label": "at lunch-time"
+                },
+                {
+                  "value": "C",
+                  "label": "after work"
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "How does the company support the choir",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "by providing concert clothes"
+                },
+                {
+                  "value": "B",
+                  "label": "by funding social events"
+                },
+                {
+                  "value": "C",
+                  "label": "by paying for singing classes"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-1f8a565b42156d2a29f86814.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test10-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/10/Section 3.mp3",
+        "sourceSha256": "c546b35017d63889da1287e686546e29d594ee78ff6c8c96796392e53fbba02a",
+        "sha256": "c546b35017d63889da1287e686546e29d594ee78ff6c8c96796392e53fbba02a",
+        "start": 0,
+        "end": 355.233,
+        "duration": 355.23401360544216,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/c546b35017d63889da1287e686546e29d594ee78ff6c8c96796392e53fbba02a.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test10-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letterA, B or C.\nTourism research",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Mike suggests they use the word area to mean\nA geographical location.\nB tourist site.\nC research field.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                },
+                {
+                  "value": "D",
+                  "label": "D"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "According to Eva, most people believe that culture\nA refers to long-established events and places.\nB includes modern forms of art and entertainment.\nC is becoming less linked to particular regions.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                },
+                {
+                  "value": "D",
+                  "label": "D"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Why should they carry out about 200 surveys?\nA to provide information abouta.range of events\nB to be able:to meet the deadline\nG to get.valid results",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                },
+                {
+                  "value": "D",
+                  "label": "D"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Which groups of people do they decide to interview?\nA domestic tourists and local residents\nB local residents and international tourists\n(g\ninternationaland domestic tourists",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                },
+                {
+                  "value": "D",
+                  "label": "D"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "Mike expresses concern athaving to ask about\nA the amount of money a person has spent\nB a person’s age\nC a person’s occupation",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                },
+                {
+                  "value": "D",
+                  "label": "D"
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "Which form will their results be presented in?\nA a table\nB a pie chart\nC a graph\nQuestions 27-30\nWhich tourist attraction will be highlighted in each of the following countries?\nChoose FOUR answers from the box and write the correct\nletter, A-G,\nnext to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                },
+                {
+                  "value": "D",
+                  "label": "D"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9801ea2b175052b2d51dcde0.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-e9e4da7261c8f2683e975a2b.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test10-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "Tourist Attractions\nCountries",
+          "questions": [
+            {
+              "number": 27,
+              "text": "Mexico (a"
+            },
+            {
+              "number": 28,
+              "text": "Greece"
+            },
+            {
+              "number": 29,
+              "text": "Britain eee"
+            },
+            {
+              "number": 30,
+              "text": "India VW"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "ancient buildings"
+            },
+            {
+              "value": "B",
+              "label": "contemporary art gallery"
+            },
+            {
+              "value": "C",
+              "label": "food festival"
+            },
+            {
+              "value": "D",
+              "label": "= museums displaying traditional objects"
+            },
+            {
+              "value": "E",
+              "label": "national parks"
+            },
+            {
+              "value": "F",
+              "label": "theatre performances"
+            },
+            {
+              "value": "G",
+              "label": "traditional dances"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e9e4da7261c8f2683e975a2b.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test10-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/10/section 4.mp3",
+        "sourceSha256": "5987284a273921c201742f2ae84311c153b780e4f4f8ba31a8086fc7f4aef79b",
+        "sha256": "5987284a273921c201742f2ae84311c153b780e4f4f8ba31a8086fc7f4aef79b",
+        "start": 0,
+        "end": 276.7924375,
+        "duration": 276.7934693877551,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/5987284a273921c201742f2ae84311c153b780e4f4f8ba31a8086fc7f4aef79b.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test10-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below\nWrite NO MORE THAN TWO WORDSfor each answer",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Working as a Patent Attorney"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Getting a patent"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Nowadays most patents are applied forbya ",
+                  {
+                    "number": 31
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The invention hastobe ",
+                  {
+                    "number": 32
+                  },
+                  " ss... in order to be patented"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Adetailed ",
+                  {
+                    "number": 33
+                  },
+                  " of the invention is required"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Requirements"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Academic qualifications e"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "g Chemistryor ",
+                  {
+                    "number": 34
+                  },
+                  " ."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "People with very good ",
+                  {
+                    "number": 35
+                  },
+                  " )"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Knowledge of a different ",
+                  {
+                    "number": 36
+                  },
+                  " (desirable)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Advantages of the job"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Interesting-uses range of expertise"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Good ",
+                  {
+                    "number": 37
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "84..."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Disadvantages of the job"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Sometimes quite ",
+                  {
+                    "number": 38
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Location is inflexible"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Possible places of work"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "targe ",
+                  {
+                    "number": 39
+                  },
+                  " Organisations"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Private practices"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 40
+                  },
+                  " w...........departments"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-459c6302ddf9aabb7e10c7e2.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+{
+  "id": "vol6-listening-test4",
+  "book": 6,
+  "test": 4,
+  "title": "VOL 6 · Test 4",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 6/VOL 6 LISTENING/TEST 4- final.pdf",
+  "parts": [
+    {
+      "id": "vol6-listening-test4-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 4 LIS/01 Track 1.mp3",
+        "sourceSha256": "dc4babe2bffe287771789e287793437c2b9779c9b84fd37942320f7657d1be0a",
+        "sha256": "dc4babe2bffe287771789e287793437c2b9779c9b84fd37942320f7657d1be0a",
+        "start": 0,
+        "end": 419.353625,
+        "duration": 419.353625,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/dc4babe2bffe287771789e287793437c2b9779c9b84fd37942320f7657d1be0a.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test4-p1-printed-1",
+          "heading": "Questions 1–5",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Get Away Tours"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Office hours: 10am to 7pm"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Cost of cheapest tour per person is ",
+                  {
+                    "number": 1
+                  },
+                  " $ .............. (this month only)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Price includes accommodation and meals"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The number of bicycle trips to choose from is ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Most tours lasta ",
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "This company offers ",
+                  {
+                    "number": 4
+                  },
+                  " holidays as well as bicycling"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Travellers start their trips on ",
+                  {
+                    "number": 5
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-fc20717cfb56f556c6a48e21.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol6-listening-test4-p1-printed-6",
+          "heading": "Questions 6–10",
+          "body": "",
+          "instructions": "Overview of Bicycling Tours. Complete the table. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "table",
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "header": true,
+                    "content": [
+                      "Region"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Number of nights"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Terrain"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Other attractions"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Accommodation"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Eastern United States"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 6
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Riverside and ",
+                      {
+                        "number": 7
+                      },
+                      " trails"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Beautiful homes and ",
+                      {
+                        "number": 8
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Hotels"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Southern California"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Ten"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Mountain trail and ",
+                      {
+                        "number": 9
+                      },
+                      " roads"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Inviting food and good weather"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Hotels and a ",
+                      {
+                        "number": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-fc20717cfb56f556c6a48e21.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol6-listening-test4-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 4 LIS/02 Track 2.mp3",
+        "sourceSha256": "6271f3f489febb4dbe50756d8f1fe8f057b78f625ed5e2e1f846036645ab5cf6",
+        "sha256": "6271f3f489febb4dbe50756d8f1fe8f057b78f625ed5e2e1f846036645ab5cf6",
+        "start": 0,
+        "end": 379.842875,
+        "duration": 379.842875,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/6271f3f489febb4dbe50756d8f1fe8f057b78f625ed5e2e1f846036645ab5cf6.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test4-p2-printed-11",
+          "heading": "Questions 11–14",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or C.\nSports Information for Parents",
+          "questions": [
+            {
+              "number": 11,
+              "text": "The school is looking for new team coaches and managers because",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the overall interest in sport has grown."
+                },
+                {
+                  "value": "B",
+                  "label": "certain parents have given up these roles."
+                },
+                {
+                  "value": "C",
+                  "label": "new types of sport are being introduced."
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What does the speaker say is the most important thing a coach needs?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "confidence about the rules of a particular sport"
+                },
+                {
+                  "value": "B",
+                  "label": "the ability to make children enthusiastic about a sport"
+                },
+                {
+                  "value": "C",
+                  "label": "commitment to training the team for a full season"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "For parents who would like to coach rugby, one requirement is that they",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "attend an upcoming registration event."
+                },
+                {
+                  "value": "B",
+                  "label": "can commit to two coaching sessions per week."
+                },
+                {
+                  "value": "C",
+                  "label": "have their own child in the team."
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "In order to get a netball uniform, parents will need to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "pay a deposit at school."
+                },
+                {
+                  "value": "B",
+                  "label": "ask the team manager for one."
+                },
+                {
+                  "value": "C",
+                  "label": "visit the recommended local sports store"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2db5844e769193327a696da6.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol6-listening-test4-p2-printed-15",
+          "heading": "Questions 15–20",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–I.",
+          "questions": [
+            {
+              "number": 15,
+              "text": "Drinks station"
+            },
+            {
+              "number": 16,
+              "text": "Crossing point"
+            },
+            {
+              "number": 17,
+              "text": "Halfway point"
+            },
+            {
+              "number": 18,
+              "text": "First aid"
+            },
+            {
+              "number": 19,
+              "text": "Rest area"
+            },
+            {
+              "number": 20,
+              "text": "Filming area"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-ef49b1c229019986783a872a.webp",
+            "top": 23,
+            "bottom": 57
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            },
+            {
+              "value": "I",
+              "label": "I"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 15,
+                "text": "Drinks station"
+              },
+              {
+                "number": 16,
+                "text": "Crossing point"
+              },
+              {
+                "number": 17,
+                "text": "Halfway point"
+              },
+              {
+                "number": 18,
+                "text": "First aid"
+              },
+              {
+                "number": 19,
+                "text": "Rest area"
+              },
+              {
+                "number": 20,
+                "text": "Filming area"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ef49b1c229019986783a872a.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol6-listening-test4-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 4 LIS/03 Track 3.mp3",
+        "sourceSha256": "2cc6e2307f895c7948a846b078c61760fc887cd39b828528078289dc9ffacb03",
+        "sha256": "2cc6e2307f895c7948a846b078c61760fc887cd39b828528078289dc9ffacb03",
+        "start": 0,
+        "end": 447.032,
+        "duration": 447.032,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/2cc6e2307f895c7948a846b078c61760fc887cd39b828528078289dc9ffacb03.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test4-p3-printed-21",
+          "heading": "Questions 21–24",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.\nBuildings made of plastic",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Why did buildings made of plastic fail to please the public in the 1960s?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "People didn't think they were good for the environment."
+                },
+                {
+                  "value": "B",
+                  "label": "People didn't want to live in them."
+                },
+                {
+                  "value": "C",
+                  "label": "People didn't find them visually appealing."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "In the 1960s and 1970s, engineers were unable to overcome the problem of",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "damage caused in the production process."
+                },
+                {
+                  "value": "B",
+                  "label": "the effects of light and water."
+                },
+                {
+                  "value": "C",
+                  "label": "the potential danger of wind."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Luke and Millie agree to try to get more information about present-day plastics from",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "journals."
+                },
+                {
+                  "value": "B",
+                  "label": "a PhD student."
+                },
+                {
+                  "value": "C",
+                  "label": "websites."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What do Luke and Millie agree about the article by Peterson?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It provided useful examples."
+                },
+                {
+                  "value": "B",
+                  "label": "It was easy to understand."
+                },
+                {
+                  "value": "C",
+                  "label": "It was a good introduction to the topic."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-200527bfedd51705b5cea8b1.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol6-listening-test4-p3-printed-25",
+          "heading": "Questions 25–30",
+          "body": "",
+          "instructions": "What description applies to each of the following structures?\nChoose SIX answers from the box and write the correct letter, A-G, next to questions\n25-30.\nDescriptions\nStructures",
+          "questions": [
+            {
+              "number": 25,
+              "text": "the ‘houseofthe future'(1957) ow"
+            },
+            {
+              "number": 26,
+              "text": "the 'wonderhouse' (1964) sermncnenpadosees"
+            },
+            {
+              "number": 27,
+              "text": "spaceship houses (1968-78) eeeskeeseeegigee<"
+            },
+            {
+              "number": 28,
+              "text": "foam houses (1979-83) ee"
+            },
+            {
+              "number": 29,
+              "text": "plastic exhibition hall Ma seatat eee thee"
+            },
+            {
+              "number": 30,
+              "text": "New Zealand house Pont oe Amey ie"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "easy to transport"
+            },
+            {
+              "value": "B",
+              "label": "not much room inside"
+            },
+            {
+              "value": "C",
+              "label": "made from recycled materials"
+            },
+            {
+              "value": "D",
+              "label": "designed to promote technology"
+            },
+            {
+              "value": "E",
+              "label": "never actually built"
+            },
+            {
+              "value": "F",
+              "label": "easy to keep clean"
+            },
+            {
+              "value": "G",
+              "label": "very strong construction"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d77557c2d1f35b267ffe86af.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol6-listening-test4-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 4 LIS/04 Track 4.mp3",
+        "sourceSha256": "7c50674812a4ad3728fb1f338cc215ff235e4fb4dfab3c87835cef365380d02e",
+        "sha256": "7c50674812a4ad3728fb1f338cc215ff235e4fb4dfab3c87835cef365380d02e",
+        "start": 0,
+        "end": 492.0,
+        "duration": 1109.0455625,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/7c50674812a4ad3728fb1f338cc215ff235e4fb4dfab3c87835cef365380d02e.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test4-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Calotype photography in Britain and France"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "From Daguerreotype to Calotype"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Daguerreotype was the first commercial photographic process."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Daguerreotype had a problem: the use of copper made it ",
+                  {
+                    "number": 31
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "William Talbot began looking for an alternative approach in the 1840s."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Talbot was not originally a photographer but an artist who specialised in ",
+                  {
+                    "number": 32
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Talbot used paper instead of copper."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "These calotype photographs were more ",
+                  {
+                    "number": 33
+                  },
+                  " because they weren’t so sharp."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "French Calotype"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "In 1851, the first society for photographers was created."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Gustave Le Gray became fascinated by calotype photography."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "He carried out experiments and produced the first ",
+                  {
+                    "number": 34
+                  },
+                  " using a camera."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "He developed equipment that was easier to use outside the ",
+                  {
+                    "number": 35
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Calotype became famous because Le Gray produced ",
+                  {
+                    "number": 36
+                  },
+                  " about it."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "People thought photography was more reliable than drawing."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "It was used to record the work done on old ",
+                  {
+                    "number": 37
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Photography was not ‘art’, according to ",
+                  {
+                    "number": 38
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Summary"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Photography was thought of as a ",
+                  {
+                    "number": 39
+                  },
+                  " so reflected the culture of the 1850s."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "The use of new materials, particularly ",
+                  {
+                    "number": 40
+                  },
+                  ", led to new techniques."
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-aaedf1e246235fc67c5bad2c.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

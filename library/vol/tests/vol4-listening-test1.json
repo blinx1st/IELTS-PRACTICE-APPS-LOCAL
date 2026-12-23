@@ -1,0 +1,902 @@
+{
+  "id": "vol4-listening-test1",
+  "book": 4,
+  "test": 1,
+  "title": "VOL 4 · Test 1",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 4/Test 1/ Test 1.pdf",
+  "parts": [
+    {
+      "id": "vol4-listening-test1-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 1/01.mp3",
+        "sourceSha256": "835243e9e89aac80ba70bb7311aae5ecf4f4968569329f2bc4f83ea151e57bdd",
+        "sha256": "835243e9e89aac80ba70bb7311aae5ecf4f4968569329f2bc4f83ea151e57bdd",
+        "start": 0,
+        "end": 488.7325625,
+        "duration": 488.7336054421769,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/835243e9e89aac80ba70bb7311aae5ecf4f4968569329f2bc4f83ea151e57bdd.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test1-p1-printed-1",
+          "heading": "Questions 1–6",
+          "body": "",
+          "instructions": "Birthday party arrangements\nWhich hotel offers the following facilities?\nWrite the correct letter, A, B, C or D, next to questions 1–6.\nExample: online booking — B",
+          "questions": [
+            {
+              "number": 1,
+              "text": "sea view"
+            },
+            {
+              "number": 2,
+              "text": "disabled access"
+            },
+            {
+              "number": 3,
+              "text": "indoor play area"
+            },
+            {
+              "number": 4,
+              "text": "choice of food"
+            },
+            {
+              "number": 5,
+              "text": "private dining room"
+            },
+            {
+              "number": 6,
+              "text": "group discount"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "Royal Hotel"
+            },
+            {
+              "value": "B",
+              "label": "Star Hotel"
+            },
+            {
+              "value": "C",
+              "label": "Winchester Hotel"
+            },
+            {
+              "value": "D",
+              "label": "all three hotels"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-13b3b334d8404d3190e57035.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test1-p1-printed-7",
+          "heading": "Questions 7–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Things to do immediately"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Send a ",
+                  {
+                    "number": 7
+                  },
+                  " to the Winchester Hotel."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Make the ",
+                  {
+                    "number": 8
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Things to do later"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Find out who needs help with ",
+                  {
+                    "number": 9
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Tell people not to bring any ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-b03d0fe7bd6a5e28470262e4.webp",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test1-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 1/02.mp3",
+        "sourceSha256": "75ca586c68e186306bb841e91b02d6610536233df00eea179f3a9b07247fde3d",
+        "sha256": "75ca586c68e186306bb841e91b02d6610536233df00eea179f3a9b07247fde3d",
+        "start": 0,
+        "end": 453.8098125,
+        "duration": 453.81079365079364,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/75ca586c68e186306bb841e91b02d6610536233df00eea179f3a9b07247fde3d.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test1-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Complete the sentences below.\nWrite NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "The game of curling"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The four players on the team are called the ",
+                  {
+                    "number": 11
+                  },
+                  " , the Second, the Third and the Skip."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The length of ice on which curling is played is called the ",
+                  {
+                    "number": 12
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The target area is called the ",
+                  {
+                    "number": 13
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The main pieces of equipment used are stones and brushes."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Scottish brushes are usually made from ",
+                  {
+                    "number": 14
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "One shoe needs to have a sole made of ",
+                  {
+                    "number": 15
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The captain of the team often carries a ",
+                  {
+                    "number": 16
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-1abd1080e83c9c8ab98a155b.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test1-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 17,
+              "text": "Montreal Curling Club is famous as",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the champion club of the local league."
+                },
+                {
+                  "value": "B",
+                  "label": "the oldest sports club in the region."
+                },
+                {
+                  "value": "C",
+                  "label": "the most influential club in winter sports."
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "The Caledonian Curling Club was formed in order to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "attract interest in the sport."
+                },
+                {
+                  "value": "B",
+                  "label": "train young players."
+                },
+                {
+                  "value": "C",
+                  "label": "fix regulations for the game."
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "In the 16th century, curling avoided being banned because",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "it was already so popular."
+                },
+                {
+                  "value": "B",
+                  "label": "it was good training for battle."
+                },
+                {
+                  "value": "C",
+                  "label": "it was only played by children."
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "Early curling games in Canada used implements made of",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "local material."
+                },
+                {
+                  "value": "B",
+                  "label": "imported stone."
+                },
+                {
+                  "value": "C",
+                  "label": "cast iron."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-1abd1080e83c9c8ab98a155b.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test1-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 1/03.mp3",
+        "sourceSha256": "7a614f2d44a666070b3a16babf094f166546e53fe9d425a4de62a1c924fc6358",
+        "sha256": "7a614f2d44a666070b3a16babf094f166546e53fe9d425a4de62a1c924fc6358",
+        "start": 0,
+        "end": 505.4045,
+        "duration": 505.4055328798186,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/7a614f2d44a666070b3a16babf094f166546e53fe9d425a4de62a1c924fc6358.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test1-p3-printed-21",
+          "heading": "Questions 21–24",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.\nUsing scientific techniques to investigate works of art",
+          "questions": [
+            {
+              "number": 21,
+              "text": "What does Josh think about Jackson Pollock’s paintings?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They are easy to copy."
+                },
+                {
+                  "value": "B",
+                  "label": "They are complex."
+                },
+                {
+                  "value": "C",
+                  "label": "They are childish."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "The $5 painting was considered to be a fake because",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "it lacked documentation."
+                },
+                {
+                  "value": "B",
+                  "label": "it was too cheap."
+                },
+                {
+                  "value": "C",
+                  "label": "it featured the wrong colours."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What made the International Foundation for Art Research reject the $5 painting?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "what was on the back of the painting"
+                },
+                {
+                  "value": "B",
+                  "label": "the type of paint used"
+                },
+                {
+                  "value": "C",
+                  "label": "how the paint was applied"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What do Josh and Emily agree about art evaluation?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Only an experienced critic can evaluate a painting’s authenticity."
+                },
+                {
+                  "value": "B",
+                  "label": "Modern scientific methods have replaced the traditional approach."
+                },
+                {
+                  "value": "C",
+                  "label": "Experts from the science and art worlds should work together."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-94477acb85269bf19e2b64c1.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-82167574804a960d50205320.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test1-p3-printed-25",
+          "heading": "Questions 25–30",
+          "body": "",
+          "instructions": "Complete the flow-chart below.\nChoose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
+          "questions": [
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            },
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "ultrasound"
+            },
+            {
+              "value": "B",
+              "label": "gamma-ray technology"
+            },
+            {
+              "value": "C",
+              "label": "stone"
+            },
+            {
+              "value": "D",
+              "label": "a laser scanner"
+            },
+            {
+              "value": "E",
+              "label": "a radar machine"
+            },
+            {
+              "value": "F",
+              "label": "glass"
+            },
+            {
+              "value": "G",
+              "label": "a thermographic camera"
+            },
+            {
+              "value": "H",
+              "label": "brick"
+            }
+          ],
+          "type": "matching",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Seracini’s search for Leonardo Da Vinci’s Battle of Anghiari"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Seracini used ",
+                  {
+                    "number": 25
+                  },
+                  " to help make a model of the building."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Seracini used ",
+                  {
+                    "number": 26
+                  },
+                  " to reveal different materials in the walls. He found the original architecture."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Seracini guessed that Da Vinci painted his masterpiece on the east wall, in a space that used to hold ",
+                  {
+                    "number": 27
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Seracini analysed the wall using ",
+                  {
+                    "number": 28
+                  },
+                  " and discovered a second wall behind it."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Seracini hypothesised that the Da Vinci painting is still there on the original ",
+                  {
+                    "number": 29
+                  },
+                  " wall."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Seracini is using ",
+                  {
+                    "number": 30
+                  },
+                  " to prove his theory."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-82167574804a960d50205320.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test1-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 1/04.mp3",
+        "sourceSha256": "a05eca196e8e6503471806fff581f107e69fc9315dbccc95cf2d7ccdac1f735d",
+        "sha256": "a05eca196e8e6503471806fff581f107e69fc9315dbccc95cf2d7ccdac1f735d",
+        "start": 0,
+        "end": 392.0,
+        "duration": 1011.3683446712018,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/a05eca196e8e6503471806fff581f107e69fc9315dbccc95cf2d7ccdac1f735d.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test1-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Sustainability"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Sustainability: Term first used in 1987 by writers of United Nations report"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Lecture aim: Analysis of the ",
+                  {
+                    "number": 31
+                  },
+                  " surrounding sustainability"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Sustainable development: Development that will meet the needs of both present and future ",
+                  {
+                    "number": 32
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Myth 1"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "No mention of the ",
+                  {
+                    "number": 33
+                  },
+                  " in original definition"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Original focus: poorer nations should have the same ",
+                  {
+                    "number": 34
+                  },
+                  " to natural resources as richer nations."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "This would help them achieve better ",
+                  {
+                    "number": 35
+                  },
+                  " conditions."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Myth 2: ‘Green’ vs Sustainable"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Key difference: unlike ‘green’, ‘sustainable’ is not always associated with things that are natural."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "For the sustainability lobby, the key problem is finding ",
+                  {
+                    "number": 36
+                  },
+                  " to develop technology."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Sustainability lobby is prepared to ",
+                  {
+                    "number": 37
+                  },
+                  " nuclear energy."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Myth 3: Role of technology"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Introduction of battery stations on ",
+                  {
+                    "number": 38
+                  },
+                  " is an example of new business thinking, not new technology."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Agriculture: some farmers plant crops like sunflowers which don’t use much water, unlike ",
+                  {
+                    "number": 39
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Greater use of water is a result of changes in our ",
+                  {
+                    "number": 40
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-6a43b965096a0e4e0d80bfef.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

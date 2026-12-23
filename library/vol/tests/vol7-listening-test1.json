@@ -1,0 +1,1073 @@
+{
+  "id": "vol7-listening-test1",
+  "book": 7,
+  "test": 1,
+  "title": "VOL 7 · Test 1",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 7/vol 7/lis vol 7/7-1 Lis.pdf",
+  "parts": [
+    {
+      "id": "vol7-listening-test1-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 test 1 listening.mp4",
+        "sourceSha256": "05bb987988bf62ac6981a7d5a75d8fd01a6591b2dd6513201a57152bdd9965e2",
+        "sha256": "8d552386fdae34fbdee5e6bbd488c81ab2080d9ceb76c091cbe11bdd94f229df",
+        "start": 0,
+        "end": 410.02666666666664,
+        "duration": 410.02666666666664,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 410,
+        "url": "/library-audio/8d552386fdae34fbdee5e6bbd488c81ab2080d9ceb76c091cbe11bdd94f229df.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test1-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Wedding arrangements - Clarence House Hotel"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Available date: 1st June"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The Oxford Suite has:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "a dining room with a good view of the ",
+                  {
+                    "number": 1
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "a private garden for ",
+                  {
+                    "number": 2
+                  },
+                  " and for the wedding ceremony"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "an area suitable for dancing"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The wedding package includes:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "use of the Oxford Suite"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "a three-course meal"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "room arranged with ",
+                  {
+                    "number": 3
+                  },
+                  " tables"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "table ",
+                  {
+                    "number": 4
+                  },
+                  " included"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "white tablecloths and chairs"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "personalised printed ",
+                  {
+                    "number": 5
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "a late-evening buffet with a choice of ",
+                  {
+                    "number": 6
+                  },
+                  " and hot drinks"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Music: hotel will organise a band (not included in price)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Total cost of package: £ ",
+                  {
+                    "number": 7
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Can also recommend a ",
+                  {
+                    "number": 8
+                  },
+                  " supplier (new company)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Wedding coordinator Sarah ",
+                  {
+                    "number": 9
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Date arranged for visit: ",
+                  {
+                    "number": 10
+                  },
+                  " at 11.30 a.m"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9191b995f203e348b6b1303d.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test1-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 test 1 listening.mp4",
+        "sourceSha256": "05bb987988bf62ac6981a7d5a75d8fd01a6591b2dd6513201a57152bdd9965e2",
+        "sha256": "fbe0f429bbdb9822bfe4032f9eab439f6c2e97dbdca57bdf9e590439cb3c804f",
+        "start": 0,
+        "end": 373.0133333333333,
+        "duration": 373.0133333333333,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 410,
+        "originalEnd": 783,
+        "url": "/library-audio/fbe0f429bbdb9822bfe4032f9eab439f6c2e97dbdca57bdf9e590439cb3c804f.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test1-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "pure"
+            },
+            {
+              "value": "B",
+              "label": "expensive"
+            },
+            {
+              "value": "C",
+              "label": "perfumed"
+            },
+            {
+              "value": "D",
+              "label": "best value for money"
+            },
+            {
+              "value": "E",
+              "label": "imported"
+            },
+            {
+              "value": "F",
+              "label": "made in the village"
+            },
+            {
+              "value": "G",
+              "label": "popular overseas"
+            },
+            {
+              "value": "H",
+              "label": "prize-winning"
+            },
+            {
+              "value": "I",
+              "label": "coloured"
+            }
+          ],
+          "type": "matching",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "What information does the tour guide give about each of the following products?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Choose SIX correct letters, A-l, next to questions 11-16."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Products"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "hand cream ",
+                  {
+                    "number": 11
+                  },
+                  " jam ",
+                  {
+                    "number": 12
+                  },
+                  " soaps ",
+                  {
+                    "number": 13
+                  },
+                  " candles ",
+                  {
+                    "number": 14
+                  },
+                  " ice cream ",
+                  {
+                    "number": 15
+                  },
+                  " shampoo ",
+                  {
+                    "number": 16
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Information"
+                ],
+                "role": "section"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-adb6574baf608e863951e170.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test1-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–H.",
+          "questions": [
+            {
+              "number": 17,
+              "text": "Wood"
+            },
+            {
+              "number": 18,
+              "text": "China"
+            },
+            {
+              "number": 19,
+              "text": "Wool"
+            },
+            {
+              "number": 20,
+              "text": "Drinks"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-4f80ba4fce0a2e5bb9c387a6.webp",
+            "top": 18,
+            "bottom": 50
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 17,
+                "text": "Wood"
+              },
+              {
+                "number": 18,
+                "text": "China"
+              },
+              {
+                "number": 19,
+                "text": "Wool"
+              },
+              {
+                "number": 20,
+                "text": "Drinks"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4f80ba4fce0a2e5bb9c387a6.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test1-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 test 1 listening.mp4",
+        "sourceSha256": "05bb987988bf62ac6981a7d5a75d8fd01a6591b2dd6513201a57152bdd9965e2",
+        "sha256": "c6cbeae174baa836d2d4044f45db730dee77b78718826d28de840abebced7983",
+        "start": 0,
+        "end": 384.98133333333334,
+        "duration": 384.98133333333334,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 783,
+        "originalEnd": 1168,
+        "url": "/library-audio/c6cbeae174baa836d2d4044f45db730dee77b78718826d28de840abebced7983.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test1-p3-printed-21",
+          "heading": "Questions 21–25",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Jen states that Irene has recently",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "finished planting the experiment."
+                },
+                {
+                  "value": "B",
+                  "label": "taken an extended break."
+                },
+                {
+                  "value": "C",
+                  "label": "spent a lot of time in the laboratory."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "What is Bill's attitude toward Kim?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "He is grateful for her contribution."
+                },
+                {
+                  "value": "B",
+                  "label": "He thinks she is stylish."
+                },
+                {
+                  "value": "C",
+                  "label": "He resents her avoiding lab work."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Jen believes that their project",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "would be easier for boys good at maths."
+                },
+                {
+                  "value": "B",
+                  "label": "would fail without Kim and Irene's input."
+                },
+                {
+                  "value": "C",
+                  "label": "is almost done because Kim has finished the data analysis."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Bill and Jen are irritated with Linda because",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "she is always late with her work."
+                },
+                {
+                  "value": "B",
+                  "label": "she fails to keep in touch enough."
+                },
+                {
+                  "value": "C",
+                  "label": "she thinks the project is an easy grade."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "Jen was asked to join the team because she",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "is popular with everyone on the team."
+                },
+                {
+                  "value": "B",
+                  "label": "always reads all of her assignments."
+                },
+                {
+                  "value": "C",
+                  "label": "enjoys talking to Professor Cooper."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4839f8ce68fd60980abf435a.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test1-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "",
+          "questions": [
+            {
+              "number": 26,
+              "text": ""
+            },
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "Abstract"
+            },
+            {
+              "value": "B",
+              "label": "Acknowledgements"
+            },
+            {
+              "value": "C",
+              "label": "Bibliography"
+            },
+            {
+              "value": "D",
+              "label": "Discussion"
+            },
+            {
+              "value": "E",
+              "label": "Literature review"
+            },
+            {
+              "value": "F",
+              "label": "Methodology"
+            },
+            {
+              "value": "G",
+              "label": "Results"
+            }
+          ],
+          "type": "matching",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Which section will each of the following group members write up?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Choose FIVE correct letters, A-G, next to questions 26-30."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Irene ",
+                  {
+                    "number": 26
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Kim ",
+                  {
+                    "number": 27
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Jen ",
+                  {
+                    "number": 28
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Bill ",
+                  {
+                    "number": 29
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Linda ",
+                  {
+                    "number": 30
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Sections"
+                ],
+                "role": "section"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-3f51ddee215b2e7c197951a3.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test1-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 test 1 listening.mp4",
+        "sourceSha256": "05bb987988bf62ac6981a7d5a75d8fd01a6591b2dd6513201a57152bdd9965e2",
+        "sha256": "405771c082dea7a0f0773b34cd5fba052031c8b1f05dfc9011d60b4120d8b459",
+        "start": 0,
+        "end": 337.472,
+        "duration": 337.472,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1168,
+        "originalEnd": 1505.471,
+        "url": "/library-audio/405771c082dea7a0f0773b34cd5fba052031c8b1f05dfc9011d60b4120d8b459.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test1-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Impact of cars in Australia (1940s - 1990s)"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "1940s"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "One person in eight owned a car"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 31
+                  },
+                  " transport was used for 60% of journeys"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Buses:"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Problems – crowded and ",
+                  {
+                    "number": 32
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Advantage – affordable"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Cars were associated with ",
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Problems of car ownerships i. cost ii. many spare parts were imported iii. restrictions on fuel iv. high ",
+                  {
+                    "number": 34
+                  },
+                  " on cars"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Result of pressure form motorists – new ",
+                  {
+                    "number": 35
+                  },
+                  " in Australia in 1949"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "1960s"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Cars were cheaper and more reliable"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "More people lived in the suburbs"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Main streets were congested and ",
+                  {
+                    "number": 36
+                  },
+                  " (and usually straight)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "New streets were built with curves to make drivers slow down"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "1970s"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Roads had more ",
+                  {
+                    "number": 37
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "More commuters"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Car use affected the ",
+                  {
+                    "number": 38
+                  },
+                  " between people"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "New types of ",
+                  {
+                    "number": 39
+                  },
+                  " were designed to attract motorists"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "1980s and 1990s"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Less business in town centres because of introduction of ",
+                  {
+                    "number": 40
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Introduction of drive-in facilities, e.g. restaurants"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-418cc25d0ade6db684ca6125.webp",
+              "page": 6
+            },
+            {
+              "url": "/library-assets/vol-7e48d7571402646931097550.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

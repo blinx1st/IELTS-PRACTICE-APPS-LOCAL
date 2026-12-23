@@ -1,0 +1,947 @@
+{
+  "id": "vol5-listening-test4",
+  "book": 5,
+  "test": 4,
+  "title": "VOL 5 · Test 4",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 5/listening/Test 4/TEST 4_up.pdf",
+  "parts": [
+    {
+      "id": "vol5-listening-test4-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 4/p1.mp3",
+        "sourceSha256": "f230a49f853b08d8a59d7d686ef1e00d9970864d9ca02fe03d257ef4b715679f",
+        "sha256": "f230a49f853b08d8a59d7d686ef1e00d9970864d9ca02fe03d257ef4b715679f",
+        "start": 0,
+        "end": 422.044875,
+        "duration": 422.04589569161,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/f230a49f853b08d8a59d7d686ef1e00d9970864d9ca02fe03d257ef4b715679f.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test4-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Bakewell Travel – Customer Booking Request Form"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Travelling to: Dubai"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Name: Sarah Carter"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Contact phone number: ",
+                  {
+                    "number": 1
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Best day to call: ",
+                  {
+                    "number": 2
+                  },
+                  " morning"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Number of people travelling: ",
+                  {
+                    "number": 3
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Date of outward journey: ",
+                  {
+                    "number": 4
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Date of return journey: 25 November"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Purpose of trip: a ",
+                  {
+                    "number": 5
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Special requirements: one passenger can’t eat ",
+                  {
+                    "number": 6
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Market Research"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Number of trips in last 12 months: six"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Last country visited: ",
+                  {
+                    "number": 7
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Purpose of last foreign trip: ",
+                  {
+                    "number": 8
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Customer feedback on website: too ",
+                  {
+                    "number": 9
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Email address: carter.s@",
+                  {
+                    "number": 10
+                  },
+                  ".com"
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4a0952fb4d191ed271f2507b.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test4-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 4/P2.mp3",
+        "sourceSha256": "8b21178eab8c88f23660c5ea887ed6b3ef143abd5a6b1722e3e3a26431308ea2",
+        "sha256": "8b21178eab8c88f23660c5ea887ed6b3ef143abd5a6b1722e3e3a26431308ea2",
+        "start": 0,
+        "end": 385.658,
+        "duration": 385.658,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/8b21178eab8c88f23660c5ea887ed6b3ef143abd5a6b1722e3e3a26431308ea2.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test4-p2-printed-11",
+          "heading": "Questions 11–17",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            },
+            {
+              "number": 17,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Annual Running Competition"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Creton Running Sports Club"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Starting point:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "at the- ",
+                  {
+                    "number": 11
+                  },
+                  " <«<«. this fap"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Distance:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "|?ernest"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Prize:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 12
+                  },
+                  " +0000---000."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Rat the winner"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Finishing point:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "atthe ",
+                  {
+                    "number": 13
+                  },
+                  " @. J ",
+                  {
+                    "number": 14
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Registration site:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "at the, 15.4."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "F ",
+                  {
+                    "number": 15
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Age limit:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "people whovare under ",
+                  {
+                    "number": 16
+                  },
+                  " are not allowed"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Need to bring:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "a 17y..0% ",
+                  {
+                    "number": 17
+                  },
+                  " 4.and spare shoes"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-cbefb534d1a71e0ab31c28e2.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test4-p2-printed-18",
+          "heading": "Questions 18–20",
+          "body": "",
+          "instructions": "Choose THREE letters, A-G.\nWhich THREE of the following are given as the training advice by the speaker?",
+          "questions": [
+            {
+              "number": 18,
+              "text": ""
+            },
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 3,
+          "options": [
+            {
+              "value": "A",
+              "label": "be careful of dogs"
+            },
+            {
+              "value": "B",
+              "label": "compete with a friend"
+            },
+            {
+              "value": "C",
+              "label": "run under all weather conditions"
+            },
+            {
+              "value": "D",
+              "label": "warm up before running"
+            },
+            {
+              "value": "E",
+              "label": "compete in groups"
+            },
+            {
+              "value": "F",
+              "label": "time yourself"
+            },
+            {
+              "value": "G",
+              "label": "run on various types of roads and paths"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a45118e821b70a86823a91f4.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test4-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 4/p3.mp3",
+        "sourceSha256": "e58d9c5deaf66693afef512cae96b1d66b807627be3e92e5f560a3237ba26246",
+        "sha256": "e58d9c5deaf66693afef512cae96b1d66b807627be3e92e5f560a3237ba26246",
+        "start": 0,
+        "end": 376.5801875,
+        "duration": 376.58122448979594,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/e58d9c5deaf66693afef512cae96b1d66b807627be3e92e5f560a3237ba26246.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test4-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Why should they choose selective course immediately?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It's the final day."
+                },
+                {
+                  "value": "B",
+                  "label": "It will be full very soon."
+                },
+                {
+                  "value": "C",
+                  "label": "They don't have time later on."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "What is the compulsory course for all students?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Language course"
+                },
+                {
+                  "value": "B",
+                  "label": "Business study"
+                },
+                {
+                  "value": "C",
+                  "label": "Mathematics"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What does Rick think of the course Information Statistics?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It's useful."
+                },
+                {
+                  "value": "B",
+                  "label": "It's convenient to take."
+                },
+                {
+                  "value": "C",
+                  "label": "It involves aylot of work."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What will they do before choosing the, selective courses? ask their parents for suggestions",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "consult the students about the teaching quality"
+                },
+                {
+                  "value": "B",
+                  "label": "look online about the*related information le;"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "How did they feel about the art design class?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "surprising"
+                },
+                {
+                  "value": "B",
+                  "label": "confusing"
+                },
+                {
+                  "value": "C",
+                  "label": "valuable"
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "What does Nina want to make sure about selective courses?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "How they register the course"
+                },
+                {
+                  "value": "B",
+                  "label": "When the course will take place"
+                },
+                {
+                  "value": "C",
+                  "label": "amount of work to be done online"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-efbc862b3161051d40c8b458.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test4-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "What do they think of each of the following courses?\nChoose FOUR letters from the box and write the correct letter, A-F, next to questions\n27-30.\nA became more engaging\nB Professor's note was detailed\nC involved lot of practical work\nD Profesors explanation was clear\nE Useful material online\nFP\nHarder than expected",
+          "questions": [
+            {
+              "number": 27,
+              "text": "Metallurgy A-"
+            },
+            {
+              "number": 28,
+              "text": "Fluid mechanics ye"
+            },
+            {
+              "number": 29,
+              "text": "Computing wok"
+            },
+            {
+              "number": 30,
+              "text": "Energy economy wa.sb. .e the"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2905d5467976392da5864554.webp",
+              "page": 5
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 27,
+                "text": "Metallurgy A-"
+              },
+              {
+                "number": 28,
+                "text": "Fluid mechanics ye"
+              },
+              {
+                "number": 29,
+                "text": "Computing wok"
+              },
+              {
+                "number": 30,
+                "text": "Energy economy wa.sb. .e the"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test4-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 4/P4.mp3",
+        "sourceSha256": "755e2d946bddac69d5b1e7569a949c5da5afb5aa06ece79c70475db0500682e6",
+        "sha256": "755e2d946bddac69d5b1e7569a949c5da5afb5aa06ece79c70475db0500682e6",
+        "start": 0,
+        "end": 505.520625,
+        "duration": 505.521625,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/755e2d946bddac69d5b1e7569a949c5da5afb5aa06ece79c70475db0500682e6.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test4-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Boar and Red Deer"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Boar"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Boar is not a ",
+                  {
+                    "number": 31
+                  },
+                  " species."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Their number should be controlled as a result of their damage to the ",
+                  {
+                    "number": 32
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "They also spread ",
+                  {
+                    "number": 33
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Law was passed regarding banning use of ",
+                  {
+                    "number": 34
+                  },
+                  " in killing boars."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Measures should be taken to keep the boars in the ",
+                  {
+                    "number": 35
+                  },
+                  " away from people in urban areas."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "The early 1990s witnessed a significant population rise of boars due to their escape from ",
+                  {
+                    "number": 36
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Red Deer"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Red deer can also damage agricultural produce such as grain and ",
+                  {
+                    "number": 37
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "In winter the red deer come out to the villages for ",
+                  {
+                    "number": 38
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "The number of deer kept stable for ",
+                  {
+                    "number": 39
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Deer can have a devastating effect on the local ",
+                  {
+                    "number": 40
+                  },
+                  "."
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-38c2f55704994ced11881acd.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

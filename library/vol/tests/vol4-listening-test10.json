@@ -1,0 +1,982 @@
+{
+  "id": "vol4-listening-test10",
+  "book": 4,
+  "test": 10,
+  "title": "VOL 4 · Test 10",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 4/Test 10/test 10.pdf",
+  "parts": [
+    {
+      "id": "vol4-listening-test10-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 10/01.mp3",
+        "sourceSha256": "9898264384c5f24fa7343704a7ea4eb879bd46435d834448e7d360ed5d5a3137",
+        "sha256": "9898264384c5f24fa7343704a7ea4eb879bd46435d834448e7d360ed5d5a3137",
+        "start": 0,
+        "end": 448.6549375,
+        "duration": 448.6559637188209,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/9898264384c5f24fa7343704a7ea4eb879bd46435d834448e7d360ed5d5a3137.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test10-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/ OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Maximum price: _$4300"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Cars Available"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Noda( silver)"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "One ",
+                  {
+                    "number": 1
+                  },
+                  " is broken"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Comina (white)"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Used to belong to the ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Telsta (orange)"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "It's an ",
+                  {
+                    "number": 3
+                  },
+                  " model"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Has got new ",
+                  {
+                    "number": 4
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Abrada (red)"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Only ",
+                  {
+                    "number": 5
+                  },
+                  " years old"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Other Information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Garage address:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 6
+                  },
+                  " Road, Mitchell"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Day/Time:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "o0n ",
+                  {
+                    "number": 7
+                  },
+                  " at 9: 30am"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Ask for:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 8
+                  },
+                  " Smith"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Parking available:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "outside the ",
+                  {
+                    "number": 9
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "What to bring:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 10
+                  },
+                  " (for a test drive)"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a59a71e552843f03bec790db.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test10-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 10/02.mp3",
+        "sourceSha256": "0e1cb869556525d485064067c1efc403b14cacefd21971ce9c9102238b9fc37b",
+        "sha256": "0e1cb869556525d485064067c1efc403b14cacefd21971ce9c9102238b9fc37b",
+        "start": 0,
+        "end": 402.4936875,
+        "duration": 402.494693877551,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/0e1cb869556525d485064067c1efc403b14cacefd21971ce9c9102238b9fc37b.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test10-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Choose the correct letter A,\nB or C\nThe Middletown Urban Farming Scheme (MUFS)",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Who founded the Middletown Urban Farming Scheme?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "university specialists"
+                },
+                {
+                  "value": "B",
+                  "label": "business people"
+                },
+                {
+                  "value": "C",
+                  "label": "town planners"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What was the original reason for starting the MUFS?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to encourage more efficient land use"
+                },
+                {
+                  "value": "B",
+                  "label": "to help lessen CO2 emissions"
+                },
+                {
+                  "value": "C",
+                  "label": "to improve people’s eating habits"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "For the coming year, the MUFS will focus on recruiting members from",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "schools."
+                },
+                {
+                  "value": "B",
+                  "label": "companies."
+                },
+                {
+                  "value": "C",
+                  "label": "community centres"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "What kind of information is available from members of the MUFS committee?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "practical gardening tips"
+                },
+                {
+                  "value": "B",
+                  "label": "plant science"
+                },
+                {
+                  "value": "C",
+                  "label": "location of local garden sites"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "What are provided by the MUFS for the physically disabled?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "soil and compost"
+                },
+                {
+                  "value": "B",
+                  "label": "containers for plants"
+                },
+                {
+                  "value": "C",
+                  "label": "gardening tools"
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "According to school teachers, what has been an unexpected advantage of the MUFS? Questions 17-20 What free goods or services are offered by each of the following providers? Choose FOUR answers from the box and write the correct letter A-F next to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "its usefulness as an aid for teaching science"
+                },
+                {
+                  "value": "B",
+                  "label": "its contribution to reducing costs of school meals"
+                },
+                {
+                  "value": "C",
+                  "label": "its help in encouraging community pride among students"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-202878bf444816171c125777.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-88ee85a1eaf9137b970d8ff7.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test10-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Free goods or services\nProviders",
+          "questions": [
+            {
+              "number": 17,
+              "text": "city hospital ee"
+            },
+            {
+              "number": 18,
+              "text": "local government mentees ee"
+            },
+            {
+              "number": 19,
+              "text": "university weasel « Yoasie"
+            },
+            {
+              "number": 20,
+              "text": "supermarket an tneeeeeenes"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "fertilisers"
+            },
+            {
+              "value": "B",
+              "label": "cooking lessons"
+            },
+            {
+              "value": "C",
+              "label": "advice on soil"
+            },
+            {
+              "value": "D",
+              "label": "eat-to-keep-fit course"
+            },
+            {
+              "value": "E",
+              "label": "use of a greenhouse"
+            },
+            {
+              "value": "F",
+              "label": "market stalls"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-88ee85a1eaf9137b970d8ff7.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test10-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 10/03.mp3",
+        "sourceSha256": "1210e6ec2d71d67e3bdb06f5ace52d845661b92d4a391126494c92246e93f6df",
+        "sha256": "1210e6ec2d71d67e3bdb06f5ace52d845661b92d4a391126494c92246e93f6df",
+        "start": 0,
+        "end": 449.95525,
+        "duration": 449.95628117913833,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/1210e6ec2d71d67e3bdb06f5ace52d845661b92d4a391126494c92246e93f6df.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test10-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letter A ,B or C\nResearch on the effect of walking on creativity",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Daniel mentions the research about walking and creativity to Katie because",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "she has read it too."
+                },
+                {
+                  "value": "B",
+                  "label": "what she says reminds him of it."
+                },
+                {
+                  "value": "C",
+                  "label": "he thinks she might like to do similar research."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "In the experiments, researchers compared participants'creativity when walking and when",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "sitting."
+                },
+                {
+                  "value": "B",
+                  "label": "running."
+                },
+                {
+                  "value": "C",
+                  "label": "listening to music."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Daniel says that in each experiment, there was a different",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "type of control group."
+                },
+                {
+                  "value": "B",
+                  "label": "pattern of activities."
+                },
+                {
+                  "value": "C",
+                  "label": "way of selecting participants."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Daniel thinks the experiment with words is",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "biased in favour of certain people"
+                },
+                {
+                  "value": "B",
+                  "label": "a good indicator of creativity."
+                },
+                {
+                  "value": "C",
+                  "label": "open to personal interpretation."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "What is Katie and Daniels attitude to the experiment on focused thinking?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "they are doubtful about its aims."
+                },
+                {
+                  "value": "B",
+                  "label": "they are confused by its methods."
+                },
+                {
+                  "value": "C",
+                  "label": "they are cautious about its conclusions."
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "Katie thinks that the best way forward is to consider Questions 27-30 What is the main physical benefit of each of the following walking situations? Choose FOUR answers from the box and write the correct letter, A-G, next to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "whether other types of exercise affect creativity."
+                },
+                {
+                  "value": "B",
+                  "label": "the cause of the improvement in creativity."
+                },
+                {
+                  "value": "C",
+                  "label": "how the results can be applied to creativity in real life."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ad17855aa16ba856852490ff.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-c3ff2e0c8131c2f57f602cea.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test10-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "Physical benefits\nA \nimproved balance\nBs\ngreater stamina\nC better eyesight\nD \nlower blood pressure\nE regular sleeping pat\nF stronger bones\nG \nweight red\nWalking situations",
+          "questions": [
+            {
+              "number": 27,
+              "text": "walking with thin-soled footwear —_—"
+            },
+            {
+              "number": 28,
+              "text": "walking in the mountains os0ss; ME"
+            },
+            {
+              "number": 29,
+              "text": "walking for the elderly 20010) EE"
+            },
+            {
+              "number": 30,
+              "text": "walking long distances A rah:"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c3ff2e0c8131c2f57f602cea.webp",
+              "page": 5
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 27,
+                "text": "walking with thin-soled footwear —_—"
+              },
+              {
+                "number": 28,
+                "text": "walking in the mountains os0ss; ME"
+              },
+              {
+                "number": 29,
+                "text": "walking for the elderly 20010) EE"
+              },
+              {
+                "number": 30,
+                "text": "walking long distances A rah:"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test10-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 10/04.mp3",
+        "sourceSha256": "23e1b3e0ae9c9ead68435527085cfbb5574d521570f82c5a5da1fa57a7807285",
+        "sha256": "23e1b3e0ae9c9ead68435527085cfbb5574d521570f82c5a5da1fa57a7807285",
+        "start": 0,
+        "end": 344.5,
+        "duration": 965.9965532879819,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/23e1b3e0ae9c9ead68435527085cfbb5574d521570f82c5a5da1fa57a7807285.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test10-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Gamification"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "What is it?"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The use of gaming techniques in non-game situations"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "In business, it is frequently used for ",
+                  {
+                    "number": 31
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Uses people’s desire to win a reward"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Nota new idea, e.g. incentive schemes were first used by ",
+                  {
+                    "number": 32
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Uses"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "To get online ",
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Quickly"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "To persuade people to change their ",
+                  {
+                    "number": 34
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "For training purposes,"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "e.g. simulators used by"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 35
+                  },
+                  " and town planners"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Successful examples"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Official campaigns"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Australian government: to encourage people to ",
+                  {
+                    "number": 36
+                  },
+                  " more overseas local authority: to reward drivers for not speeding"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Health"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "astaircase at a station that worked like a ",
+                  {
+                    "number": 37
+                  },
+                  " agame that helps recovery when old people hurt their ",
+                  {
+                    "number": 38
+                  },
+                  " in a fall"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Things to consider"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "It's important for gamification to be ",
+                  {
+                    "number": 39
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Need to think about the laws regarding ",
+                  {
+                    "number": 40
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-eef6ea35fc37de39e141bee4.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

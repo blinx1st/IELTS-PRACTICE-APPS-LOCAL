@@ -1,0 +1,998 @@
+{
+  "id": "vol4-listening-test4",
+  "book": 4,
+  "test": 4,
+  "title": "VOL 4 · Test 4",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 4/Test 4/test 4.pdf",
+  "parts": [
+    {
+      "id": "vol4-listening-test4-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 4/audio 1.mp3",
+        "sourceSha256": "3b60b0cce9fbb117ca57d1d90e89d51e6d7def7f0b38b983c4c608e1463c3ddb",
+        "sha256": "3b60b0cce9fbb117ca57d1d90e89d51e6d7def7f0b38b983c4c608e1463c3ddb",
+        "start": 0,
+        "end": 458.9425625,
+        "duration": 458.9425625,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/3b60b0cce9fbb117ca57d1d90e89d51e6d7def7f0b38b983c4c608e1463c3ddb.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test4-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Rooms to hire for parties"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "The Exchange Hotel"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "number of seated guests possible: 45"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "room on the ",
+                  {
+                    "number": 1
+                  },
+                  " floor"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "large, bright room with a good ",
+                  {
+                    "number": 2
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "cost: £32 with buffet per person (minimum number of people: ",
+                  {
+                    "number": 3
+                  },
+                  ")"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "available any ",
+                  {
+                    "number": 4
+                  },
+                  " in April"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "The ",
+                  {
+                    "number": 5
+                  },
+                  " Hotel"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "large room (seats 75)"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "in the ",
+                  {
+                    "number": 6
+                  },
+                  " area of the city"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "room on ground floor with a small ",
+                  {
+                    "number": 7
+                  },
+                  " for guests to use"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "cost: £36 with buffet per person"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "available: 13th and 20th April"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Booking information"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Bookings held for a ",
+                  {
+                    "number": 8
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Final payment of ",
+                  {
+                    "number": 9
+                  },
+                  " % required 10 days before booking"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Need to confirm guests and menu 5 days in advance."
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "To book, phone ",
+                  {
+                    "number": 10
+                  },
+                  " on Monday."
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-6b2416822ea932d0e4ee97b0.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test4-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 4/audio 2.mp3",
+        "sourceSha256": "88e825a5530597d42133250f87b768ab090066ae390082d03015ab9598988420",
+        "sha256": "88e825a5530597d42133250f87b768ab090066ae390082d03015ab9598988420",
+        "start": 0,
+        "end": 316.225375,
+        "duration": 316.22637188208614,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/88e825a5530597d42133250f87b768ab090066ae390082d03015ab9598988420.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test4-p2-printed-11",
+          "heading": "Questions 11–14",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–I.",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Rocks"
+            },
+            {
+              "number": 12,
+              "text": "Colleen Nature Reserve"
+            },
+            {
+              "number": 13,
+              "text": "Ashington China Factory"
+            },
+            {
+              "number": 14,
+              "text": "Langton forest"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-c1feef2cb1e883dc7ac45655.webp",
+            "top": 21,
+            "bottom": 62
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            },
+            {
+              "value": "I",
+              "label": "I"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 11,
+                "text": "Rocks"
+              },
+              {
+                "number": 12,
+                "text": "Colleen Nature Reserve"
+              },
+              {
+                "number": 13,
+                "text": "Ashington China Factory"
+              },
+              {
+                "number": 14,
+                "text": "Langton forest"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c1feef2cb1e883dc7ac45655.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test4-p2-printed-15",
+          "heading": "Questions 15–20",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 15,
+              "text": "What kind of warning does the speaker give to cyclists:",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "there may be traffic jams"
+                },
+                {
+                  "value": "B",
+                  "label": "avoid wet cycle paths"
+                },
+                {
+                  "value": "C",
+                  "label": "there may be animals in the way"
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "The starting point of Elmsden station is",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "very busy"
+                },
+                {
+                  "value": "B",
+                  "label": "more modern"
+                },
+                {
+                  "value": "C",
+                  "label": "re-opened recently"
+                }
+              ]
+            },
+            {
+              "number": 17,
+              "text": "What can people do at the visitor's centre?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "rent a bike"
+                },
+                {
+                  "value": "B",
+                  "label": "buy refreshments"
+                },
+                {
+                  "value": "C",
+                  "label": "learn local history"
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "To commute between Langton and Elmston by train, you need to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "book in advance"
+                },
+                {
+                  "value": "B",
+                  "label": "go on weekends"
+                },
+                {
+                  "value": "C",
+                  "label": "pay additional charges"
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "What should you be aware of when visiting River Elm",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "it takes a long time"
+                },
+                {
+                  "value": "B",
+                  "label": "the waterfall is inaccessible"
+                },
+                {
+                  "value": "C",
+                  "label": "go by bike"
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "Where can you get the information if you want to join the local route?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the local newspaper"
+                },
+                {
+                  "value": "B",
+                  "label": "the station website"
+                },
+                {
+                  "value": "C",
+                  "label": "national cycling network"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-0bb9714ec3ec5c8ae74701d6.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test4-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 4/audio 3.mp3",
+        "sourceSha256": "2a5d62a3560bbdfcbc5e5d9824fd37673512c57a67a719367c84dd421e592d31",
+        "sha256": "2a5d62a3560bbdfcbc5e5d9824fd37673512c57a67a719367c84dd421e592d31",
+        "start": 0,
+        "end": 448.7043125,
+        "duration": 448.70525,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/2a5d62a3560bbdfcbc5e5d9824fd37673512c57a67a719367c84dd421e592d31.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test4-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letter,\nA,\nB or C.\nWillows Studies",
+          "questions": [
+            {
+              "number": 21,
+              "text": "What field is Willows currently focused on?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Specialising in one product"
+                },
+                {
+                  "value": "B",
+                  "label": "making a variety of products"
+                },
+                {
+                  "value": "C",
+                  "label": "adding a lot of retial outlet"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "How did the students feel about the software?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "The professor contacted the company."
+                },
+                {
+                  "value": "B",
+                  "label": "An article was read in a newspaper"
+                },
+                {
+                  "value": "C",
+                  "label": "A student work their part-time during the vacations."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "How did the student fell about the software",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It’s not easy to predict."
+                },
+                {
+                  "value": "B",
+                  "label": "It’s slow for drawing designs"
+                },
+                {
+                  "value": "C",
+                  "label": "It had a good interface."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "How did the students find out about the effects of the software on the company?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They went to the IT department."
+                },
+                {
+                  "value": "B",
+                  "label": "They talked with the manager."
+                },
+                {
+                  "value": "C",
+                  "label": "They inspected the accounts."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "The reason why the students have a face-to-face interview alone is that",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "they could prepare for exams."
+                },
+                {
+                  "value": "B",
+                  "label": "there will be less disturbance."
+                },
+                {
+                  "value": "C",
+                  "label": "it’s less realistic."
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "How did the two students perform in the exam?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "very disappointing"
+                },
+                {
+                  "value": "B",
+                  "label": "significantly good"
+                },
+                {
+                  "value": "C",
+                  "label": "above the average"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-64b45e316907053453b896e6.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-48c005ac76dc586093adab92.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test4-p3-printed-27",
+          "heading": "Questions 27–28",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nIn which TWO ways will the new system affect the company?\nA’\ngain more profit\nB \nemploy more new staff\nC increase sales\nD \nreduce production time\nE cut labour costs",
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-48c005ac76dc586093adab92.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test4-p3-printed-29",
+          "heading": "Questions 29–30",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E\nWhich TWO effects will the new system have on new clients?",
+          "questions": [
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "getting more involved in the design"
+            },
+            {
+              "value": "B",
+              "label": "obtaining more contacts"
+            },
+            {
+              "value": "C",
+              "label": "linking at home to do online work"
+            },
+            {
+              "value": "D",
+              "label": "wasting less time"
+            },
+            {
+              "value": "E",
+              "label": "decreasing labour costs"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-48c005ac76dc586093adab92.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test4-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 4/audio 4.mp3",
+        "sourceSha256": "dd564177ef3c775e2a6883084f11d51040bea2915cb6262da1629fd227865fb4",
+        "sha256": "dd564177ef3c775e2a6883084f11d51040bea2915cb6262da1629fd227865fb4",
+        "start": 0,
+        "end": 375.0,
+        "duration": 992.6530612244898,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/dd564177ef3c775e2a6883084f11d51040bea2915cb6262da1629fd227865fb4.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test4-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Photic sneezing"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Background"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Some people react to sunlight by a prickle in the nose, faster ",
+                  {
+                    "number": 31
+                  },
+                  " and watery eyes, relieved by a sneeze."
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "This ‘photic’ sneeze cannot be controlled and is a ",
+                  {
+                    "number": 32
+                  },
+                  " reflex."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Sneezing in general"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "A sneeze is caused by some kind of irritation in the nose."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Nerve endings in the ",
+                  {
+                    "number": 33
+                  },
+                  " are stimulated, leading to an explosion of air."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "It is co-ordinated by the same mechanism that controls the production of ",
+                  {
+                    "number": 34
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Research into photic sneezing"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "The condition has been known for thousands of years."
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Aristotle: Why does the sun cause sneezing while a ",
+                  {
+                    "number": 35
+                  },
+                  " does not?"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Bacon showed the cause was light."
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Everett found 80% of photic sneezers shared the habit with ",
+                  {
+                    "number": 36
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Indicators"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Photic sneezers usually produce the same ",
+                  {
+                    "number": 37
+                  },
+                  " of sneezes."
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "The reaction is caused by a ",
+                  {
+                    "number": 38
+                  },
+                  " in brightness."
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "The sneeze takes ",
+                  {
+                    "number": 39
+                  },
+                  " to recharge."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Application"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "The condition was often ignored apart from some research on photic sneezing among ",
+                  {
+                    "number": 40
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "But studying it may result in breakthroughs for more serious conditions."
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2039cdeec0d44a9c64f0fc69.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

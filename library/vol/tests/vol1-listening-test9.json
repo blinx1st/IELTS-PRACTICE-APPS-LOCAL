@@ -1,0 +1,991 @@
+{
+  "id": "vol1-listening-test9",
+  "book": 1,
+  "test": 9,
+  "title": "VOL 1 · Test 9",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 1/Test 9/Test 9.pdf",
+  "parts": [
+    {
+      "id": "vol1-listening-test9-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 9/AudioTrack 01.mp3",
+        "sourceSha256": "18734afd7a10df9b885991cd474c1dbd64b86986cb3478c0d3d1dc9f574f7191",
+        "sha256": "18734afd7a10df9b885991cd474c1dbd64b86986cb3478c0d3d1dc9f574f7191",
+        "start": 0,
+        "end": 364.2721875,
+        "duration": 364.27319727891154,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/18734afd7a10df9b885991cd474c1dbd64b86986cb3478c0d3d1dc9f574f7191.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test9-p1-printed-1",
+          "heading": "Questions 1–6",
+          "body": "",
+          "instructions": "Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Sports Photography Course Registration"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Caller’s name: Chris Johnson"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "The level of the selected course: suitable for ",
+                  {
+                    "number": 1
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "How to register: no need for a ",
+                  {
+                    "number": 2
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Cost: $ ",
+                  {
+                    "number": 3
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Date available: next course, beginning ",
+                  {
+                    "number": 4
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Telephone number: ",
+                  {
+                    "number": 5
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Requirement: bring two photos of different ",
+                  {
+                    "number": 6
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d1b2adc598a914389ed7ca80.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test9-p1-printed-7",
+          "heading": "Questions 7–10",
+          "body": "",
+          "instructions": "Complete the table below\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Curriculum"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Introduction by the instructor"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Morning"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Saturday"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "| — How to choose the appropriate ",
+                  {
+                    "number": 7
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Afternoon"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Discuss the ",
+                  {
+                    "number": 8
+                  },
+                  " to take photos bs Workshop of how to ",
+                  {
+                    "number": 9
+                  },
+                  " pictures"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Sunday"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "ale"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Advice onhowto ",
+                  {
+                    "number": 10
+                  },
+                  " pictures"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d1b2adc598a914389ed7ca80.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test9-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 9/AudioTrack 02.mp3",
+        "sourceSha256": "7df81b9f38722e1d6836b1b36ecff2dd1d027306aefa9b1ff7711153665c81aa",
+        "sha256": "7df81b9f38722e1d6836b1b36ecff2dd1d027306aefa9b1ff7711153665c81aa",
+        "start": 0,
+        "end": 375.297625,
+        "duration": 375.2986621315193,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/7df81b9f38722e1d6836b1b36ecff2dd1d027306aefa9b1ff7711153665c81aa.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test9-p2-printed-11",
+          "heading": "Questions 11–18",
+          "body": "",
+          "instructions": "",
+          "questions": [
+            {
+              "number": 11,
+              "text": "The Heritage Clothes Exhibition was put together by",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "museum staff"
+                },
+                {
+                  "value": "B",
+                  "label": "local residents"
+                },
+                {
+                  "value": "C",
+                  "label": "clothing manufacturers"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "The photographs show the clothes worn by",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "their owners"
+                },
+                {
+                  "value": "B",
+                  "label": "professional models"
+                },
+                {
+                  "value": "C",
+                  "label": "design students"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "The exhibiton called “ Toys from the Past “ is",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "displayed in a new gallery"
+                },
+                {
+                  "value": "B",
+                  "label": "on show fora limited time"
+                },
+                {
+                  "value": "C",
+                  "label": "specially aimed at children"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "Visitors to “ Toys from the Past” are recommended to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Play with the toys trains"
+                },
+                {
+                  "value": "B",
+                  "label": "look at the all the dolls"
+                },
+                {
+                  "value": "C",
+                  "label": "see the board"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "the miniature toys are",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "made by the museum"
+                },
+                {
+                  "value": "B",
+                  "label": "bought by the museum"
+                },
+                {
+                  "value": "C",
+                  "label": "borrowed by the museum."
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "The biscuit factory made tins",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "for people all over the word"
+                },
+                {
+                  "value": "B",
+                  "label": "of different shapes"
+                },
+                {
+                  "value": "C",
+                  "label": "for many famous people"
+                }
+              ]
+            },
+            {
+              "number": 17,
+              "text": "people’s favourite biscuilt used to be",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "an unsweetened one"
+                },
+                {
+                  "value": "B",
+                  "label": "one covered in chocolate"
+                },
+                {
+                  "value": "C",
+                  "label": "one filled with cream"
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "The hands-on activity allows people to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "make some biscuits"
+                },
+                {
+                  "value": "B",
+                  "label": "taste some of the biscuits"
+                },
+                {
+                  "value": "C",
+                  "label": "packa biscuit tin."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-1fca50c9395d8bb63e7870e1.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-8e51cecb9becc7c23a177f73.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test9-p2-printed-19",
+          "heading": "Questions 19–20",
+          "body": "",
+          "instructions": "Complete the sentences below\nWrite NO MORE THAN WORDS for each answer.",
+          "questions": [
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 19
+                  },
+                  " The gift shop is located beside the........... on the ground floor"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 20
+                  },
+                  " Free...... are available for vistors’s belongings"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8e51cecb9becc7c23a177f73.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test9-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 9/AudioTrack 03.mp3",
+        "sourceSha256": "b27152bc3250e71f443c9acc010b25583e7c5218b71f380a898f928c3a8bb105",
+        "sha256": "b27152bc3250e71f443c9acc010b25583e7c5218b71f380a898f928c3a8bb105",
+        "start": 0,
+        "end": 453.1970625,
+        "duration": 453.1980725623583,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/b27152bc3250e71f443c9acc010b25583e7c5218b71f380a898f928c3a8bb105.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test9-p3-printed-21",
+          "heading": "Questions 21–24",
+          "body": "",
+          "instructions": "Choose the correct letters, A, B or C",
+          "questions": [
+            {
+              "number": 21,
+              "text": "what is the topic of the research?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the effect of music on consumers"
+                },
+                {
+                  "value": "B",
+                  "label": "the effect of music on eating"
+                },
+                {
+                  "value": "C",
+                  "label": "the effect of music on the price of food"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "The research finds out in the restaurant",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the music is played everywhere"
+                },
+                {
+                  "value": "B",
+                  "label": "the music is played at a uniform volume level"
+                },
+                {
+                  "value": "C",
+                  "label": "the music is played at a certain time"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "The first few questions in the questionnair are",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to understand people’s staste in music"
+                },
+                {
+                  "value": "B",
+                  "label": "to clarify the research aim"
+                },
+                {
+                  "value": "C",
+                  "label": "to disguise the purpose of the survey"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "the questions in the questionnaire came from",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "aprevious study"
+                },
+                {
+                  "value": "B",
+                  "label": "a professional dictionary"
+                },
+                {
+                  "value": "C",
+                  "label": "the student herself"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8e51cecb9becc7c23a177f73.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-76ddc99399b28f743a6237c7.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test9-p3-printed-25",
+          "heading": "Questions 25–26",
+          "body": "",
+          "instructions": "Choose Two letter, A- E\nChoose TWO are the main reasons given for choosing a restaurant?",
+          "questions": [
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "competitors nearby"
+            },
+            {
+              "value": "B",
+              "label": "enviroment"
+            },
+            {
+              "value": "C",
+              "label": "transport facilities"
+            },
+            {
+              "value": "D",
+              "label": "service"
+            },
+            {
+              "value": "E",
+              "label": "seat capacity"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-76ddc99399b28f743a6237c7.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test9-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "What is people’s attitude toward playing each for the following music in restaurants?\nChoose Four answers from the box and write the correct letter, A-F, next to Question\n27-30\nPeople’s Attitudes\nA people will spend more money in the restaurant.\nB people don’t even notice the music\nC people will come back again\nC people don’t think the restaurant is worth the price\nD people will leave the restaurant right after eating\nE people don’t like the restaurant at all.",
+          "questions": [
+            {
+              "number": 27,
+              "text": "no music |eeAe"
+            },
+            {
+              "number": 28,
+              "text": "jazz OL So,"
+            },
+            {
+              "number": 29,
+              "text": "classical music — :00e0"
+            },
+            {
+              "number": 30,
+              "text": "pop music ogeES"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c980cd63236368941dc525d7.webp",
+              "page": 5
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 27,
+                "text": "no music |eeAe"
+              },
+              {
+                "number": 28,
+                "text": "jazz OL So,"
+              },
+              {
+                "number": 29,
+                "text": "classical music — :00e0"
+              },
+              {
+                "number": 30,
+                "text": "pop music ogeES"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test9-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 9/AudioTrack 04.mp3",
+        "sourceSha256": "e3c2df70e301e9f409ad556e2b740907818008deec42a280f944be9b67d5afb5",
+        "sha256": "e3c2df70e301e9f409ad556e2b740907818008deec42a280f944be9b67d5afb5",
+        "start": 0,
+        "end": 437.833,
+        "duration": 437.8340136054422,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/e3c2df70e301e9f409ad556e2b740907818008deec42a280f944be9b67d5afb5.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test9-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below\nWrite NO WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Cube Houses"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Background Information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "After World War Il, local urban planners wanted to redevelop and revive the city."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Altogether, the Cube Houses can function as a ",
+                  {
+                    "number": 31
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Each Cube building is in the shape of a ",
+                  {
+                    "number": 32
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The Cube Houses sit on top of a ",
+                  {
+                    "number": 33
+                  },
+                  " For pedestrians to the central city."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "During construction, the work was temporarily discontinued because the designer faced the problem of ",
+                  {
+                    "number": 34
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Design Features of the Cube Houses."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Underneath the houses, there are three pillars made of ",
+                  {
+                    "number": 35
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Anew building is situated between a warehouse and a ",
+                  {
+                    "number": 36
+                  },
+                  " , of architecture."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "tis athree- storey building."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The ground floor is an entrance"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Both the lower level and the top level of each house are in the shape of a ",
+                  {
+                    "number": 37
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The first floor has a living room and an open kitchen."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The medium level has a bathroom and two bedrooms"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The top floor is sometimes used as a small ",
+                  {
+                    "number": 38
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Living in the Cube Houses"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "There is a nearby market ",
+                  {
+                    "number": 39
+                  },
+                  " across the square from the Cube Houses."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "For guests, two advantages of the house are its convenient ",
+                  {
+                    "number": 40
+                  },
+                  " And reasonable price."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-de264d2216a9ba99f0fd1805.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

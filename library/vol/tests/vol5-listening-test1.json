@@ -1,0 +1,979 @@
+{
+  "id": "vol5-listening-test1",
+  "book": 5,
+  "test": 1,
+  "title": "VOL 5 · Test 1",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 5/listening/Test 1/Test 1- up.pdf",
+  "parts": [
+    {
+      "id": "vol5-listening-test1-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 1/P1.mp3",
+        "sourceSha256": "14be75bf481eaf70b7aee20bd80c972f5772c27b446b8204eb73df5e9256fb6a",
+        "sha256": "14be75bf481eaf70b7aee20bd80c972f5772c27b446b8204eb73df5e9256fb6a",
+        "start": 0,
+        "end": 387.853125,
+        "duration": 387.8661224489796,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/14be75bf481eaf70b7aee20bd80c972f5772c27b446b8204eb73df5e9256fb6a.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test1-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Campsites"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Westerly Campsite"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Campsite for families with children under 12"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Location: near the ",
+                  {
+                    "number": 1
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Special attraction for children: the ",
+                  {
+                    "number": 2
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "A local farmer sells ",
+                  {
+                    "number": 3
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Campers are allowed to have a ",
+                  {
+                    "number": 4
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Cost per night: £ ",
+                  {
+                    "number": 5
+                  },
+                  " for a family"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Snetton Forest Campsite"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Cost per night: £5 per adult (children free)"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Recommended for people who like ",
+                  {
+                    "number": 6
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Campers can hire a ",
+                  {
+                    "number": 7
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Activity organised for children: ",
+                  {
+                    "number": 8
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Trent Valley Campsite"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Better month for families to go in: ",
+                  {
+                    "number": 9
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Has an outdoor ",
+                  {
+                    "number": 10
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-edf55539b71776e8411d5ac4.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test1-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 1/P2.mp3",
+        "sourceSha256": "d80a9fad99443af2c019fd05a8c9bade657d8826c7775b42aaab539a4a154502",
+        "sha256": "d80a9fad99443af2c019fd05a8c9bade657d8826c7775b42aaab539a4a154502",
+        "start": 0,
+        "end": 361.974875,
+        "duration": 361.975873015873,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/d80a9fad99443af2c019fd05a8c9bade657d8826c7775b42aaab539a4a154502.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test1-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 11,
+              "text": "What is the most important attitude towards making mistakes according to Arthur?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Mistakes are inevitable."
+                },
+                {
+                  "value": "B",
+                  "label": "Mistakes can be a chance to learn"
+                },
+                {
+                  "value": "C",
+                  "label": "Mistakes can cause serious consequences."
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What's true about self-confidence according to Arthur?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "self-confidence sometimes leads to failure"
+                },
+                {
+                  "value": "B",
+                  "label": "It means being ambitious with what you do"
+                },
+                {
+                  "value": "C",
+                  "label": "Self-confidence can be gained through reading"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "What advice does Arthur give to new business leaders?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Read business journals"
+                },
+                {
+                  "value": "B",
+                  "label": "try new things"
+                },
+                {
+                  "value": "C",
+                  "label": "Keep their aims"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "How does Arthur deal with difficult problems?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Ask for advice from friends"
+                },
+                {
+                  "value": "B",
+                  "label": "Seek help from experts"
+                },
+                {
+                  "value": "C",
+                  "label": "Try to get advice from books"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "What's the common quality of leaders?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Have good public speaking skills"
+                },
+                {
+                  "value": "B",
+                  "label": "Solve all problems skillfully"
+                },
+                {
+                  "value": "C",
+                  "label": "be respected by the workforce"
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "How should companies take risks?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "deal with them carefully"
+                },
+                {
+                  "value": "B",
+                  "label": "be financially advantageous"
+                },
+                {
+                  "value": "C",
+                  "label": "think in the long run"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-cab827f101b3974acbc50467.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test1-p2-printed-17",
+          "heading": "Questions 17–18",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nWhich TWO factors are important when starting a business?",
+          "questions": [
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "fix realistic prices"
+            },
+            {
+              "value": "B",
+              "label": "create products better than the competitors’"
+            },
+            {
+              "value": "C",
+              "label": "be committed"
+            },
+            {
+              "value": "D",
+              "label": "pay attention to detail"
+            },
+            {
+              "value": "E",
+              "label": "apply complete strategy"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-926e2710e7ff7fa09ca9cb13.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test1-p2-printed-19",
+          "heading": "Questions 19–20",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nWhich TWO kinds of support are important for Arthur?",
+          "questions": [
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "— family support"
+            },
+            {
+              "value": "B",
+              "label": "good business advice with new ideas"
+            },
+            {
+              "value": "C",
+              "label": "— support of the bank loan"
+            },
+            {
+              "value": "D",
+              "label": "friends' support"
+            },
+            {
+              "value": "E",
+              "label": "governmental funding"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-926e2710e7ff7fa09ca9cb13.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test1-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 1/P3.mp3",
+        "sourceSha256": "2cda4321a3303d0c2a4b4a338b7de0b2d0139dd6e22f04937bea4d136e464890",
+        "sha256": "2cda4321a3303d0c2a4b4a338b7de0b2d0139dd6e22f04937bea4d136e464890",
+        "start": 0,
+        "end": 373.995125,
+        "duration": 374.0081632653061,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/2cda4321a3303d0c2a4b4a338b7de0b2d0139dd6e22f04937bea4d136e464890.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test1-p3-printed-21",
+          "heading": "Questions 21–24",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or C\nDolphin presentation",
+          "questions": [
+            {
+              "number": 21,
+              "text": "What is the students’ purpose in mentioning the way dolphins make sounds?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to show comparison with human speech"
+                },
+                {
+                  "value": "B",
+                  "label": "to show the unusual anatomy of a dolphin's head"
+                },
+                {
+                  "value": "C",
+                  "label": "to show recent developments in understanding the meaning of the sounds"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "According to Fran, Hector’s dolphins are unaffected by",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "tourist numbers."
+                },
+                {
+                  "value": "B",
+                  "label": "the threat from fishing nets."
+                },
+                {
+                  "value": "C",
+                  "label": "their slow breeding rate."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "The New Zealand Government set up a marine sanctuary",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "because of public pressure."
+                },
+                {
+                  "value": "B",
+                  "label": "asa result of scientific research."
+                },
+                {
+                  "value": "C",
+                  "label": "to protect a dolphin feeding ground."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Where is the largest population of Hector’s dolphins in New Zealand?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the east coast"
+                },
+                {
+                  "value": "B",
+                  "label": "Southland"
+                },
+                {
+                  "value": "C",
+                  "label": "the west coast"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2ede6f1404e81df09aa6989f.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test1-p3-printed-25",
+          "heading": "Questions 25–30",
+          "body": "",
+          "instructions": "Write the correct letter, A-H\nWhich special characteristic does each of the following types of dolphin have?\nSpecial characteristics\nTypes of dolphin",
+          "questions": [
+            {
+              "number": 25,
+              "text": "Common dolphins"
+            },
+            {
+              "number": 26,
+              "text": "Dusky dolphins"
+            },
+            {
+              "number": 27,
+              "text": "Hector's dolphins"
+            },
+            {
+              "number": 28,
+              "text": "Maui's dolphins"
+            },
+            {
+              "number": 29,
+              "text": "Orcas"
+            },
+            {
+              "number": 30,
+              "text": "Bottle-nose dolphins"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "swim along behind boats."
+            },
+            {
+              "value": "B",
+              "label": "sswim in unusually large groups"
+            },
+            {
+              "value": "C",
+              "label": "live along New Zealand's entire coastline"
+            },
+            {
+              "value": "D",
+              "label": "swim beneath slow-moving boats"
+            },
+            {
+              "value": "E",
+              "label": "tend to be solitary"
+            },
+            {
+              "value": "F",
+              "label": "live only off New Zealand's northwest coast"
+            },
+            {
+              "value": "G",
+              "label": "are the second largest dolphin species in New Zealand"
+            },
+            {
+              "value": "H",
+              "label": "are seen mostly in Kaikoura"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-61ca65d85bc26542dbcceee1.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test1-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 1/P4.mp3",
+        "sourceSha256": "8d042dd0194ef96d46b84e0a54e825ae39d1da08030cdc7866a27d01e8564e84",
+        "sha256": "8d042dd0194ef96d46b84e0a54e825ae39d1da08030cdc7866a27d01e8564e84",
+        "start": 0,
+        "end": 492.5,
+        "duration": 1109.201,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/8d042dd0194ef96d46b84e0a54e825ae39d1da08030cdc7866a27d01e8564e84.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test1-p4-printed-31",
+          "heading": "Questions 31–34",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Recycling Tyres in Australia"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Background"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "More than 1.5 million tyres dumped in Australia per ",
+                  {
+                    "number": 31
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Previous recycling attempts failed because:"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "there were pollution problems – smoke from burning"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "recycling companies didn’t make any ",
+                  {
+                    "number": 32
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Advantages of Molectra’s process"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "More economical because smaller machines are used"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Less maintenance – tyres softened before shredding"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "No limit on the ",
+                  {
+                    "number": 33
+                  },
+                  " of tyres recycled"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "The Future"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Ten more factories being built"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Plans to spend 5% of income each year on ",
+                  {
+                    "number": 34
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-641a3c84afdace29a4e03d9d.webp",
+              "page": 6
+            },
+            {
+              "url": "/library-assets/vol-eccb7a68ef473d23f66acda0.webp",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test1-p4-printed-35",
+          "heading": "Questions 35–40",
+          "body": "",
+          "instructions": "Recycling tyres. Complete the flow-chart. Write ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "table",
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "header": true,
+                    "content": [
+                      "Process"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Possible Uses"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Removal of steel ",
+                      {
+                        "number": 35
+                      },
+                      " from tyre rim"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Steel pellets used in industry"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Chemicals applied to get rid of ",
+                      {
+                        "number": 36
+                      },
+                      " and soften rubber"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": []
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Fibres, e.g. nylon, removed"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Strengthening concrete. Sheets made of ",
+                      {
+                        "number": 37
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Tyres cut up into crumb rubber"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Asphalt for roads, insulation, ",
+                      {
+                        "number": 38
+                      },
+                      " tiles"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "The MolectraVac machine microwaves rubber into hydrocarbon"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Activated carbon for ",
+                      {
+                        "number": 39
+                      },
+                      " treatment and air filtration. Carbon black for batteries and ",
+                      {
+                        "number": 40
+                      },
+                      ". Oil used for electricity"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-eccb7a68ef473d23f66acda0.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

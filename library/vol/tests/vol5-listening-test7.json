@@ -1,0 +1,1055 @@
+{
+  "id": "vol5-listening-test7",
+  "book": 5,
+  "test": 7,
+  "title": "VOL 5 · Test 7",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 5/listening/Test 7/Test 7- up.pdf",
+  "parts": [
+    {
+      "id": "vol5-listening-test7-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 7/P1 (1).MP3",
+        "sourceSha256": "28f6356fe2934ca24786fd30b699361705c5c1a694a1bca5ca5834d784bd85b4",
+        "sha256": "28f6356fe2934ca24786fd30b699361705c5c1a694a1bca5ca5834d784bd85b4",
+        "start": 0,
+        "end": 331.336125,
+        "duration": 331.337125,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/28f6356fe2934ca24786fd30b699361705c5c1a694a1bca5ca5834d784bd85b4.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test7-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "The London Relocation Services"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Customer's name"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Anna Woods"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Customer's personal details"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Current address 118 ",
+                  {
+                    "number": 1
+                  },
+                  " 2::00002+..-Park, Ballysillan"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Postcode. BT149BJ"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Phone No: ",
+                  {
+                    "number": 2
+                  },
+                  " s0eeeeeeeeeeeeees (Mobile)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Other information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Anna is hoping to find work aS @ ",
+                  {
+                    "number": 3
+                  },
+                  " ceseeeeeeeeeeee"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "She needs to find a ",
+                  {
+                    "number": 4
+                  },
+                  " s:1+++.-. SChool for her son."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Requirements for the new property"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Location"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Her preferred location is in the ",
+                  {
+                    "number": 5
+                  },
+                  " sseeeeeeeee the City."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Her husband would like to be near a ",
+                  {
+                    "number": 6
+                  },
+                  " cceeeeeeeeee tees"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Herson would prefer to be close tO a ",
+                  {
+                    "number": 7
+                  },
+                  " eecceeeeeeeeeeeeeenes"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Property details:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "She would like to live in a ",
+                  {
+                    "number": 8
+                  },
+                  " eee eeeeec eee"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "She would prefer ",
+                  {
+                    "number": 9
+                  },
+                  " 2..00+5++.. bedrooms"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Asmall ",
+                  {
+                    "number": 10
+                  },
+                  " ives iS also desirable"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-b801c3c735f02e434edb2df3.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test7-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 7/P2 (1).mp3",
+        "sourceSha256": "0d0e8693527fff136996a9b80490eb228af8c8cd1d71e6921c55ba2b03c96df7",
+        "sha256": "0d0e8693527fff136996a9b80490eb228af8c8cd1d71e6921c55ba2b03c96df7",
+        "start": 0,
+        "end": 374.372875,
+        "duration": 374.3738775510204,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/0d0e8693527fff136996a9b80490eb228af8c8cd1d71e6921c55ba2b03c96df7.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test7-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or C.\nMoving Office",
+          "questions": [
+            {
+              "number": 11,
+              "text": "What reason does the manager give for moving to a new office building?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to have more space"
+                },
+                {
+                  "value": "B",
+                  "label": "to pay less rent"
+                },
+                {
+                  "value": "C",
+                  "label": "be in a central location"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What is best about the new office building?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the air-conditioning system"
+                },
+                {
+                  "value": "B",
+                  "label": "the amount of natural light"
+                },
+                {
+                  "value": "C",
+                  "label": "the low level of noise"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "When will the office move take place?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "after the sales conference"
+                },
+                {
+                  "value": "B",
+                  "label": "after the end of the tax year"
+                },
+                {
+                  "value": "C",
+                  "label": "after the annual holiday period"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "What information about the new location is already on the company website?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "where to park"
+                },
+                {
+                  "value": "B",
+                  "label": "places to eat"
+                },
+                {
+                  "value": "C",
+                  "label": "public transport"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "What practical thing must staff do now?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "give details of damaged furniture"
+                },
+                {
+                  "value": "B",
+                  "label": "throw away unnecessary papers"
+                },
+                {
+                  "value": "C",
+                  "label": "take home personal items"
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "Staff will need to put folders containing confidential details",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "into packing boxes"
+                },
+                {
+                  "value": "B",
+                  "label": "into grey plastic bags"
+                },
+                {
+                  "value": "C",
+                  "label": "into new filing cabinets"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4a00ff57f4858a4bd68da574.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test7-p2-printed-17",
+          "heading": "Questions 17–18",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E\nWhich TWO things do people often forget when lifting heavy things?",
+          "questions": [
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "keep your head up"
+            },
+            {
+              "value": "B",
+              "label": "don't bend your back"
+            },
+            {
+              "value": "C",
+              "label": "don't lean to one side"
+            },
+            {
+              "value": "D",
+              "label": "use handles"
+            },
+            {
+              "value": "E",
+              "label": "stand with feet apart"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d064e26c3cc8ebb97828944a.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test7-p2-printed-19",
+          "heading": "Questions 19–20",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nWhich TWO things should staff do when moving papers?",
+          "questions": [
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "wear a face mask"
+            },
+            {
+              "value": "B",
+              "label": "open windows"
+            },
+            {
+              "value": "C",
+              "label": "wear gloves"
+            },
+            {
+              "value": "D",
+              "label": "take frequent breaks"
+            },
+            {
+              "value": "E",
+              "label": "drink plenty of water"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d064e26c3cc8ebb97828944a.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test7-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 7/P3 (1).mp3",
+        "sourceSha256": "57c148e49abd10bb0059460d441592bce9caf5cffcfae38b3b82e9f0fb89be33",
+        "sha256": "57c148e49abd10bb0059460d441592bce9caf5cffcfae38b3b82e9f0fb89be33",
+        "start": 0,
+        "end": 340.310625,
+        "duration": 340.31165532879817,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/57c148e49abd10bb0059460d441592bce9caf5cffcfae38b3b82e9f0fb89be33.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test7-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.\nZ1\nMona's presentation topic is about\nA design development from 1800s\nB design development and social advancement\nC design development and art movement\n22 Mona doesn't want to just talk about one topic because\nA She is afraid of her tutor's response\nB She wants to give a complete talk.\n[e}\nShe thinks it would be too simple.\n23 What does Ted say about Mona's topic?\nA Very detailed\nB Too old\nC Too broad\n24 What is Mona's viewpoint on computers?\nA They have improved work efficiency.\nB They have influenced traditional media.\nC They have changed people's sense of style.\n25 Why does Ted think of 'purism\"?\nA It's important for architecture\nB It saves a lot of effort\nC He admires it in arts\n26 What does Ted suggest Monac\nA meet one of his friends\nB read more books\nC visit\na museum",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Question 21",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Question 22",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What does Ted say about Mona's topic?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Very detailed"
+                },
+                {
+                  "value": "B",
+                  "label": "Too old"
+                },
+                {
+                  "value": "C",
+                  "label": "Too broad"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What is Mona's viewpoint on computers?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They have improved work efficiency."
+                },
+                {
+                  "value": "B",
+                  "label": "They have influenced traditional media."
+                },
+                {
+                  "value": "C",
+                  "label": "They have changed people's sense of style."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "Why does Ted think of 'purism\"?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It's important for architecture"
+                },
+                {
+                  "value": "B",
+                  "label": "It saves a lot of effort"
+                },
+                {
+                  "value": "C",
+                  "label": "He admires it in arts"
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "What does Ted suggest Monac a museum",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "meet one of his friends"
+                },
+                {
+                  "value": "B",
+                  "label": "read more books"
+                },
+                {
+                  "value": "C",
+                  "label": "visit"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-62a9860fd5467f78c93a33a1.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test7-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "",
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "text handouts"
+            },
+            {
+              "value": "B",
+              "label": "questions"
+            },
+            {
+              "value": "C",
+              "label": "an outline"
+            },
+            {
+              "value": "D",
+              "label": "an introduction"
+            },
+            {
+              "value": "E",
+              "label": "statement"
+            },
+            {
+              "value": "F",
+              "label": "explain"
+            },
+            {
+              "value": "G",
+              "label": "research"
+            }
+          ],
+          "type": "matching",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "According to Ted, what is the right way to make a successful presentation?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Choose FOUR letters from the box and write the correct letter, A-F, next to questions"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "27-30."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Stop FPWrite 27 ove. cccccsecsececcswescege sees"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Step 2. ",
+                  {
+                    "number": 27
+                  },
+                  " eeeeeeeeees--further on the topic"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Step 3. Put a ",
+                  {
+                    "number": 28
+                  },
+                  " ",
+                  {
+                    "number": 29
+                  },
+                  " +..-for every picture and support it"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Step 4. every slide illustrates a thought, all the thoughts link together"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "StepiS. Write SO ",
+                  {
+                    "number": 30
+                  },
+                  " [Tiorstresssrsesssecnsens"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c1ceacea437c36b2f89d7ee1.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test7-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 7/P4 (1).mp3",
+        "sourceSha256": "a2f86ecab3013e8f42616f797f780d5769582b89c0bb05b1eb96d9d265452a7a",
+        "sha256": "a2f86ecab3013e8f42616f797f780d5769582b89c0bb05b1eb96d9d265452a7a",
+        "start": 0,
+        "end": 462.3924375,
+        "duration": 462.39345833333334,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/a2f86ecab3013e8f42616f797f780d5769582b89c0bb05b1eb96d9d265452a7a.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test7-p4-printed-31",
+          "heading": "Questions 31–36",
+          "body": "",
+          "instructions": "Complete the notes below\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "GRAPHICAL SYMBOL"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "‘Graphical symbol’"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "includes the logographs in Egyptian hieroglyphic writing and ancient"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Chinese pictograms"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "found in Africa, the Americas, and Oceania"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "still has something to do with ",
+                  {
+                    "number": 31
+                  },
+                  " use today"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Ancient graphic writing systems"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Researchers obtain a wide range of ",
+                  {
+                    "number": 32
+                  },
+                  " about past civilisations."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Rosetta Stone was found in 1799 when members of Napoleon’s expedition got to Egypt."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Frenchman Jean-Francois Champollion determined the phonetic values of the symbols in 1822."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Inthose symbols, ",
+                  {
+                    "number": 33
+                  },
+                  " are used to depict various meanings."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Camera obscura"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 34
+                  },
+                  " helps people understand history better."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Some charities will ",
+                  {
+                    "number": 35
+                  },
+                  " many endangered species."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Acamera was tied to one ",
+                  {
+                    "number": 36
+                  },
+                  " of a bird."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-76a57db2960ca6701ea8b697.webp",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test7-p4-printed-37",
+          "heading": "Questions 37–40",
+          "body": "",
+          "instructions": "Complete the sentences below.\nWrite ONE WORD ONLY for each answer",
+          "questions": [
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 37
+                  },
+                  " More............ will be included in the future with the development of photography."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 38
+                  },
+                  " Companies would like to invest a lot to advertise in................."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 39
+                  },
+                  " Designing appealing................. is used as a way of effective branding."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 40
+                  },
+                  " Graphic writing systems are of great importance in the subject of................."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-fce6a4872bd0db7942d051d2.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "id": "vol2-listening-test3",
+  "book": 2,
+  "test": 3,
+  "title": "VOL 2 · Test 3",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 2/Test 3/Listening.pdf",
+  "parts": [
+    {
+      "id": "vol2-listening-test3-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/3/part 1.mp3",
+        "sourceSha256": "bc7542f57ca06aec2ff31f6b60fcb8e90d392fe7a52d532247fda26ccd436c16",
+        "sha256": "bc7542f57ca06aec2ff31f6b60fcb8e90d392fe7a52d532247fda26ccd436c16",
+        "start": 0,
+        "end": 365.2030625,
+        "duration": 365.20410430839,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/bc7542f57ca06aec2ff31f6b60fcb8e90d392fe7a52d532247fda26ccd436c16.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test3-p1-printed-1",
+          "heading": "Questions 1–7",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "International Club"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Event/Venue"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Time/Dates"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Fees"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Notes"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Library"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Example: From 11:00"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "am to 6 pm"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Deposit: $"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 1
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Return the deposit if there is no damage"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 2
+                  },
+                  " centre"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Open on ",
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "$3"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Bring one guest for free"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Swimming"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Starts on ",
+                  {
+                    "number": 4
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "$ ",
+                  {
+                    "number": 5
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Bring your own swimming"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "suit"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Dance class"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Open all day"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "$5 ( ",
+                  {
+                    "number": 6
+                  },
+                  " included)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Bring enough water and"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "food"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 7
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Open between 10:30 am"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "and 3:30 pm (weekdays)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "$3"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Replacement for the visit to"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Grand hotel"
+                ],
+                "role": "section"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-1c7a71aa75ab9059891f4159.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test3-p1-printed-8",
+          "heading": "Questions 8–10",
+          "body": "",
+          "instructions": "Choose THREE correct answers.\nWhich THREE events are held every month by the club?",
+          "questions": [
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 3,
+          "options": [
+            {
+              "value": "A",
+              "label": "Lecture"
+            },
+            {
+              "value": "B",
+              "label": "Fil"
+            },
+            {
+              "value": "C",
+              "label": "Saturday"
+            },
+            {
+              "value": "D",
+              "label": "excursion"
+            },
+            {
+              "value": "E",
+              "label": "Culture evening"
+            },
+            {
+              "value": "F",
+              "label": "Night tour"
+            },
+            {
+              "value": "G",
+              "label": "Yoga classes"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-1c7a71aa75ab9059891f4159.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test3-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/3/part 2.mp3",
+        "sourceSha256": "d893067e21933786fd1ddf9d76745f46b9bb6d88f8ab9f188e539f1d0ffc1811",
+        "sha256": "d893067e21933786fd1ddf9d76745f46b9bb6d88f8ab9f188e539f1d0ffc1811",
+        "start": 0,
+        "end": 290.908,
+        "duration": 290.90900226757367,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/d893067e21933786fd1ddf9d76745f46b9bb6d88f8ab9f188e539f1d0ffc1811.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test3-p2-printed-11",
+          "heading": "Questions 11–15",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–I.",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Bike racks"
+            },
+            {
+              "number": 12,
+              "text": "Luggage lockers"
+            },
+            {
+              "number": 13,
+              "text": "Chemist’s"
+            },
+            {
+              "number": 14,
+              "text": "Toilet"
+            },
+            {
+              "number": 15,
+              "text": "News agency"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-a470d7f42cd296fddc209129.webp",
+            "top": 26,
+            "bottom": 66
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            },
+            {
+              "value": "I",
+              "label": "I"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 11,
+                "text": "Bike racks"
+              },
+              {
+                "number": 12,
+                "text": "Luggage lockers"
+              },
+              {
+                "number": 13,
+                "text": "Chemist’s"
+              },
+              {
+                "number": 14,
+                "text": "Toilet"
+              },
+              {
+                "number": 15,
+                "text": "News agency"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a470d7f42cd296fddc209129.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test3-p2-printed-16",
+          "heading": "Questions 16–20",
+          "body": "",
+          "instructions": "Choose the correct letter, A,B or C",
+          "questions": [
+            {
+              "number": 16,
+              "text": "Where could the passengers see the exhibition?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "in the town library"
+                },
+                {
+                  "value": "B",
+                  "label": "in Fitchton college"
+                },
+                {
+                  "value": "C",
+                  "label": "in the station"
+                }
+              ]
+            },
+            {
+              "number": 17,
+              "text": "What is the best gift for passengers to buy and bring home?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "local food"
+                },
+                {
+                  "value": "B",
+                  "label": "clothing"
+                },
+                {
+                  "value": "C",
+                  "label": "jewelry"
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "Where can passengers buy souvenir postcards?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "in the museum"
+                },
+                {
+                  "value": "B",
+                  "label": "in the shop"
+                },
+                {
+                  "value": "C",
+                  "label": "in the college"
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "What will the old cinema be converted to?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "a housing area"
+                },
+                {
+                  "value": "B",
+                  "label": "a new theatre"
+                },
+                {
+                  "value": "C",
+                  "label": "a shop"
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "Who is the statue in the train station modeled after?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "a poet"
+                },
+                {
+                  "value": "B",
+                  "label": "an engineer"
+                },
+                {
+                  "value": "C",
+                  "label": "a politician"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-99422e2c03d1231262ba6578.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test3-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/3/part 3.mp3",
+        "sourceSha256": "977a7b4dcd8c2b2a9827a2f1230fd08e743e2abd19a59f89837a7c575f83afcf",
+        "sha256": "977a7b4dcd8c2b2a9827a2f1230fd08e743e2abd19a59f89837a7c575f83afcf",
+        "start": 0,
+        "end": 398.5463125,
+        "duration": 398.5473015873016,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/977a7b4dcd8c2b2a9827a2f1230fd08e743e2abd19a59f89837a7c575f83afcf.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test3-p3-printed-21",
+          "heading": "Questions 21–25",
+          "body": "",
+          "instructions": "Choose the correct letter A, B or C",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Students may fail the exams if they",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "do not collect primary statistics"
+                },
+                {
+                  "value": "B",
+                  "label": "copy other people’ work"
+                },
+                {
+                  "value": "C",
+                  "label": "do not follow the instructions"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Why does the man think they should avoid including the pictires of the first volcano in the presentation?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "they are not attractive"
+                },
+                {
+                  "value": "B",
+                  "label": "the time is limited"
+                },
+                {
+                  "value": "C",
+                  "label": "People have never heard of it"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "About mount fago, a volcano in Mexico or the USA the man thinks",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "they should not use inaccurate informatio in the presentation"
+                },
+                {
+                  "value": "B",
+                  "label": "they should use another example"
+                },
+                {
+                  "value": "C",
+                  "label": "it does not matter where the volcano is"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "The woman thinks they should mention mount Ema since",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "it covers most of the inportant points"
+                },
+                {
+                  "value": "B",
+                  "label": "it was formed a long time ago"
+                },
+                {
+                  "value": "C",
+                  "label": "it has stunning views"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "They agree to leave out Mounts Hertons as",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "other students have used it before"
+                },
+                {
+                  "value": "B",
+                  "label": "it is irrelevant to their topic"
+                },
+                {
+                  "value": "C",
+                  "label": "There is nothing special about this volcano"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-dac6f505ec4306cb185f9321.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-eb3ba89a0ab4ef8f1ee11257.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test3-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "Which statement applies to each of following situations?\nChoose FIVE answers from the box and write the correct letter, A-G, next to question\n26-30\nA make a short film\nB lacked his/ her own points\nC neglect the positive aspect\nD watch some documentaries\nE did not prepare beforehand\nF indentify the differences between them",
+          "questions": [
+            {
+              "number": 26,
+              "text": "the woman’s last presentation was criticized because it"
+            },
+            {
+              "number": 27,
+              "text": "the tutor suggests for the next presentation the woman should"
+            },
+            {
+              "number": 28,
+              "text": "people do not know enough about vocanoes and so they"
+            },
+            {
+              "number": 29,
+              "text": "the reason why the man felt very nervous is that he"
+            },
+            {
+              "number": 30,
+              "text": "they are researching active and extinct volcanoes to"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-eb3ba89a0ab4ef8f1ee11257.webp",
+              "page": 5
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 26,
+                "text": "the woman’s last presentation was criticized because it"
+              },
+              {
+                "number": 27,
+                "text": "the tutor suggests for the next presentation the woman should"
+              },
+              {
+                "number": 28,
+                "text": "people do not know enough about vocanoes and so they"
+              },
+              {
+                "number": 29,
+                "text": "the reason why the man felt very nervous is that he"
+              },
+              {
+                "number": 30,
+                "text": "they are researching active and extinct volcanoes to"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test3-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/3/part 4.mp3",
+        "sourceSha256": "770ed30c44fdb2afb4c27119633a29c41deba6f9decb59048ac0f046973e5402",
+        "sha256": "770ed30c44fdb2afb4c27119633a29c41deba6f9decb59048ac0f046973e5402",
+        "start": 0,
+        "end": 420.7296875,
+        "duration": 420.7306802721088,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/770ed30c44fdb2afb4c27119633a29c41deba6f9decb59048ac0f046973e5402.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test3-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Research methods:"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "This research is world-leading because ",
+                  {
+                    "number": 31
+                  },
+                  " is used in the study."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "In previous studies, the tests were done with ",
+                  {
+                    "number": 32
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Problem of the old device: always losing ",
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The crocodiles are not easily captured, as they are cautious and try to avoid being followed by ",
+                  {
+                    "number": 34
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "A tracking device is attached to the ",
+                  {
+                    "number": 35
+                  },
+                  " of the crocodile."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Relocation of crocodiles:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Scientists relocate the crocodiles by using a ",
+                  {
+                    "number": 36
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Relocated crocodiles follow the most ",
+                  {
+                    "number": 37
+                  },
+                  " route home."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Crocodiles can find their way because they have the ability to ",
+                  {
+                    "number": 38
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Conclusions:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The crocodiles find their direction by using their senses to the ",
+                  {
+                    "number": 39
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Crocodiles have the same migration system as ",
+                  {
+                    "number": 40
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2d77a6dc62e5540e7db9c2b2.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

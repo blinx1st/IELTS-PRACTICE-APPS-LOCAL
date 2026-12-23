@@ -1,0 +1,1030 @@
+{
+  "id": "vol1-listening-test2",
+  "book": 1,
+  "test": 2,
+  "title": "VOL 1 · Test 2",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 1/Test 2/Test 2.pdf",
+  "parts": [
+    {
+      "id": "vol1-listening-test2-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 2/AudioTrack 01.mp3",
+        "sourceSha256": "4d1e59c309ed820b35b4ac5e4cae7281e99bc9954d91f7a740f61261ec76bed9",
+        "sha256": "4d1e59c309ed820b35b4ac5e4cae7281e99bc9954d91f7a740f61261ec76bed9",
+        "start": 0,
+        "end": 450.1628125,
+        "duration": 450.1638095238095,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/4d1e59c309ed820b35b4ac5e4cae7281e99bc9954d91f7a740f61261ec76bed9.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test2-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the form below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Rental Property Application Form"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Example"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Name: Susan Smith"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Phone number: ",
+                  {
+                    "number": 1
+                  },
+                  " (mobile)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Email address: Susansmith@ ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Current address: 234 Becketts Road, Brisbane, 4054"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "New Zealand Employer: Auckland Hospital"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Occupation: a ",
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Rental start date: 8th February"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Preferred property type:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "first preference: a house with a ",
+                  {
+                    "number": 4
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "second preference: an apartment with a big ",
+                  {
+                    "number": 5
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Bedrooms: two"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Furnishings: a ",
+                  {
+                    "number": 6
+                  },
+                  " is required"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Maximum rent: $ ",
+                  {
+                    "number": 7
+                  },
+                  " per week"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Preferred location: near the ",
+                  {
+                    "number": 8
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Other requirements:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "must have ",
+                  {
+                    "number": 9
+                  },
+                  " nearby"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "would like ",
+                  {
+                    "number": 10
+                  },
+                  " included in the rent"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a003147397695d7bfd3147a5.webp",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test2-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 2/AudioTrack 02.mp3",
+        "sourceSha256": "2b687288d3422d58df635854b860606cdeb89820ba059f9c465c5d8ac8ed51b5",
+        "sha256": "2b687288d3422d58df635854b860606cdeb89820ba059f9c465c5d8ac8ed51b5",
+        "start": 0,
+        "end": 368.5214375,
+        "duration": 368.52244897959184,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/2b687288d3422d58df635854b860606cdeb89820ba059f9c465c5d8ac8ed51b5.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test2-p2-printed-11",
+          "heading": "Questions 11–20",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            },
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            },
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "The Pre-school Family Centre"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Features of the Pre-school Family Centre"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "for children from ",
+                  {
+                    "number": 11
+                  },
+                  " t0 5 years old"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "runasa ",
+                  {
+                    "number": 12
+                  },
+                  " by parents, who attend with their children"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "parents receive special ",
+                  {
+                    "number": 13
+                  },
+                  " from the centre"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "children's activities organised in ",
+                  {
+                    "number": 14
+                  },
+                  " Age Groups"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Facts about the Centre"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "sessions from 9. 30-12.30 each morning"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "one afternoon session to help prepare older children for ",
+                  {
+                    "number": 15
+                  },
+                  " at school parents must make several ",
+                  {
+                    "number": 16
+                  },
+                  " before they enroll their child"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "each centre is officially recognised and receives ",
+                  {
+                    "number": 17
+                  },
+                  " funding"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Parents' Commitments"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "take on responsibility for a special ",
+                  {
+                    "number": 18
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "attendone"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 19
+                  },
+                  " uu..."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Practical Advice"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "attend regularly to help your child gain ",
+                  {
+                    "number": 20
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "younger children may need to leave early"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "provide a snack for your child"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-15348e2d7b7e6d5ccb0ec981.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test2-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 2/AudioTrack 03.mp3",
+        "sourceSha256": "dbdd8cdc79d7580831ae177b85b49b888da0d8178b58d56d9933d276e5bb4deb",
+        "sha256": "dbdd8cdc79d7580831ae177b85b49b888da0d8178b58d56d9933d276e5bb4deb",
+        "start": 0,
+        "end": 413.9164375,
+        "duration": 413.9174603174603,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/dbdd8cdc79d7580831ae177b85b49b888da0d8178b58d56d9933d276e5bb4deb.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test2-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.\nPresentation on foot injuries among sports players",
+          "questions": [
+            {
+              "number": 21,
+              "text": "John and Cath's presentation plans are different in",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the examples used."
+                },
+                {
+                  "value": "B",
+                  "label": "the order of information."
+                },
+                {
+                  "value": "C",
+                  "label": "the main points made."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "What do the students agree about the anatomy section of their presentation?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It would be better if Cath spoke about it."
+                },
+                {
+                  "value": "B",
+                  "label": "It should be kept quite short."
+                },
+                {
+                  "value": "C",
+                  "label": "It should be based on information from the internet."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What do the students agree to include in the last section?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "visuals of injuries"
+                },
+                {
+                  "value": "B",
+                  "label": "demonstrations of treatment"
+                },
+                {
+                  "value": "C",
+                  "label": "interviews with patients"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What is said about the different types of heel injury?\nA Diagnosis is straightforward.\nB They are expensive to treat.\nfe\nSome are more serious than others.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "On the subject of causes of heel injuries, the students agree to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "focus on a single reason."
+                },
+                {
+                  "value": "B",
+                  "label": "reject certain approaches."
+                },
+                {
+                  "value": "C",
+                  "label": "use a source written by their professor."
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "What does Cath say about stretching as a treatment?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It is potentially risky."
+                },
+                {
+                  "value": "B",
+                  "label": "It is commonly confused with strengthening,"
+                },
+                {
+                  "value": "C",
+                  "label": "It is the least effective part of treatment."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-acc965d88aa4e789caf3509d.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test2-p3-printed-27",
+          "heading": "Questions 27–28",
+          "body": "",
+          "instructions": "Choose TWO letters A-E.\nWhich TWO treatment techniques did the female runner find useful for her swollen\nheel?",
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "massage"
+            },
+            {
+              "value": "B",
+              "label": "ultrasound"
+            },
+            {
+              "value": "C",
+              "label": "rest"
+            },
+            {
+              "value": "D",
+              "label": "balancing exercises"
+            },
+            {
+              "value": "E",
+              "label": "ice"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-f3b9fd068780aa81313c6a23.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test2-p3-printed-29",
+          "heading": "Questions 29–30",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nWhich TWO sports did the male sprinter find most effective during his rehabilitation\nprogramme?",
+          "questions": [
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "swimming"
+            },
+            {
+              "value": "B",
+              "label": "weight-training"
+            },
+            {
+              "value": "C",
+              "label": "running on grass"
+            },
+            {
+              "value": "D",
+              "label": "cycling"
+            },
+            {
+              "value": "E",
+              "label": "jumping"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-f3b9fd068780aa81313c6a23.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test2-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 2/AudioTrack 04.mp3",
+        "sourceSha256": "e9852219c6b19f95cf96de80b7daf1a208eb2356a7ab5bac261314f255eb6abe",
+        "sha256": "e9852219c6b19f95cf96de80b7daf1a208eb2356a7ab5bac261314f255eb6abe",
+        "start": 0,
+        "end": 375.25,
+        "duration": 995.1361451247166,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/e9852219c6b19f95cf96de80b7daf1a208eb2356a7ab5bac261314f255eb6abe.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test2-p4-printed-31",
+          "heading": "Questions 31–36",
+          "body": "",
+          "instructions": "Different Types of Supermarket Layout. Write NO MORE THAN THREE WORDS for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "table",
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "header": true,
+                    "content": [
+                      "Layout"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Description"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Advantages"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Disadvantages"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Grid"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "parallel aisles"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Efficient use of floor space. Controls ",
+                      {
+                        "number": 31
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Uninteresting layout. Shoppers can ",
+                      {
+                        "number": 32
+                      },
+                      " through their shopping"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Free-form"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 33
+                      },
+                      " organization"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Customers need more ",
+                      {
+                        "number": 34
+                      },
+                      " to find products"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Poor use of space, so less ",
+                      {
+                        "number": 35
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Boutique"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Displays arranged around a food speciality"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Separates space into ",
+                      {
+                        "number": 36
+                      },
+                      ". Creates attractive image"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Poor use of space"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-24d2ea36f93b79ad60f5716f.webp",
+              "page": 6
+            },
+            {
+              "url": "/library-assets/vol-635dd0b324aa70076c6f7af5.webp",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test2-p4-printed-37",
+          "heading": "Questions 37–40",
+          "body": "",
+          "instructions": "Types of Products\nA more expensive products\nB most profitable products\nC products reduced in price\nD products aimed at children\nproducts requiring careful selection\nr\nslow-moving products\nLocations",
+          "questions": [
+            {
+              "number": 37,
+              "text": "= quieter areas 2"
+            },
+            {
+              "number": 38,
+              "text": "PL"
+            },
+            {
+              "number": 39,
+              "text": "middle shelves saeaeaeT"
+            },
+            {
+              "number": 40,
+              "text": "near the entrance seas"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-635dd0b324aa70076c6f7af5.webp",
+              "page": 7
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 37,
+                "text": "= quieter areas 2"
+              },
+              {
+                "number": 38,
+                "text": "PL"
+              },
+              {
+                "number": 39,
+                "text": "middle shelves saeaeaeT"
+              },
+              {
+                "number": 40,
+                "text": "near the entrance seas"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

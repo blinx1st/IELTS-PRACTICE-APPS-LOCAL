@@ -1,6 +1,6 @@
 # Reading Room — IELTS Reading & Listening local
 
-Ứng dụng luyện Cambridge **13–20** trên Windows, dùng offline cho một người học. Thư viện gồm **32 đề Reading, 32 đề Listening, 96 passages, 128 Parts và 2.560 câu hỏi**; Cambridge 16 đã được bổ sung.
+Ứng dụng luyện thi trên Windows, dùng offline cho một người học. Chọn **Cambridge 13–21** hoặc **VOL 1–9** trong thư viện. VOL hiện mở được **85 đề Reading và 72 đề Listening**. Xem [phạm vi và cách kiểm tra VOL](docs/VOL.md).
 
 Nhấp đúp **MO_UNG_DUNG.cmd** để mở app tại http://127.0.0.1:8765. Dùng **DUNG_UNG_DUNG.cmd** để dừng dịch vụ. Máy mới chạy **CAI_DAT_LAN_DAU.cmd** khi có Internet; sau thiết lập, việc học và chấm bài hoạt động offline. Xem [hướng dẫn sử dụng](HƯỚNG_DẪN.md).
 
@@ -10,7 +10,7 @@ Nhấp đúp **MO_UNG_DUNG.cmd** để mở app tại http://127.0.0.1:8765. Dù
 - Nộp bài khóa đáp án; Reading dùng **Chấm và chữa bài**, Listening dùng **Chấm bài** để hiện điểm và đáp án đúng. Listening mở transcript theo Part sau chấm. Thống kê/lịch sử tách theo kỹ năng; đủ 40 câu mới có band tham khảo.
 - SQLite giữ phiên bản đề/khóa/audio/transcript và lời giải theo lượt làm. ZIP v3 sao lưu cả audio và snapshot chữa bài, đọc được ZIP v1–2; giới hạn 2 GB ZIP và 4 GB tổng giải nén.
 
-**Clone là có thư viện:** repository kèm đề, khóa đáp án, transcript, ảnh Source và 128 audio trong `library/` (khoảng 1 GB dữ liệu chạy app), cùng PDF/audio gốc trong **Tài liệu Cambridge/** theo lựa chọn của chủ repository. Bộ file đang theo dõi khoảng 2,94 GiB; lịch sử Git có thể khiến clone lớn hơn. Máy mới chạy **CAI_DAT_LAN_DAU.cmd**, không cần chép thư viện riêng. Dependencies, bản build, dữ liệu học, ZIP và file môi trường được bỏ qua. Cache đã tracked vẫn còn trong Git; quy tắc ignore mới chỉ ngăn thêm cache mới. Chuyển lịch sử học bằng ZIP trong app. Xem [GITHUB.md](GITHUB.md).
+**Chuyển máy** cần lấy đầy đủ `library/`, gồm cả `vol/`, `assets/` và `audio/`. Máy mới chạy **CAI_DAT_LAN_DAU.cmd**. Chuyển lịch sử học bằng ZIP trong app. Xem [GITHUB.md](GITHUB.md).
 
 **Bố cục mới:** Listening có **Auto / 1 column / 2 columns**; nhóm câu hỏi rời dài tự chia nửa trái/phải khi đủ rộng. Reading có **82 nhóm điền văn bản trực tiếp, 414 câu**, bên cạnh bảy bảng và 38 matrix; chọn từ ngân hàng bằng dropdown ngay trong đoạn. Logo mèo đóng gói local. Xem [ảnh Listening](docs/screenshots/listening-columns-1280.png) và [ảnh Reading](docs/screenshots/reading-inline-1280.png).
 

@@ -1,0 +1,887 @@
+{
+  "id": "vol2-listening-test8",
+  "book": 2,
+  "test": 8,
+  "title": "VOL 2 · Test 8",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 2/Test 8/Test 8.pdf",
+  "parts": [
+    {
+      "id": "vol2-listening-test8-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/8/ part 1.mp3",
+        "sourceSha256": "b5bc96b0ac20f98e4b003bb0e41cc278845ef20625733afafb943fd001ee47ac",
+        "sha256": "b5bc96b0ac20f98e4b003bb0e41cc278845ef20625733afafb943fd001ee47ac",
+        "start": 0,
+        "end": 254.0089375,
+        "duration": 254.0089375,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/b5bc96b0ac20f98e4b003bb0e41cc278845ef20625733afafb943fd001ee47ac.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test8-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the form. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Wildlife Conservation Society – Application for membership"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Caller’s name: Michael Jones"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Heard of WCS from: ",
+                  {
+                    "number": 1
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Address: 21 Beel Street, Leeds"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Postcode: ",
+                  {
+                    "number": 2
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Phone number: 0117358642"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Email address: ",
+                  {
+                    "number": 3
+                  },
+                  " @ …"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Length of membership: ",
+                  {
+                    "number": 4
+                  },
+                  " years"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Type of membership: ",
+                  {
+                    "number": 5
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Fee: ",
+                  {
+                    "number": 6
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Payment details: direct debit"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Name of bank: ",
+                  {
+                    "number": 7
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Account name: Michael Jones"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Account number: 01059612"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Date of first payment: ",
+                  {
+                    "number": 8
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Reference number: ",
+                  {
+                    "number": 9
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Other requests: extra information pack and ",
+                  {
+                    "number": 10
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-b3f3940c8c62befbf9e9b7f1.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test8-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/8/ part 2.m4a",
+        "sourceSha256": "b0be2d04ee5090ee9a4c74426fc477e4de9f6dbd063ddf16bf4fffb6509d0e6a",
+        "sha256": "b0be2d04ee5090ee9a4c74426fc477e4de9f6dbd063ddf16bf4fffb6509d0e6a",
+        "start": 0,
+        "end": 374.359,
+        "duration": 374.421768707483,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/b0be2d04ee5090ee9a4c74426fc477e4de9f6dbd063ddf16bf4fffb6509d0e6a.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test8-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or C\nMoving Office",
+          "questions": [
+            {
+              "number": 11,
+              "text": "what reason does the manager give for moving to a new office building?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to have more space"
+                },
+                {
+                  "value": "B",
+                  "label": "to pay less rent"
+                },
+                {
+                  "value": "C",
+                  "label": "bein acentral location"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What is best about the new office building?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the air- conditioning system"
+                },
+                {
+                  "value": "B",
+                  "label": "the amount of natural light"
+                },
+                {
+                  "value": "C",
+                  "label": "the low level of noise"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "When will the office move take place?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "after the sales conference"
+                },
+                {
+                  "value": "B",
+                  "label": "after the end of the tax year"
+                },
+                {
+                  "value": "C",
+                  "label": "after the annual holiday period"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "what information about the new location is already on the company website?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "where to park"
+                },
+                {
+                  "value": "B",
+                  "label": "places to eat"
+                },
+                {
+                  "value": "C",
+                  "label": "public transport"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "What practical thing must staff do now?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "give details of damaged furniture"
+                },
+                {
+                  "value": "B",
+                  "label": "throw away unnecessary papers"
+                },
+                {
+                  "value": "C",
+                  "label": "take home personal items"
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "staff will need to put folders containing confidential details",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "into packing boxes"
+                },
+                {
+                  "value": "B",
+                  "label": "into grey plastic bags"
+                },
+                {
+                  "value": "C",
+                  "label": "into new filing cabinets"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-157152b8d5ac3d80c8e6f439.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test8-p2-printed-17",
+          "heading": "Questions 17–18",
+          "body": "",
+          "instructions": "Choose Two letters, A- E\nWhich TWO things do people often forget when lifting heavy things?",
+          "questions": [
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "keep your head up"
+            },
+            {
+              "value": "B",
+              "label": "donot bend your back"
+            },
+            {
+              "value": "C",
+              "label": "donot lean to one side"
+            },
+            {
+              "value": "D",
+              "label": "use handles"
+            },
+            {
+              "value": "E",
+              "label": "stand with feet apart"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-77342b8ecf57eaf86171f046.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test8-p2-printed-19",
+          "heading": "Questions 19–20",
+          "body": "",
+          "instructions": "Choose TWO things should staff do when moving papers?",
+          "questions": [
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "wears face mask"
+            },
+            {
+              "value": "B",
+              "label": "open windows"
+            },
+            {
+              "value": "C",
+              "label": "wear gloves"
+            },
+            {
+              "value": "D",
+              "label": "take prequent breaks"
+            },
+            {
+              "value": "E",
+              "label": "drink plenty of water"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-77342b8ecf57eaf86171f046.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test8-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/8/ part 3.m4a",
+        "sourceSha256": "1761b511942c1964d4d80d51e0641f8a437ab51e353e12de6743f650cc4f1d25",
+        "sha256": "1761b511942c1964d4d80d51e0641f8a437ab51e353e12de6743f650cc4f1d25",
+        "start": 0,
+        "end": 433.719,
+        "duration": 433.77197278911564,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/1761b511942c1964d4d80d51e0641f8a437ab51e353e12de6743f650cc4f1d25.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test8-p3-printed-21",
+          "heading": "Questions 21–25",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nBor C\nThe artist Samuel Prout",
+          "questions": [
+            {
+              "number": 21,
+              "text": "According to Jack, why did Samuel Prout never become very famous?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "His output was very limited"
+                },
+                {
+                  "value": "B",
+                  "label": "He was seen as old- fashioned."
+                },
+                {
+                  "value": "C",
+                  "label": "His work never had a major exhibition"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Dr Rubin and Jack agree that many of Prout’s problem were caused by",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "poor health"
+                },
+                {
+                  "value": "B",
+                  "label": "Jealous colleagues"
+                },
+                {
+                  "value": "C",
+                  "label": "— anunhappy marriage"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "How did Prout learn paint?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "his father taught him."
+                },
+                {
+                  "value": "B",
+                  "label": "he went to art"
+                },
+                {
+                  "value": "C",
+                  "label": "he copied pictures."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What point does jack make about Prout’s style?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "prount used different styles simultaneously"
+                },
+                {
+                  "value": "B",
+                  "label": "many other artists had a similar style"
+                },
+                {
+                  "value": "C",
+                  "label": "Prout’s style developed throughout his career"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "What did john Ruskin admire about Prout’s paintings?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "their realism"
+                },
+                {
+                  "value": "B",
+                  "label": "their representation of buildings"
+                },
+                {
+                  "value": "C",
+                  "label": "their wide range of subject matter"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-77342b8ecf57eaf86171f046.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-8e608a863a85893417a1c57e.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test8-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "What information do the speakers give about each of the following pictures?\nChoose FIVE answers from the box and write the correct letter, A-G, next to question\n26-30\nInformation\nA \none of several paintings of the same view\nB probably an inaccurate title\nC may not be genuine\nD \nwas never finished\nE typical subject matter for Prout\nF ©\nskillful painting of light and dark\nPicture",
+          "questions": [
+            {
+              "number": 26,
+              "text": "A viewinGermany: at Wurzburg amate on 45 50"
+            },
+            {
+              "number": 27,
+              "text": "Bridge on the Ouse, near Yok ce eteeeseeeenenenee"
+            },
+            {
+              "number": 28,
+              "text": "Venice speesenan seat enites"
+            },
+            {
+              "number": 29,
+              "text": "Entrance to a harbor beets bees eeeeeeee tees"
+            },
+            {
+              "number": 30,
+              "text": "Entrance to harbor bee teeeeee essen ees"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8e608a863a85893417a1c57e.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-e7d06422d26c71a88bcb48af.webp",
+              "page": 5
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 26,
+                "text": "A viewinGermany: at Wurzburg amate on 45 50"
+              },
+              {
+                "number": 27,
+                "text": "Bridge on the Ouse, near Yok ce eteeeseeeenenenee"
+              },
+              {
+                "number": 28,
+                "text": "Venice speesenan seat enites"
+              },
+              {
+                "number": 29,
+                "text": "Entrance to a harbor beets bees eeeeeeee tees"
+              },
+              {
+                "number": 30,
+                "text": "Entrance to harbor bee teeeeee essen ees"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test8-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/8/ part 4.mp3",
+        "sourceSha256": "c89281d80ecf566bde544262c98d3809c90d47457953697f9afb04993b67f9aa",
+        "sha256": "c89281d80ecf566bde544262c98d3809c90d47457953697f9afb04993b67f9aa",
+        "start": 0,
+        "end": 289.5033125,
+        "duration": 289.5043537414966,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/c89281d80ecf566bde544262c98d3809c90d47457953697f9afb04993b67f9aa.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test8-p4-printed-31",
+          "heading": "Questions 31–36",
+          "body": "",
+          "instructions": "Complete the sentences below\nWrite NO MORE THAN TWO WORDS AND/ OR A NUMBER for each answer",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Solar water purifier"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "( SW40)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 31
+                  },
+                  " high levels of............................ Make bore water unsafe to drink."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 32
+                  },
+                  " The Sw40 produces water that is so pure it can be used in................."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 33
+                  },
+                  " one problem with the present method of production of the Sw is that it is"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Guite...¥....20......."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 34
+                  },
+                  " the speaker hopes to acquire financial support from an agency called"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 35
+                  },
+                  " the Sw40 has a maximum output of............................ On a sunny day."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 36
+                  },
+                  " Each Sw40 produces enough water for a................:seeee"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e7d06422d26c71a88bcb48af.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test8-p4-printed-37",
+          "heading": "Questions 37–40",
+          "body": "",
+          "instructions": "Cross-section of the solar water purifier · Label the diagram. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "figure": {
+            "url": "/library-assets/vol-cc0bfd2baf7b4b23fdb6f0e2.webp",
+            "top": 19,
+            "bottom": 70
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-cc0bfd2baf7b4b23fdb6f0e2.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

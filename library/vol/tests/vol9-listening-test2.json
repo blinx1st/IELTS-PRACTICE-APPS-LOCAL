@@ -1,0 +1,1221 @@
+{
+  "id": "vol9-listening-test2",
+  "book": 9,
+  "test": 2,
+  "title": "VOL 9 · Test 2",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 9/LIS VOL 9/VOL 9 TEST 2.docx",
+  "parts": [
+    {
+      "id": "vol9-listening-test2-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 2.mp4",
+        "sourceSha256": "c1ded1f4768d728cef7172b98c700d7590d5238d6aaceca09d07179b2ae6649e",
+        "sha256": "42875212509e91941318835c23eb20ef36c7e6ca4a0d69ca28d0e4f8f5a78ddb",
+        "start": 0,
+        "end": 430.0373333333333,
+        "duration": 430.0373333333333,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 430,
+        "url": "/library-audio/42875212509e91941318835c23eb20ef36c7e6ca4a0d69ca28d0e4f8f5a78ddb.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test2-p1-printed-1",
+          "heading": "Questions 1–5",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Poppy Reserve"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Almond Valley Poppy Reserve is a nature reserve"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The poppies will be at their best at the end of the ",
+                  {
+                    "number": 1
+                  },
+                  " ."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The poppies on the hills are ",
+                  {
+                    "number": 2
+                  },
+                  " in colour."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The reserve is located to the ",
+                  {
+                    "number": 3
+                  },
+                  " of Lakeside."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The best time for photography is mid-afternoon."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Wear ",
+                  {
+                    "number": 4
+                  },
+                  " because of rattlesnakes."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The reserve is a ",
+                  {
+                    "number": 5
+                  },
+                  " park."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-cd8e58dce6181b76598026b3.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol9-listening-test2-p1-printed-6",
+          "heading": "Questions 6–10",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Tour"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Start time"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Duration Highlights"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Photography"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The ",
+                  {
+                    "number": 6
+                  },
+                  " tour"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Every hour from"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 7
+                  },
+                  " :30 a.m."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "30 minutes"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Viewpoints,"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "film and the 7"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Panoramic pictures"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "wildflower tour"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Every two hours"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "from 8:00 a.m."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 8
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Poppy, cream"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "cup, and stage"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Close- up tips"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "wildlife tour"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 9
+                  },
+                  " a.m. or"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "7:00 p.m."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "1.5 hours"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Coyote,"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "quail, roadrunners"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Bring tripod and a ",
+                  {
+                    "number": 10
+                  },
+                  " lens"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-cd8e58dce6181b76598026b3.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol9-listening-test2-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 2.mp4",
+        "sourceSha256": "c1ded1f4768d728cef7172b98c700d7590d5238d6aaceca09d07179b2ae6649e",
+        "sha256": "5610b269045fb452f312febddbb0de9da0eeff1ac2e3074e89299ed4cc8468bf",
+        "start": 0,
+        "end": 497.984,
+        "duration": 497.984,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 430,
+        "originalEnd": 928,
+        "url": "/library-audio/5610b269045fb452f312febddbb0de9da0eeff1ac2e3074e89299ed4cc8468bf.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test2-p2-printed-11",
+          "heading": "Questions 11–15",
+          "body": "",
+          "instructions": "Choose the correct answer.\nRe-creating life in an Iron Age village",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Jim says that in the Iron Age village",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "he is sometimes cold at night."
+                },
+                {
+                  "value": "B",
+                  "label": "he always gets up early."
+                },
+                {
+                  "value": "C",
+                  "label": "he has time to himself."
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What does Jim say about the food they eat in the village?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It takes time to prepare."
+                },
+                {
+                  "value": "B",
+                  "label": "It is difficult to get used to."
+                },
+                {
+                  "value": "C",
+                  "label": "It has to be eaten quickly."
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "Jim says that at the evening meal",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "they are sometimes too tired to eat."
+                },
+                {
+                  "value": "B",
+                  "label": "they mainly have fruit and berries."
+                },
+                {
+                  "value": "C",
+                  "label": "they talk about what they've done."
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "The most important job for the blacksmiths is",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to mend broken tools and implements."
+                },
+                {
+                  "value": "B",
+                  "label": "to maintain a good source of heat."
+                },
+                {
+                  "value": "C",
+                  "label": "to collect sufficient firewood."
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "Jim likes the fact that in the village, people",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "do varied activities."
+                },
+                {
+                  "value": "B",
+                  "label": "share their knowledge."
+                },
+                {
+                  "value": "C",
+                  "label": "get a lot of exercise."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-115a0a4efad0017e7b3dc2d5.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol9-listening-test2-p2-printed-16",
+          "heading": "Questions 16–20",
+          "body": "",
+          "instructions": "Complete the flow-chart below.\nChoose FIVE correct answers from the box, A-I, next to questions 16-20.",
+          "questions": [
+            {
+              "number": 16,
+              "text": ""
+            },
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            },
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "bone"
+            },
+            {
+              "value": "B",
+              "label": "different"
+            },
+            {
+              "value": "C",
+              "label": "equal"
+            },
+            {
+              "value": "D",
+              "label": "elm"
+            },
+            {
+              "value": "E",
+              "label": "hazel"
+            },
+            {
+              "value": "F",
+              "label": "iron"
+            },
+            {
+              "value": "G",
+              "label": "peg"
+            },
+            {
+              "value": "H",
+              "label": "roof"
+            },
+            {
+              "value": "I",
+              "label": "scaffold"
+            }
+          ],
+          "type": "matching",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "MAKING AN IRON AGE ROUNDHOUSE"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Mark centre of planned house with a ",
+                  {
+                    "number": 16
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Mark out circle for outer boundary"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Dig ground using tools made from ",
+                  {
+                    "number": 17
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Insert wall posts (Iron Age builders preferred wood from oak trees)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Slot more stakes into upright posts"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Insert centre post and build a wooden ",
+                  {
+                    "number": 18
+                  },
+                  " around it"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Add main supporting beams and ring beams"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Complete roof framework using ",
+                  {
+                    "number": 19
+                  },
+                  " wood rods"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Cover roof with reed bundles of ",
+                  {
+                    "number": 20
+                  },
+                  " lengths"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Daub with mixture of clay, dung and straw"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-115a0a4efad0017e7b3dc2d5.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-c4128750d155fab17c6b08d1.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol9-listening-test2-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 2.mp4",
+        "sourceSha256": "c1ded1f4768d728cef7172b98c700d7590d5238d6aaceca09d07179b2ae6649e",
+        "sha256": "4d8e2496706cf5739b2a901c2c4f02a19dd6755faab3ad66994d35d4cf9329f9",
+        "start": 0,
+        "end": 402.00533333333334,
+        "duration": 402.00533333333334,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 928,
+        "originalEnd": 1330,
+        "url": "/library-audio/4d8e2496706cf5739b2a901c2c4f02a19dd6755faab3ad66994d35d4cf9329f9.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test2-p3-g21",
+          "heading": "Questions 21–24",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9c04bf81f93bf06de79bbe3a.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-4843178a2714e3f1139856b1.webp",
+              "page": 5
+            }
+          ],
+          "questions": [
+            {
+              "number": 21,
+              "text": "What do the students find surprising about the way that complaints were dealt with at the call centre?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the way that customers responded to it"
+                },
+                {
+                  "value": "B",
+                  "label": "the employees’s lack of enthusiasm for it"
+                },
+                {
+                  "value": "C",
+                  "label": "the kind of questions employees were obliged to ask"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "What does Emma say about the report by Jerry Kaplan?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It shows how machines will respond to human needs."
+                },
+                {
+                  "value": "B",
+                  "label": "It emphasises the variety of roles that machines will have."
+                },
+                {
+                  "value": "C",
+                  "label": "It explains the limitations of machines."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What is Nick's reaction to the article The Human Cloud?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "He agrees that companies should focus on making savings."
+                },
+                {
+                  "value": "B",
+                  "label": "He supports the concept of greater flexibility for employees."
+                },
+                {
+                  "value": "C",
+                  "label": "He approves of businesses spending more on recruiting experts."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What do the students agree about the use of technology to collect information about employees?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Cameras are an effective means of maintaining security."
+                },
+                {
+                  "value": "B",
+                  "label": "Sometimes productivity is more important than individual privacy."
+                },
+                {
+                  "value": "C",
+                  "label": "Employees may object to certain types of monitoring."
+                }
+              ]
+            }
+          ],
+          "instructions": "Choose the correct answer.\nPresentation on how jobs might change in the future",
+          "type": "choice"
+        },
+        {
+          "id": "vol9-listening-test2-p3-g25",
+          "heading": "Questions 25–30",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9c04bf81f93bf06de79bbe3a.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-4843178a2714e3f1139856b1.webp",
+              "page": 5
+            }
+          ],
+          "questions": [
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            },
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "instructions": "",
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "frame": "none",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "What issue do Emma and Nick discuss for each aspect of the presentation? "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Choose SIX correct answers, A-H, next to questions 25-30. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Issues "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Aspects of the presentation "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Introduction ",
+                  {
+                    "number": 25
+                  },
+                  " Researcher profiles",
+                  {
+                    "number": 26
+                  },
+                  " Section on automation",
+                  {
+                    "number": 27
+                  },
+                  " Section on workplace structure",
+                  {
+                    "number": 28
+                  },
+                  " Section on tracking technology",
+                  {
+                    "number": 29
+                  },
+                  " Interview with company manager",
+                  {
+                    "number": 30
+                  },
+                  " A  at which point of the presentation it should come"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "B  whether it should be removed completely "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "C whether it is clear enough "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "D  if it needs to be completely re-written "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "E  if visuals will help or not "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "F  if the information needs to be checked "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "G  which further examples should be included "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "H  which of them will present it "
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol9-listening-test2-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 2.mp4",
+        "sourceSha256": "c1ded1f4768d728cef7172b98c700d7590d5238d6aaceca09d07179b2ae6649e",
+        "sha256": "e14b7ae64fc3b46269ea67cf30413d4709ab393976c82f11e2688c8a4d060232",
+        "start": 0,
+        "end": 414.99733333333336,
+        "duration": 414.99733333333336,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1330,
+        "originalEnd": 1745,
+        "url": "/library-audio/e14b7ae64fc3b46269ea67cf30413d4709ab393976c82f11e2688c8a4d060232.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test2-p4-g31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4b63559c7772b30040843602.webp",
+              "page": 6
+            }
+          ],
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "instructions": "",
+          "wordLimit": 3,
+          "allowNumber": false,
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "frame": "none",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Complete the notes below. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Write NO MORE THAN THREE WORDS for each answer. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "HEALTH ON THE NIGHT SHIFT "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Background: "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    in number of night workers because of ",
+                  {
+                    "number": 31
+                  },
+                  " 24-hour shopping/services"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    need to examine effects of changing work and sleep habits US and British research found these lead to health problems "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Main Causes:A ",
+                  {
+                    "number": 32
+                  },
+                  " "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    regulates daily life "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    connected to behavioural patterns and cycles of ",
+                  {
+                    "number": 33
+                  },
+                  " "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    programmes us to be awake and asleep at certain times "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "B    Sleep Debt "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    impossible to get enough sleep during daytime "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "C ",
+                  {
+                    "number": 34
+                  },
+                  " "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    different working/sleeping times, ‘dislocation’ "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Effects:A    Physical "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    higher incidence of heart and ",
+                  {
+                    "number": 35
+                  },
+                  " problems"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    more minor illnesses, suggesting that immunity of shift workers is affected "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "B    Psychological "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    most common: ",
+                  {
+                    "number": 36
+                  },
+                  " "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• ",
+                  {
+                    "number": 37
+                  },
+                  " affected, e.g. decision-making, planning, which regulate our",
+                  {
+                    "number": 38
+                  },
+                  " C    SocialNight shift work can lead to:"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    destruction of ",
+                  {
+                    "number": 39
+                  },
+                  " and other relationships, e.g.",
+                  {
+                    "number": 40
+                  },
+                  " "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "•    eventually, for individuals: social isolation "
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1053 @@
+{
+  "id": "vol1-listening-test3",
+  "book": 1,
+  "test": 3,
+  "title": "VOL 1 · Test 3",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 1/Test 3/Test 3.pdf",
+  "parts": [
+    {
+      "id": "vol1-listening-test3-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 3/AudioTrack 01.mp3",
+        "sourceSha256": "bc1b5e9c11deb226a496ebc0abb01bf9e9f99b713692e63a89f94f414e278258",
+        "sha256": "bc1b5e9c11deb226a496ebc0abb01bf9e9f99b713692e63a89f94f414e278258",
+        "start": 0,
+        "end": 478.945625,
+        "duration": 478.94666666666666,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/bc1b5e9c11deb226a496ebc0abb01bf9e9f99b713692e63a89f94f414e278258.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test3-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Riverdale Pre-school"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Children: 20 in a class"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Classes"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "First group – Mrs. Oliver"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Second group – Mrs. ",
+                  {
+                    "number": 1
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Hours & Days: Suzie will attend 3 days a week for a total of ",
+                  {
+                    "number": 2
+                  },
+                  " hours"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Outside time"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "running, playing, or something quieter"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "just got a new piece of equipment"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "intend to make a ",
+                  {
+                    "number": 3
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Indoors"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "this year, ",
+                  {
+                    "number": 4
+                  },
+                  " activities are popular"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "they hear a ",
+                  {
+                    "number": 5
+                  },
+                  " every day"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Fees: Now costs $ ",
+                  {
+                    "number": 6
+                  },
+                  " per term"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Fees include:"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "a trip to a ",
+                  {
+                    "number": 7
+                  },
+                  " this year"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "chance to take home a ",
+                  {
+                    "number": 8
+                  },
+                  " every week"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Do not forget"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Put a ",
+                  {
+                    "number": 9
+                  },
+                  " in Suzie’s bag"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Arrange a visit by phone at ",
+                  {
+                    "number": 10
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c14fc22df7e3d7cb6b804cd9.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test3-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 3/AudioTrack 02.mp3",
+        "sourceSha256": "536cc2e5d70c784f7be9485f0068696d57d6ad7a0bbf25e316d39e0cffb461da",
+        "sha256": "536cc2e5d70c784f7be9485f0068696d57d6ad7a0bbf25e316d39e0cffb461da",
+        "start": 0,
+        "end": 388.545625,
+        "duration": 388.5466666666667,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/536cc2e5d70c784f7be9485f0068696d57d6ad7a0bbf25e316d39e0cffb461da.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test3-p2-printed-11",
+          "heading": "Questions 11–15",
+          "body": "",
+          "instructions": "Complete the sentences below.\nWrite NO MORE THAN TWO WORDS AND/ORA NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 11
+                  },
+                  " Special conditions may apply to............students looking for a job."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 12
+                  },
+                  " The university Job Centre is located on the.............. Campus."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 13
+                  },
+                  " The Job Centre remains open until..............every evening."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 14
+                  },
+                  " The only day the employment lawyer is available is................"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 15
+                  },
+                  " ‘The university...............regularly advertises new jobs."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-fd9bb01119f326a50e291583.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test3-p2-printed-16",
+          "heading": "Questions 16–20",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 16,
+              "text": "Atpresent, the university is offering part-time work in",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "its offices."
+                },
+                {
+                  "value": "B",
+                  "label": "the IT centre."
+                },
+                {
+                  "value": "C",
+                  "label": "the car parks."
+                }
+              ]
+            },
+            {
+              "number": 17,
+              "text": "Local employers visit the university",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "only in the first term."
+                },
+                {
+                  "value": "B",
+                  "label": "twice a term."
+                },
+                {
+                  "value": "C",
+                  "label": "throughout the year."
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "According to the speaker, a part-time job can",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "lead to a full-time job after graduation."
+                },
+                {
+                  "value": "B",
+                  "label": "provide a useful work record for the future."
+                },
+                {
+                  "value": "C",
+                  "label": "give the chance to develop team-work skills"
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "Students who work part-time",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "will be taxed."
+                },
+                {
+                  "value": "B",
+                  "label": "will be paid every week."
+                },
+                {
+                  "value": "C",
+                  "label": "will need private insurance."
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "Part-time student workers are advised to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "give notice in writing."
+                },
+                {
+                  "value": "B",
+                  "label": "communicate by email."
+                },
+                {
+                  "value": "C",
+                  "label": "have a mobile phone."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-fd9bb01119f326a50e291583.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-c1438a2c55c08756423a570a.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test3-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 3/AudioTrack 03.mp3",
+        "sourceSha256": "cee6b582f4596519b3209f04416b09ffd3cd2b0ceb26af90c5c203ca7c1afb58",
+        "sha256": "cee6b582f4596519b3209f04416b09ffd3cd2b0ceb26af90c5c203ca7c1afb58",
+        "start": 0,
+        "end": 441.799,
+        "duration": 441.8,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/cee6b582f4596519b3209f04416b09ffd3cd2b0ceb26af90c5c203ca7c1afb58.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test3-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.\nResearch Project",
+          "questions": [
+            {
+              "number": 21,
+              "text": "How did John choose the topic of his research project?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "He thought the information would be useful for town planning."
+                },
+                {
+                  "value": "B",
+                  "label": "He hasa special interest in the use of public services."
+                },
+                {
+                  "value": "C",
+                  "label": "He read about a similar study which had been done earlier."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "During his research, John is expecting to find that",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "The use of public services has altered very little."
+                },
+                {
+                  "value": "B",
+                  "label": "A group of people has changed its habits."
+                },
+                {
+                  "value": "C",
+                  "label": "The most frequently used facility is the library."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What is the problem with using official records?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They may be lacking in detail."
+                },
+                {
+                  "value": "B",
+                  "label": "They may not be readily available."
+                },
+                {
+                  "value": "C",
+                  "label": "They may be difficult to analyse."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What does the tutor think about John using a questionnaire to get information?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "He needs to do a course in questionnaire design first."
+                },
+                {
+                  "value": "B",
+                  "label": "He should use this method instead of looking at public records."
+                },
+                {
+                  "value": "C",
+                  "label": "He will find the practice he gets useful the following year."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "Which new variable does John agree to add to his investigation?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Occupation"
+                },
+                {
+                  "value": "B",
+                  "label": "Income group"
+                },
+                {
+                  "value": "C",
+                  "label": "Qualifications"
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "How many questionnaires will John distribute?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "The same number as in the previous study"
+                },
+                {
+                  "value": "B",
+                  "label": "A greater number than he needs for analysis"
+                },
+                {
+                  "value": "C",
+                  "label": "The number recommended in the project guidelines"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c1438a2c55c08756423a570a.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test3-p3-printed-27",
+          "heading": "Questions 27–28",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E\nWhich TWO strategies will John use to encourage people to fill out his questionnaire?",
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "Using simple language"
+            },
+            {
+              "value": "B",
+              "label": "Delivering the questionnaires in person"
+            },
+            {
+              "value": "C",
+              "label": "Making the questionnaires anonymous"
+            },
+            {
+              "value": "D",
+              "label": "Providing return envelopes"
+            },
+            {
+              "value": "E",
+              "label": "Trialing the questionnaire on friends"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9bf08f38924ff4314cfd00b7.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test3-p3-printed-29",
+          "heading": "Questions 29–30",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nWhich TWO pieces of advice does the tutor give John about his questionnaire?",
+          "questions": [
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "There should be a mixture of question types."
+            },
+            {
+              "value": "B",
+              "label": "Some questions should elicit personal information."
+            },
+            {
+              "value": "C",
+              "label": "There should be an introduction to explain the survey’s purpose."
+            },
+            {
+              "value": "D",
+              "label": "A telephone number should be provided for queries."
+            },
+            {
+              "value": "E",
+              "label": "The questions should only take a few minutes to answer."
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9bf08f38924ff4314cfd00b7.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test3-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 3/AudioTrack 04.mp3",
+        "sourceSha256": "0a9ae7e447d041e305a25d57ad0a5b1e3a63b4f688837450c67e4ca7d64877d1",
+        "sha256": "0a9ae7e447d041e305a25d57ad0a5b1e3a63b4f688837450c67e4ca7d64877d1",
+        "start": 0,
+        "end": 443.0,
+        "duration": 1062.5733333333333,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/0a9ae7e447d041e305a25d57ad0a5b1e3a63b4f688837450c67e4ca7d64877d1.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test3-p4-printed-31",
+          "heading": "Questions 31–33",
+          "body": "",
+          "instructions": "Complete the sentences below.\nWrite NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Driverless vehicle competition"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 31
+                  },
+                  " Undergraduates from both the engineering school and the department can definitely take part in the project."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 32
+                  },
+                  " The automated vehicles will have to avoid obstacles such as..............::.08"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 33
+                  },
+                  " The tutor mentions one vehicle which used technology such as...............+5 lasers, and laptops to measure its surroundings."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9bf08f38924ff4314cfd00b7.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test3-p4-printed-34",
+          "heading": "Questions 34–36",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 34,
+              "text": "The purpose of holding the race is to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Interest students in careers in industry."
+                },
+                {
+                  "value": "B",
+                  "label": "Help provide finance for universities."
+                },
+                {
+                  "value": "C",
+                  "label": "Find useful new design features."
+                }
+              ]
+            },
+            {
+              "number": 35,
+              "text": "The tutor says success will depend on",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "The software design."
+                },
+                {
+                  "value": "B",
+                  "label": "Good, solid construction."
+                },
+                {
+                  "value": "C",
+                  "label": "Sophisticated mechanisms."
+                }
+              ]
+            },
+            {
+              "number": 36,
+              "text": "This year's competitors were surprised that the vehicles",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Were so easy to design."
+                },
+                {
+                  "value": "B",
+                  "label": "Were as successful as they were."
+                },
+                {
+                  "value": "C",
+                  "label": "Took such a short time to construct."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9bf08f38924ff4314cfd00b7.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-5fa4313ff2946eda162feb15.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test3-p4-printed-37",
+          "heading": "Questions 37–40",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite ONE WORDS ONLY for each answer.",
+          "questions": [
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Schedule"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Early May"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Introductory ",
+                  {
+                    "number": 37
+                  },
+                  " about the project"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Essay"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "giving information about relevant"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 38
+                  },
+                  " and"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Late May"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "experience"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Visit to a factory"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Workshop"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "September"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "e discuss"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 39
+                  },
+                  " ee"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "learn to use design package"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Submission of initial designs"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Selection of the ",
+                  {
+                    "number": 40
+                  },
+                  " «0.0.0..."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5fa4313ff2946eda162feb15.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

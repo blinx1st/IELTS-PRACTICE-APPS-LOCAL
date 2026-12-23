@@ -1,0 +1,999 @@
+{
+  "id": "vol4-listening-test5",
+  "book": 4,
+  "test": 5,
+  "title": "VOL 4 · Test 5",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 4/Test 5/test 5.pdf",
+  "parts": [
+    {
+      "id": "vol4-listening-test5-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 5/01.mp3",
+        "sourceSha256": "6b17d136145108190e6e9999ea4ff8402af7881080598cae765fca5ad89d4d4e",
+        "sha256": "6b17d136145108190e6e9999ea4ff8402af7881080598cae765fca5ad89d4d4e",
+        "start": 0,
+        "end": 412.0201875,
+        "duration": 412.02122448979594,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/6b17d136145108190e6e9999ea4ff8402af7881080598cae765fca5ad89d4d4e.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test5-p1-printed-1",
+          "heading": "Questions 1–4",
+          "body": "",
+          "instructions": "School Art Competition · Complete the table. Write ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "table",
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "header": true,
+                    "content": [
+                      "Age group"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Theme"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Type of art"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Prize"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Junior students"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 1
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "a drawing"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 2
+                      },
+                      " tickets"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Senior students"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "the ",
+                      {
+                        "number": 3
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "a photograph"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "a ",
+                      {
+                        "number": 4
+                      },
+                      " voucher"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-52c7e9b460b9d7792deba9f2.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test5-p1-printed-5",
+          "heading": "Questions 5–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Further details"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Submitting the artwork"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "When: no later than ",
+                  {
+                    "number": 5
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Where: at the ",
+                  {
+                    "number": 6
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Competition judge"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Name>Rebecca ",
+                  {
+                    "number": 7
+                  },
+                  " 5"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Her phone number: ",
+                  {
+                    "number": 8
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "After the judging"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The display will be in the Bridge Street Gallery. e = The artworks will appear in a ",
+                  {
+                    "number": 9
+                  },
+                  " e = The art exhibition will be followed by a ",
+                  {
+                    "number": 10
+                  },
+                  " produced by the school."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-52c7e9b460b9d7792deba9f2.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test5-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 5/02.mp3",
+        "sourceSha256": "4f347a607dd14c5dc21c124a8244f971a513ab7589de1b448e1dfb3e9c87ee66",
+        "sha256": "4f347a607dd14c5dc21c124a8244f971a513ab7589de1b448e1dfb3e9c87ee66",
+        "start": 0,
+        "end": 359.275125,
+        "duration": 359.2761678004535,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/4f347a607dd14c5dc21c124a8244f971a513ab7589de1b448e1dfb3e9c87ee66.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test5-p2-printed-11",
+          "heading": "Questions 11–14",
+          "body": "",
+          "instructions": "Recommended Features\nWalks",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Boundary Walk"
+            },
+            {
+              "number": 12,
+              "text": "Loop Track"
+            },
+            {
+              "number": 13,
+              "text": "Puriri Walk"
+            },
+            {
+              "number": 14,
+              "text": "North Head"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "picnic area"
+            },
+            {
+              "value": "B",
+              "label": "historic building"
+            },
+            {
+              "value": "C",
+              "label": "flat paths"
+            },
+            {
+              "value": "D",
+              "label": "seashore"
+            },
+            {
+              "value": "E",
+              "label": "art works"
+            },
+            {
+              "value": "F",
+              "label": "wildlife"
+            },
+            {
+              "value": "G",
+              "label": "views"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8e038a41ed5cdc2da7dcbdb7.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test5-p2-printed-15",
+          "heading": "Questions 15–20",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–J.",
+          "questions": [
+            {
+              "number": 15,
+              "text": "Bird colony"
+            },
+            {
+              "number": 16,
+              "text": "Safe swimming beach"
+            },
+            {
+              "number": 17,
+              "text": "Old ship"
+            },
+            {
+              "number": 18,
+              "text": "Stony Batter"
+            },
+            {
+              "number": 19,
+              "text": "Settlers’ Monument"
+            },
+            {
+              "number": 20,
+              "text": "Kiosk"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-e9ab81b9a569a196a0fdf1e6.webp",
+            "top": 20,
+            "bottom": 61
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            },
+            {
+              "value": "I",
+              "label": "I"
+            },
+            {
+              "value": "J",
+              "label": "J"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 15,
+                "text": "Bird colony"
+              },
+              {
+                "number": 16,
+                "text": "Safe swimming beach"
+              },
+              {
+                "number": 17,
+                "text": "Old ship"
+              },
+              {
+                "number": 18,
+                "text": "Stony Batter"
+              },
+              {
+                "number": 19,
+                "text": "Settlers’ Monument"
+              },
+              {
+                "number": 20,
+                "text": "Kiosk"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e9ab81b9a569a196a0fdf1e6.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test5-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 5/03.mp3",
+        "sourceSha256": "832d2fcf1e5b36c095349702a46387e83f286180bb8a55a1956510df1cdfdb58",
+        "sha256": "832d2fcf1e5b36c095349702a46387e83f286180bb8a55a1956510df1cdfdb58",
+        "start": 0,
+        "end": 379.3633125,
+        "duration": 379.36433106575964,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/832d2fcf1e5b36c095349702a46387e83f286180bb8a55a1956510df1cdfdb58.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test5-p3-printed-21",
+          "heading": "Questions 21–22",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nWhich TWO points did students most frequently make about their musical background\nbefore starting a music degree?",
+          "questions": [
+            {
+              "number": 21,
+              "text": ""
+            },
+            {
+              "number": 22,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "They had already composed music."
+            },
+            {
+              "value": "B",
+              "label": "They had several music qualifications."
+            },
+            {
+              "value": "C",
+              "label": "They could play more than one instrument."
+            },
+            {
+              "value": "D",
+              "label": "They had performed in public."
+            },
+            {
+              "value": "E",
+              "label": "They had had piano lessons."
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c759277a5312a00db1c6d719.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test5-p3-printed-23",
+          "heading": "Questions 23–24",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nWhich TWO points did students most frequently make about music practice?",
+          "questions": [
+            {
+              "number": 23,
+              "text": ""
+            },
+            {
+              "number": 24,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "They prefer to practise alone."
+            },
+            {
+              "value": "B",
+              "label": "They try to practise every day."
+            },
+            {
+              "value": "C",
+              "label": "They are motivated to practise by fear,"
+            },
+            {
+              "value": "D",
+              "label": "They feel they don't do enough practice."
+            },
+            {
+              "value": "E",
+              "label": "They enjoy the challenge of a difficult piece."
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c759277a5312a00db1c6d719.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test5-p3-printed-25",
+          "heading": "Questions 25–26",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nWhich TWO points were most frequently made by students about the pieces they select for\nassessed performances?",
+          "questions": [
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "They like to hear others performing the same pieces."
+            },
+            {
+              "value": "B",
+              "label": "They like to choose little-known pieces."
+            },
+            {
+              "value": "C",
+              "label": "They like to play pieces from memory."
+            },
+            {
+              "value": "D",
+              "label": "EThey like their tutor to choose their pieces"
+            },
+            {
+              "value": "E",
+              "label": "They like to choose technically demanding pieces."
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c759277a5312a00db1c6d719.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test5-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "Which comment did most students make about each of the following aspects of performance?\nChoose FOUR answers from the box and write the correct letter, A-G, next to questions 27-",
+          "questions": [
+            {
+              "number": 27,
+              "text": "Performing solo"
+            },
+            {
+              "number": 28,
+              "text": "Deciding which pieces to perform"
+            },
+            {
+              "number": 29,
+              "text": "Performing with musicians from a different genre 30 Performing with musicians who play the same instrument"
+            },
+            {
+              "number": 30,
+              "text": "Student comments Aspects of performance"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "This is very beneficial."
+            },
+            {
+              "value": "B",
+              "label": "This is difficult but enjoyable."
+            },
+            {
+              "value": "C",
+              "label": "This can affect relationships"
+            },
+            {
+              "value": "D",
+              "label": "This makes them very nervous."
+            },
+            {
+              "value": "E",
+              "label": "This is time-consuming."
+            },
+            {
+              "value": "F",
+              "label": "This is easy."
+            },
+            {
+              "value": "G",
+              "label": "This happens infrequently."
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-0494d896502d610913280295.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test5-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 5/04.mp3",
+        "sourceSha256": "1abc3a96b42ca9aa167f8d5cd367405ba226fa19980d6e35df288d0bb4c1b735",
+        "sha256": "1abc3a96b42ca9aa167f8d5cd367405ba226fa19980d6e35df288d0bb4c1b735",
+        "start": 0,
+        "end": 446.5,
+        "duration": 1064.085963718821,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/1abc3a96b42ca9aa167f8d5cd367405ba226fa19980d6e35df288d0bb4c1b735.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test5-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Gastropods (snails and slugs)"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Evolution"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "minerals in the bodies of gastropods are like those in the ",
+                  {
+                    "number": 31
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "fossils date back 500 million years"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Physical features"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "single, muscular foot"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "radula (used for feeding)"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "shell (snails only)"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "size: British shells range from 1.5–50 mm"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "form: most shells coil to the ",
+                  {
+                    "number": 32
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "some shells have ribs, spines or ",
+                  {
+                    "number": 33
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "they have various colours and patterns"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Feeding habits"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "mainly feed on rotting plants, fungi or algae"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "some eat live animals, e.g. shield slugs eat ",
+                  {
+                    "number": 34
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Predators"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "birds, frogs, flies"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "humans – snails were probably introduced to Britain as food in the ",
+                  {
+                    "number": 35
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "many gastropods have particular types of ",
+                  {
+                    "number": 36
+                  },
+                  ", e.g. glutinous snail makes itself slippery"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Habitats"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "gastropods prefer dampness and shade"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 37
+                  },
+                  " conditions are worst"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "biggest variety is found in old, natural habitats, e.g. ",
+                  {
+                    "number": 38
+                  },
+                  " and meadowland"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "highly specialised species live in unusual habitats, e.g. blind snail lives entirely below the ",
+                  {
+                    "number": 39
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "good indicators of the quality of the ",
+                  {
+                    "number": 40
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-708060dc891b02dd65081cce.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

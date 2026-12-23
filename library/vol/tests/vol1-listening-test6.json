@@ -1,0 +1,979 @@
+{
+  "id": "vol1-listening-test6",
+  "book": 1,
+  "test": 6,
+  "title": "VOL 1 · Test 6",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 1/Test 6/Test 6.pdf",
+  "parts": [
+    {
+      "id": "vol1-listening-test6-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 6/AudioTrack 01.mp3",
+        "sourceSha256": "9f026296e81ef64bbe61b6109d33f9a490725463ea5fc48815f4050ebccc003b",
+        "sha256": "9f026296e81ef64bbe61b6109d33f9a490725463ea5fc48815f4050ebccc003b",
+        "start": 0,
+        "end": 352.2906875,
+        "duration": 352.29170068027213,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/9f026296e81ef64bbe61b6109d33f9a490725463ea5fc48815f4050ebccc003b.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test6-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Tour Booking Enquiry"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Type of holiday: ",
+                  {
+                    "number": 1
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Hotel:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Meal: including ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Faclities: a pool, a nightclub and a ",
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Prices: reduce from ",
+                  {
+                    "number": 4
+                  },
+                  " £...... to £315"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Self- catering Apartment:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Stay ina ",
+                  {
+                    "number": 5
+                  },
+                  " rom"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Equipment Rental:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Rental for one week: ",
+                  {
+                    "number": 6
+                  },
+                  " £"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Types of Insurance:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 7
+                  },
+                  " Cover: £30"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Premier cover: ",
+                  {
+                    "number": 8
+                  },
+                  " £"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Transport:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The cheapest way of going to airport: by ",
+                  {
+                    "number": 9
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Payment method:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Pay by ",
+                  {
+                    "number": 10
+                  },
+                  " no extra fee"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-fd2a13f756a9f68fc4055dc7.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test6-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 6/AudioTrack 02.mp3",
+        "sourceSha256": "867a6dca9350b1463331d4842f0cbc3276b14d45aeee63ebf50e04b1afe0114d",
+        "sha256": "867a6dca9350b1463331d4842f0cbc3276b14d45aeee63ebf50e04b1afe0114d",
+        "start": 0,
+        "end": 382.2905,
+        "duration": 382.29149659863947,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/867a6dca9350b1463331d4842f0cbc3276b14d45aeee63ebf50e04b1afe0114d.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test6-p2-printed-11",
+          "heading": "Questions 11–12",
+          "body": "",
+          "instructions": "Choose two letter, A- E\nWhich TWO items will participants receive when they check in?",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "aclass list"
+            },
+            {
+              "value": "B",
+              "label": "a face towel"
+            },
+            {
+              "value": "C",
+              "label": "aname tag"
+            },
+            {
+              "value": "D",
+              "label": "ashoe bag"
+            },
+            {
+              "value": "E",
+              "label": "awater bottle"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e8e9274bfe2247905991e153.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test6-p2-printed-13",
+          "heading": "Questions 13–14",
+          "body": "",
+          "instructions": "Choose TWO letter, A- E\nWhich TWO activities will be hosted in the first afternoon and evening?",
+          "questions": [
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "costume making"
+            },
+            {
+              "value": "B",
+              "label": "amusical show"
+            },
+            {
+              "value": "C",
+              "label": "an informal dance"
+            },
+            {
+              "value": "D",
+              "label": "atalk on dance history"
+            },
+            {
+              "value": "E",
+              "label": "adance test"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e8e9274bfe2247905991e153.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test6-p2-printed-15",
+          "heading": "Questions 15–20",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–J.",
+          "questions": [
+            {
+              "number": 15,
+              "text": "Shower room"
+            },
+            {
+              "number": 16,
+              "text": "Bunkroom"
+            },
+            {
+              "number": 17,
+              "text": "Games room"
+            },
+            {
+              "number": 18,
+              "text": "Reception"
+            },
+            {
+              "number": 19,
+              "text": "Medical centre"
+            },
+            {
+              "number": 20,
+              "text": "Store"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-ce5411236d8782265b36aaad.webp",
+            "top": 12,
+            "bottom": 40
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            },
+            {
+              "value": "I",
+              "label": "I"
+            },
+            {
+              "value": "J",
+              "label": "J"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 15,
+                "text": "Shower room"
+              },
+              {
+                "number": 16,
+                "text": "Bunkroom"
+              },
+              {
+                "number": 17,
+                "text": "Games room"
+              },
+              {
+                "number": 18,
+                "text": "Reception"
+              },
+              {
+                "number": 19,
+                "text": "Medical centre"
+              },
+              {
+                "number": 20,
+                "text": "Store"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ce5411236d8782265b36aaad.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test6-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 6/AudioTrack 03.mp3",
+        "sourceSha256": "c37d455047a05fcf7baecc5ffac7ca9a8fe691f1855f23b5d87874a554f0d208",
+        "sha256": "c37d455047a05fcf7baecc5ffac7ca9a8fe691f1855f23b5d87874a554f0d208",
+        "start": 0,
+        "end": 356.4639375,
+        "duration": 356.4649433106576,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/c37d455047a05fcf7baecc5ffac7ca9a8fe691f1855f23b5d87874a554f0d208.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test6-p3-printed-21",
+          "heading": "Questions 21–22",
+          "body": "",
+          "instructions": "Complete the notes below\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 21,
+              "text": ""
+            },
+            {
+              "number": 22,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Assignment Feedback"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Things that need to be done:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Hand in book reports with the next assignment"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Check accuracy of the ",
+                  {
+                    "number": 21
+                  },
+                  " in the last section"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Give more ",
+                  {
+                    "number": 22
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Expand ideas to improve the grade"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ce5411236d8782265b36aaad.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-afddb35d1d1ccfdaff291044.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test6-p3-printed-23",
+          "heading": "Questions 23–27",
+          "body": "",
+          "instructions": "Answer the questions below\nWrite NO MORE THAN THREE WORDS for each answer.",
+          "questions": [
+            {
+              "number": 23,
+              "text": ""
+            },
+            {
+              "number": 24,
+              "text": ""
+            },
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            },
+            {
+              "number": 27,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 23
+                  },
+                  " when will Karen give her presentation?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 24
+                  },
+                  " what must she do during the presentation?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 25
+                  },
+                  " by which date does she have to submit an abstract?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 26
+                  },
+                  " where will the presentation take place?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 27
+                  },
+                  " who will grade her presentation?"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-afddb35d1d1ccfdaff291044.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test6-p3-printed-28",
+          "heading": "Questions 28–30",
+          "body": "",
+          "instructions": "Choose THREE letters, A-H\nWhich THREE modules will Karen study next year?",
+          "questions": [
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 3,
+          "options": [
+            {
+              "value": "A",
+              "label": "Communication Skills"
+            },
+            {
+              "value": "B",
+              "label": "Data collection"
+            },
+            {
+              "value": "C",
+              "label": "Discourse Analysis"
+            },
+            {
+              "value": "D",
+              "label": "Language an Society"
+            },
+            {
+              "value": "E",
+              "label": "Phonology"
+            },
+            {
+              "value": "F",
+              "label": "Psy cholinguistics"
+            },
+            {
+              "value": "G",
+              "label": "Research Methodology"
+            },
+            {
+              "value": "H",
+              "label": "Social interaction"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-afddb35d1d1ccfdaff291044.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-9e13e605d7d611c29e4c50ee.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test6-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 6/AudioTrack 04.mp3",
+        "sourceSha256": "a1eb82e89dab0d0f1031ba056522e581aa0f6fdf95a194218238a8ee24e0b6e8",
+        "sha256": "a1eb82e89dab0d0f1031ba056522e581aa0f6fdf95a194218238a8ee24e0b6e8",
+        "start": 0,
+        "end": 381.727375,
+        "duration": 381.7284126984127,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/a1eb82e89dab0d0f1031ba056522e581aa0f6fdf95a194218238a8ee24e0b6e8.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test6-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Research on birds in Australia"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "The study by Cunningham in 1995"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "It aimed to study birds which were ",
+                  {
+                    "number": 31
+                  },
+                  " in cities."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Methodology"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Researchers were able to ",
+                  {
+                    "number": 32
+                  },
+                  " rather than count the number of birds by some methods, such as random sampling."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Researchers studied birds’ companionship habits using a ",
+                  {
+                    "number": 33
+                  },
+                  " system."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Researchers attached tags to birds’ legs to identify their ",
+                  {
+                    "number": 34
+                  },
+                  " over time."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Findings"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Birds tended to choose the same nesting site in which they were raised."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Human activities such as ",
+                  {
+                    "number": 35
+                  },
+                  " had a negative effect on the reproduction of birds."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Measures taken by local organisation"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "To increase birds’ rate of ",
+                  {
+                    "number": 36
+                  },
+                  " in various ways"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "To reduce the dangers caused by ",
+                  {
+                    "number": 37
+                  },
+                  " farms, e.g. colliding with turbines"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "The study by Conway in 2006"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Researchers monitored the ",
+                  {
+                    "number": 38
+                  },
+                  " of birds’ nocturnal callings during flight."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 39
+                  },
+                  " were taken to listen to birds’ sounds."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Data could be collected through noise detection devices placed at a great ",
+                  {
+                    "number": 40
+                  },
+                  "."
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9e13e605d7d611c29e4c50ee.webp",
+              "page": 5
+            },
+            {
+              "url": "/library-assets/vol-dc52959852fd3ca609fb461d.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

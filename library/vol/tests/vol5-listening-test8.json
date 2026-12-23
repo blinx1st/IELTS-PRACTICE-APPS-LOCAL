@@ -1,0 +1,1028 @@
+{
+  "id": "vol5-listening-test8",
+  "book": 5,
+  "test": 8,
+  "title": "VOL 5 · Test 8",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 5/listening/Test 8/Test 8- up.pdf",
+  "parts": [
+    {
+      "id": "vol5-listening-test8-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 8/P1.mp3",
+        "sourceSha256": "c910017bbbc99bd206b14a73de01ea6f72467e17d6da3ecf6e07c2970802a997",
+        "sha256": "c910017bbbc99bd206b14a73de01ea6f72467e17d6da3ecf6e07c2970802a997",
+        "start": 0,
+        "end": 390.8571875,
+        "duration": 390.87020408163266,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/c910017bbbc99bd206b14a73de01ea6f72467e17d6da3ecf6e07c2970802a997.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test8-p1-printed-1",
+          "heading": "Questions 1–5",
+          "body": "",
+          "instructions": "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Eco-farm Tour"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Dates offered: 6–20 June"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Name: Helen ",
+                  {
+                    "number": 1
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Email address: helen123@ ",
+                  {
+                    "number": 2
+                  },
+                  " .com"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Home address: 3 ",
+                  {
+                    "number": 3
+                  },
+                  " Road, Sheffield"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Source of information: ",
+                  {
+                    "number": 4
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Membership number: ",
+                  {
+                    "number": 5
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2ee7ae758728f4a81acc89f9.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test8-p1-printed-6",
+          "heading": "Questions 6–10",
+          "body": "",
+          "instructions": "Complete the table. Write ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "table",
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "header": true,
+                    "content": []
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Recommendations"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Customer preferences"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Age"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "From 16 to 62"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Children: 6 and 4"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Accommodation type"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Lodges"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "a ",
+                      {
+                        "number": 6
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Accommodation location"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Lakeside"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Near the farm or in the ",
+                      {
+                        "number": 7
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Food"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "A wide range of food"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Meat, seafood, and ",
+                      {
+                        "number": 8
+                      },
+                      " food"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Transport"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Train or ",
+                      {
+                        "number": 9
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Ferry and van"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Courses"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Flower planting courses"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Active courses (e.g. a ",
+                      {
+                        "number": 10
+                      },
+                      " course)"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2ee7ae758728f4a81acc89f9.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test8-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 8/P2.mp3",
+        "sourceSha256": "f8b261072e95dc23839804633e10d4b4ad528c56d730f3c909cec3e9c912211d",
+        "sha256": "f8b261072e95dc23839804633e10d4b4ad528c56d730f3c909cec3e9c912211d",
+        "start": 0,
+        "end": 447.216375,
+        "duration": 447.22938775510204,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/f8b261072e95dc23839804633e10d4b4ad528c56d730f3c909cec3e9c912211d.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test8-p2-printed-11",
+          "heading": "Questions 11–20",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.\nMuna Island",
+          "questions": [
+            {
+              "number": 11,
+              "text": "How much should visitors tip taxidrivers on the island?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "as much as they feel right"
+                },
+                {
+                  "value": "B",
+                  "label": "no tip at all"
+                },
+                {
+                  "value": "C",
+                  "label": "10% tip"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What is mentioned about the medical service on the island?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It will be charged."
+                },
+                {
+                  "value": "B",
+                  "label": "Visitors should contact their insurance company."
+                },
+                {
+                  "value": "C",
+                  "label": "Visitors have to find the hotel doctor."
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "The tour guide says the tap water\nA contains no mineral.\nB is unsafe.\nhas an unusual taste.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "What point is made about bottled water?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It is expensive."
+                },
+                {
+                  "value": "B",
+                  "label": "The bottle is not always sealed,"
+                },
+                {
+                  "value": "C",
+                  "label": "It isn't sold everywhere."
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "What feature is mentioned about the bus on the island?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "frequent"
+                },
+                {
+                  "value": "B",
+                  "label": "not punctual"
+                },
+                {
+                  "value": "C",
+                  "label": "not comfortable"
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "How can visitors know the destination of the bus on the island?\nA find it in front of the bus\nB check it with the driver\n6 find it at the bus stop",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 17,
+              "text": "What does the tour guide advise visitors to do before renting a car?\nA find a taxi company\nB go to the hotel reception\n(oy\ncompare the price in advance",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "When they rent a car, it's important for visitors to know\nA the mileage is limited.\nB what is included in the price.\n¢c\nfuel is included in the price.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "How can visitors find a taxi easily?\nA call the taxi company\nB look for a taxi in advance\nstop a taxi on the street",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "What is suggested by the tour guide about the taxi fee?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "make sure no extra money is asked"
+                },
+                {
+                  "value": "B",
+                  "label": "check what is included in the fee"
+                },
+                {
+                  "value": "C",
+                  "label": "agree the price with the driver in advance"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-799d2272e7fb4fbde03df2f4.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-31214fa1f4abd1a368b7108c.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test8-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 8/P3.mp3",
+        "sourceSha256": "62114bdb8697941664b35d855aa3e61f54ed761f67cbf9da97a783df2641ea48",
+        "sha256": "62114bdb8697941664b35d855aa3e61f54ed761f67cbf9da97a783df2641ea48",
+        "start": 0,
+        "end": 459.28825,
+        "duration": 459.28925170068027,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/62114bdb8697941664b35d855aa3e61f54ed761f67cbf9da97a783df2641ea48.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test8-p3-printed-21",
+          "heading": "Questions 21–24",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 21,
+              "text": "What is the topic of the research?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the effect of music on consumers"
+                },
+                {
+                  "value": "B",
+                  "label": "the effect of music on eating"
+                },
+                {
+                  "value": "C",
+                  "label": "the effect of music on the price of food"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "The research finds out in the restaurant",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the music is played everywhere."
+                },
+                {
+                  "value": "B",
+                  "label": "the music is played at a uniform volume level."
+                },
+                {
+                  "value": "C",
+                  "label": "the music is played at a certain time."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "The first few questions in the questionnaire are",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to understand people's taste in music."
+                },
+                {
+                  "value": "B",
+                  "label": "to clarify the research aim."
+                },
+                {
+                  "value": "C",
+                  "label": "to disguise the purpose of the survey."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "The questions in the questionnaire came from",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "a previous study."
+                },
+                {
+                  "value": "B",
+                  "label": "a professional dictionary. the student herself."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-3431e328b4e85e02ecfcf4e7.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test8-p3-printed-25",
+          "heading": "Questions 25–26",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nWhich TWO are the main reasons given for choosing a restaurant?\nA competitors nearby\nB environment\nic\ntransport facilities\nD service\nE seat capacity",
+          "questions": [
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-3431e328b4e85e02ecfcf4e7.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test8-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "What is people's attitude toward playing each of the following music in restaurants?\nChoose FOUR answers from the box and write the correct letter, A-F, next to Questions 27-30.\nPeople's Attitudes\n27 no music\nMalipaeasenviewy\n29 classical music\nSoe\n30 pop music\nz=",
+          "questions": [
+            {
+              "number": 27,
+              "text": "Question 27"
+            },
+            {
+              "number": 28,
+              "text": "Question 28"
+            },
+            {
+              "number": 29,
+              "text": "Question 29"
+            },
+            {
+              "number": 30,
+              "text": "Question 30"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "People will spend more money in the restaurant."
+            },
+            {
+              "value": "B",
+              "label": "People don't even notice the music."
+            },
+            {
+              "value": "C",
+              "label": "People will come back again."
+            },
+            {
+              "value": "D",
+              "label": "People don't think the restaurant is worth the price."
+            },
+            {
+              "value": "E",
+              "label": "People will leave the restaurant right after eating."
+            },
+            {
+              "value": "F",
+              "label": "People don't like the restaurant at all."
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c7bd3dde58d26e6b09c7c7e8.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test8-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 8/P4.mp3",
+        "sourceSha256": "3e520dc92bce3a4434047a00e8c9a13ec436f4a0476afadb57f9bdef6bcf0737",
+        "sha256": "3e520dc92bce3a4434047a00e8c9a13ec436f4a0476afadb57f9bdef6bcf0737",
+        "start": 0,
+        "end": 440.52675,
+        "duration": 440.52675,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/3e520dc92bce3a4434047a00e8c9a13ec436f4a0476afadb57f9bdef6bcf0737.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test8-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Life on the International Space Station"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Background"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Station was occupied by international teams of scientists over several months."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Research was done on living conditions."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Early impressions"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "The air smelt ",
+                  {
+                    "number": 31
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "The temperature was easy to adjust."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "The food had enough ",
+                  {
+                    "number": 32
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 33
+                  },
+                  " was efficient."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Problems"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Difficulties with air filters caused lack of ",
+                  {
+                    "number": 34
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "It was difficult to keep cabin objects secure."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Systems were incompatible, e.g. there were problems when mixing ",
+                  {
+                    "number": 35
+                  },
+                  " because of the preservatives."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "The ",
+                  {
+                    "number": 36
+                  },
+                  " available were not always suitable for their purpose."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "It was difficult to access the ",
+                  {
+                    "number": 37
+                  },
+                  " for equipment maintenance."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Suggested improvements"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Systems and equipment should undergo more extensive ",
+                  {
+                    "number": 38
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "In language training, astronauts needed practice in understanding the controller’s ",
+                  {
+                    "number": 39
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "There should be less emphasis on ",
+                  {
+                    "number": 40
+                  },
+                  " and more on other issues."
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-feb6ffd5c30d034fc12d23b8.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

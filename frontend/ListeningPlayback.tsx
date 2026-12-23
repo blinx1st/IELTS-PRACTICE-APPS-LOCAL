@@ -44,6 +44,9 @@ export function ListeningPlayer(props:Props){
   const readonly=['submitted','graded'].includes(a.status),strict=!readonly&&a.mode==='exam';
   const activePart=readonly?displayPart:a.player!.part,unit=a.test.passages.find(u=>u.number===activePart)!;
   const asset=unit.audio!,{start,end}=audioBounds(asset),sourceKey=`${a.id}:${activePart}:${readonly?'review':'active'}:${asset.url}:${loadEpoch}`;
+  // Some VOL containers require several distant range reads for metadata.
+  // Give the decoder one complete local Part, even during rapid Part changes.
+  const localPart=a.testId?.startsWith('vol') && /^\/library-audio\/[a-f0-9]{64}\.(mp3|m4a)$/i.test(asset.url);
   const review=useRef({rate:1,loopA:null as number|null,loopB:null as number|null}),[reviewSettings,setReviewSettings]=useState(review.current);
   const clearBuffering=()=>{if(buffering.current){clearTimeout(buffering.current);buffering.current=null;}};
   const pauseLocally=()=>{media.current?.pause();localPaused.current=true;if(mounted.current)setPlaying(false);};
@@ -115,11 +118,38 @@ export function ListeningPlayer(props:Props){
 
   useEffect(()=>{
     loadedPart.current=null;setMediaState('loading');setIssue('');setPreview(null);setPlaying(false);localPaused.current=true;
+    const controller=new AbortController(), node=media.current;
+    let objectUrl:string|undefined;
+    if(localPart && node){
+      fetch(audioSource(asset.url),{signal:controller.signal,headers:{Range:'bytes=0-'},cache:'no-store'}).then(response=>{
+        if(response.status!==206 && response.status!==200)throw new Error('Missing audio');
+        return response.blob();
+      }).then(blob=>{
+        if(controller.signal.aborted || node!==media.current)return;
+        if(!blob.size)throw new Error('Empty audio');
+        objectUrl=URL.createObjectURL(blob);
+        node.src=objectUrl;
+      }).catch(()=>{
+        if(!controller.signal.aborted && node===media.current)
+          failRef.current('Không tải được audio của Part này. Kiểm tra dịch vụ local rồi bấm Retry audio.');
+      });
+    }
     if(readonly){autoplay.current=null;review.current={...review.current,loopA:null,loopB:null};setReviewSettings({...review.current});}
     // A network/file error can otherwise leave Start permanently waiting with no explanation.
     const timeout=setTimeout(()=>{if(loadedPart.current!==activePart)failRef.current('Audio tải quá lâu. Kiểm tra dịch vụ local rồi bấm Retry audio.');},8000);
     if(media.current&&media.current.readyState>=1)loadedRef.current(media.current);
-    return()=>{clearTimeout(timeout);clearBuffering();};
+    return()=>{
+      controller.abort();
+      if(objectUrl){
+        // Stop any outstanding decoder reads before releasing the previous Part.
+        if(node?.src===objectUrl){
+          node.removeAttribute('src');
+          node.load();
+        }
+        URL.revokeObjectURL(objectUrl);
+      }
+      clearTimeout(timeout);clearBuffering();
+    };
   },[sourceKey]);
 
   useEffect(()=>{
@@ -228,7 +258,7 @@ export function ListeningPlayer(props:Props){
   const visiblePosition=clampPosition(asset,preview??position),canControl=!strict&&!disabled;
   const command=(task:Promise<unknown>)=>void task.catch(()=>{});
   return <div className="listening-player listening-player-v2" aria-label="Listening audio controls" aria-busy={busy}>
-    <audio key={sourceKey} ref={attachMedia} src={audioSource(asset.url)} preload="auto" onLoadedMetadata={e=>loaded(e.currentTarget)}
+    <audio key={sourceKey} ref={attachMedia} src={localPart?undefined:audioSource(asset.url)} preload="auto" onLoadedMetadata={e=>loaded(e.currentTarget)}
       onError={e=>{if(e.currentTarget===media.current&&!checking)fail();}} onStalled={waiting} onWaiting={waiting}
       onPlaying={()=>{clearBuffering();setPlaying(true);}} onPause={()=>setPlaying(false)}
       onEnded={e=>{const m=e.currentTarget;if(m!==media.current)return;if(strict)void finishPart(m);else{const s=readonly?review.current:current.current.player!;if(s.loopA!=null&&s.loopB!=null){m.currentTime=s.loopA;void startMedia(m).catch(()=>fail());}else finishPractice(m);}}}

@@ -1,0 +1,896 @@
+{
+  "id": "vol2-listening-test2",
+  "book": 2,
+  "test": 2,
+  "title": "VOL 2 · Test 2",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 2/Test 2/Listening.pdf",
+  "parts": [
+    {
+      "id": "vol2-listening-test2-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/2/part 1.mp3",
+        "sourceSha256": "74659768e16fc3f7e77a5b4b1a3f58edf07c6582415659a0fa9a9b8baa695e97",
+        "sha256": "74659768e16fc3f7e77a5b4b1a3f58edf07c6582415659a0fa9a9b8baa695e97",
+        "start": 0,
+        "end": 375.2434375,
+        "duration": 375.24442176870747,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/74659768e16fc3f7e77a5b4b1a3f58edf07c6582415659a0fa9a9b8baa695e97.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test2-p1-printed-1",
+          "heading": "Questions 1–6",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Travel Insurance"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Type: ",
+                  {
+                    "number": 1
+                  },
+                  " Comprehensive"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Section 1 - Baggage and Personal Effects"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "single ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "1 $1,500"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "cameras and portable electronic ",
+                  {
+                    "number": 3
+                  },
+                  " $2.500"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "money: $ ",
+                  {
+                    "number": 4
+                  },
+                  " 8"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "disrupted travel: rational ",
+                  {
+                    "number": 5
+                  },
+                  " (missed connections or early return (as verified by the ",
+                  {
+                    "number": 6
+                  },
+                  " ))"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-69937a2bb6cc067eae8049da.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test2-p1-printed-7",
+          "heading": "Questions 7–8",
+          "body": "",
+          "instructions": "Choose the correct letter, A,B or C",
+          "questions": [
+            {
+              "number": 7,
+              "text": "The woman will buy",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "anew motorbike."
+                },
+                {
+                  "value": "B",
+                  "label": "an old car."
+                },
+                {
+                  "value": "C",
+                  "label": "anewcar."
+                }
+              ]
+            },
+            {
+              "number": 8,
+              "text": "The woman does not want to insure her vehicle with a Multi-saver policy",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "because it has too many conditions."
+                },
+                {
+                  "value": "B",
+                  "label": "because it is rather expensive."
+                },
+                {
+                  "value": "C",
+                  "label": "because it benefits homeowners."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-69937a2bb6cc067eae8049da.webp",
+              "page": 1
+            },
+            {
+              "url": "/library-assets/vol-190f5e872fd35298832be838.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test2-p1-printed-9",
+          "heading": "Questions 9–10",
+          "body": "",
+          "instructions": "Choose TWO letter, A- E\nWhich TWO of the following relate to the Top Cover policy?",
+          "questions": [
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "it includes an agreement on the value of a holder's vehicle"
+            },
+            {
+              "value": "B",
+              "label": "it covers vehicles of any age"
+            },
+            {
+              "value": "C",
+              "label": "there is a stand-down period before it takes effect"
+            },
+            {
+              "value": "D",
+              "label": "it covers storm damage"
+            },
+            {
+              "value": "E",
+              "label": "it is cheaper than many other policies"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-190f5e872fd35298832be838.webp",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test2-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/2/part 2.mp3",
+        "sourceSha256": "66cde28c24a8472bed09f2426cbf95f7430b824925a8911b8fa8d1a696351f08",
+        "sha256": "66cde28c24a8472bed09f2426cbf95f7430b824925a8911b8fa8d1a696351f08",
+        "start": 0,
+        "end": 444.735125,
+        "duration": 444.7361224489796,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/66cde28c24a8472bed09f2426cbf95f7430b824925a8911b8fa8d1a696351f08.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test2-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 11,
+              "text": "When was Eyesaver founded?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "15 years ago"
+                },
+                {
+                  "value": "B",
+                  "label": "30 years ago"
+                },
+                {
+                  "value": "C",
+                  "label": "60 years ago"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What was the original aim of the program?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to offer common equipment"
+                },
+                {
+                  "value": "B",
+                  "label": "to offer medication to children with eye diseases"
+                },
+                {
+                  "value": "C",
+                  "label": "to offer operational help to people who had eye problems"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "The main funding comes from",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "monthly donation."
+                },
+                {
+                  "value": "B",
+                  "label": "donation from rich people."
+                },
+                {
+                  "value": "C",
+                  "label": "money collected on the street."
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "What does the speaker expect listeners to provide?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "glasses for the patients"
+                },
+                {
+                  "value": "B",
+                  "label": "money donation"
+                },
+                {
+                  "value": "C",
+                  "label": "voluntary work"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "What is the main purpose of this program?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to show people their donation can makea difference"
+                },
+                {
+                  "value": "B",
+                  "label": "to show people how easily eye problems can be cured"
+                },
+                {
+                  "value": "C",
+                  "label": "to educate people about common eye diseases"
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "Eyesaver advertises for the program through",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "computers."
+                },
+                {
+                  "value": "B",
+                  "label": "recordings."
+                },
+                {
+                  "value": "C",
+                  "label": "training."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-190f5e872fd35298832be838.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-bbd2ac06e39f9d97cf877fd0.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test2-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "What role does each of the following organisations play for the development of Eyesaver?\nWrite the correct letter, A-F, next to Question 26-30.",
+          "questions": [
+            {
+              "number": 17,
+              "text": "National Vision Funding Group"
+            },
+            {
+              "number": 18,
+              "text": "Eye for the Future ¥ a Yor&"
+            },
+            {
+              "number": 19,
+              "text": "Sam's Eyecare Institution ae eee freee"
+            },
+            {
+              "number": 20,
+              "text": "Youth Health SerE"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "gain more donation"
+            },
+            {
+              "value": "B",
+              "label": "involve more children in need"
+            },
+            {
+              "value": "C",
+              "label": "earn support from colleges"
+            },
+            {
+              "value": "D",
+              "label": "help look for equipment manufacturers"
+            },
+            {
+              "value": "E",
+              "label": "take the reputation to a higher level"
+            },
+            {
+              "value": "F",
+              "label": "recruit and support staff"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-bbd2ac06e39f9d97cf877fd0.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-f623c7fbc59efe24a2a86212.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test2-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/2/part 3.mp3",
+        "sourceSha256": "ba4462dcaeacb3112da7e7b0e795cc646619a7f2adc6342fa52b5c704de24538",
+        "sha256": "ba4462dcaeacb3112da7e7b0e795cc646619a7f2adc6342fa52b5c704de24538",
+        "start": 0,
+        "end": 350.1051875,
+        "duration": 350.1061904761905,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/ba4462dcaeacb3112da7e7b0e795cc646619a7f2adc6342fa52b5c704de24538.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test2-p3-printed-21",
+          "heading": "Questions 21–30",
+          "body": "",
+          "instructions": "Choose the correct letter, A.\nB or\nC 21 + What was the Professor attending in Massachusetts and New York?\nA Physics Conferences\nB Physics Class\nC Mechanics Conferences\n22 ~What mark did Rangi receive for Classical Mechanics?\nAC\nplus\nB Aplus\nC Bplus\n23 Which degree has Rangi decided to abandon?\nA Math and Physics\nB Science\nC Arts\n24 ~=What did the Professor think about the Science Faculty?\nA quick response to students’ queries\nB hasa unclear timetable for students\nC has a comprehensive website\n25 benefit of Rangi's decision is that he will\nA finish his degree earlier.\nB receive higher marks.\nC improve his writing style.\n26 The Professor thinks the claims of some lecturers are\nA critical.\nB doubtful.\nC boastful.\n27 Rangi is disappointed because he\nA will have to work in a bar again.\nB cannot afford to study abroad.\nC will not be going to Europe.\n28 The Professor offers Rangi\nAa\npart-time job in his lab.\nB supervision of his master's degree.\nC help with his laser experiments.\n29 In the Professor's opinion, Rangi is\nA quite likely to win a scholarship.\nB not so likely to win a scholarship.\nC highly likely to win a scholarship.\n30 What did Rangi feel by the end of the conversation?\nA thrilled but nervous\nB relieved and grateful\nC alittle apprehensive",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Question 21",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Question 22",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Which degree has Rangi decided to abandon?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Math and Physics"
+                },
+                {
+                  "value": "B",
+                  "label": "Science"
+                },
+                {
+                  "value": "C",
+                  "label": "Arts"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "~=What did the Professor think about the Science Faculty?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "quick response to students’ queries"
+                },
+                {
+                  "value": "B",
+                  "label": "hasa unclear timetable for students"
+                },
+                {
+                  "value": "C",
+                  "label": "has a comprehensive website"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "benefit of Rangi's decision is that he will",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "finish his degree earlier."
+                },
+                {
+                  "value": "B",
+                  "label": "receive higher marks."
+                },
+                {
+                  "value": "C",
+                  "label": "improve his writing style."
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "The Professor thinks the claims of some lecturers are",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "critical."
+                },
+                {
+                  "value": "B",
+                  "label": "doubtful."
+                },
+                {
+                  "value": "C",
+                  "label": "boastful."
+                }
+              ]
+            },
+            {
+              "number": 27,
+              "text": "Rangi is disappointed because he",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "will have to work in a bar again."
+                },
+                {
+                  "value": "B",
+                  "label": "cannot afford to study abroad."
+                },
+                {
+                  "value": "C",
+                  "label": "will not be going to Europe."
+                }
+              ]
+            },
+            {
+              "number": 28,
+              "text": "Question 28",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 29,
+              "text": "In the Professor's opinion, Rangi is",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "quite likely to win a scholarship."
+                },
+                {
+                  "value": "B",
+                  "label": "not so likely to win a scholarship."
+                },
+                {
+                  "value": "C",
+                  "label": "highly likely to win a scholarship."
+                }
+              ]
+            },
+            {
+              "number": 30,
+              "text": "What did Rangi feel by the end of the conversation?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "thrilled but nervous"
+                },
+                {
+                  "value": "B",
+                  "label": "relieved and grateful"
+                },
+                {
+                  "value": "C",
+                  "label": "alittle apprehensive"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-f623c7fbc59efe24a2a86212.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-1398aa4313ca1d52f06476c3.webp",
+              "page": 5
+            },
+            {
+              "url": "/library-assets/vol-5d8e3ba2da734b72d1e241a8.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test2-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/2/Part 4.mp3",
+        "sourceSha256": "2b5d2413173f5af2440d312ea929934487b39ff9dcac4cc346fa2f50a6542c45",
+        "sha256": "2b5d2413173f5af2440d312ea929934487b39ff9dcac4cc346fa2f50a6542c45",
+        "start": 0,
+        "end": 267.839,
+        "duration": 267.84,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/2b5d2413173f5af2440d312ea929934487b39ff9dcac4cc346fa2f50a6542c45.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test2-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Leatherback Turtles"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Background:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 31
+                  },
+                  " The advantageous................ of leatherback turtles makes them swim efficiently than others."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 32
+                  },
+                  " it is one of the deepest................ reptile."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 33
+                  },
+                  " Shellis................ not bony to avoid from high pressure."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 34
+                  },
+                  " Leatherbacks can................ in the water for several hours due to their size of lungs."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 35
+                  },
+                  " Main food is jellyfish contains high proportion in................ and mineral."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Research methods:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 36
+                  },
+                  " Scientists can learn their................ pattern in Atlantic ocean."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 37
+                  },
+                  " Scientists can start tracking when the turtle reaches................."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 38
+                  },
+                  " Huge front flipper can produce................ from strong muscles"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 39
+                  },
+                  " A new recorder can monitor not only their location but also the................ in the sea."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 40
+                  },
+                  " Leatherback turtles are found using more................ to search food."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5d8e3ba2da734b72d1e241a8.webp",
+              "page": 6
+            },
+            {
+              "url": "/library-assets/vol-92d2f9b2c253276ccf588fdc.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

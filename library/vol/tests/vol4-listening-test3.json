@@ -1,0 +1,1003 @@
+{
+  "id": "vol4-listening-test3",
+  "book": 4,
+  "test": 3,
+  "title": "VOL 4 · Test 3",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 4/Test 3/test 3.pdf",
+  "parts": [
+    {
+      "id": "vol4-listening-test3-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 3/01.mp3",
+        "sourceSha256": "4f3a5ef174289b1b6e30c1901cf98efcaa47b1e4191bdfadd5c0998f5391a93a",
+        "sha256": "4f3a5ef174289b1b6e30c1901cf98efcaa47b1e4191bdfadd5c0998f5391a93a",
+        "start": 0,
+        "end": 424.0588125,
+        "duration": 424.0718367346939,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/4f3a5ef174289b1b6e30c1901cf98efcaa47b1e4191bdfadd5c0998f5391a93a.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test3-p1-printed-1",
+          "heading": "Questions 1–4",
+          "body": "",
+          "instructions": "Complete the form below. Write NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "HOMECARE CLEANING AGENCY"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "House Details"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Customer referred by: friend"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Location: in the ",
+                  {
+                    "number": 1
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Type of cleaning: regular"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Rooms"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "two ",
+                  {
+                    "number": 2
+                  },
+                  " bedrooms (third bedroom used as a ",
+                  {
+                    "number": 3
+                  },
+                  ")"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "kitchen/diner"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 4
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "family room"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "two bathrooms"
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ce52164df0c5703b72846159.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test3-p1-printed-5",
+          "heading": "Questions 5–7",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 5,
+              "text": "Which extra service does the agency agree to provide?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "changing the bed linen"
+                },
+                {
+                  "value": "B",
+                  "label": "washing the windows"
+                },
+                {
+                  "value": "C",
+                  "label": "cleaning the fridge"
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "text": "What will be cleaned more thoroughly every three months?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the children’s room"
+                },
+                {
+                  "value": "B",
+                  "label": "the carpet"
+                },
+                {
+                  "value": "C",
+                  "label": "the bathroom"
+                }
+              ]
+            },
+            {
+              "number": 7,
+              "text": "The woman would like the cleaners to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "do the washing."
+                },
+                {
+                  "value": "B",
+                  "label": "iron the clothes."
+                },
+                {
+                  "value": "C",
+                  "label": "put the clothes away."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ce52164df0c5703b72846159.webp",
+              "page": 1
+            },
+            {
+              "url": "/library-assets/vol-49886dcdc0fe69ec553000b9.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test3-p1-printed-8",
+          "heading": "Questions 8–10",
+          "body": "",
+          "instructions": "Complete the form below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "HOMECARE CLEANING AGENCY"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Customer Details"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Name:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Rose Kelly"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Address:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "48 ",
+                  {
+                    "number": 8
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Road"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Mount Eden"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Day of job:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "O) pr"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "jo A age c"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Time:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 9
+                  },
+                  " 30 am."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Cost per hour:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "$25"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Maximum length of job: ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-49886dcdc0fe69ec553000b9.webp",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test3-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 3/02.mp3",
+        "sourceSha256": "a79b8b58bfcda5333eb57c39773253219d9a229ef18da261a9f13197e9dc36a5",
+        "sha256": "a79b8b58bfcda5333eb57c39773253219d9a229ef18da261a9f13197e9dc36a5",
+        "start": 0,
+        "end": 398.052875,
+        "duration": 398.05387755102043,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/a79b8b58bfcda5333eb57c39773253219d9a229ef18da261a9f13197e9dc36a5.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test3-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Choose the correct letter A, B or C.\nMuseum tour",
+          "questions": [
+            {
+              "number": 11,
+              "text": "What does the tour guide advise the visitors to do in the museum today?\nA see the most popular exhibits first\nB paya brief visit to each gallery\n(e\ngo to the photography gallery last",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "The museum was designed by William Craven, who also designed",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "a textile factory"
+                },
+                {
+                  "value": "B",
+                  "label": "the town hall"
+                },
+                {
+                  "value": "C",
+                  "label": "the railway station"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "The museum won an award for the preservationof the",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "staircase"
+                },
+                {
+                  "value": "B",
+                  "label": "floor"
+                },
+                {
+                  "value": "C",
+                  "label": "windows"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "Most of the money for the project came from\nA the pubic\nB the government\nG local, businesses",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "Over the next five years, the museum will invest mainly in\nA restoring existing collections.\nB developing educational programmes.\nGc\npurchasing new objects for display.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "Visitors who are interested in learning more about the exhibits should Questions 17-20 What information does the guide give about each of the following collections? Choose FOUR answers from the box and write the correct letter, A-F, next to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "visit the museum’s website"
+                },
+                {
+                  "value": "B",
+                  "label": "read the leaflets on display"
+                },
+                {
+                  "value": "C",
+                  "label": "attend the monthly lectures"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ece14c992773ac2a80bd26d8.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-bd1959a46a75a2a135739408.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test3-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Information\nCollections",
+          "questions": [
+            {
+              "number": 17,
+              "text": "18th-century paintings Ae al"
+            },
+            {
+              "number": 18,
+              "text": "Farnley collection en"
+            },
+            {
+              "number": 19,
+              "text": "kitchen appliances a"
+            },
+            {
+              "number": 20,
+              "text": "fashion gallery jenvsasaissesseere"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "has been shown in different museums"
+            },
+            {
+              "value": "B",
+              "label": "consists of work by a local resident"
+            },
+            {
+              "value": "C",
+              "label": "has exhibits from various countries"
+            },
+            {
+              "value": "D",
+              "label": "in only on temporary display"
+            },
+            {
+              "value": "E",
+              "label": "shows things that are no longer common"
+            },
+            {
+              "value": "F",
+              "label": "is on loan from foreign museum"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-bd1959a46a75a2a135739408.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test3-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 3/03.mp3",
+        "sourceSha256": "5310054de165d32664e4431a5857ab5fe03cd46f5ef9183f801f0775f8d038c0",
+        "sha256": "5310054de165d32664e4431a5857ab5fe03cd46f5ef9183f801f0775f8d038c0",
+        "start": 0,
+        "end": 407.5091875,
+        "duration": 407.51020408163265,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/5310054de165d32664e4431a5857ab5fe03cd46f5ef9183f801f0775f8d038c0.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test3-p3-printed-21",
+          "heading": "Questions 21–25",
+          "body": "",
+          "instructions": "Choose the correct letterfrom A-G\nWhat are the characteristics of the following analysis methods?\nChoose FIVE letters from the box and write letters A-G, next to questions 21-25\nA \nit will save a lot of business time and effort\nB \nitis visualized\nC it does not fit our company\nDit will take too long\nE \nitis easy to use\nF itis difficult to apply\nG \nitis suitable to almost all sized companies\nAnalysis methods\n22 Drill Down\nBo, ede\n24 Pareto\nPo",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Question 21"
+            },
+            {
+              "number": 22,
+              "text": "Question 22"
+            },
+            {
+              "number": 23,
+              "text": "Question 23"
+            },
+            {
+              "number": 24,
+              "text": "Question 24"
+            },
+            {
+              "number": 25,
+              "text": "Question 25"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-818b9ce46e06fadf8eb11eb2.webp",
+              "page": 5
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 21,
+                "text": "Question 21"
+              },
+              {
+                "number": 22,
+                "text": "Question 22"
+              },
+              {
+                "number": 23,
+                "text": "Question 23"
+              },
+              {
+                "number": 24,
+                "text": "Question 24"
+              },
+              {
+                "number": 25,
+                "text": "Question 25"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vol4-listening-test3-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 26,
+              "text": "What does Frances consider as the best strength of the company?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "reputation"
+                },
+                {
+                  "value": "B",
+                  "label": "experienced employees"
+                },
+                {
+                  "value": "C",
+                  "label": "management"
+                }
+              ]
+            },
+            {
+              "number": 27,
+              "text": "What factor did Sam overlooked for the future growth of the company?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "seek for cheaper suppliers"
+                },
+                {
+                  "value": "B",
+                  "label": "set up an overseas office"
+                },
+                {
+                  "value": "C",
+                  "label": "compete with major competitors"
+                }
+              ]
+            },
+            {
+              "number": 28,
+              "text": "Which of the following can be the threat to a company?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "increasing competition"
+                },
+                {
+                  "value": "B",
+                  "label": "outdated technology"
+                },
+                {
+                  "value": "C",
+                  "label": "new legislation"
+                }
+              ]
+            },
+            {
+              "number": 29,
+              "text": "What has Sam learned from the research?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "using better tools"
+                },
+                {
+                  "value": "B",
+                  "label": "cost of a success business"
+                },
+                {
+                  "value": "C",
+                  "label": "gap between reality and theory"
+                }
+              ]
+            },
+            {
+              "number": 30,
+              "text": "What is the professor’s suggestion for the report?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "givea finaldetermination"
+                },
+                {
+                  "value": "B",
+                  "label": "reorganize a clear structure"
+                },
+                {
+                  "value": "C",
+                  "label": "» add more detailed information"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e0876c3f1590c1cace717f2e.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test3-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 3/04.mp3",
+        "sourceSha256": "37c5c6d59125ba88c245d531904bff65b02a07ca8dd7737ddd3105ce56a66382",
+        "sha256": "37c5c6d59125ba88c245d531904bff65b02a07ca8dd7737ddd3105ce56a66382",
+        "start": 0,
+        "end": 297.0,
+        "duration": 916.2971428571428,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/37c5c6d59125ba88c245d531904bff65b02a07ca8dd7737ddd3105ce56a66382.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test3-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below\nWrite NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Employment Survey on Graduates"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Overview"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "interviews from which subject: ",
+                  {
+                    "number": 31
+                  },
+                  " .0. two research methods: email questionnaires and ",
+                  {
+                    "number": 32
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Findings"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "32% of students tended to acquire another ",
+                  {
+                    "number": 33
+                  },
+                  " . only 4% were unemployed most of the students workin the ",
+                  {
+                    "number": 34
+                  },
+                  " sector majority are happy with: ",
+                  {
+                    "number": 35
+                  },
+                  " .0"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Feedback"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Useful skills learned in college:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "workingasa ",
+                  {
+                    "number": 36
+                  },
+                  " member personal organization"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 37
+                  },
+                  " 0... ability"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Useless skills:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 38
+                  },
+                  " . (lack of training) advice on ",
+                  {
+                    "number": 39
+                  },
+                  " (unnecessary) advice on findinga ",
+                  {
+                    "number": 40
+                  },
+                  " (notenough)"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-fbbf266fed9928e63698e8a4.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

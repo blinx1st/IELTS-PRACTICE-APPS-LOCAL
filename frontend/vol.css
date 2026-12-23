@@ -1,0 +1,46 @@
+.series-selector {display:flex; padding:4px; background:#eaf4ff; border-radius:12px; gap:4px}
+.series-selector button {padding:8px 16px; border-radius:9px; color:#24507a; font-weight:700}
+.series-selector button[aria-pressed=true] {background:#116ac1; color:white}
+.vol-figure {margin:0 auto 1rem; max-width:780px}
+.vol-figure .figure-scroll {overflow:auto}
+.vol-figure .figure-scroll > div {overflow:hidden; background:white}
+.vol-figure img {display:block; width:100%; height:auto; max-height:none}
+.vol-sheet {container-type:inline-size; max-width:100%; margin:0 auto}
+.vol-page {display:block; width:100%; height:auto; margin:0 auto 8px; border:1px solid #ceddeb}
+.vol-pages {max-width:860px; margin:auto}
+.vol-answers {position:sticky; bottom:0; background:#eff7ff; padding:6px; display:grid; grid-auto-flow:column; grid-template-rows:repeat(2,auto); grid-auto-columns:minmax(176px,1fr); overflow:auto; gap:5px; border:1px solid #b4cde4; border-radius:10px; z-index:2; max-height:40vh}
+.vol-answers > div {display:grid; grid-template-columns:2em 1fr 28px; align-items:center; border:1px solid #b8cde0; border-radius:6px; background:white; min-width:0}
+.vol-answers label {text-align:center; font-weight:700; color:#1d5793}
+.vol-answers :is(input,select) {width:100%; min-width:0; font:inherit; font-size:max(.9em,14px); color:#163653; border:0; border-left:1px solid #d2e0ed; padding:5px; background:white}
+.vol-answers > div:is(:focus-within,.current) {outline:2px solid #1476d4}
+.vol-answers small {grid-column:1/-1; padding:2px 6px; color:#913926; overflow-wrap:anywhere}
+.vol-answers .correct small {color:#146035}
+@container (min-width:900px) {
+  .vol-sheet .vol-answers {grid-auto-flow:row; grid-template-columns:1fr; grid-template-rows:none; align-self:start; top:8px; bottom:auto; max-height:60vh}
+  .vol-sheet .vol-pages {width:calc(100% - 265px); float:left}
+  .vol-sheet .vol-pages + .vol-answers {margin-left:calc(100% - 250px)}
+}
+.vol-sheet::after {display:block; content:""; clear:both}
+.vol-answers {bottom:-1px; box-shadow:0 -5px 12px #143b6314; scroll-snap-type:x proximity}
+.vol-answers > div {scroll-snap-align:start}
+.questions-pane:has(.vol-sheet) {padding-bottom:0}
+.questions-pane:has(.vol-sheet) .pane-caption {display:none}
+.vol-sheet .group-heading {margin:0 0 8px}
+.vol-pages {overflow-x:auto}
+.vol-page {position:relative; isolation:isolate; max-width:none; width:max(100%,calc(var(--reading-size,16px) * 35))}
+.vol-page > img {display:block; width:100%; height:auto; user-select:none}
+.vol-text-layer {position:absolute; inset:0; overflow:hidden; mix-blend-mode:multiply}
+.vol-line {position:absolute; container-type:size; cursor:text; white-space:pre; user-select:text}
+.vol-line > span {display:inline-block; width:max-content; transform-origin:left top; transform:scaleX(var(--fit,1)); vertical-align:top; font:100cqh/1 Arial,sans-serif; letter-spacing:normal}
+.vol-page .vol-line span, .vol-page .vol-line mark {color:transparent!important; padding:0; margin:0; text-shadow:none}
+.vol-page .vol-line ::selection {background:#91caff; color:transparent}
+.vol-line .note-anchor {text-decoration:none; border-bottom:2px solid #1375d5}
+.vol-page {container-type:inline-size}
+.vol-inline {position:absolute; transform:translateY(-50%); padding:0 2px; height:max(17px,2.45cqw); font:600 max(12px,1.85cqw)/1 Arial,sans-serif; color:#064688; background:#f6fbff; border:1px solid #508ecb; border-radius:4px}
+.vol-inline {scroll-margin-block:32px 115px}
+.vol-inline:focus {background:white; z-index:2; outline:2px solid #1476d4}
+.vol-inline:disabled {opacity:1}
+.passage-text:has(.vol-page) {margin-top:0; overflow-x:auto}
+@container (max-width:899px) {
+  .vol-sheet .vol-answers {grid-auto-columns:max(180px,calc((100% - 10px)/3))}
+}

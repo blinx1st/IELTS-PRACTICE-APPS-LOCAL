@@ -77,9 +77,11 @@ def read_json(path):
 
 
 def load_test(test_id):
-    if not test_id.startswith("cam") or any(c not in "abcdefghijklmnopqrstuvwxyz0123456789-" for c in test_id):
+    if not test_id.startswith(("cam", "vol")) or any(c not in "abcdefghijklmnopqrstuvwxyz0123456789-" for c in test_id):
         raise HTTPException(404, "Không tìm thấy đề.")
     base = LIBRARY / 'listening' if '-listening-' in test_id else LIBRARY
+    if test_id.startswith('vol'):
+        base = LIBRARY / 'vol'
     file = base / "tests" / f"{test_id}.json"
     if not file.exists():
         raise HTTPException(404, "Đề chưa được chuẩn bị.")
@@ -91,15 +93,24 @@ def load_test(test_id):
 
 def ready(test, key):
     numbers = sorted(int(n) for n in question_map(test))
+    vol = test.get('id', '').startswith('vol')
+    required = 'imported' if vol else 'verified'
+    if vol:
+        if any(not (LIBRARY / 'assets' / Path(image['url']).name).is_file()
+               for unit in units(test) for item in [unit, *unit['groups']]
+               for image in item.get('sourceImages', [])):
+            return False
+        if test.get('skill') == 'listening' and not (LIBRARY / 'vol' / 'transcripts' / (test['id'] + '.json')).is_file():
+            return False
     if test.get('skill') == 'listening':
-        return (test.get('verification', {}).get('status') == 'verified'
+        return (test.get('verification', {}).get('status') == required
                 and [u['number'] for u in units(test)] == [1, 2, 3, 4]
                 and all(len([q for g in u['groups'] for q in g['questions']]) == 10
-                        and u.get('audio', {}).get('verification', {}).get('status') == 'verified'
+                        and u.get('audio', {}).get('verification', {}).get('status') == required
                         and (LIBRARY / 'audio' / Path(u['audio']['url']).name).is_file() for u in units(test))
                 and numbers == list(range(1, 41))
                 and all(key.get('answers', {}).get(str(n)) for n in numbers))
-    return (test.get("verification", {}).get("status") == "verified"
+    return (test.get("verification", {}).get("status") == required
             and len(test["passages"]) == 3
             and sum(len(g["questions"]) for p in test["passages"] for g in p["groups"]) == 40
             and numbers == list(range(1, 41))
@@ -130,7 +141,8 @@ def get_attempt(db, attempt_id):
 def public(a, include_test=True):
     result = {k: v for k, v in a.items() if k not in ("keySnapshot", "testSnapshot", "transcriptSnapshot")}
     if include_test:
-        result["test"] = present(a["testSnapshot"], LIBRARY, a.get("annotations", []))
+        result["test"] = present(a["testSnapshot"], LIBRARY, a.get("annotations", []),
+                                 key_snapshot=a.get("keySnapshot"))
     result.setdefault('answerParts', {})
     result.setdefault('skill', 'reading')
     if a['mode'] == 'exam':
@@ -159,20 +171,28 @@ async def shutdown(request: Request):
 
 
 @app.get("/api/library")
-def library(skill: Literal['reading', 'listening'] = 'reading'):
+def library(skill: Literal['reading', 'listening'] = 'reading',
+            collection: Literal['cambridge', 'vol'] = 'cambridge'):
     books = []
-    for book in range(13, 22):
+    vol = collection == 'vol'
+    catalog = LIBRARY / 'vol' / 'catalog.json'
+    index = read_json(catalog)[skill] if vol and catalog.exists() else {}
+    for book in (range(1, 10) if vol else range(13, 22)):
         tests = []
-        for n in range(1, 5):
-            tid = f"cam{book}-{'listening-' if skill == 'listening' else ''}test{n}"
+        entries = index.get(str(book), []) if vol else [None] * 4
+        for n, reason in enumerate(entries, 1):
+            tid = f"{'vol' if vol else 'cam'}{book}-{'listening-' if skill == 'listening' else ''}test{n}"
             try:
+                if reason:
+                    raise HTTPException(404)
                 t, k = load_test(tid)
                 tests.append({"id": tid, "book": book, "test": n, "title": t["title"], "ready": ready(t, k),
                               "hasReview": has_review(t,k,LIBRARY),
                               "verification": t.get("verification", {}),
                               "skill": skill, "passages": [{"number": p["number"], "title": p["title"], "questions": len([q for g in p["groups"] for q in g["questions"]])} for p in units(t)]})
             except HTTPException:
-                tests.append({"id": tid, "skill": skill, "book": book, "test": n, "title": f"Cambridge {book} · Test {n}", "ready": False, "passages": []})
+                tests.append({"id": tid, "skill": skill, "book": book, "test": n, "title": f"{'VOL' if vol else 'Cambridge'} {book} · Test {n}", "ready": False, "passages": [],
+                              "verification": {"status": "pending", "note": reason or "Chưa có dữ liệu đề."}})
         books.append({"number": book, "available": any(t['ready'] for t in tests), "tests": tests})
     return {"books": books, 'skill': skill, "readyCount": sum(t["ready"] for b in books for t in b["tests"])}
 
@@ -213,7 +233,7 @@ def start(body: Start):
          "answers": {}, "answerParts": {}, "flags": [], "annotations": [], "currentPassage": body.passage or 1, "result": None}
     a['skill'] = body.skill
     if listening:
-        tp = LIBRARY / 'listening' / 'transcripts' / (body.testId + '.json')
+        tp = LIBRARY / ('vol' if body.testId.startswith('vol') else 'listening') / 'transcripts' / (body.testId + '.json')
         if not tp.is_file(): raise HTTPException(409, 'Transcript chưa được kiểm tra.')
         a.update(part=body.part if body.mode == 'practice' else None, passage=None,
                  currentPassage=body.part or 1, player=initial_player(t, body.part if body.mode == 'practice' else None),

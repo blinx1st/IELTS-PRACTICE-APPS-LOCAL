@@ -70,6 +70,8 @@ import "./listening.css";
 import "./experience.css";
 import "./ux-upgrade.css";
 import "./book-layout.css";
+import "./vol.css";
+import { VolPage, VolFigure } from "./VolPage";
 import { appLogoUrl } from './brand';
 import {ReadingReviewPanel} from './ReadingReview';
 import type {ReadingReview,ReviewEvidence} from './types';
@@ -177,7 +179,7 @@ function App() {
     [book, setBook] = useState(() => {
       try {
         const n = Number(localStorage.getItem("reading-room:book"));
-        return Number.isInteger(n) && n >= 13 && n <= 20 ? n : 20;
+        return Number.isInteger(n) && ((n >= 13 && n <= 21) || (n >= 1 && n <= 9)) ? n : 20;
       } catch {
         return 20;
       }
@@ -188,6 +190,8 @@ function App() {
       localStorage.setItem("reading-room:book", String(book));
     } catch {}
   }, [book]);
+  const vol = book < 10;
+  const series = vol ? "VOL" : "Cambridge";
   const refreshSequence = useRef(0);
   const navigate = (path: string) => {
     location.hash = path;
@@ -196,7 +200,7 @@ function App() {
     const sequence = ++refreshSequence.current;
     try {
       const [l, a] = await Promise.all([
-        api<Library>("/library?skill=" + skill),
+        api<Library>("/library?skill=" + skill + (vol ? "&collection=vol" : "")),
         api<Attempt[]>("/attempts?skill=" + skill),
       ]);
       if (sequence !== refreshSequence.current) return;
@@ -206,19 +210,21 @@ function App() {
     } catch (e) {
       if (sequence === refreshSequence.current) setError((e as Error).message);
     }
-  }, [skill]);
+  }, [skill, vol]);
   useEffect(() => {
     const h = () => setRoute(location.hash.slice(1) || "/");
     addEventListener("hashchange", h);
+    return () => removeEventListener("hashchange", h);
+  }, []);
+  useEffect(() => {
+    // Avoid scanning both the catalog and study history while an exam is open.
+    if (route.startsWith("/attempt/") || route === "/familiarisation") return;
     void refresh();
     const t = setInterval(refresh, 30000);
     return () => {
-      removeEventListener("hashchange", h);
+      refreshSequence.current++;
       clearInterval(t);
     };
-  }, [refresh]);
-  useEffect(() => {
-    if (!route.startsWith("/attempt/")) void refresh();
   }, [route, refresh]);
   if (route === "/familiarisation")
     return <Familiarisation onBack={() => navigate("/")} />;
@@ -235,6 +241,7 @@ function App() {
   const totalCorrect = graded.reduce((s, a) => s + a.result!.score, 0),
     totalMarked = graded.reduce((s, a) => s + a.result!.total, 0);
   const selected = library?.books.find((b) => b.number === book);
+  const readyCount = selected?.tests.filter(t => t.ready).length ?? 0;
   const panel =
     route === "/history"
       ? "history"
@@ -352,7 +359,7 @@ function App() {
                     Không gian luyện {skillName} của bạn<span>.</span>
                   </h1>
                   <p>
-                    Đề Cambridge quen thuộc. Trải nghiệm thi thật. Theo nhịp học
+                    Đề Cambridge và VOL. Trải nghiệm thi thật. Theo nhịp học
                     của bạn.
                   </p>
                 </div>
@@ -446,7 +453,7 @@ function App() {
                   icon={<FolderOpen size={20} />}
                   value={library?.readyCount || 0}
                   label="Đề sẵn sàng luyện tập"
-                  detail="Cambridge 13–21"
+                  detail={vol ? "VOL 1–9" : "Cambridge 13–21"}
                 />
                 <Stat
                   icon={<CheckCircle2 size={20} />}
@@ -472,15 +479,18 @@ function App() {
               <section id="test-library" className="library-section">
                 <div className="section-heading">
                   <div>
-                    <h2>Thư viện Cambridge</h2>
-                    <p>Chọn bộ sách và bắt đầu bài luyện phù hợp.</p>
+                    <h2>Thư viện {series}</h2>
+                    <p>{vol ? "Làm bài trực tiếp trên văn bản. Mở Source để đối chiếu với đề gốc." : "Chọn bộ sách và bắt đầu bài luyện phù hợp."}</p>
                   </div>
-                  <span className="subtle-tag">{skillName.toUpperCase()}</span>
+                  <div className="series-selector" role="group" aria-label="Bộ đề">
+                    <button aria-pressed={!vol} onClick={() => { if (vol) { setLibrary(null); setBook(20); } }}>Cambridge</button>
+                    <button aria-pressed={vol} onClick={() => { if (!vol) { setLibrary(null); setBook(1); } }}>VOL</button>
+                  </div>
                 </div>
                 <div
                   className="book-tabs"
                   role="tablist"
-                  aria-label="Sách Cambridge"
+                  aria-label={"Sách " + series}
                   onKeyDown={onTabKeyDown}
                 >
                   {library?.books.map((b) => (
@@ -491,7 +501,7 @@ function App() {
                       className={book === b.number ? "selected" : ""}
                       onClick={() => setBook(b.number)}
                     >
-                      <span>Cambridge</span>
+                      <span>{series}</span>
                       <strong>{b.number}</strong>
                       {!b.available && <small>Chưa có</small>}
                     </button>
@@ -505,20 +515,17 @@ function App() {
                 ) : !selected?.available ? (
                   <div className="empty">
                     <BookOpen size={35} />
-                    <h3>Cambridge {book} đang được chuẩn bị</h3>
-                    <p>
-                      Bổ sung PDF rồi chạy công cụ chuẩn bị thư viện để thêm bộ
-                      đề này.
-                    </p>
+                    <h3>{series} {book} đang được chuẩn bị</h3>
+                    <p>{selected?.tests[0]?.verification?.note || "Chưa có đủ tài liệu cho kỹ năng này."}</p>
                   </div>
                 ) : (
                   <>
                     <div className="collection-label">
-                      <strong>Cambridge IELTS {book}</strong>
+                      <strong>{vol ? "VOL" : "Cambridge IELTS"} {book}</strong>
                       <span>
-                        {skill === "listening"
-                          ? "4 đề · 16 Parts · 160 câu hỏi"
-                          : "4 đề · 12 bài đọc · 160 câu hỏi"}
+                        {readyCount} đề · {skill === "listening"
+                          ? (readyCount * 4) + " Parts"
+                          : (readyCount * 3) + " bài đọc"} · {readyCount * 40} câu hỏi
                       </span>
                     </div>
                     <div className="test-grid">
@@ -556,7 +563,8 @@ function App() {
                                 ? "Listening"
                                 : "Academic Reading"}
                             </h3>
-                            {skill==='reading'&&<small className="muted">{t.hasReview?'Có lời giải và dẫn chứng · 40/40 câu':'Có chấm điểm · lời giải chi tiết đang bổ sung'}</small>}
+                            {vol && <small className="muted">{t.ready ? "Chấm theo khóa VOL · Điểm tham khảo" : t.passages.length ? "Thiếu trang đề hoặc file audio." : ""}</small>}
+                            {!vol && skill==='reading'&&<small className="muted">{t.hasReview?'Có lời giải và dẫn chứng · 40/40 câu':'Có chấm điểm · lời giải chi tiết đang bổ sung'}</small>}
                             <div className="test-meta">
                               <span>
                                 <Clock3 size={14} />
@@ -581,8 +589,7 @@ function App() {
                                 ))
                               ) : (
                                 <p className="muted">
-                                  Đang số hoá bài đọc và kiểm tra đáp án từ tài
-                                  liệu của bạn.
+                                  {t.verification?.note || "Đang đối chiếu tài liệu."}
                                 </p>
                               )}
                             </div>
@@ -919,7 +926,7 @@ function StartModal({
   };
   return (
     <Modal
-      title={`Cambridge ${test.book} · Test ${test.test}`}
+      title={test.title}
       onClose={onClose}
     >
       <p className="muted">
@@ -1204,7 +1211,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
   useEffect(()=>{
     if(a?.status!=='graded'||listening)return;
     const row=a.result?.rows.find(r=>r.status!=='correct')||a.result?.rows[0];
-    if(row){setFocused(row.number);setDisplayPassage(row.passage);setReviewTab('review');}
+    if(row){setFocused(row.number);setDisplayPassage(row.passage);setReviewTab(a.testId.startsWith('vol')?'questions':'review');}
   },[id,a?.status,listening]);
   useEffect(()=>{setEvidenceTarget(null);},[focused]);
   const reviewEntry=reviewTab==='review'&&a?.status==='graded'&&!listening?reviewData?.entries[focused??a.numbers[0]]:undefined;
@@ -1305,7 +1312,19 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
         const el = document.querySelector<HTMLElement>(
           '[data-question="' + target + '"]'
         );
-        el?.scrollIntoView({ behavior: "auto", block: "center" });
+        if (el?.closest(".vol-answers")) {
+          const blank = el.closest(".vol-sheet")?.querySelector<HTMLElement>(`[data-inline-answer="${n}"]`);
+          const page = group?.questions.find(q => q.number === n)?.sourcePage;
+          const img = el.closest(".vol-sheet")?.querySelector<HTMLElement>(`[data-source-page="${page}"]`);
+          if (blank) blank.scrollIntoView({block:"center", inline:"nearest"});
+          else if (img && questions.current) {
+            const pane = questions.current.getBoundingClientRect();
+            const bounds = img.getBoundingClientRect();
+            if (bounds.top > pane.bottom - 110 || bounds.bottom < pane.top + 50)
+              img.scrollIntoView({block:"start"});
+          }
+          el.scrollIntoView({block:"nearest", inline:"center"});
+        } else el?.scrollIntoView({ behavior: "auto", block: "center" });
         (
           el?.querySelector<HTMLElement>(
             "input:not(:disabled),select:not(:disabled),textarea:not(:disabled)"
@@ -1796,14 +1815,17 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
                 </button>
               )}
             </div>
-            <h1>{p.title}</h1>
-            <p className="reading-instruction">
+            {!!p.paragraphs.length && <h1>{p.title}</h1>}
+            {!!p.paragraphs.length && <p className="reading-instruction">
               You should spend about 20 minutes on Questions{" "}
               {p.groups[0]?.questions[0]?.number}–
               {p.groups.at(-1)?.questions.at(-1)?.number}, which are based on
               Reading Passage {p.number}.
-            </p>
+            </p>}
             <div className="passage-text">
+              {!p.paragraphs.length && p.sourceImages?.map(img =>
+                <VolPage key={img.url} page={img} anchor={p.id} alt={"Reading page " + img.page}
+                  annotations={a.annotations} onEdit={displayNote} />)}
               {p.paragraphs.map((par) => (
                 <p key={par.id} className={par.kind} data-review-paragraph={par.id}>
                   {par.label && (
@@ -1869,7 +1891,7 @@ function Exam({ id, onBack }: { id: string; onBack: () => void }) {
           {!listening&&a.status==='graded'&&<div className="review-tabs" role="tablist" aria-label="Chế độ xem bài đã chấm" onKeyDown={e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();const next=reviewTab==='review'?'questions':'review';setReviewTab(next);e.currentTarget.querySelector<HTMLButtonElement>('[data-review-tab="'+next+'"]')?.focus();}}}><button role="tab" data-review-tab="questions" tabIndex={reviewTab==='questions'?0:-1} aria-selected={reviewTab==='questions'} onClick={()=>setReviewTab('questions')}>Đề bài</button><button role="tab" data-review-tab="review" tabIndex={reviewTab==='review'?0:-1} aria-selected={reviewTab==='review'} onClick={()=>setReviewTab('review')}>Chữa bài</button></div>}
           {!listening&&a.status==='graded'&&reviewTab==='review'&&<ReadingReviewPanel attempt={a} data={reviewData} error={reviewError} number={focused??a.numbers[0]} onQuestion={jump} onShowQuestion={()=>jump(focused??a.numbers[0],true)} onSummary={()=>setResultsOpen(true)} onRetry={()=>setReviewRetry(x=>x+1)} onEvidence={e=>{setEvidenceTarget({...e});setDisplayPassage(a.test.passages.find(p=>p.id===e.passageId)?.number??p.number);}}/>}
           <div hidden={!listening&&a.status==='graded'&&reviewTab==='review'}>
-          {listening&&<div className="listening-part-context"><h1>{p.title}</h1><p>Questions {p.groups[0]?.questions[0]?.number}–{p.groups.at(-1)?.questions.at(-1)?.number}</p></div>}
+          {listening&&p.groups[0]?.renderMode!=='sheet'&&<div className="listening-part-context"><h1>{p.title}</h1><p>Questions {p.groups[0]?.questions[0]?.number}–{p.groups.at(-1)?.questions.at(-1)?.number}</p></div>}
           {p.groups.map((g) => (
             <QuestionGroup
               key={g.id}
@@ -2307,6 +2329,7 @@ function QuestionGroup({
       ? o.label
       : `${o.value}. ${o.label}`;
   const optsFor = (q: { options?: Option[] }) => q.options || g.options || [];
+  const illustration = g.figure && <VolFigure figure={g.figure} heading={g.heading} />;
   const flag = (n: number) => (
     <button
       className={"flag-button " + (a.flags.includes(n) ? "flagged" : "")}
@@ -2318,6 +2341,37 @@ function QuestionGroup({
     >
       <Flag size={14} />
     </button>
+  );
+  if (g.renderMode === "sheet") return (
+    <div className="vol-sheet">
+      <div className="group-heading">
+        <h2>{g.heading}</h2>
+        <button className="source-link" onClick={() => source(g.sourceImages!)}>Source</button>
+      </div>
+      <div className="vol-pages">
+        {g.sourceImages?.map(img => <VolPage key={img.url} page={img} anchor={g.id}
+          fields={{questions:g.questions, answers:a.answers, editable, onAnswer, onFocus}}
+          alt={"Questions page " + img.page} annotations={a.annotations} onEdit={onAnnotation} />)}
+        {g.instructions && <p>{g.instructions}</p>}
+      </div>
+      <div className="vol-answers" aria-label="Answer sheet">
+        {g.questions.map(q => {
+          const n=q.number, value=a.answers[n] || "";
+          const common = {id:"answer-"+n, "aria-label":"Answer "+n, value, disabled:!editable,
+            onChange:(e:React.ChangeEvent<HTMLInputElement | HTMLSelectElement>)=>onAnswer(n,e.target.value)};
+          return <div key={n} data-question={n}
+            className={(focused===n?"current ":"")+(results[n]?.status || "")}
+            onFocus={()=>onFocus(n)}>
+            <label htmlFor={common.id}>{n}</label>
+            {q.options?.length ? <select {...common}><option value="">—</option>
+              {q.options.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}</select>
+              : <input {...common} autoComplete="off" spellCheck={false} maxLength={1000} />}
+            {flag(n)}
+            {results[n] && <small>{results[n].status==="correct"?"✓ ":"→ "}{results[n].accepted.join(" / ")}</small>}
+          </div>
+        })}
+      </div>
+    </div>
   );
   if (a.skill === "listening" && g.type === "matching" && !g.layout)
     return (
@@ -2341,6 +2395,7 @@ function QuestionGroup({
             onEdit={onAnnotation}
           />
         </div>
+        {illustration}
         <ListeningMatching
           twoColumns={twoColumns}
           {...{
@@ -2391,6 +2446,7 @@ function QuestionGroup({
             onEdit={onAnnotation}
           />
         </div>
+        {illustration}
         {g.layout.kind === "table" ? (
           <InteractiveTable {...props} />
         ) : g.layout.kind === "matrix" ? (
@@ -2423,6 +2479,7 @@ function QuestionGroup({
           onEdit={onAnnotation}
         />
       </div>
+      {illustration}
       {showBody && textBody && !imageMode && !inline && (
         <div className="task-body">
           <Annotated

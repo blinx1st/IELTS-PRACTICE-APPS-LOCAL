@@ -1,0 +1,1099 @@
+{
+  "id": "vol1-listening-test5",
+  "book": 1,
+  "test": 5,
+  "title": "VOL 1 · Test 5",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 7/các đề update web khác trên bản pdf/VOL 1 TEST 5.pdf",
+  "parts": [
+    {
+      "id": "vol1-listening-test5-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/các đề update web khác trên bản pdf/Test 5 vol 1 audio.mp3",
+        "sourceSha256": "006a56106cb34c388871b0cc4faedf5088e4ce315022a13b90d2ebf52003d0b5",
+        "start": 0,
+        "end": 398.988,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 399,
+        "duration": 398.988,
+        "sha256": "b67a406827e8feff0cfe4ba6a5fe7fcefb8752af72864a3cc70cd2f207eae85d",
+        "url": "/library-audio/b67a406827e8feff0cfe4ba6a5fe7fcefb8752af72864a3cc70cd2f207eae85d.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test5-p1-printed-1",
+          "heading": "Questions 1–2",
+          "body": "",
+          "instructions": "Write ONE WORD AND/OR A NUMBER for each answer",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Gym Membership Form"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Personal Details"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Name:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Jean Simpson"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Date of birth:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 1
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Address:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "70, ",
+                  {
+                    "number": 2
+                  },
+                  " Lane Surfers Paradise, 4167"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Home phone:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "33784150"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-87a207042d2c04f782317531.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test5-p1-printed-3",
+          "heading": "Questions 3–4",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 3,
+              "text": "What is Jean’s reason for choosing the yearly payment option?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to save money"
+                },
+                {
+                  "value": "B",
+                  "label": "to get a free gift"
+                },
+                {
+                  "value": "C",
+                  "label": "to become fitter"
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "text": "What is Jean doing in July this year?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "going on holiday"
+                },
+                {
+                  "value": "B",
+                  "label": "travelling for business"
+                },
+                {
+                  "value": "C",
+                  "label": "getting married"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-87a207042d2c04f782317531.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test5-p1-printed-5",
+          "heading": "Questions 5–10",
+          "body": "",
+          "instructions": "How does Jean feel about facilities listed below?\nChoose the correct letter, A, B, or C.",
+          "questions": [
+            {
+              "number": 5,
+              "text": "group fitness class"
+            },
+            {
+              "number": 6,
+              "text": "general weight training"
+            },
+            {
+              "number": 7,
+              "text": "group fitness in the pool"
+            },
+            {
+              "number": 8,
+              "text": "swimming"
+            },
+            {
+              "number": 9,
+              "text": "sauna"
+            },
+            {
+              "number": 10,
+              "text": "child minding"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "she might be interested in the future."
+            },
+            {
+              "value": "B",
+              "label": "she is interested now."
+            },
+            {
+              "value": "C",
+              "label": "she is not interested at all."
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e625b282ff4c3d4c79c6cfea.webp",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test5-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/các đề update web khác trên bản pdf/Test 5 vol 1 audio.mp3",
+        "sourceSha256": "006a56106cb34c388871b0cc4faedf5088e4ce315022a13b90d2ebf52003d0b5",
+        "start": 0,
+        "end": 383.016,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 399,
+        "originalEnd": 782,
+        "duration": 383.016,
+        "sha256": "f1e5bcac704979bb7dee72f95b214b1004c62b5cf410f656481850b4d38e981d",
+        "url": "/library-audio/f1e5bcac704979bb7dee72f95b214b1004c62b5cf410f656481850b4d38e981d.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test5-p2-printed-11",
+          "heading": "Questions 11–18",
+          "body": "",
+          "instructions": "Complete the form below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            },
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "SPRING FESTIVAL"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Event"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Location"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Date and Time"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Other Information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Firework display"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Near the"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 11
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "4 September"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "9 p.m."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Pack a ",
+                  {
+                    "number": 12
+                  },
+                  " and blanket"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Display of"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 13
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Central Park"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Daily"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Buses run from the town centre every ",
+                  {
+                    "number": 14
+                  },
+                  " minutes"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The ",
+                  {
+                    "number": 15
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Show"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Exhibition Centre"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "10-15 September"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "9 a.m. -10 p.m."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "‘Grow Your"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Imagination’"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "In the"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 16
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "11-19 September"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "‘Swing in Spring’"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "In the"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 17
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "17&18 September"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Saturday matinee"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Performance at ",
+                  {
+                    "number": 18
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-10eca4537106e0fd3e94de6f.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test5-p2-printed-19",
+          "heading": "Questions 19–20",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 19,
+              "text": "In the Spring Festival competition, you can win",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "a family pass to ‘Balloons Down Under’"
+                },
+                {
+                  "value": "B",
+                  "label": "a cheque for $200"
+                },
+                {
+                  "value": "C",
+                  "label": "a flight in a hot air balloon"
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "You can get an entry form for the competition from",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the radio station"
+                },
+                {
+                  "value": "B",
+                  "label": "the newspaper"
+                },
+                {
+                  "value": "C",
+                  "label": "the Festival’s website"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-10eca4537106e0fd3e94de6f.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-b877ea98fb234b2f5077103d.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test5-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/các đề update web khác trên bản pdf/Test 5 vol 1 audio.mp3",
+        "sourceSha256": "006a56106cb34c388871b0cc4faedf5088e4ce315022a13b90d2ebf52003d0b5",
+        "start": 0,
+        "end": 396.984,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 782,
+        "originalEnd": 1179,
+        "duration": 396.984,
+        "sha256": "4aa3febe5bdee1e4ba51b41a0c46481a9b5504ad5c5846430874ecf847af671a",
+        "url": "/library-audio/4aa3febe5bdee1e4ba51b41a0c46481a9b5504ad5c5846430874ecf847af671a.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test5-p3-printed-21",
+          "heading": "Questions 21–24",
+          "body": "",
+          "instructions": "Choose the correct answer.\nFeedback on journalism course and work experience placements",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Which part of the Techniques of Writing module did both Geo and Christine find helpful?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "structuring their writing"
+                },
+                {
+                  "value": "B",
+                  "label": "understanding grammatical rules"
+                },
+                {
+                  "value": "C",
+                  "label": "developing summarising skills"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Geoff says that the interviewing Techniques module was useful for",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "preparing government press releases"
+                },
+                {
+                  "value": "B",
+                  "label": "doing background research for his department manager."
+                },
+                {
+                  "value": "C",
+                  "label": "gathering material for the in-house newsletter"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What addition to the Online Journalism module does Christine suggest?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "technical help with web design"
+                },
+                {
+                  "value": "B",
+                  "label": "practice in special online writing styles"
+                },
+                {
+                  "value": "C",
+                  "label": "advice on dealing with customer questions"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Geoff thought that the book Government and the Press was",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "irrelevant to his needs"
+                },
+                {
+                  "value": "B",
+                  "label": "quite out of date."
+                },
+                {
+                  "value": "C",
+                  "label": "very theoretical"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-b877ea98fb234b2f5077103d.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test5-p3-printed-25",
+          "heading": "Questions 25–26",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n25-26 Which TWO things do the students say about the public relations department\nmanager?",
+          "questions": [
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "She was very good at delegating responsibilities"
+            },
+            {
+              "value": "B",
+              "label": "She was readily accessible to the students"
+            },
+            {
+              "value": "C",
+              "label": "She had lots of useful contacts in government"
+            },
+            {
+              "value": "D",
+              "label": "She was familiar with the students' journalism course"
+            },
+            {
+              "value": "E",
+              "label": "She had carefully prepared for their placement"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-74957c2aca469e64174396ab.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test5-p3-printed-27",
+          "heading": "Questions 27–28",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n27-28 Which TWO tasks in their work experience did the students dislike most?",
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "drafting policy documents"
+            },
+            {
+              "value": "B",
+              "label": "editing colleagues' written material"
+            },
+            {
+              "value": "C",
+              "label": "giving talks to local students"
+            },
+            {
+              "value": "D",
+              "label": "researching issues for the department manager"
+            },
+            {
+              "value": "E",
+              "label": "writing articles for the newsletter"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-74957c2aca469e64174396ab.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test5-p3-printed-29",
+          "heading": "Questions 29–30",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n29-30 Which TWO things must the students do together before finishing their placement\nreport?",
+          "questions": [
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "finalise their bibliography"
+            },
+            {
+              "value": "B",
+              "label": "decide on a series of recommendations"
+            },
+            {
+              "value": "C",
+              "label": "collect the documents they will include"
+            },
+            {
+              "value": "D",
+              "label": "write an introductory section"
+            },
+            {
+              "value": "E",
+              "label": "complete the descriptions of their jobs"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-74957c2aca469e64174396ab.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test5-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/các đề update web khác trên bản pdf/Test 5 vol 1 audio.mp3",
+        "sourceSha256": "006a56106cb34c388871b0cc4faedf5088e4ce315022a13b90d2ebf52003d0b5",
+        "start": 0,
+        "end": 387.0,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1179,
+        "originalEnd": 1566,
+        "duration": 387.0,
+        "sha256": "52943c2b76c21b0c48e9f35f8be328e1dfbc37f3ca967bb7ad135ef1cb4bdd9b",
+        "url": "/library-audio/52943c2b76c21b0c48e9f35f8be328e1dfbc37f3ca967bb7ad135ef1cb4bdd9b.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test5-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below\nWrite ONE WORD ONLY for each answer",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Seed Banks"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Ancient Mesopotamia"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "8000 BC crops were gathered to prepare food produce ",
+                  {
+                    "number": 31
+                  },
+                  " and to provide seeds"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Archaeologists discovered that seeds were placed in baskets and buried underground"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Seeds were mixed with ",
+                  {
+                    "number": 32
+                  },
+                  " before being buried."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Strong seeds underground meant that no ",
+                  {
+                    "number": 33
+                  },
+                  " could eat them."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Seed banks today"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "They protect seeds from natural disasters such as ",
+                  {
+                    "number": 34
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "They protect certain plant crops"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "They allow for research into ",
+                  {
+                    "number": 35
+                  },
+                  " that can be made from plants"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The samples:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "are given an individual ",
+                  {
+                    "number": 36
+                  },
+                  " for identification purpose"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "are cleaned in a room with controlled temperature and ",
+                  {
+                    "number": 37
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "are frozen and stored in containers to prevent ",
+                  {
+                    "number": 38
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "even include species of plant that are ",
+                  {
+                    "number": 39
+                  },
+                  " to people."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 40
+                  },
+                  " from individuals are often needed to maintain seed banks."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9ab886f80acdc58b9ecbe8ac.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

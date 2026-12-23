@@ -1,0 +1,1204 @@
+{
+  "id": "vol2-listening-test7",
+  "book": 2,
+  "test": 7,
+  "title": "VOL 2 · Test 7",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 2/Test 7/Listening.pdf",
+  "parts": [
+    {
+      "id": "vol2-listening-test7-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/7/ section 1.m4a",
+        "sourceSha256": "5c35138e8ccffa1542d9cb733d39da53c9c8850c7271b9ecc9b7c7d0ce85f8ba",
+        "sha256": "5c35138e8ccffa1542d9cb733d39da53c9c8850c7271b9ecc9b7c7d0ce85f8ba",
+        "start": 0,
+        "end": 588.5723125,
+        "duration": 588.625850340136,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/5c35138e8ccffa1542d9cb733d39da53c9c8850c7271b9ecc9b7c7d0ce85f8ba.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test7-p1-printed-1",
+          "heading": "Questions 1–8",
+          "body": "",
+          "instructions": "Choose the correct letter. A. B or C.\nExample\nThe man wants to visit the centre with\nA afriends\nB relative\nC colleagues",
+          "questions": [
+            {
+              "number": 1,
+              "text": "The centre has enough accommodation for",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "18 people"
+                },
+                {
+                  "value": "B",
+                  "label": "20 people"
+                },
+                {
+                  "value": "C",
+                  "label": "38 people"
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "text": "the meeting room is currently",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "unavailable"
+                },
+                {
+                  "value": "B",
+                  "label": "flooded"
+                },
+                {
+                  "value": "C",
+                  "label": "booked"
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "text": "visitors must tell the centre in advance if they want to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "use the centre’s kitchen."
+                },
+                {
+                  "value": "B",
+                  "label": "have meals cooked for them."
+                },
+                {
+                  "value": "C",
+                  "label": "eat at restaurants outside"
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "text": "all visitors on the of the farm can",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "get information about organic farming"
+                },
+                {
+                  "value": "B",
+                  "label": "help to feed the animals"
+                },
+                {
+                  "value": "C",
+                  "label": "Watch a tractor demonstration"
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "text": "On the survival course people have to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "learn to use map"
+                },
+                {
+                  "value": "B",
+                  "label": "find their own food."
+                },
+                {
+                  "value": "C",
+                  "label": "run through woodland"
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "text": "From the centre it is easy to walk to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Exmoor National Park"
+                },
+                {
+                  "value": "B",
+                  "label": "the beach"
+                },
+                {
+                  "value": "C",
+                  "label": "acycling rout"
+                }
+              ]
+            },
+            {
+              "number": 7,
+              "text": "if the weather is bad visitors can go to a",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "cinema"
+                },
+                {
+                  "value": "B",
+                  "label": "theatre"
+                },
+                {
+                  "value": "C",
+                  "label": "museum"
+                }
+              ]
+            },
+            {
+              "number": 8,
+              "text": "A part of the cost in advance\nB all of the cost in advance\nC all of the cost on arrival.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c616be6daa84175a01e1ea51.webp",
+              "page": 1
+            },
+            {
+              "url": "/library-assets/vol-ccd5ee8afe3de4c6566bde30.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test7-p1-printed-9",
+          "heading": "Questions 9–10",
+          "body": "",
+          "instructions": "Write ONE WORD AND/OR NUMBERS for each answer.",
+          "questions": [
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Address: Winsham Farm"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 9
+                  },
+                  " Rd"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Near Sherbone"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 10
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ccd5ee8afe3de4c6566bde30.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-7c201a4e49dcb9a015b247ab.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test7-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/7/section2.m4a",
+        "sourceSha256": "12ef8e37b7739b0b526da561b1f85df71de1910a6baee7600b690e2d171b45b1",
+        "sha256": "12ef8e37b7739b0b526da561b1f85df71de1910a6baee7600b690e2d171b45b1",
+        "start": 0,
+        "end": 339.9323125,
+        "duration": 339.98657596371885,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/12ef8e37b7739b0b526da561b1f85df71de1910a6baee7600b690e2d171b45b1.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test7-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Complete the table. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "table",
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "header": true,
+                    "content": [
+                      "Vacation job"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Main advantage"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Main disadvantage"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Recommendation"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Stocktaking"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 11
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Tiring"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 12
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Office work"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Air-conditioning"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 13
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Choose a ",
+                      {
+                        "number": 14
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Theme park attendant"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 15
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Rude customers"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 16
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-7c201a4e49dcb9a015b247ab.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test7-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C",
+          "questions": [
+            {
+              "number": 17,
+              "text": "Peter learned about the job",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "from acollege friend"
+                },
+                {
+                  "value": "B",
+                  "label": "on the computer"
+                },
+                {
+                  "value": "C",
+                  "label": "from a student job centre."
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "peter mainly enjoyed the job because it was",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "easy"
+                },
+                {
+                  "value": "B",
+                  "label": "challenging"
+                },
+                {
+                  "value": "C",
+                  "label": "unusal"
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "The job’s most interesting aspect was",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "learning about the environment"
+                },
+                {
+                  "value": "B",
+                  "label": "working with children"
+                },
+                {
+                  "value": "C",
+                  "label": "caring for the animals"
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "Peter has decided that next vacation he",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "won't take a job"
+                },
+                {
+                  "value": "B",
+                  "label": "will work at the zoo"
+                },
+                {
+                  "value": "C",
+                  "label": "will work elsewhere"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-7c201a4e49dcb9a015b247ab.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-5fe85314f7fcd55683711fe1.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test7-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/7/ section3.m4a",
+        "sourceSha256": "fa4ed51a49202b7cbda346410aea685ea95a26de6d89a30e17b551b2b8335021",
+        "sha256": "fa4ed51a49202b7cbda346410aea685ea95a26de6d89a30e17b551b2b8335021",
+        "start": 0,
+        "end": 353.2123125,
+        "duration": 353.26839002267576,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/fa4ed51a49202b7cbda346410aea685ea95a26de6d89a30e17b551b2b8335021.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test7-p3-printed-21",
+          "heading": "Questions 21–22",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite NO MORE THAN THREE WORDS for each answer.",
+          "questions": [
+            {
+              "number": 21,
+              "text": ""
+            },
+            {
+              "number": 22,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Reasons for having study Syndicates:"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "A"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Teaching one another is a good way to learn"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "B"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "It gives the opportunity to ",
+                  {
+                    "number": 21
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "C shared reading means fuller notes"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "D youcan do ",
+                  {
+                    "number": 22
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5fe85314f7fcd55683711fe1.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test7-p3-printed-23",
+          "heading": "Questions 23–25",
+          "body": "",
+          "instructions": "Complete the table. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 23,
+              "text": ""
+            },
+            {
+              "number": 24,
+              "text": ""
+            },
+            {
+              "number": 25,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "table",
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "header": true,
+                    "content": [
+                      "Date"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Geology topic"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Name of presenter"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "9th May"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 23
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Bob"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 24
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Glaciated areas"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Andy"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "23rd May"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Rock formation"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Helen and John"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 25
+                      }
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Volcanoes"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "John"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5fe85314f7fcd55683711fe1.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-dd999877f8153f93341f9324.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test7-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 26,
+              "text": ""
+            },
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Presentations should last for ",
+                  {
+                    "number": 26
+                  },
+                  " (plus time for ",
+                  {
+                    "number": 27
+                  },
+                  " and questions)."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Sources of information"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Bibliography"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Library books"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 28
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 29
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "For the presentations, use:"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Overhead projector"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Whiteboard"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 30
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-dd999877f8153f93341f9324.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test7-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/7/section 4.m4a",
+        "sourceSha256": "77970de233378a569707421f542a7304b09cd0ec2ba42b44372c5d3952615a48",
+        "sha256": "77970de233378a569707421f542a7304b09cd0ec2ba42b44372c5d3952615a48",
+        "start": 0,
+        "end": 416.0,
+        "duration": 1035.7725170068027,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/77970de233378a569707421f542a7304b09cd0ec2ba42b44372c5d3952615a48.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test7-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes. Write NO MORE THAN THREE WORDS for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Health on the night shift"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Background"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Increase in number of night workers because of ",
+                  {
+                    "number": 31
+                  },
+                  " 24-hour shopping/services."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Need to examine effects of changing work and sleep habits. US and British research found these lead to health problems."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Main causes"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "A) ",
+                  {
+                    "number": 32
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "regulates daily life"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "connected to behavioural patterns and cycles of ",
+                  {
+                    "number": 33
+                  },
+                  " and sleep"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "programmes us to be awake and asleep at certain times"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "B) Sleep debt"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "impossible to get enough sleep during daytime"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "C) ",
+                  {
+                    "number": 34
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "different working / sleeping times, “dislocation”"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Effects"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "A) Physical"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "higher incidence of ",
+                  {
+                    "number": 35
+                  },
+                  " problems and other problems"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "more minor illnesses, suggesting that immunity of shift workers is affected"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "B) Psychological"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "most common: ",
+                  {
+                    "number": 36
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 37
+                  },
+                  " affected, e.g. decision-making, planning, which regulate our ",
+                  {
+                    "number": 38
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "C) Social"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Night shift work can lead to destruction of ",
+                  {
+                    "number": 39
+                  },
+                  " and other relationships, e.g. ",
+                  {
+                    "number": 40
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "eventually, for individuals: social isolation"
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-dd999877f8153f93341f9324.webp",
+              "page": 5
+            },
+            {
+              "url": "/library-assets/vol-94bd5ffe9800f9d3292aebde.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

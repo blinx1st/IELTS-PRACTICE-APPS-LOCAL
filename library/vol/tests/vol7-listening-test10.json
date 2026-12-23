@@ -1,0 +1,1019 @@
+{
+  "id": "vol7-listening-test10",
+  "book": 7,
+  "test": 10,
+  "title": "VOL 7 · Test 10",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 7/vol 7/lis vol 7/7-10 Lis.docx",
+  "parts": [
+    {
+      "id": "vol7-listening-test10-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 TEST 10 AUDIO.mp4",
+        "sourceSha256": "b605cee5b2a564fe39e3edceb1e38e044ef91be8be188c7dfec0171e78c4e1af",
+        "sha256": "2c3372083e2669f01ab48607b507efecfcc27c72add2798d8e0340d4dcbad673",
+        "start": 0,
+        "end": 423.04,
+        "duration": 423.04,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 423,
+        "url": "/library-audio/2c3372083e2669f01ab48607b507efecfcc27c72add2798d8e0340d4dcbad673.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test10-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the form below.\nWrite ONE WORD AND/OR NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Building Work"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Address: 15 Hill Street"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Contact information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Name: Sally ",
+                  {
+                    "number": 1
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "phone: 027 584 6613"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Kitchen"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "needs a bigger window"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "the kitchen is too hot – fit a ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Bathroom"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "put in a ",
+                  {
+                    "number": 3
+                  },
+                  " on the back wall"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "decide the ",
+                  {
+                    "number": 4
+                  },
+                  " of the small tiles later"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Outside"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "put a higher ",
+                  {
+                    "number": 5
+                  },
+                  " in the garden"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "put a new ",
+                  {
+                    "number": 6
+                  },
+                  " on the garage door"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "fix the roof – it was damaged by a ",
+                  {
+                    "number": 7
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "fit a new rain gutter made of ",
+                  {
+                    "number": 8
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Other information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "start date: ",
+                  {
+                    "number": 9
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "security code: ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ca8fe1f31f341e070525da1e.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test10-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 TEST 10 AUDIO.mp4",
+        "sourceSha256": "b605cee5b2a564fe39e3edceb1e38e044ef91be8be188c7dfec0171e78c4e1af",
+        "sha256": "84c3ee33cfe603e0528c1a501a1fe92a21e5b8f0b8f0d96b31e4b2262ebd1f3a",
+        "start": 0,
+        "end": 384.0,
+        "duration": 384.0,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 423,
+        "originalEnd": 807,
+        "url": "/library-audio/84c3ee33cfe603e0528c1a501a1fe92a21e5b8f0b8f0d96b31e4b2262ebd1f3a.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test10-p2-printed-11",
+          "heading": "Questions 11–14",
+          "body": "",
+          "instructions": "Choose the correct answer.\nThe McFaddin hiking and nature trail\n11 All entry points along the trail\nA provide secure parking facilities from cars.\nB are within easy access from public roads.\nC have a regular shuttle bus service.\n12 Which facilities at the trail rest stations has been added as a\nresult of a user survey?\nA electric recharge points\nB picnic areas\nC maps and other information\nOn the Red Rock Walk, hikers are easily able to\nA see many different plants.\nB enjoy spectacular scenic views.\nC identify a wide range of birds.\n14 What does the speaker say about the River Walk in wintertime?\nA There are not many other walkers in the area.\nB The area does not get much ice and snow.\nC It may not be possible to use this section of the trail.",
+          "questions": [
+            {
+              "number": 11,
+              "text": "All entry points along the trail",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "provide secure parking facilities from cars."
+                },
+                {
+                  "value": "B",
+                  "label": "are within easy access from public roads."
+                },
+                {
+                  "value": "C",
+                  "label": "have a regular shuttle bus service."
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "Which facilities at the trail rest stations has been added as a result of a user survey? On the Red Rock Walk, hikers are easily able to A see many different plants. B enjoy spectacular scenic views. C identify a wide range of birds.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "electric recharge points"
+                },
+                {
+                  "value": "B",
+                  "label": "picnic areas"
+                },
+                {
+                  "value": "C",
+                  "label": "maps and other information"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "Question 13",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "What does the speaker say about the River Walk in wintertime?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "There are not many other walkers in the area."
+                },
+                {
+                  "value": "B",
+                  "label": "The area does not get much ice and snow."
+                },
+                {
+                  "value": "C",
+                  "label": "It may not be possible to use this section of the trail."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-564b4eca6379b461da4bfa2d.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test10-p2-printed-15",
+          "heading": "Questions 15–20",
+          "body": "",
+          "instructions": "",
+          "questions": [
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            },
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            },
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "only at weekends"
+            },
+            {
+              "value": "B",
+              "label": "voluntary donation expected"
+            },
+            {
+              "value": "C",
+              "label": "not yet available"
+            },
+            {
+              "value": "D",
+              "label": "help from guests requested"
+            },
+            {
+              "value": "E",
+              "label": "provided free"
+            },
+            {
+              "value": "F",
+              "label": "advance booking required"
+            },
+            {
+              "value": "G",
+              "label": "new equipment"
+            },
+            {
+              "value": "H",
+              "label": "available on first-come-first-served basic"
+            },
+            {
+              "value": "I",
+              "label": "special rate for children"
+            }
+          ],
+          "type": "matching",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Which information is given about each of the following facilities at the"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Halfway Hostel?"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Choose SIX correct answers, A-I, next to questions 15-20."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Facilities at the hostel"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "dormitory beds ",
+                  {
+                    "number": 15
+                  },
+                  " family rooms ",
+                  {
+                    "number": 16
+                  },
+                  " clothes washing ",
+                  {
+                    "number": 17
+                  },
+                  " meals ",
+                  {
+                    "number": 18
+                  },
+                  " hot showers ",
+                  {
+                    "number": 19
+                  },
+                  " bicycle rental ",
+                  {
+                    "number": 20
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5177ef4e63be7781275c981c.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test10-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 TEST 10 AUDIO.mp4",
+        "sourceSha256": "b605cee5b2a564fe39e3edceb1e38e044ef91be8be188c7dfec0171e78c4e1af",
+        "sha256": "db0dbcb1ea7e1553089494c82c22ab2fa216d5c278f36f07a4e32e40217c4fa3",
+        "start": 0,
+        "end": 416.98133333333334,
+        "duration": 416.98133333333334,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 807,
+        "originalEnd": 1224,
+        "url": "/library-audio/db0dbcb1ea7e1553089494c82c22ab2fa216d5c278f36f07a4e32e40217c4fa3.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test10-p3-g21",
+          "heading": "Questions 21–25",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5e9cf529cd891aad77ddd420.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-d22f9e4798fe082a52b51191.webp",
+              "page": 5
+            }
+          ],
+          "questions": [
+            {
+              "number": 21,
+              "text": "What do Pam and Jason primarily hope to learn more about from their project?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "maximizing profits"
+                },
+                {
+                  "value": "B",
+                  "label": "minimizing environmental damage"
+                },
+                {
+                  "value": "C",
+                  "label": "meeting legal requirements"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Which issue about packaging do Pam and Jason feel is most important to food shoppers today?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "providing information about contents"
+                },
+                {
+                  "value": "B",
+                  "label": "extending the useful life of products"
+                },
+                {
+                  "value": "C",
+                  "label": "reducing excess waste from packaging"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Why have Pam and Jason decided to concentrate specifically on large supermarkets?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They are the subjects of previously published studies."
+                },
+                {
+                  "value": "B",
+                  "label": "They are the most profitable food retail businesses."
+                },
+                {
+                  "value": "C",
+                  "label": "They will offer good opportunities for interviews."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "The professor says that the local population has unusual food-shopping habits because of",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "its range of nationalities"
+                },
+                {
+                  "value": "B",
+                  "label": "its high education level"
+                },
+                {
+                  "value": "C",
+                  "label": "its young age"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "According to the literature, what influences food shoppers most?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "taste"
+                },
+                {
+                  "value": "B",
+                  "label": "price"
+                },
+                {
+                  "value": "C",
+                  "label": "health benefits"
+                }
+              ]
+            }
+          ],
+          "instructions": "Choose the correct answer.\nA marketing project on food packaging",
+          "type": "choice"
+        },
+        {
+          "id": "vol7-listening-test10-p3-g26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5e9cf529cd891aad77ddd420.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-d22f9e4798fe082a52b51191.webp",
+              "page": 5
+            }
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "text": ""
+            },
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "instructions": "",
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "frame": "none",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "What action do Pam and Jason agree to take for each of the following aspects of their experiment? "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Choose FIVE correct answers, A-G, next to questions 26-30. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Agreed actions "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Aspects of the experiment "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "the number of different designs offered ",
+                  {
+                    "number": 26
+                  },
+                  " the sample size of students",
+                  {
+                    "number": 27
+                  },
+                  " how to display the packages",
+                  {
+                    "number": 28
+                  },
+                  " finding the reasons for students' choices",
+                  {
+                    "number": 29
+                  },
+                  " analysis of data collected",
+                  {
+                    "number": 30
+                  },
+                  " A refer to course notes"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "B widen the choice "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "C use more colours "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "D allow for more time "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "E ask for help "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "F design a questionnaire "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "G plan for oral interviews "
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test10-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 TEST 10 AUDIO.mp4",
+        "sourceSha256": "b605cee5b2a564fe39e3edceb1e38e044ef91be8be188c7dfec0171e78c4e1af",
+        "sha256": "f720b16b5a278ed593978349cdf44088696f72f920ecbaec50e00b75cb7279a9",
+        "start": 0,
+        "end": 357.29,
+        "duration": 357.29,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1224,
+        "originalEnd": 1581.289,
+        "url": "/library-audio/f720b16b5a278ed593978349cdf44088696f72f920ecbaec50e00b75cb7279a9.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test10-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Science in the Future"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Science were asked to predict changes in their own field in the next 50 years"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Computer science"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The invention of computers is as significant as the discovery of how to create and use ",
+                  {
+                    "number": 31
+                  },
+                  " ."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Computer will be seen as being ",
+                  {
+                    "number": 32
+                  },
+                  " ."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Psychology"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Research will become much more ",
+                  {
+                    "number": 33
+                  },
+                  " , and also more practical since more ",
+                  {
+                    "number": 34
+                  },
+                  " will be working in the field."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Imaging devices will give information about the behaviour of the ",
+                  {
+                    "number": 35
+                  },
+                  " ."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Genetics"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "With increased life expectancy, it is important to consider the ",
+                  {
+                    "number": 36
+                  },
+                  " of elderly people’s lives."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Knowledge of a person’s genome will indicate whether they are likely to be affected by a ",
+                  {
+                    "number": 37
+                  },
+                  " ."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The approach to treatment will be on an increasingly ",
+                  {
+                    "number": 38
+                  },
+                  " basis."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Zoology"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "People can explore the world via satellite."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "For example, it is possible to see the effects of the destruction of ",
+                  {
+                    "number": 39
+                  },
+                  " in East Africa."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Such increased awareness should enable us to do more to look after the ",
+                  {
+                    "number": 40
+                  },
+                  " ."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-eec814337733478938759342.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

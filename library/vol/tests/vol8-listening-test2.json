@@ -1,0 +1,1089 @@
+{
+  "id": "vol8-listening-test2",
+  "book": 8,
+  "test": 2,
+  "title": "VOL 8 · Test 2",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 8/LIS VOL 8/VOL 8 TEST 2 LIS.docx",
+  "parts": [
+    {
+      "id": "vol8-listening-test2-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 2 VOL 8.mp4",
+        "sourceSha256": "2bf0ed41eb44a85a8991b802a999e25e028c81a94ee1504fee806fc21ac2a73f",
+        "sha256": "d17554c6af30aeda42ed5b5cf292d78463ac70f5f0e38703baef1c8554bb1d8e",
+        "start": 0,
+        "end": 407.04,
+        "duration": 407.04,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 407,
+        "url": "/library-audio/d17554c6af30aeda42ed5b5cf292d78463ac70f5f0e38703baef1c8554bb1d8e.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test2-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the form below\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "answer."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Fearnley Sports Center"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Lifeguard Application Form"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Personal details"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Name:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Peter Smith"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Home address:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "130 South Main Street, Lake ",
+                  {
+                    "number": 1
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Contact number:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 2
+                  },
+                  " (cell phone)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Present occupation:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "has temporary job as a part-time ",
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "is studying PE"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "wants to be a high school ",
+                  {
+                    "number": 4
+                  },
+                  " coach"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Qualifications"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Already holds:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "water safety certificate"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Certificate expires in: ",
+                  {
+                    "number": 5
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Relevant work experience"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Lifeguard at:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "the ",
+                  {
+                    "number": 6
+                  },
+                  " in Fearnley"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Additional relevant skills:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 7
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Other Information: is happy to"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "work on ",
+                  {
+                    "number": 8
+                  },
+                  " mornings"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "start at ",
+                  {
+                    "number": 9
+                  },
+                  " o’clock"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "How did the applicant find out about this Job? on the ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-bd6caf105ea133b9b8151a6e.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol8-listening-test2-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 2 VOL 8.mp4",
+        "sourceSha256": "2bf0ed41eb44a85a8991b802a999e25e028c81a94ee1504fee806fc21ac2a73f",
+        "sha256": "12cb52e53f943665e412f33c7dbb261dc5bd3cab2f36e2002454c2e59fd63ba3",
+        "start": 0,
+        "end": 404.992,
+        "duration": 404.992,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 407,
+        "originalEnd": 812,
+        "url": "/library-audio/12cb52e53f943665e412f33c7dbb261dc5bd3cab2f36e2002454c2e59fd63ba3.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test2-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Choose the correct answer.\nBecoming a millionaire",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Arthur feels that when starting a business, mistakes should be",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "seen as an opportunity to learn."
+                },
+                {
+                  "value": "B",
+                  "label": "predicted and minimised."
+                },
+                {
+                  "value": "C",
+                  "label": "avoided at all costs"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "Recent American studies found that confidence will",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "sometimes reduce people's chances of success."
+                },
+                {
+                  "value": "B",
+                  "label": "be increased by reading self-help books."
+                },
+                {
+                  "value": "C",
+                  "label": "ensure good results on business courses."
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "The American studies recommended that new entrepreneurs",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "listen to their colleagues' advice."
+                },
+                {
+                  "value": "B",
+                  "label": "get professional help when things go wrong."
+                },
+                {
+                  "value": "C",
+                  "label": "remain concentrated on their aims."
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "What does Arthur say about his own experience of marketing?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "He relied on what he already knew."
+                },
+                {
+                  "value": "B",
+                  "label": "He hired an expert to take care of it."
+                },
+                {
+                  "value": "C",
+                  "label": "He realised its importance too late."
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "What does Arthur think Is an important quality shared by good leaders?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They are ambitious for their company."
+                },
+                {
+                  "value": "B",
+                  "label": "They can deal with difficult people."
+                },
+                {
+                  "value": "C",
+                  "label": "They earn the respect of their workforce."
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "What does Arthur say about taking risks?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "He advises being cautions."
+                },
+                {
+                  "value": "B",
+                  "label": "He favours a long-term view."
+                },
+                {
+                  "value": "C",
+                  "label": "He believes it is financially advantageous."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2f349d7e51d1cd5faf4f3a83.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-015bb1089785212c4618a35a.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol8-listening-test2-p2-printed-17",
+          "heading": "Questions 17–18",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n17-18 Which TWO things does Arthur say people should focus on when\ndeveloping their business idea?",
+          "questions": [
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "making sure the idea is original"
+            },
+            {
+              "value": "B",
+              "label": "offering a better deal than competitors"
+            },
+            {
+              "value": "C",
+              "label": "being committed to it"
+            },
+            {
+              "value": "D",
+              "label": "paying attention to detail"
+            },
+            {
+              "value": "E",
+              "label": "fixing realistic prices"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-015bb1089785212c4618a35a.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol8-listening-test2-p2-printed-19",
+          "heading": "Questions 19–20",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n19-20 Which TWO things does Arthur say helped him get his business\nstarted?",
+          "questions": [
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "family support"
+            },
+            {
+              "value": "B",
+              "label": "getting a loan from a bank"
+            },
+            {
+              "value": "C",
+              "label": "good business advice"
+            },
+            {
+              "value": "D",
+              "label": "a favourable economic climate"
+            },
+            {
+              "value": "E",
+              "label": "an effective approach to business"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-015bb1089785212c4618a35a.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol8-listening-test2-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 2 VOL 8.mp4",
+        "sourceSha256": "2bf0ed41eb44a85a8991b802a999e25e028c81a94ee1504fee806fc21ac2a73f",
+        "sha256": "040e3f46e3894f27b0074be7a347ca42bc3fed23f49d1558ea17c59da4f6e150",
+        "start": 0,
+        "end": 444.992,
+        "duration": 444.992,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 812,
+        "originalEnd": 1257,
+        "url": "/library-audio/040e3f46e3894f27b0074be7a347ca42bc3fed23f49d1558ea17c59da4f6e150.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test2-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct answer.\nFeedback on second year of Performance Arts Course",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Gina chose to study performance arts at this university because the course",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "has a very good reputation."
+                },
+                {
+                  "value": "B",
+                  "label": "has links with various theatres."
+                },
+                {
+                  "value": "C",
+                  "label": "has an international flavour."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Which of the options they chose have Gina and Charlie both found useful?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Movement Analysis"
+                },
+                {
+                  "value": "B",
+                  "label": "Dance and Drama"
+                },
+                {
+                  "value": "C",
+                  "label": "The Body in Dance"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What did Charlie do during his work experience?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "He worked in a costume department."
+                },
+                {
+                  "value": "B",
+                  "label": "He performed with a ballet company."
+                },
+                {
+                  "value": "C",
+                  "label": "He helped out at a dance school for children."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What does Gina say she learnt from her work experience?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "how to organise her time better"
+                },
+                {
+                  "value": "B",
+                  "label": "how to work better in a team"
+                },
+                {
+                  "value": "C",
+                  "label": "how to cope when under pressure"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "What does Charlie say about his dissertation topic?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "He wanted it to be different from those of other students."
+                },
+                {
+                  "value": "B",
+                  "label": "He had already done an assignment in this area."
+                },
+                {
+                  "value": "C",
+                  "label": "He was inspired to choose it by a performance he saw."
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "Which aspect of writing a dissertation is Gina worried about?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "finding enough to say"
+                },
+                {
+                  "value": "B",
+                  "label": "doing the background reading"
+                },
+                {
+                  "value": "C",
+                  "label": "presenting it in an appropriate way"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e6d67c42c6809b2ee97730d2.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol8-listening-test2-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "",
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "The pay can be low."
+            },
+            {
+              "value": "B",
+              "label": "There is a lot of competition."
+            },
+            {
+              "value": "C",
+              "label": "An additional qualification is required"
+            },
+            {
+              "value": "D",
+              "label": "Good communication skills are required"
+            },
+            {
+              "value": "E",
+              "label": "People with experience feel very positive about it."
+            },
+            {
+              "value": "F",
+              "label": "It is a relatively unpopular choice."
+            }
+          ],
+          "type": "matching",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "What do the students say about each of the following types of careers in performance arts?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Choose FOUR correct answers, A-F, next to questions 27-30."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Comments"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Types of careers"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Performance ",
+                  {
+                    "number": 27
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Education ",
+                  {
+                    "number": 28
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Theatre management ",
+                  {
+                    "number": 29
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Marketing ",
+                  {
+                    "number": 30
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c9d27e630b6ee86268a13bec.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol8-listening-test2-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 2 VOL 8.mp4",
+        "sourceSha256": "2bf0ed41eb44a85a8991b802a999e25e028c81a94ee1504fee806fc21ac2a73f",
+        "sha256": "8b4f9c402ecae98903a1e61289c417866ac1ed9494a99e1e6b20a218337d82ef",
+        "start": 0,
+        "end": 332.6933333333333,
+        "duration": 332.6933333333333,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1257,
+        "originalEnd": 1589.695,
+        "url": "/library-audio/8b4f9c402ecae98903a1e61289c417866ac1ed9494a99e1e6b20a218337d82ef.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test2-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Sea lion tracking study (Western Australia)"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Reason for the study"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The Australian sea lion is an endangered species."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Until 1892, numbers were affected by hunting."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Sea lions are now affected by nets used to control ",
+                  {
+                    "number": 31
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Animal tracking systems"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Considerations when choosing a tracking method include ",
+                  {
+                    "number": 32
+                  },
+                  " and ease of use."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Plastic tags: the animal must be easy to ",
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "GPS tracking will not work in the ",
+                  {
+                    "number": 34
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "In isolated regions, some animals are tracked by ",
+                  {
+                    "number": 35
+                  },
+                  " (e.g. the polar bear)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Some animals are identified by markings (e.g. the dolphin is identified by its scars)."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Challenges of tracking sea lions"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Perth study: the sea lions lost their tags. (They rubbed against ",
+                  {
+                    "number": 36
+                  },
+                  " to remove them.)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Californian researchers used ",
+                  {
+                    "number": 37
+                  },
+                  " to identify sea lions. (This was unreliable due to regular loss of fur.)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Our study"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Aims:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "i) to find out if sea lions' whiskers can be used to identify them ii) to create a ",
+                  {
+                    "number": 38
+                  },
+                  " to use as a guide"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Methods:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "i) contacting ",
+                  {
+                    "number": 39
+                  },
+                  " in Australia for photographs ii) asking the ",
+                  {
+                    "number": 40
+                  },
+                  " to get involved"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-abee762aa7ec1660f34760e0.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,952 @@
+{
+  "id": "vol4-listening-test9",
+  "book": 4,
+  "test": 9,
+  "title": "VOL 4 · Test 9",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 4/Test 9/test 9.pdf",
+  "parts": [
+    {
+      "id": "vol4-listening-test9-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 9/01.MP3",
+        "sourceSha256": "77fb2faedd55951888015487ca54efa8da573e9a5290cf0c9858241b175907e2",
+        "sha256": "77fb2faedd55951888015487ca54efa8da573e9a5290cf0c9858241b175907e2",
+        "start": 0,
+        "end": 481.8798125,
+        "duration": 481.88080002834465,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/77fb2faedd55951888015487ca54efa8da573e9a5290cf0c9858241b175907e2.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test9-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Getting a job with an airline"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Job: cabin crew attendant"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Duties include"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "giving the safety demonstration"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "some responsibility for ",
+                  {
+                    "number": 1
+                  },
+                  " from sales during the flight"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "serving food"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Requirements"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "must be over age 19 and at least ",
+                  {
+                    "number": 2
+                  },
+                  " cm tall"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "basic academic requirements: English and ",
+                  {
+                    "number": 3
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "at least one other ",
+                  {
+                    "number": 4
+                  },
+                  " is desirable"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "must be able to ",
+                  {
+                    "number": 5
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Training will include"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "what to do in case of ",
+                  {
+                    "number": 6
+                  },
+                  " during a flight"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "awareness of different ",
+                  {
+                    "number": 7
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Application"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "the airline is called ",
+                  {
+                    "number": 8
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "can download application form from website"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "mention experience of dealing with questions from supermarket customers and working in a ",
+                  {
+                    "number": 9
+                  },
+                  " (voluntary work)"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Other information"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "you don’t have to buy a ",
+                  {
+                    "number": 10
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-615aa51a48b69177f4449c3f.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test9-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 9/02.MP3",
+        "sourceSha256": "78e05df1d6c752448380ffa1be93ac74d0fba27d7f6f5534089c17ff4d782d2a",
+        "sha256": "78e05df1d6c752448380ffa1be93ac74d0fba27d7f6f5534089c17ff4d782d2a",
+        "start": 0,
+        "end": 427.36225,
+        "duration": 427.36325,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/78e05df1d6c752448380ffa1be93ac74d0fba27d7f6f5534089c17ff4d782d2a.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test9-p2-printed-11",
+          "heading": "Questions 11–12",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E\nWhich TWO kinds of people are the scholarships intended for?",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "people working as temporary staff"
+            },
+            {
+              "value": "B",
+              "label": "people with management experience"
+            },
+            {
+              "value": "C",
+              "label": "people straight from college"
+            },
+            {
+              "value": "D",
+              "label": "people with at least three years’ experience"
+            },
+            {
+              "value": "E",
+              "label": "people with or without qualifications"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-94dbe3578ee9ce118d3b274f.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test9-p2-printed-13",
+          "heading": "Questions 13–14",
+          "body": "",
+          "instructions": "Choose TWO letters, A-E.\nWhich TWO things does Marie say about the hospitality industry in Scotland?\n2",
+          "questions": [
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "It mainly attracts UK tourists"
+            },
+            {
+              "value": "B",
+              "label": "It pays high wages."
+            },
+            {
+              "value": "C",
+              "label": "Itis very important for the Scottish economy"
+            },
+            {
+              "value": "D",
+              "label": "itis highly regarded by visitors."
+            },
+            {
+              "value": "E",
+              "label": "It is attracting a lot of investment"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-94dbe3578ee9ce118d3b274f.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test9-p2-printed-15",
+          "heading": "Questions 15–20",
+          "body": "",
+          "instructions": "Choose the correct letter, A,B or C.",
+          "questions": [
+            {
+              "number": 15,
+              "text": "Why did Marie start working at the Rock Hotel?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It was theonly job available"
+                },
+                {
+                  "value": "B",
+                  "label": "She needed a job with flexible working hours."
+                },
+                {
+                  "value": "C",
+                  "label": "She wanted a job working with people."
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "What did the scholarship application process involve?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "giving a presentation"
+                },
+                {
+                  "value": "B",
+                  "label": "writing a report about the Rock Hotel"
+                },
+                {
+                  "value": "C",
+                  "label": "researching the role of hotel manager"
+                }
+              ]
+            },
+            {
+              "number": 17,
+              "text": "What does Marie say about the other winners she met?\nA They were not as old as she expected\nB They were doinga variety of jobs in the hotel sector\nq\nMost of them had applied for scholarships before",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "Marie says that at the Florida Beach Hotel,every member of staff\nA takes part in annual customer service training sessions\nB \nis responsible for providing anefficient service\nq\nis expected to interact with visitors.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "What did Marie find out about people's attitude to visiting Scotland?\nA Most people would be interested in visiting it\nB People knew a surprising amount about it\nref\nPeople only wanted to see a limited number of places",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "What improvement has Marie introduced at the Rock Hotel? 3",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "getting better feedback from customers"
+                },
+                {
+                  "value": "B",
+                  "label": "providing more information for customers"
+                },
+                {
+                  "value": "C",
+                  "label": "making contact with more customers"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-74c9fd963e31dd08dd5244c2.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test9-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 9/03.MP3",
+        "sourceSha256": "0e84e2ef06b2217f8bd1672ca41970cf3ef0b9d8c3718a636396be7c7f426f0b",
+        "sha256": "0e84e2ef06b2217f8bd1672ca41970cf3ef0b9d8c3718a636396be7c7f426f0b",
+        "start": 0,
+        "end": 396.668375,
+        "duration": 396.669375,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/0e84e2ef06b2217f8bd1672ca41970cf3ef0b9d8c3718a636396be7c7f426f0b.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test9-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose SIX answers from the box and write the correct letter, A–I, next to questions 21–26.",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Location 21"
+            },
+            {
+              "number": 22,
+              "text": "Location 22"
+            },
+            {
+              "number": 23,
+              "text": "Location 23"
+            },
+            {
+              "number": 24,
+              "text": "Location 24"
+            },
+            {
+              "number": 25,
+              "text": "Location 25"
+            },
+            {
+              "number": 26,
+              "text": "Location 26"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-7e8887682e058551a698f25a.webp",
+            "top": 47,
+            "bottom": 89
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "fresh air is removed"
+            },
+            {
+              "value": "B",
+              "label": "fresh air is pulled in"
+            },
+            {
+              "value": "C",
+              "label": "heat loss is reduced"
+            },
+            {
+              "value": "D",
+              "label": "rainwater is checked"
+            },
+            {
+              "value": "E",
+              "label": "rainwater is used"
+            },
+            {
+              "value": "F",
+              "label": "old air is removed"
+            },
+            {
+              "value": "G",
+              "label": "temperature is checked"
+            },
+            {
+              "value": "H",
+              "label": "water temperature is reduced"
+            },
+            {
+              "value": "I",
+              "label": "water is stored"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-7e8887682e058551a698f25a.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test9-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "Choose the correct letter, A,B or C.",
+          "questions": [
+            {
+              "number": 27,
+              "text": "What do John and Debbie think will surprise visitors to the Education House building?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "how high the building is"
+                },
+                {
+                  "value": "B",
+                  "label": "where the main entrance is"
+                },
+                {
+                  "value": "C",
+                  "label": "what is on the outside walls"
+                }
+              ]
+            },
+            {
+              "number": 28,
+              "text": "What is their reaction to the findings on staff productivity in the building?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They think the findings are predictable."
+                },
+                {
+                  "value": "B",
+                  "label": "They believe more research should be done."
+                },
+                {
+                  "value": "C",
+                  "label": "They suggest the findings are reported in the media."
+                }
+              ]
+            },
+            {
+              "number": 29,
+              "text": "What do they think about the’ edge space’ in the building?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It might be unpopular with staff."
+                },
+                {
+                  "value": "B",
+                  "label": "It is a surprising part of the design."
+                },
+                {
+                  "value": "C",
+                  "label": "Itis an area for managers."
+                }
+              ]
+            },
+            {
+              "number": 30,
+              "text": "What could be a problem for the building's water system? 5",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the reaction of the staff"
+                },
+                {
+                  "value": "B",
+                  "label": "the completion date"
+                },
+                {
+                  "value": "C",
+                  "label": "the possible health hazards"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-3b5d261bfbf93bb32d6c7a28.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test9-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 9/04.MP3",
+        "sourceSha256": "de64d9d0b02542af105e85c0cf670041f4a50489bf8dceb45fbe0eab9e9a7837",
+        "sha256": "de64d9d0b02542af105e85c0cf670041f4a50489bf8dceb45fbe0eab9e9a7837",
+        "start": 0,
+        "end": 378.5,
+        "duration": 1000.0195749716553,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/de64d9d0b02542af105e85c0cf670041f4a50489bf8dceb45fbe0eab9e9a7837.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test9-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Textiles with Business Studies"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "New development"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Now possible to work with the ",
+                  {
+                    "number": 31
+                  },
+                  " Faculty to widen learning opportunities"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Aims of course"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "To cover three areas of textiles – knitted, ",
+                  {
+                    "number": 32
+                  },
+                  ", woven"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "To focus on related business operations"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Work placement: focus on studio work in the context of the ",
+                  {
+                    "number": 33
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Course content"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Year One: experimentation"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Visual research with ",
+                  {
+                    "number": 34
+                  },
+                  " and suggestions for its application"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Year Two: relating skills to the real world"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Optional course: ",
+                  {
+                    "number": 35
+                  },
+                  " design processes"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Three- or four-year course? Students are offered ",
+                  {
+                    "number": 36
+                  },
+                  " to help them make their decision."
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Year Three: consolidation"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Learning style: ",
+                  {
+                    "number": 37
+                  },
+                  " practice"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Students produce a dissertation, a portfolio and a ",
+                  {
+                    "number": 38
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Career opportunities"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Within textile business – e.g. stylists, retail managers"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Further opportunities – jobs in ",
+                  {
+                    "number": 39
+                  },
+                  " and trend forecasting"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "If interested – come back tomorrow for a short ",
+                  {
+                    "number": 40
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8d0719e40aea694c0b53bff3.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

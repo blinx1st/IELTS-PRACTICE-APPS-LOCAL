@@ -1,0 +1,982 @@
+{
+  "id": "vol2-listening-test1",
+  "book": 2,
+  "test": 1,
+  "title": "VOL 2 · Test 1",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 2/Test 1/Listening.pdf",
+  "parts": [
+    {
+      "id": "vol2-listening-test1-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/1/part 1.mp3",
+        "sourceSha256": "c4adb27c5677c3b7ced65294b2b0b849b5e9b678873785dab52da0e95efbf3e3",
+        "sha256": "c4adb27c5677c3b7ced65294b2b0b849b5e9b678873785dab52da0e95efbf3e3",
+        "start": 0,
+        "end": 299.78525,
+        "duration": 299.78625850340137,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/c4adb27c5677c3b7ced65294b2b0b849b5e9b678873785dab52da0e95efbf3e3.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test1-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Consultation"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Patient Information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Name: Anu ",
+                  {
+                    "number": 1
+                  },
+                  " 055"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Post code: 247 ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Current address: ",
+                  {
+                    "number": 3
+                  },
+                  " Avenue"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Birthday: October 1st ",
+                  {
+                    "number": 4
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Phone number: 875934"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Health Condition"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Background: Illness has lasted for ",
+                  {
+                    "number": 5
+                  },
+                  " days"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Symptom: see ",
+                  {
+                    "number": 6
+                  },
+                  " lights"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Possible cause: the room was to0 ",
+                  {
+                    "number": 7
+                  },
+                  " 08"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Previous hospital: ",
+                  {
+                    "number": 8
+                  },
+                  " Hospital"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Suggestions"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Have a good rest after staring ata ",
+                  {
+                    "number": 9
+                  },
+                  " fora long time"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Use some medicine to ease eye ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-cfe456f6c9357e864a3cd456.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test1-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/1/part 2.mp3",
+        "sourceSha256": "0fedac8deb65968880da5727962c19f6e0718d9f701edfb99507472f416ce2a3",
+        "sha256": "0fedac8deb65968880da5727962c19f6e0718d9f701edfb99507472f416ce2a3",
+        "start": 0,
+        "end": 427.7639375,
+        "duration": 427.76496598639454,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/0fedac8deb65968880da5727962c19f6e0718d9f701edfb99507472f416ce2a3.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test1-p2-printed-11",
+          "heading": "Questions 11–13",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or C.\nWildlife Park",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Where is the information board?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "At the reception"
+                },
+                {
+                  "value": "B",
+                  "label": "Inside the cottage"
+                },
+                {
+                  "value": "C",
+                  "label": "On the beach"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "Which sport do customers have to book in advance?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Beach soccer"
+                },
+                {
+                  "value": "B",
+                  "label": "Water-skiing"
+                },
+                {
+                  "value": "C",
+                  "label": "Scuba diving"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "What does the cave tour ticket price include",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "shoes"
+                },
+                {
+                  "value": "B",
+                  "label": "amap of cave"
+                },
+                {
+                  "value": "C",
+                  "label": "Safety helmet"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-691f592b0281d31f8f47a45d.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test1-p2-printed-14",
+          "heading": "Questions 14–17",
+          "body": "",
+          "instructions": "",
+          "questions": [
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            },
+            {
+              "number": 17,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "14 Davison Wildlife Park is a great place for ",
+                  {
+                    "number": 14
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "15 Children are allowed to ",
+                  {
+                    "number": 15
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "16 Red kangaroos are larger than ",
+                  {
+                    "number": 16
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "17 Crocodiles can live for at least ",
+                  {
+                    "number": 17
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Questions 18 -— 20"
+                ],
+                "role": "section"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-691f592b0281d31f8f47a45d.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-8ce998ce300b74125fc3a4b9.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test1-p2-printed-18",
+          "heading": "Questions 18–20",
+          "body": "",
+          "instructions": "Choose THREE correct answers.\nWhich THREE activities are popular now for tourists in inland region?",
+          "questions": [
+            {
+              "number": 18,
+              "text": ""
+            },
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 3,
+          "options": [
+            {
+              "value": "A",
+              "label": "hill hiking"
+            },
+            {
+              "value": "B",
+              "label": "barbecue and bonfire"
+            },
+            {
+              "value": "C",
+              "label": "buying souvenirs"
+            },
+            {
+              "value": "D",
+              "label": "visiting EMU farm"
+            },
+            {
+              "value": "E",
+              "label": "visiting cheese factory"
+            },
+            {
+              "value": "F",
+              "label": "following nature trails"
+            },
+            {
+              "value": "G",
+              "label": "fruit picking"
+            },
+            {
+              "value": "H",
+              "label": "staff"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8ce998ce300b74125fc3a4b9.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test1-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/1/part 3.mp3",
+        "sourceSha256": "f6dd05812e6bab7447c0c93f4dec6da1718533c3ab0dd0b487a085bb1a59753e",
+        "sha256": "f6dd05812e6bab7447c0c93f4dec6da1718533c3ab0dd0b487a085bb1a59753e",
+        "start": 0,
+        "end": 397.06125,
+        "duration": 397.0622902494331,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/f6dd05812e6bab7447c0c93f4dec6da1718533c3ab0dd0b487a085bb1a59753e.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test1-p3-printed-21",
+          "heading": "Questions 21–25",
+          "body": "",
+          "instructions": "Choose the correct letter A,\nB or C",
+          "questions": [
+            {
+              "number": 21,
+              "text": "+ Why did they do it as a team?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They needed to do a lot of research."
+                },
+                {
+                  "value": "B",
+                  "label": "They had worked together before."
+                },
+                {
+                  "value": "C",
+                  "label": "The research was very complicated."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Who will be the interviewees at the first stage?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "manufacturers"
+                },
+                {
+                  "value": "B",
+                  "label": "shoppers"
+                },
+                {
+                  "value": "C",
+                  "label": "managers"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "~What is the manufacturers’ top priority on the labels?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the weight"
+                },
+                {
+                  "value": "B",
+                  "label": "the ingredients"
+                },
+                {
+                  "value": "C",
+                  "label": "the price"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What result surprised them?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "There area lot of additives in food."
+                },
+                {
+                  "value": "B",
+                  "label": "The cost of food is much higher than before."
+                },
+                {
+                  "value": "C",
+                  "label": "Fast food is popular among customers."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "What does Jack worry about most regarding the project?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They don't have enough respondents."
+                },
+                {
+                  "value": "B",
+                  "label": "There is not enough time."
+                },
+                {
+                  "value": "C",
+                  "label": "Some important data is not available."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8ce998ce300b74125fc3a4b9.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-cf0f748be17b03650ff89112.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test1-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "What does the tutor suggest doing with Jack's research regarding each of the following\ntasks?\nChoose FIVE answers from the box and write the correct letter, A-E, next to Question\n26-30.\nSuggestions",
+          "questions": [
+            {
+              "number": 26,
+              "text": "sort out recorded content"
+            },
+            {
+              "number": 27,
+              "text": "collect and analyse some specific data"
+            },
+            {
+              "number": 28,
+              "text": "do research on ingredients of well-done beef"
+            },
+            {
+              "number": 29,
+              "text": "interview customers when they shop"
+            },
+            {
+              "number": 30,
+              "text": "decide on the format of the presentation"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "do it with a partner"
+            },
+            {
+              "value": "B",
+              "label": "not worthy of doing"
+            },
+            {
+              "value": "C",
+              "label": "leave it to others"
+            },
+            {
+              "value": "D",
+              "label": "do it later"
+            },
+            {
+              "value": "E",
+              "label": "need special training beforehand"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-cf0f748be17b03650ff89112.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-3712665403562bad31de632b.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test1-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/1/part 4.mp3",
+        "sourceSha256": "ca937701183cc8dfd4018da6abd8f28c91fc5abd8ab1769a75c36810cd36b9ab",
+        "sha256": "ca937701183cc8dfd4018da6abd8f28c91fc5abd8ab1769a75c36810cd36b9ab",
+        "start": 0,
+        "end": 405.8970625,
+        "duration": 405.89807256235827,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/ca937701183cc8dfd4018da6abd8f28c91fc5abd8ab1769a75c36810cd36b9ab.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test1-p4-printed-31",
+          "heading": "Questions 31–36",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Study of Fossil Park"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Types of fossils:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "transitional fossils: rare, show evidence of evolutionary change"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 31
+                  },
+                  " fossils: more common, actual fossilised remains"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 32
+                  },
+                  " fossils: indirect evidence of animals, such as footprints or tunnels"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Fossilisation processes:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Organism trapped in volcanic ash"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Petrifaction"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "An animal is ",
+                  {
+                    "number": 33
+                  },
+                  " in the mud after death."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Mud dries and hardens."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 34
+                  },
+                  " replace the bones leaving a stone shape."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Purchasing fossils:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Site: Shop outside the park or from the park's ",
+                  {
+                    "number": 35
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Prices: generally ",
+                  {
+                    "number": 36
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-3712665403562bad31de632b.webp",
+              "page": 5
+            },
+            {
+              "url": "/library-assets/vol-efacf4f18931592633e90075.webp",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test1-p4-printed-37",
+          "heading": "Questions 37–40",
+          "body": "",
+          "instructions": "Complete the table below. Write NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "table",
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "header": true,
+                    "content": [
+                      "Tools"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Function or purpose"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "A tape measure"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Record the ",
+                      {
+                        "number": 37
+                      },
+                      " of each fossil"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "A notebook"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Record the types of ",
+                      {
+                        "number": 38
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "A camera"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Record the ",
+                      {
+                        "number": 39
+                      },
+                      " of each fossil"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "A compass"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      {
+                        "number": 40
+                      },
+                      " the fossils to locate"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-efacf4f18931592633e90075.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

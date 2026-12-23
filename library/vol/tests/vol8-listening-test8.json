@@ -1,0 +1,922 @@
+{
+  "id": "vol8-listening-test8",
+  "book": 8,
+  "test": 8,
+  "title": "VOL 8 · Test 8",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 8/LIS VOL 8/VOL 8 TEST 8 LIS.docx",
+  "parts": [
+    {
+      "id": "vol8-listening-test8-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 8 VOL 8.mp4",
+        "sourceSha256": "458bf4f57eb4fc2fab0968d821bc6997d1aa26e0fec15e8cb4b927a1c86a89d9",
+        "sha256": "f77e4cca950b33582177f214342037048930186e56df49ed6569125610b8dce2",
+        "start": 0,
+        "end": 443.02933333333334,
+        "duration": 443.02933333333334,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 443,
+        "url": "/library-audio/f77e4cca950b33582177f214342037048930186e56df49ed6569125610b8dce2.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test8-p1-g1",
+          "heading": "Questions 1–6",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c1bfb634b177ba2eadf7cf8e.webp",
+              "page": 1
+            }
+          ],
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            }
+          ],
+          "instructions": "",
+          "wordLimit": 2,
+          "allowNumber": true,
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "frame": "none",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Complete the sentences below. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Problems with flat "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Elinor has been in the flat for 3 months.Elinor shares the flat with her ",
+                  {
+                    "number": 1
+                  },
+                  " Elinor must contact the landlord's",
+                  {
+                    "number": 2
+                  },
+                  " about the repairs."
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The repairs cannot be started until next week.Elinor may have to pay £ ",
+                  {
+                    "number": 3
+                  },
+                  " towards some repairs.The agent suggests that Elinor should contact a",
+                  {
+                    "number": 4
+                  },
+                  " for urgent repairs.Elinor can be contacted on her",
+                  {
+                    "number": 5
+                  },
+                  " number.Elinor will need to sign the",
+                  {
+                    "number": 6
+                  },
+                  " after the repairs are completed."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "vol8-listening-test8-p1-g7",
+          "heading": "Questions 7–10",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c1bfb634b177ba2eadf7cf8e.webp",
+              "page": 1
+            }
+          ],
+          "questions": [
+            {
+              "number": 7,
+              "text": "According to the agent, what may be the problem with the bathroom window?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "The lock may be broken."
+                },
+                {
+                  "value": "B",
+                  "label": "The glass may be cracked."
+                },
+                {
+                  "value": "C",
+                  "label": "The frame may need repainting."
+                }
+              ]
+            },
+            {
+              "number": 8,
+              "text": "The agent says that the electricity should be checked",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "after the washing machine is examined."
+                },
+                {
+                  "value": "B",
+                  "label": "when the lights are being repaired."
+                },
+                {
+                  "value": "C",
+                  "label": "before the main switch is renewed."
+                }
+              ]
+            },
+            {
+              "number": 9,
+              "text": "The agent thinks the central heating system should be",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "checked."
+                },
+                {
+                  "value": "B",
+                  "label": "repaired."
+                },
+                {
+                  "value": "C",
+                  "label": "renewed."
+                }
+              ]
+            },
+            {
+              "number": 10,
+              "text": "What was the problem in the hall?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the paintwork"
+                },
+                {
+                  "value": "B",
+                  "label": "the glue"
+                },
+                {
+                  "value": "C",
+                  "label": "the carpet"
+                }
+              ]
+            }
+          ],
+          "instructions": "Choose the correct answer.",
+          "type": "choice"
+        }
+      ]
+    },
+    {
+      "id": "vol8-listening-test8-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 8 VOL 8.mp4",
+        "sourceSha256": "458bf4f57eb4fc2fab0968d821bc6997d1aa26e0fec15e8cb4b927a1c86a89d9",
+        "sha256": "913588af580c6ed700fe58a2ed4444c468f45c953932c7e9bd77f3214ae63214",
+        "start": 0,
+        "end": 433.00266666666664,
+        "duration": 433.00266666666664,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 443,
+        "originalEnd": 876,
+        "url": "/library-audio/913588af580c6ed700fe58a2ed4444c468f45c953932c7e9bd77f3214ae63214.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test8-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Why does Jane recommend visiting the Music Tent on Tuesday?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "There will be free entry."
+                },
+                {
+                  "value": "B",
+                  "label": "There will be fewer people."
+                },
+                {
+                  "value": "C",
+                  "label": "There will be special classes."
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "When do the educational workshops take place in the Music Tent?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "weekends only"
+                },
+                {
+                  "value": "B",
+                  "label": "every evening"
+                },
+                {
+                  "value": "C",
+                  "label": "every afternoon"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "Why does Jane recommend going to the library to buy a ticket?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "The tickets will be cheaper there"
+                },
+                {
+                  "value": "B",
+                  "label": "You can get tickets in advance there"
+                },
+                {
+                  "value": "C",
+                  "label": "It's easier to get tickets there than in the city"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "What will history lovers find interesting about Macquarie House?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "its gardens"
+                },
+                {
+                  "value": "B",
+                  "label": "its architecture"
+                },
+                {
+                  "value": "C",
+                  "label": "its location"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "The Big Barbecue is different this year because",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "it will be much larger than before."
+                },
+                {
+                  "value": "B",
+                  "label": "there will be free entertainment."
+                },
+                {
+                  "value": "C",
+                  "label": "the food will be cooked by international chefs."
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "What can you do at the Railway Museum?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "see a steam engine working"
+                },
+                {
+                  "value": "B",
+                  "label": "dress up in a railway worker's uniform"
+                },
+                {
+                  "value": "C",
+                  "label": "have a meal inside an old train"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-1111bd8b3d3b89c106a6e8b4.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol8-listening-test8-p2-printed-17",
+          "heading": "Questions 17–18",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n17-18 Which TWO free things does the family ticket on the steam train\ninclude?",
+          "questions": [
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "an educational talk"
+            },
+            {
+              "value": "B",
+              "label": "a children's book"
+            },
+            {
+              "value": "C",
+              "label": "a short film"
+            },
+            {
+              "value": "D",
+              "label": "a flag"
+            },
+            {
+              "value": "E",
+              "label": "a tour of the Ipswich Museum"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-71c5bf429765075f32ce964d.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol8-listening-test8-p2-printed-19",
+          "heading": "Questions 19–20",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n19-20 Which TWO things apply when voting for Our Favourite Place?",
+          "questions": [
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "People of any age may vote."
+            },
+            {
+              "value": "B",
+              "label": "You may send in your vote by email."
+            },
+            {
+              "value": "C",
+              "label": "Only local residents may vote."
+            },
+            {
+              "value": "D",
+              "label": "You may vote several times."
+            },
+            {
+              "value": "E",
+              "label": "Voting ends at midnight on Saturday"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-71c5bf429765075f32ce964d.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol8-listening-test8-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 8 VOL 8.mp4",
+        "sourceSha256": "458bf4f57eb4fc2fab0968d821bc6997d1aa26e0fec15e8cb4b927a1c86a89d9",
+        "sha256": "73acc7f03f1f5f01654cf8860f4987a2ca0f84598e2639da4b9241d895ea8792",
+        "start": 0,
+        "end": 345.00266666666664,
+        "duration": 345.00266666666664,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 876,
+        "originalEnd": 1221,
+        "url": "/library-audio/73acc7f03f1f5f01654cf8860f4987a2ca0f84598e2639da4b9241d895ea8792.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test8-p3-g21",
+          "heading": "Questions 21–30",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-004a2cf3f11ac97d914a75c0.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-d1b6e4246542c846ef8287ba.webp",
+              "page": 5
+            }
+          ],
+          "questions": [
+            {
+              "number": 21,
+              "text": ""
+            },
+            {
+              "number": 22,
+              "text": ""
+            },
+            {
+              "number": 23,
+              "text": ""
+            },
+            {
+              "number": 24,
+              "text": ""
+            },
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            },
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "instructions": "",
+          "wordLimit": 3,
+          "allowNumber": false,
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "frame": "none",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Complete the notes below. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Write NO MORE THAN THREE WORDS for each answer. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "NOTES ON PRESENTATION AND FEEDBACK "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "TimingLikely period for presentation:     14th - 24th June Time of day: ",
+                  {
+                    "number": 21
+                  },
+                  " FormatFirst part:                                      40-minute presentation to the",
+                  {
+                    "number": 22
+                  },
+                  " Second part:                                  20-minute interview with Dr Brown"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "RequirementsMust bring to discussion:                  - material used in presentation "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "- ",
+                  {
+                    "number": 23
+                  },
+                  " -",
+                  {
+                    "number": 24
+                  },
+                  " - book list"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Feedback (given during interview)Students will receive:                         - ",
+                  {
+                    "number": 25
+                  },
+                  " - thinking questions'"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "CriteriaGood projects will show the student:        - has done ",
+                  {
+                    "number": 26
+                  },
+                  " - has ability to",
+                  {
+                    "number": 27
+                  },
+                  " - has ability to present",
+                  {
+                    "number": 28
+                  },
+                  " Next stageStage Two:                                                 - produce",
+                  {
+                    "number": 29
+                  },
+                  " - do data analysis"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Further information from website:            www ",
+                  {
+                    "number": 30
+                  },
+                  " com"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol8-listening-test8-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 8 VOL 8.mp4",
+        "sourceSha256": "458bf4f57eb4fc2fab0968d821bc6997d1aa26e0fec15e8cb4b927a1c86a89d9",
+        "sha256": "1eca616e4f8ec27b76fd3b057d83320640de0b5a926c49bae69e885438fb81f7",
+        "start": 0,
+        "end": 430.5486666666667,
+        "duration": 430.5486666666667,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1221,
+        "originalEnd": 1651.561,
+        "url": "/library-audio/1eca616e4f8ec27b76fd3b057d83320640de0b5a926c49bae69e885438fb81f7.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test8-p4-printed-31",
+          "heading": "Questions 31–39",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Research in child psychology"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Past"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Present"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Three aspects of development: social, cognitive, emotional."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "These aspects now regarded as being ",
+                  {
+                    "number": 31
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Behaviour was studied in artificial contexts."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Example: ",
+                  {
+                    "number": 32
+                  },
+                  " (was related to behaviour of animals in ",
+                  {
+                    "number": 33
+                  },
+                  " )"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Awareness that child's behaviour is influenced by his/her ",
+                  {
+                    "number": 34
+                  },
+                  " and the situation he/she is in."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Child was seen as being ",
+                  {
+                    "number": 35
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Parents were held responsible for way child developed."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "No direct link between early influences and child's"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 36
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Influence of Piaget:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Young children were believed to be ",
+                  {
+                    "number": 37
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Influence of Harriet Reingold:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Examples show that children are aware of other people."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Psychologist did not take culture into account."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Example: importance of ",
+                  {
+                    "number": 38
+                  },
+                  " for babies."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Guatemalan study - babies are kept in the ",
+                  {
+                    "number": 39
+                  },
+                  " for first year → no effect on later development"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d1b6e4246542c846ef8287ba.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol8-listening-test8-p4-printed-40",
+          "heading": "Questions 40",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 40,
+              "text": "The speaker thinks that one topic which will be examined closely in future is",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the influence of the mother."
+                },
+                {
+                  "value": "B",
+                  "label": "early speech patterns."
+                },
+                {
+                  "value": "C",
+                  "label": "development before birth."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4174d39187dedf426331c533.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

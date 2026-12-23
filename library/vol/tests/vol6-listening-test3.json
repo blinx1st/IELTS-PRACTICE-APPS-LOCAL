@@ -1,0 +1,892 @@
+{
+  "id": "vol6-listening-test3",
+  "book": 6,
+  "test": 3,
+  "title": "VOL 6 · Test 3",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 6/VOL 6 LISTENING/test 3-FINAL.pdf",
+  "parts": [
+    {
+      "id": "vol6-listening-test3-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 3 LIS/01 Track 1 (1).mp3",
+        "sourceSha256": "df9b5a2f1a5df1d9651b6b57a50a4480f76537eaa3459823c42a39f5ee4fbb3e",
+        "sha256": "df9b5a2f1a5df1d9651b6b57a50a4480f76537eaa3459823c42a39f5ee4fbb3e",
+        "start": 0,
+        "end": 449.898875,
+        "duration": 449.898875,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/df9b5a2f1a5df1d9651b6b57a50a4480f76537eaa3459823c42a39f5ee4fbb3e.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test3-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Coxhead Motorhomes"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Representative:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Dave Sparrow"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Model of motorhome recommended: 'Two berth end kitchen’"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Cost £545 - £755 per week"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Damage deposit: 1 £ ",
+                  {
+                    "number": 1
+                  },
+                  " 0:: ",
+                  {
+                    "number": 2
+                  },
+                  " (for drivers of 21 - 25)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "No charge for an ",
+                  {
+                    "number": 3
+                  },
+                  " ::00:2.00+--+-Criver"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "AN 3 oo ",
+                  {
+                    "number": 4
+                  },
+                  " eeeesseeeeneeeeesees"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Griving licence is acceptable"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "All vehicles are under 30 months old"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "All motorhomes have ",
+                  {
+                    "number": 5
+                  },
+                  " 52+.+++-- gearboxes"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Customers’ ",
+                  {
+                    "number": 6
+                  },
+                  " ::::1:eseeees are allowed"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Facilities"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "All cooking facilities including a ",
+                  {
+                    "number": 7
+                  },
+                  " ::.++ ",
+                  {
+                    "number": 8
+                  },
+                  " and a microwave"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "AT"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "vieeecceesteteeeeeeeteeeeeeeee (NeW this year)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Satellite navigation system"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "AB ooo"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "ceeeeee eens igs"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "PACK"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Electricity: mains hook-up or can hire aQ ",
+                  {
+                    "number": 9
+                  },
+                  " :ceeeeeeeee eee"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Collection"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Nearest station: ",
+                  {
+                    "number": 10
+                  },
+                  " ::..+++.. (customers can be picked up from there)"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ba97976f120255ccdd32cd70.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol6-listening-test3-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 3 LIS/02 Track 2 (1).mp3",
+        "sourceSha256": "74429b0f52e20db68151a86bf150125d7cd5a4e839d3c6a05efb505cb4660645",
+        "sha256": "74429b0f52e20db68151a86bf150125d7cd5a4e839d3c6a05efb505cb4660645",
+        "start": 0,
+        "end": 380.3380625,
+        "duration": 380.3380625,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/74429b0f52e20db68151a86bf150125d7cd5a4e839d3c6a05efb505cb4660645.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test3-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "What information does the woman give about the following events at the Citadel\ntheatre?\nChoose SIX answers from the box and write the correct letter, A-H, next to questions\n11-16.\nInformation\nTheatre Events",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Comedy Shop eee tee"
+            },
+            {
+              "number": 12,
+              "text": "Seekers wel nee arte eee"
+            },
+            {
+              "number": 13,
+              "text": "The Hidden Box og Rgzacooen ney"
+            },
+            {
+              "number": 14,
+              "text": "Night Shift BV ceBes"
+            },
+            {
+              "number": 15,
+              "text": "John Dory Pep cose Seen"
+            },
+            {
+              "number": 16,
+              "text": "Vital Signs oS SEER ONOREO TOTES"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "adapted froma film"
+            },
+            {
+              "value": "B",
+              "label": "audience are invited on stage"
+            },
+            {
+              "value": "C",
+              "label": "enjoyed by young children"
+            },
+            {
+              "value": "D",
+              "label": "features a local actor"
+            },
+            {
+              "value": "E",
+              "label": "fully booked"
+            },
+            {
+              "value": "F",
+              "label": "not suitable for everyone"
+            },
+            {
+              "value": "G",
+              "label": "recently performed abroad"
+            },
+            {
+              "value": "H",
+              "label": "very few tickets available"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-29aba2014c6cddb9c9bda49e.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol6-listening-test3-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.\nYouth Arts Festival",
+          "questions": [
+            {
+              "number": 17,
+              "text": "When will the programme for the Youth Arts Festival be finalised?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the middle of March"
+                },
+                {
+                  "value": "B",
+                  "label": "the end of April"
+                },
+                {
+                  "value": "C",
+                  "label": "the beginning of August"
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "An application to put on a performance at the festival must include",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "a DVD of the performance."
+                },
+                {
+                  "value": "B",
+                  "label": "a short summary of the performance."
+                },
+                {
+                  "value": "C",
+                  "label": "details of costumes and music used in the performance."
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "The winner of the play-writing competition will be offered the chance to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "take part in their own play"
+                },
+                {
+                  "value": "B",
+                  "label": "have their play show on TV"
+                },
+                {
+                  "value": "C",
+                  "label": "direct their play at the festival."
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "What is unusual about the production of 'Calcamon'?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Actors use invented language."
+                },
+                {
+                  "value": "B",
+                  "label": "There is no script."
+                },
+                {
+                  "value": "C",
+                  "label": "The actors change roles in the performance"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-223a5aeebd25025d498865c2.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol6-listening-test3-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 3 LIS/03 Track 3 (1).mp3",
+        "sourceSha256": "bcdea9e81c61fa6bac3da0af6e4b238fd667211e63399f421d08a712494b7dca",
+        "sha256": "bcdea9e81c61fa6bac3da0af6e4b238fd667211e63399f421d08a712494b7dca",
+        "start": 0,
+        "end": 395.8713125,
+        "duration": 395.8713125,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/bcdea9e81c61fa6bac3da0af6e4b238fd667211e63399f421d08a712494b7dca.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test3-p3-printed-21",
+          "heading": "Questions 21–25",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.\nAssignment on multinational companies",
+          "questions": [
+            {
+              "number": 21,
+              "text": "The tutor points out to Lara that in different markets, a brand of chocolate",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "has different proportions of the ingredients."
+                },
+                {
+                  "value": "B",
+                  "label": "uses different methods of advertising."
+                },
+                {
+                  "value": "C",
+                  "label": "is sold at different prices."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Which aim of global marketing has Lara explained very clearly?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "making profit"
+                },
+                {
+                  "value": "B",
+                  "label": "maximising sales"
+                },
+                {
+                  "value": "C",
+                  "label": "expanding production"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "The tutor gives the example of the supermarket chain to show how companies",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "can use new advertising methods to bring new business."
+                },
+                {
+                  "value": "B",
+                  "label": "may fail to take local values into consideration."
+                },
+                {
+                  "value": "C",
+                  "label": "need time to build up their reputation."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Lara believes that some multinational companies can be criticised for",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "offering poor working conditions locally."
+                },
+                {
+                  "value": "B",
+                  "label": "failing to improve machinery."
+                },
+                {
+                  "value": "C",
+                  "label": "replacing local managers."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "Which aspect of distribution does Lara want to read about?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "delivery times"
+                },
+                {
+                  "value": "B",
+                  "label": "stock control"
+                },
+                {
+                  "value": "C",
+                  "label": "centralisation"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-31b5d13588b0a0ffc0fb3d40.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol6-listening-test3-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "Which topic can be found in each of the following case studies?\nChoose FIVE answers from the box and write the correct letter, A-F, next to questions\n26-30\nTopic\nCase studies",
+          "questions": [
+            {
+              "number": 26,
+              "text": "Drummonds DF noc: BBR bone"
+            },
+            {
+              "number": 27,
+              "text": "Multiplan ae"
+            },
+            {
+              "number": 28,
+              "text": "Elbeys SE—"
+            },
+            {
+              "number": 29,
+              "text": "Babbis aera"
+            },
+            {
+              "number": 30,
+              "text": "Emerson LO ec"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "bargaining power"
+            },
+            {
+              "value": "B",
+              "label": "changing suppliers"
+            },
+            {
+              "value": "C",
+              "label": "location of head office"
+            },
+            {
+              "value": "D",
+              "label": "mergers"
+            },
+            {
+              "value": "E",
+              "label": "size of workforce"
+            },
+            {
+              "value": "F",
+              "label": "timing of going global"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-555872bd5501a744a686b7c5.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol6-listening-test3-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 3 LIS/04 Track 4 (1).mp3",
+        "sourceSha256": "54aa1ff37a344774a8dbf3336dae45f1d80bb91e709c8e032e67d2099dfcac99",
+        "sha256": "54aa1ff37a344774a8dbf3336dae45f1d80bb91e709c8e032e67d2099dfcac99",
+        "start": 0,
+        "end": 427.75,
+        "duration": 1044.8015,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/54aa1ff37a344774a8dbf3336dae45f1d80bb91e709c8e032e67d2099dfcac99.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test3-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Soundscapes"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Soundscape - the sound environment the term was first used by a Canadian, Murray Schafer, a well-known ",
+                  {
+                    "number": 31
+                  },
+                  " the soundscape is not just noise, but has ",
+                  {
+                    "number": 32
+                  },
+                  " which can be interpreted divisions of the soundscape"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "biophony - created by living organisms, e.g. ",
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "geophony - caused by non-biological forces, e.g. ",
+                  {
+                    "number": 34
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "anthrophony - made by humans"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Conclusions of Bernie Krause"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "every sound in nature has a unique ",
+                  {
+                    "number": 35
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "the sounds of nature are harmonious in ",
+                  {
+                    "number": 36
+                  },
+                  " and frequency"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Soundscape changes can be"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "an indication of a change in the ",
+                  {
+                    "number": 37
+                  },
+                  " of an environment"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "a warning of the presence of different types of ",
+                  {
+                    "number": 38
+                  },
+                  " , e.g.insecticides"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Equipment used in the study of soundscapes"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "acoustic recorders - data are used to create ",
+                  {
+                    "number": 39
+                  },
+                  " in 3-D"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Most common query"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "What is the noisiest creature?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Answer: probably a particular kind of ",
+                  {
+                    "number": 40
+                  },
+                  " which lives in the ocean"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-46d42db7b54dca6425fb0eda.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

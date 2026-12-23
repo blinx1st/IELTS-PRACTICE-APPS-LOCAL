@@ -1,0 +1,947 @@
+{
+  "id": "vol5-listening-test10",
+  "book": 5,
+  "test": 10,
+  "title": "VOL 5 · Test 10",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 5/listening/Test 10/Test 10-up.pdf",
+  "parts": [
+    {
+      "id": "vol5-listening-test10-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 10/S1.mp3",
+        "sourceSha256": "ac44002b155d0304f57b1ce59b0227b4851e96318e2e66dd6eb258bba9c383cf",
+        "sha256": "ac44002b155d0304f57b1ce59b0227b4851e96318e2e66dd6eb258bba9c383cf",
+        "start": 0,
+        "end": 472.8935625,
+        "duration": 472.8945578231293,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/ac44002b155d0304f57b1ce59b0227b4851e96318e2e66dd6eb258bba9c383cf.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test10-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the form below\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Morgan Recruitment Agency- Request for new staff"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Example"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Name"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Peter Smith"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Phone number:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "esPTT clare eT"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Company name:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "De. enn"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "hk, Me ",
+                  {
+                    "number": 1
+                  },
+                  " LanSpOr"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Type of company:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "trucking companytransportsa lot of ",
+                  {
+                    "number": 2
+                  },
+                  " food"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Date employees required:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Trond ",
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 4
+                  },
+                  " peer. Pees"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Details of Jobs"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Office Manager"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "experience working with supermarkets is needed"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "@y must Mave @ ",
+                  {
+                    "number": 5
+                  },
+                  " -"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "$e Bee"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Mechanic"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "duties involve repaining trucks and waiting a ",
+                  {
+                    "number": 6
+                  },
+                  " for every vehicle"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "the job will not involve much travelling"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Truck Driver"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "will cover long distances will need to transport ",
+                  {
+                    "number": 7
+                  },
+                  " ,80 experience handing them is preferred all drivers also have to ",
+                  {
+                    "number": 8
+                  },
+                  " their truck"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Warehouse Supervisor"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "managing the warehouse near the ",
+                  {
+                    "number": 9
+                  },
+                  " 0.00 they need their own ",
+                  {
+                    "number": 10
+                  },
+                  " 0. ee"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e7c7f8a5367798649d79e2f5.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test10-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 10/S2.mp3",
+        "sourceSha256": "f22a6de2d84800076ae0260f47b5e9061dc1d43dc150626f6f5893f427070526",
+        "sha256": "f22a6de2d84800076ae0260f47b5e9061dc1d43dc150626f6f5893f427070526",
+        "start": 0,
+        "end": 311.135,
+        "duration": 311.136,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/f22a6de2d84800076ae0260f47b5e9061dc1d43dc150626f6f5893f427070526.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test10-p2-printed-11",
+          "heading": "Questions 11–17",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            },
+            {
+              "number": 17,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Barton House"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Before Barton bought this house, it was a ",
+                  {
+                    "number": 11
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The Chinese wallpaper was painted in the ",
+                  {
+                    "number": 12
+                  },
+                  " century."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Barton died in the ",
+                  {
+                    "number": 13
+                  },
+                  " r00m."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The dining room has many antiques such as the ",
+                  {
+                    "number": 14
+                  },
+                  " sold by Japanese."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Backyard Garden"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 15
+                  },
+                  " plants that have been there for years."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 16
+                  },
+                  " were introduced by the government."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The most popular animal is the ",
+                  {
+                    "number": 17
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-51a9844a134d30fbfceb3a35.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test10-p2-printed-18",
+          "heading": "Questions 18–20",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–F.",
+          "questions": [
+            {
+              "number": 18,
+              "text": "Gallery"
+            },
+            {
+              "number": 19,
+              "text": "Woodland"
+            },
+            {
+              "number": 20,
+              "text": "Gift shop"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-9754c8b174a29c8d3327eff5.webp",
+            "top": 18,
+            "bottom": 50
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 18,
+                "text": "Gallery"
+              },
+              {
+                "number": 19,
+                "text": "Woodland"
+              },
+              {
+                "number": 20,
+                "text": "Gift shop"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9754c8b174a29c8d3327eff5.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test10-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 10/S3.mp3",
+        "sourceSha256": "46b0ec2ac719f0999f03a0bb674fc3c71d740a6eb2c7a51bd0d5973c2459c5ee",
+        "sha256": "46b0ec2ac719f0999f03a0bb674fc3c71d740a6eb2c7a51bd0d5973c2459c5ee",
+        "start": 0,
+        "end": 344.6063125,
+        "duration": 344.6073469387755,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/46b0ec2ac719f0999f03a0bb674fc3c71d740a6eb2c7a51bd0d5973c2459c5ee.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test10-p3-printed-21",
+          "heading": "Questions 21–23",
+          "body": "",
+          "instructions": "Choose THREE letters, A-G.\nWhich THREE kinds of help did both Tim and Alice get from their mentor?",
+          "questions": [
+            {
+              "number": 21,
+              "text": ""
+            },
+            {
+              "number": 22,
+              "text": ""
+            },
+            {
+              "number": 23,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 3,
+          "options": [
+            {
+              "value": "A",
+              "label": "building up confidence"
+            },
+            {
+              "value": "B",
+              "label": "preparation for exams"
+            },
+            {
+              "value": "C",
+              "label": "preparation for seminars"
+            },
+            {
+              "value": "D",
+              "label": "course selection"
+            },
+            {
+              "value": "E",
+              "label": "information about the subjects"
+            },
+            {
+              "value": "F",
+              "label": "advice about future career"
+            },
+            {
+              "value": "G",
+              "label": "suggestions on conducting experiments"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8e621e79570c9aa27493be63.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test10-p3-printed-24",
+          "heading": "Questions 24–25",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 24,
+              "text": "What do they think about the essay writing?\nAy\nIt's easier than expected.\nB It's as difficult as they have expected.\nC It's harder than expected.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "Why does Alice think it is difficult to learn economics?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "because it’s her first time to learn economics"
+                },
+                {
+                  "value": "B",
+                  "label": "because she is not good at numbers"
+                },
+                {
+                  "value": "C",
+                  "label": "because she is not interested in it"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8e621e79570c9aa27493be63.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test10-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "What do Alice and Tim think of the course?\nWrite the correct letter, A, B, or C, next to questions 26-30.",
+          "questions": [
+            {
+              "number": 26,
+              "text": "put theory into practice 7, ------"
+            },
+            {
+              "number": 27,
+              "text": "have networking opportunity ee"
+            },
+            {
+              "number": 28,
+              "text": "have experience of working in large organizations reer"
+            },
+            {
+              "number": 29,
+              "text": "have communication skills pinepbecvareses"
+            },
+            {
+              "number": 30,
+              "text": "identify a career plan Merrerry rer"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "Only Alice"
+            },
+            {
+              "value": "B",
+              "label": "Only Tim"
+            },
+            {
+              "value": "C",
+              "label": "Both Alice and Tim"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-21f871fafb6c9e4cdc461054.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test10-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 10/S4.mp3",
+        "sourceSha256": "38347c5b1375a8ef0fe82c3d17873edc111a79fc4895936d3ac806b707321768",
+        "sha256": "38347c5b1375a8ef0fe82c3d17873edc111a79fc4895936d3ac806b707321768",
+        "start": 0,
+        "end": 317.111,
+        "duration": 317.112,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/38347c5b1375a8ef0fe82c3d17873edc111a79fc4895936d3ac806b707321768.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test10-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Introduction to Taxation"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "To certify income"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "enough ",
+                  {
+                    "number": 31
+                  },
+                  " is needed, including wage statements, independent freelancer statements, invoices and ",
+                  {
+                    "number": 32
+                  },
+                  " statements"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "A tax year"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "starts from ",
+                  {
+                    "number": 33
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "requires a statement of employment from ",
+                  {
+                    "number": 34
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Penalty for failing to pay tax"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "the maximum amount is $ ",
+                  {
+                    "number": 35
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Tips"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Tax rate will be changed when buying a ",
+                  {
+                    "number": 36
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  {
+                    "number": 37
+                  },
+                  " for one single kind of tax is easier."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Online tax service"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Information occupies small ",
+                  {
+                    "number": 38
+                  },
+                  " space."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Fewer ",
+                  {
+                    "number": 39
+                  },
+                  " are made."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "A ",
+                  {
+                    "number": 40
+                  },
+                  " is helpful to find the right kind of form."
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d8172b6c05100dc54f8b261f.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

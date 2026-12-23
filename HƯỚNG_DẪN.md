@@ -25,7 +25,11 @@ Trước nộp, **Review unanswered** quay về câu trống đầu tiên; **Rev
 
 ## Chọn đề và làm bài
 
-Thư viện có Cambridge **13–20**, mỗi sách bốn đề Reading và bốn đề Listening. Chọn kỹ năng bằng nút Reading / Listening phía trên thư viện. Lịch sử và tiến độ lọc theo kỹ năng đang chọn. Cambridge 16 đã đủ tài liệu.
+Chọn **Reading** hoặc **Listening** rồi chọn **Cambridge** (13–21) hoặc **VOL** (1–9) ở đầu thư viện. Lịch sử và tiến độ lọc theo kỹ năng đang chọn.
+
+Với VOL, chọn tập và Test để thi cả đề hoặc luyện từng Passage/Part như Cambridge. Đọc bài và câu hỏi dạng chữ, nhập ngay trong đoạn hoặc bảng, chọn đáp án ở từng câu. Chọn số câu ở thanh dưới để đến ô tương ứng. Dùng Tab hoặc Shift+Tab để chuyển ô. Với bảng rộng, bạn có thể cuộn ngang bên trong bảng.
+
+Bôi chọn chữ để tô màu hoặc ghi chú, dùng **Display** để chỉnh cỡ chữ. Bản đồ và sơ đồ giữ hình minh họa. Nếu thấy chữ nhận dạng chưa chuẩn, chọn **Source** để đối chiếu trang gốc. Sau khi chấm, xem điểm và đáp án. VOL chưa có lời giải chi tiết cho từng câu và một số Part chưa có transcript. [Xem các đề còn thiếu và câu luyện tập bổ sung](docs/VOL.md).
 
 - **Thi thử 60 phút:** ba passages, 40 câu; mặc định khi bắt đầu. Không có Pause, đồng hồ tiếp tục chạy khi đóng tab hoặc dừng dịch vụ. Hết giờ tự nộp với đáp án được lưu trước hạn.
 - **Thi thử không giới hạn:** chọn Không giới hạn trong hộp bắt đầu. Đồng hồ **TIME ELAPSED** đếm thời gian đã làm; có **Pause / Resume**. Pause dừng đồng hồ và che nội dung. Đóng tab không tự Pause. Bạn chủ động nộp bài khi xong; bài đủ 40 câu vẫn có band tham khảo.

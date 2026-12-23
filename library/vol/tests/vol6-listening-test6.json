@@ -1,0 +1,930 @@
+{
+  "id": "vol6-listening-test6",
+  "book": 6,
+  "test": 6,
+  "title": "VOL 6 · Test 6",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 6/VOL 6 LISTENING/test 6-FINAL.pdf",
+  "parts": [
+    {
+      "id": "vol6-listening-test6-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 6 LIS/S1-Sailing Courses.mp3",
+        "sourceSha256": "2bb0110d2b7883ab1c46d65c0787c38b4a0172e76b3b47611623ed205801a1b5",
+        "sha256": "2bb0110d2b7883ab1c46d65c0787c38b4a0172e76b3b47611623ed205801a1b5",
+        "start": 0,
+        "end": 431.50375,
+        "duration": 431.51673469387754,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/2bb0110d2b7883ab1c46d65c0787c38b4a0172e76b3b47611623ed205801a1b5.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test6-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Sailing Courses"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Example: There will be a Taster Day on 22nd June"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Two-day course"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "This covers basic techniques."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Children are always accompanied by their ",
+                  {
+                    "number": 1
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Cost: £ ",
+                  {
+                    "number": 2
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Five-day course"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Cost: £125"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Children can sail alone from the third day onwards."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Children learn how to sail in different kinds of weather."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Children receive a ",
+                  {
+                    "number": 3
+                  },
+                  " on the last day."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Clothing"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Children should wear warm clothes."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Children must wear ",
+                  {
+                    "number": 4
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Children are recommended to bring extra trousers which are ",
+                  {
+                    "number": 5
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Children are not allowed to wear ",
+                  {
+                    "number": 6
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Additional information"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Visitors can buy a ",
+                  {
+                    "number": 7
+                  },
+                  " in the Marina Stores."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "There is a free car park next to the ",
+                  {
+                    "number": 8
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Send the registration form two weeks before the course."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "Remember to include the name of Jacob’s ",
+                  {
+                    "number": 9
+                  },
+                  "."
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "There is an optional form giving permission to take ",
+                  {
+                    "number": 10
+                  },
+                  "."
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c9a55b162f5b94a04e6ab1df.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol6-listening-test6-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 6 LIS/S2-Working for Johnson Jones.mp3",
+        "sourceSha256": "3b12c62bf05850a2a7284fedb03410721428d61f79c0029e34d4780b92d64d4a",
+        "sha256": "3b12c62bf05850a2a7284fedb03410721428d61f79c0029e34d4780b92d64d4a",
+        "start": 0,
+        "end": 442.9428125,
+        "duration": 442.9438548752834,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/3b12c62bf05850a2a7284fedb03410721428d61f79c0029e34d4780b92d64d4a.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test6-p2-printed-11",
+          "heading": "Questions 11–15",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or C\nWorking for Johnson Jones",
+          "questions": [
+            {
+              "number": 11,
+              "text": "What does Mark say first attracts people to working for Johnson Jones?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the pay"
+                },
+                {
+                  "value": "B",
+                  "label": "the staff discount"
+                },
+                {
+                  "value": "C",
+                  "label": "the working hours"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "Mark says the company is one of the country s most successful retailers because it",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "is focused on long term planning."
+                },
+                {
+                  "value": "B",
+                  "label": "provides excellent customer service."
+                },
+                {
+                  "value": "C",
+                  "label": "offers value for money."
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "Mark says that because Johnson Jones is a partnership, the staff\nAare better trained\nB have better job security.\nC are given more responsibility.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "What is the typical annual bonus that partners receive?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "8%"
+                },
+                {
+                  "value": "B",
+                  "label": "15%"
+                },
+                {
+                  "value": "C",
+                  "label": "20%"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "To qualify for the leisure and holiday facilities, partners must have worked for the company for",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "one year."
+                },
+                {
+                  "value": "B",
+                  "label": "six months."
+                },
+                {
+                  "value": "C",
+                  "label": "three months"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ed3149d6b048eed89a452404.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol6-listening-test6-p2-printed-16",
+          "heading": "Questions 16–20",
+          "body": "",
+          "instructions": "Choose FIVE answers from the box and write the correct letter A-G\nWhat information is given about each of the following staff holiday centres?\nInformation\nStaff Holiday Centres",
+          "questions": [
+            {
+              "number": 16,
+              "text": "The Grange a. eee"
+            },
+            {
+              "number": 17,
+              "text": "Meadow House pecocbochoncoosocococaod"
+            },
+            {
+              "number": 18,
+              "text": "Coombe Manor qeeuiest (oF -eeee"
+            },
+            {
+              "number": 19,
+              "text": "The Barn Setanta Wee Srey"
+            },
+            {
+              "number": 20,
+              "text": "The Stable et OO Te 0 eae"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "available for celebrations and parties"
+            },
+            {
+              "value": "B",
+              "label": "suitable for families with children"
+            },
+            {
+              "value": "C",
+              "label": "regularly used by senior management"
+            },
+            {
+              "value": "D",
+              "label": "also supplies food to the company's supermarkets"
+            },
+            {
+              "value": "E",
+              "label": "spa facilities available"
+            },
+            {
+              "value": "F",
+              "label": "similar to being in someone’s home"
+            },
+            {
+              "value": "G",
+              "label": "good for short breaks"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a53217c859f4c32ff3e0a5fc.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol6-listening-test6-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 6 LIS/S3-Organising a debate.mp3",
+        "sourceSha256": "bede69f63ec33b3a6fc3467b8e75acb008d9aefcb2409be2ff039479eb44af38",
+        "sha256": "bede69f63ec33b3a6fc3467b8e75acb008d9aefcb2409be2ff039479eb44af38",
+        "start": 0,
+        "end": 434.5339375,
+        "duration": 434.5469387755102,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/bede69f63ec33b3a6fc3467b8e75acb008d9aefcb2409be2ff039479eb44af38.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test6-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or C\nOrganising a debate",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Why is Fiona keen to organise a debate? She has talked about debating with a friend.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "She has attended debates in other departments."
+                },
+                {
+                  "value": "B",
+                  "label": "She organised debates while at secondary school."
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Fiona says that an advantage of debating is that it can",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "help students to form opinions."
+                },
+                {
+                  "value": "B",
+                  "label": "improve students’ listening skills."
+                },
+                {
+                  "value": "C",
+                  "label": "develop students' self-confidence."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "How will the debate topic be selected",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Daniel and Fiona will ask the lecturer to choose one froma list."
+                },
+                {
+                  "value": "B",
+                  "label": "The other students will select one of Daniel and Fiona's suggestions."
+                },
+                {
+                  "value": "C",
+                  "label": "Daniel and Fiona will collect suggestions from the other students."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Daniel and Fiona think one key to a successful debate is for students to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "havea topic that really involves them."
+                },
+                {
+                  "value": "B",
+                  "label": "plan their speech carefully."
+                },
+                {
+                  "value": "C",
+                  "label": "be given positions to defend."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "Daniel thinks it would be good for the students to be in two teams because it would",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "give everyone a chance to speak."
+                },
+                {
+                  "value": "B",
+                  "label": "help students with less confidence."
+                },
+                {
+                  "value": "C",
+                  "label": "share out the preparation required."
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "What does the lecturer agree to do after the debate?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "make comments on students’ written work."
+                },
+                {
+                  "value": "B",
+                  "label": "help Daniel and Fiona to write a report."
+                },
+                {
+                  "value": "C",
+                  "label": "set the students an essay on a different topic"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-257998a381782a72d10c1d8e.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol6-listening-test6-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "What will Daniel and Fiona do at the meeting to help students with debate?\nChoose FOUR answers from the box and write the correct letter, A-F.\nActions at the meeting\nAspects of a debate",
+          "questions": [
+            {
+              "number": 27,
+              "text": "understanding debating procedures — eeeeee"
+            },
+            {
+              "number": 28,
+              "text": "using body language eS ties"
+            },
+            {
+              "number": 29,
+              "text": "accessing resources a.Nee. STS"
+            },
+            {
+              "number": 30,
+              "text": "asking and answering questions ee"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "ask for suggestion"
+            },
+            {
+              "value": "B",
+              "label": "give a handout of key points"
+            },
+            {
+              "value": "C",
+              "label": "write on the board"
+            },
+            {
+              "value": "D",
+              "label": "provide a photocopy of an article"
+            },
+            {
+              "value": "E",
+              "label": "recommend a textbook"
+            },
+            {
+              "value": "F",
+              "label": "give a demonstration"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-56099853e902750ddeabb106.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol6-listening-test6-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 6/VOL 6 LISTENING/AUDIO/VOL 6 TEST 6 LIS/S4-Crisis Communication Theory.mp3",
+        "sourceSha256": "18d6c0edface7ec1e7c6db58ac189a75e6ae6498f604767b53ba50d83aa8e1f0",
+        "sha256": "18d6c0edface7ec1e7c6db58ac189a75e6ae6498f604767b53ba50d83aa8e1f0",
+        "start": 0,
+        "end": 477.25,
+        "duration": 1096.7248979591836,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/18d6c0edface7ec1e7c6db58ac189a75e6ae6498f604767b53ba50d83aa8e1f0.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol6-listening-test6-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the tables below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Crisis Communication Theory"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Why do we need theory?"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Some people think using ",
+                  {
+                    "number": 31
+                  },
+                  " is better than theory"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Buta lot of advice is simply a ",
+                  {
+                    "number": 32
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Types of crisis"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The organisation can be a victim- e.g. due toa ",
+                  {
+                    "number": 33
+                  },
+                  " ee."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Crisis can be accidental - caused by external factors"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Crisis can be preventable - resulting from a ",
+                  {
+                    "number": 34
+                  },
+                  " in the organization"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Suggested response for all crises"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Give information to prevent any more damage"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Communicate what ",
+                  {
+                    "number": 35
+                  },
+                  " iS to be taken"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Strategies to influence people's thinking"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Diminish the crisis provide ",
+                  {
+                    "number": 36
+                  },
+                  " that the crisis is not so bad"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Give excuses for the crisis highlight that it was not intentional"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Protecting the organisation's reputation"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Initial objective is to lessen ",
+                  {
+                    "number": 37
+                  },
+                  " opinions"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Rebuild strategies are important when: there is a serious ",
+                  {
+                    "number": 38
+                  },
+                  " to the organisation’s reputation the impact of the crisis needs lessening"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Things can be improved by providing an ",
+                  {
+                    "number": 39
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Inserious cases, ",
+                  {
+                    "number": 40
+                  },
+                  " is usually offered"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-55f1ca718918905697de4508.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

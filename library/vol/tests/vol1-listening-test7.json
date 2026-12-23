@@ -1,0 +1,989 @@
+{
+  "id": "vol1-listening-test7",
+  "book": 1,
+  "test": 7,
+  "title": "VOL 1 · Test 7",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 1/Test 7/Test 7.pdf",
+  "parts": [
+    {
+      "id": "vol1-listening-test7-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 7/AudioTrack 01.mp3",
+        "sourceSha256": "a1bb3f034eb446206b1d446bb0b7964ec2325b144ac9ec8bdaa6c03445d98bdd",
+        "sha256": "a1bb3f034eb446206b1d446bb0b7964ec2325b144ac9ec8bdaa6c03445d98bdd",
+        "start": 0,
+        "end": 368.2835625,
+        "duration": 368.28460317460315,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/a1bb3f034eb446206b1d446bb0b7964ec2325b144ac9ec8bdaa6c03445d98bdd.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test7-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite ONE WORD AND/OR A NUMBER for each answer",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Rented Propert ies Information About"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "a House"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Available date ",
+                  {
+                    "number": 1
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Prices:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Rent"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  ": 2$ ",
+                  {
+                    "number": 2
+                  },
+                  " per month"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Desposit: $1500"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "$15"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Facilities:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "3 bedroom and 2 bathrooms"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Aremodelled ",
+                  {
+                    "number": 4
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "No6S ",
+                  {
+                    "number": 5
+                  },
+                  " e A ",
+                  {
+                    "number": 6
+                  },
+                  " with a work area"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Utilities"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The landlord will provide landscaping service, but the tenants must ",
+                  {
+                    "number": 7
+                  },
+                  " the grass"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The tenants should pay $15 for trasing and ",
+                  {
+                    "number": 8
+                  },
+                  " Service."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "The tenants should pay for electricity water and gas bills."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Other information"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "There is no central air conditions, but there is a ",
+                  {
+                    "number": 9
+                  },
+                  " Conditioning unit."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Name of landlord: Sam ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-89736d8b336deb8130b94956.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test7-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 7/AudioTrack 02.mp3",
+        "sourceSha256": "663120e9dac189d5f5e3b349d6b5ff2deeeaaff5ec04aa01804e28e4dd39177d",
+        "sha256": "663120e9dac189d5f5e3b349d6b5ff2deeeaaff5ec04aa01804e28e4dd39177d",
+        "start": 0,
+        "end": 426.153375,
+        "duration": 426.15437641723355,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/663120e9dac189d5f5e3b349d6b5ff2deeeaaff5ec04aa01804e28e4dd39177d.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test7-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or C",
+          "questions": [
+            {
+              "number": 11,
+              "text": "when does the riding in the park open?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "9.00 am"
+                },
+                {
+                  "value": "B",
+                  "label": "9.30 am"
+                },
+                {
+                  "value": "C",
+                  "label": "10.00 am"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "How much does a Family- fast- line Track ticket cost if you book online?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "£78"
+                },
+                {
+                  "value": "B",
+                  "label": "£95"
+                },
+                {
+                  "value": "C",
+                  "label": "£113"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "what is suggested when you plan to go the lake in the park?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "take a camera"
+                },
+                {
+                  "value": "B",
+                  "label": "go there in summer"
+                },
+                {
+                  "value": "C",
+                  "label": "take waterproof clothes"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "what is special about the rollercroaster bike?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "it uses special materials"
+                },
+                {
+                  "value": "B",
+                  "label": "it is the most exciting activity"
+                },
+                {
+                  "value": "C",
+                  "label": "It is designed for families"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "what should they bring to the resort?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "food for the picnic"
+                },
+                {
+                  "value": "B",
+                  "label": "cameras"
+                },
+                {
+                  "value": "C",
+                  "label": "bottled water"
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "what activity is recommended toward the end of a day trip?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "watching fireworks"
+                },
+                {
+                  "value": "B",
+                  "label": "going fishing"
+                },
+                {
+                  "value": "C",
+                  "label": "joining the circus"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-03efbf451f05e59abce42100.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test7-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "What comment is made about each of the following activities?\nChoose FOUR answers from the box and write the correct letter, A-G, next to Question\n17- 20\nComments\nActivities",
+          "questions": [
+            {
+              "number": 17,
+              "text": "Cowboy Show a eee"
+            },
+            {
+              "number": 18,
+              "text": "Driving School Ride non GEeRE"
+            },
+            {
+              "number": 19,
+              "text": "Rollercoaster Jumping"
+            },
+            {
+              "number": 20,
+              "text": "Magic Show ms. San"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "doesn’t have a long wait"
+            },
+            {
+              "value": "B",
+              "label": "is suitable for all families"
+            },
+            {
+              "value": "C",
+              "label": "is suitable for children"
+            },
+            {
+              "value": "D",
+              "label": "is suitable for young adults"
+            },
+            {
+              "value": "E",
+              "label": "is based ona real story"
+            },
+            {
+              "value": "F",
+              "label": "is the most frightering one"
+            },
+            {
+              "value": "G",
+              "label": "has a surprising ending"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c8688709fe404f6efe1eb2f2.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test7-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 7/AudioTrack 03.mp3",
+        "sourceSha256": "388c4c4376a66f53d6f712f27ee6efbd9aeb1c94819dfc15c2fb0bf7a6c48503",
+        "sha256": "388c4c4376a66f53d6f712f27ee6efbd9aeb1c94819dfc15c2fb0bf7a6c48503",
+        "start": 0,
+        "end": 461.1218125,
+        "duration": 461.1228344671202,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/388c4c4376a66f53d6f712f27ee6efbd9aeb1c94819dfc15c2fb0bf7a6c48503.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test7-p3-printed-21",
+          "heading": "Questions 21–22",
+          "body": "",
+          "instructions": "Choose TWO letters, A- E\nWhich TWO aspects should people just graduating from secondary schools emphasise?",
+          "questions": [
+            {
+              "number": 21,
+              "text": ""
+            },
+            {
+              "number": 22,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "degree of motivation"
+            },
+            {
+              "value": "B",
+              "label": "practical experience"
+            },
+            {
+              "value": "C",
+              "label": "eagerness to learn"
+            },
+            {
+              "value": "D",
+              "label": "educational qualifications"
+            },
+            {
+              "value": "E",
+              "label": "other areas of interests outside work"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c8688709fe404f6efe1eb2f2.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-df3bc07500645a66219a675b.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test7-p3-printed-23",
+          "heading": "Questions 23–24",
+          "body": "",
+          "instructions": "Choose TWO letters, A- E\nWhich TWO of the following are mentioned about women returned to work after raising\nchildren?\nA they have limited working time\nB they are more expensive to retrain.\nC they are very mature\nC they lack confidence\nD they have difficilty in re- adiusting to work",
+          "questions": [
+            {
+              "number": 23,
+              "text": ""
+            },
+            {
+              "number": 24,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-df3bc07500645a66219a675b.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test7-p3-printed-25",
+          "heading": "Questions 25–26",
+          "body": "",
+          "instructions": "Which TWO types of people do employers always avoid hiring?",
+          "questions": [
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "people who have worked for a rival company"
+            },
+            {
+              "value": "B",
+              "label": "people who have worked for their previous company for a long time"
+            },
+            {
+              "value": "C",
+              "label": "people who were sacked by a previous company"
+            },
+            {
+              "value": "D",
+              "label": "people who have been unemployed for a long time"
+            },
+            {
+              "value": "E",
+              "label": "people who quit their job because it was unsuitable"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-df3bc07500645a66219a675b.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test7-p3-printed-27",
+          "heading": "Questions 27–29",
+          "body": "",
+          "instructions": "Choose THREE letters, A-G\nWhich THREE factors are mentioned as reasons why people avoid hiring retrenched\nworkers?",
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 3,
+          "options": [
+            {
+              "value": "A",
+              "label": "lack or experience relevant to new industries"
+            },
+            {
+              "value": "B",
+              "label": "higher costs of employment"
+            },
+            {
+              "value": "C",
+              "label": "comparatively old age"
+            },
+            {
+              "value": "D",
+              "label": "lack of work experience"
+            },
+            {
+              "value": "E",
+              "label": "the difficulty of retraining"
+            },
+            {
+              "value": "F",
+              "label": "the reputation of the previous company"
+            },
+            {
+              "value": "G",
+              "label": "previous skills which are useless"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-df3bc07500645a66219a675b.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test7-p3-printed-30",
+          "heading": "Questions 30",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for the answer.",
+          "questions": [
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Reasons for rejection during the application process"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Unsuitable experience and skills"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Applicants’inappropriate ",
+                  {
+                    "number": 30
+                  },
+                  " and appearance"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Poor social skills"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a1b35f42315264b6ee7e3274.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test7-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 7/AudioTrack 04.mp3",
+        "sourceSha256": "b97c4145ba4b7c1946388fe957089cd7594374ecdc2d44d91ac36d42e1c64c67",
+        "sha256": "b97c4145ba4b7c1946388fe957089cd7594374ecdc2d44d91ac36d42e1c64c67",
+        "start": 0,
+        "end": 468.9451875,
+        "duration": 468.94621315192745,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/b97c4145ba4b7c1946388fe957089cd7594374ecdc2d44d91ac36d42e1c64c67.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test7-p4-printed-31",
+          "heading": "Questions 31–37",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/ OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Organic Farming"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Advantages"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Organic farming is ",
+                  {
+                    "number": 31
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "It can boost the ",
+                  {
+                    "number": 32
+                  },
+                  " Of organic food products"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Itcan save necessary ",
+                  {
+                    "number": 33
+                  },
+                  " for producing pesticides and fertilisers"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Comparison with traditional Farming"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  {
+                    "number": 34
+                  },
+                  " Which double in number may attack organic vegetables."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Production of organic vegetables such as tomatoes and ",
+                  {
+                    "number": 35
+                  },
+                  " ls 40% lower."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Winter weed production is ",
+                  {
+                    "number": 36
+                  },
+                  " lower than it used to be."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Production of organic products for animals including organic ",
+                  {
+                    "number": 37
+                  },
+                  " keeps the same."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a1b35f42315264b6ee7e3274.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test7-p4-printed-38",
+          "heading": "Questions 38–40",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or C",
+          "questions": [
+            {
+              "number": 38,
+              "text": "what happened to organic farming in India?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Yields increased"
+                },
+                {
+                  "value": "B",
+                  "label": "Farmers were reluctant to accept it."
+                },
+                {
+                  "value": "C",
+                  "label": "farmers could apply it successfully by following instructions."
+                }
+              ]
+            },
+            {
+              "number": 39,
+              "text": "conclusion in international organic farming review focuses on",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "whether people are interested in organic farming"
+                },
+                {
+                  "value": "B",
+                  "label": "comparing different methods of organic farming in different countries"
+                },
+                {
+                  "value": "C",
+                  "label": "wether organic farming is beneficial to wildlife"
+                }
+              ]
+            },
+            {
+              "number": 40,
+              "text": "According to speaker, what is the main advantages of organic farming? READING PASSAGE 1 A. Leatherback turtles follow the general sea turtle body plan of having a large, flattened, round body with two pairs of very large flippers and a short tail. Like other sea turtles, the leatherback’s flattened forelimbs are adapted for swimming in the open",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "it depends on consumers."
+                },
+                {
+                  "value": "B",
+                  "label": "it can produce food of more nutritional value."
+                },
+                {
+                  "value": "C",
+                  "label": "it can protect the enviroment."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a1b35f42315264b6ee7e3274.webp",
+              "page": 5
+            },
+            {
+              "url": "/library-assets/vol-b35006f2a06852f7afd74be6.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

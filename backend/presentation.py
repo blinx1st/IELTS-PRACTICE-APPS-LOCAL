@@ -55,7 +55,26 @@ def reviewed_reading(test, library, revisions, annotations):
     return {**test, 'passages': reviewed['passages']}
 
 
-def present(test, library, annotations=()):
+def present(test, library, annotations=(), *, key_snapshot=None):
+    if test.get('id', '').startswith('vol'):
+        # Never replace the database snapshot. Only a known pair of complete
+        # editions may share the text view, including the same source and audio.
+        editions = library / 'vol' / 'editions.json'
+        if test.get('version') == '1' and editions.is_file():
+            pair = json.loads(editions.read_text(encoding='utf8')).get(test['id'])
+            if pair and layout_signature(test) == pair[0]:
+                # Some imports also fixed mismatched answer sheets. Do not
+                # display different questions against the old grading key.
+                if key_snapshot is not None:
+                    key_file = library / 'vol' / 'keys' / (test['id'] + '.json')
+                    if not key_file.is_file() or json.loads(key_file.read_text(encoding='utf8')) != key_snapshot:
+                        return copy.deepcopy(test)
+                file = library / 'vol' / 'tests' / (test['id'] + '.json')
+                if file.is_file():
+                    printed = json.loads(file.read_text(encoding='utf8'))
+                    if layout_signature(printed) == pair[1]:
+                        return printed
+        return copy.deepcopy(test)
     registry = library / 'presentation.json'
     if not registry.is_file():
         return copy.deepcopy(test)

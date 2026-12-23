@@ -1,0 +1,916 @@
+{
+  "id": "vol1-listening-test4",
+  "book": 1,
+  "test": 4,
+  "title": "VOL 1 · Test 4",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 1/Test 4/Test 4.pdf",
+  "parts": [
+    {
+      "id": "vol1-listening-test4-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 4/AudioTrack 01.mp3",
+        "sourceSha256": "e15c901e85a85a522e8769c6c911d74e22c435f2280ce353f532494cf949a431",
+        "sha256": "e15c901e85a85a522e8769c6c911d74e22c435f2280ce353f532494cf949a431",
+        "start": 0,
+        "end": 469.9461875,
+        "duration": 469.94721088435375,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/e15c901e85a85a522e8769c6c911d74e22c435f2280ce353f532494cf949a431.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test4-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Example"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Members' details areon a ",
+                  {
+                    "number": 1
+                  },
+                  " 5"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Type of music represented: modem music ( ",
+                  {
+                    "number": 2
+                  },
+                  " and jazz)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Newsletter comes out once a ",
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Cost of adult membership: ",
+                  {
+                    "number": 4
+                  },
+                  " £ .......... ee"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Current number of member: ",
+                  {
+                    "number": 5
+                  },
+                  " 8"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Facilities include: rehearsal rooms anda ",
+                  {
+                    "number": 6
+                  },
+                  " 5"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "There is no charge for ",
+                  {
+                    "number": 7
+                  },
+                  " advice"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "To become a member, send"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "a letter with contact details"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "-arecent ",
+                  {
+                    "number": 8
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Address: 707, ",
+                  {
+                    "number": 9
+                  },
+                  " Street, Marbury"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Contact email: music. ",
+                  {
+                    "number": 10
+                  },
+                  " @bsu.co.uk"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-0b63883c8917ae2eb72448a9.webp",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test4-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 4/AudioTrack 02.mp3",
+        "sourceSha256": "b150014cc5176b6befecb3e52ce0fb421ba3875ec122fc1a395112ee23ceee71",
+        "sha256": "b150014cc5176b6befecb3e52ce0fb421ba3875ec122fc1a395112ee23ceee71",
+        "start": 0,
+        "end": 388.18875,
+        "duration": 388.18975056689345,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/b150014cc5176b6befecb3e52ce0fb421ba3875ec122fc1a395112ee23ceee71.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test4-p2-printed-11",
+          "heading": "Questions 11–14",
+          "body": "",
+          "instructions": "Choose the correct letter A, B or C.\nInformation for participants in the Albany fishing competition",
+          "questions": [
+            {
+              "number": 11,
+              "text": "What do participants need to take to the registration desk?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "a form of identification"
+                },
+                {
+                  "value": "B",
+                  "label": "a competitor number"
+                },
+                {
+                  "value": "C",
+                  "label": "cash for the entrance fee"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What does the entrance fee to the competition include?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "equipment for fishing"
+                },
+                {
+                  "value": "B",
+                  "label": "all food for both days"
+                },
+                {
+                  "value": "C",
+                  "label": "fuel for the fishing"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "Participants without a fishing license are recommended to apply for one",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "at the registration desk."
+                },
+                {
+                  "value": "B",
+                  "label": "over the phone."
+                },
+                {
+                  "value": "C",
+                  "label": "on the internet."
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "What will happen at 69m on Sunday?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "The time allocated for fishing will end."
+                },
+                {
+                  "value": "B",
+                  "label": "The fish caught will be judged."
+                },
+                {
+                  "value": "C",
+                  "label": "The prizes will be awarded to the winners."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-16bcb7d8a2da4dc37ab96e46.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test4-p2-printed-15",
+          "heading": "Questions 15–20",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–I.",
+          "questions": [
+            {
+              "number": 15,
+              "text": "Registration area"
+            },
+            {
+              "number": 16,
+              "text": "Shore fishing area"
+            },
+            {
+              "number": 17,
+              "text": "Boat launching area"
+            },
+            {
+              "number": 18,
+              "text": "Judging area"
+            },
+            {
+              "number": 19,
+              "text": "Dining area"
+            },
+            {
+              "number": 20,
+              "text": "Prize-giving area"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-8b09565d832d1b02fd089660.webp",
+            "top": 23,
+            "bottom": 55
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            },
+            {
+              "value": "I",
+              "label": "I"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 15,
+                "text": "Registration area"
+              },
+              {
+                "number": 16,
+                "text": "Shore fishing area"
+              },
+              {
+                "number": 17,
+                "text": "Boat launching area"
+              },
+              {
+                "number": 18,
+                "text": "Judging area"
+              },
+              {
+                "number": 19,
+                "text": "Dining area"
+              },
+              {
+                "number": 20,
+                "text": "Prize-giving area"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8b09565d832d1b02fd089660.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test4-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 4/AudioTrack 03.mp3",
+        "sourceSha256": "b1541c245e22cb301fdb1c49bf4713a7f306f93c9033361ff4d555839da7e601",
+        "sha256": "b1541c245e22cb301fdb1c49bf4713a7f306f93c9033361ff4d555839da7e601",
+        "start": 0,
+        "end": 431.0295625,
+        "duration": 431.030566893424,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/b1541c245e22cb301fdb1c49bf4713a7f306f93c9033361ff4d555839da7e601.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test4-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letter, A.\nB or C.\nPreparing for the end-of-year art exhibition",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Max and Abby agree that in the art exhibition they are looking forward to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "showing people their work."
+                },
+                {
+                  "value": "B",
+                  "label": "getting feedback from their tutor."
+                },
+                {
+                  "value": "C",
+                  "label": "talking to other students about their displays."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "In last years exhibition, both students were impressed by",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "a set of metal sculptures."
+                },
+                {
+                  "value": "B",
+                  "label": "a series of wooden models."
+                },
+                {
+                  "value": "C",
+                  "label": "a collection of textile designs."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What has Max decided to call his display?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Mother Nature"
+                },
+                {
+                  "value": "B",
+                  "label": "Views of Farmland"
+                },
+                {
+                  "value": "C",
+                  "label": "Seasons"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "~~ What does Abby think will be difficult about preparing for their displays",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "having enough time to set it up"
+                },
+                {
+                  "value": "B",
+                  "label": "choosing which pieces to show"
+                },
+                {
+                  "value": "C",
+                  "label": "filling up all the available space"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "~~ What does Abby say about the summary they have to write?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "She isn't sure whether people will read it."
+                },
+                {
+                  "value": "B",
+                  "label": "It will be difficult to keep it short enough,"
+                },
+                {
+                  "value": "C",
+                  "label": "It will be hard to clarify the reasons for her work."
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "What aspect of the display will the students organise themselves?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "arranging the lighting"
+                },
+                {
+                  "value": "B",
+                  "label": "inviting local journalists"
+                },
+                {
+                  "value": "C",
+                  "label": "providing comment forms"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-611a736653d17a817c0a154c.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol1-listening-test4-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "Which feature do the speakers identify as particularly interesting for each of the\nfollowing exhibitions they saw?\nChoose FOUR answers from the box and write the correct letter, A-F, next to questions\n27-30\nInteresting features\nExhibitions",
+          "questions": [
+            {
+              "number": 27,
+              "text": "On the Water | caaeaAcaor SAM lee"
+            },
+            {
+              "number": 28,
+              "text": "City Life re) Wee"
+            },
+            {
+              "number": 29,
+              "text": "Faces Biiscaccaodcocubocd"
+            },
+            {
+              "number": 30,
+              "text": "Moods Se co goood"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "the realistic colours"
+            },
+            {
+              "value": "B",
+              "label": "the sense of space"
+            },
+            {
+              "value": "C",
+              "label": "the unusual interpretation of the theme"
+            },
+            {
+              "value": "D",
+              "label": "the painting technique"
+            },
+            {
+              "value": "E",
+              "label": "the variety of materials use"
+            },
+            {
+              "value": "F",
+              "label": "the use of light and shade"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-e4683283c9e57071c6c59d94.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol1-listening-test4-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 1/Test 4/AudioTrack 04.mp3",
+        "sourceSha256": "33846715381b37f27f13f92ebd46b77e58912acd5621fd46f684a72cb4568e5c",
+        "sha256": "33846715381b37f27f13f92ebd46b77e58912acd5621fd46f684a72cb4568e5c",
+        "start": 0,
+        "end": 328.75,
+        "duration": 947.9531972789116,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/33846715381b37f27f13f92ebd46b77e58912acd5621fd46f684a72cb4568e5c.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol1-listening-test4-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below\nWrite NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "The Mangrove Regeneration Project"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Background:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Mangrove forests:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "protect coastal areas from ",
+                  {
+                    "number": 31
+                  },
+                  " by the sea"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "are an important habitat for wildlife"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Problems:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "mangroves had been used by farmers as ",
+                  {
+                    "number": 32
+                  },
+                  " 5"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "mangroves were poisoned by the use of ",
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Local people used the mangroves asa place to put their ",
+                  {
+                    "number": 34
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Actions taken to protect the mangroves:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "abarrier which was made of ",
+                  {
+                    "number": 35
+                  },
+                  " Was Constructed — but it failed"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "new mangroves had to be grown from seed"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "the seeds of the ",
+                  {
+                    "number": 36
+                  },
+                  " mangrove were used"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "First set of seedlings:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "e kept in small pots in a ",
+                  {
+                    "number": 37
+                  },
+                  " e Watered with ",
+                  {
+                    "number": 38
+                  },
+                  " water"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "planted out on south side of a small island"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "at risk from the large ",
+                  {
+                    "number": 39
+                  },
+                  " population"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Second set of seedlings:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "planted in the seabed near established mangrove roots"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "the young plants were destroyed ina ",
+                  {
+                    "number": 40
+                  },
+                  " 8"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Results:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The first set of seedlings was successful"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-9941efcaac58fd4c1a9fa1c2.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

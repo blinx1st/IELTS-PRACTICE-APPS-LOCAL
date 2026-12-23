@@ -1,0 +1,976 @@
+{
+  "id": "vol5-listening-test6",
+  "book": 5,
+  "test": 6,
+  "title": "VOL 5 · Test 6",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 5/listening/Test 6/Test 6- up.pdf",
+  "parts": [
+    {
+      "id": "vol5-listening-test6-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 6/P1.mp3",
+        "sourceSha256": "bfd6d642640298ca7482f5415f5bbedfef3ce043fddc41ab6a3a20c22738fc12",
+        "sha256": "bfd6d642640298ca7482f5415f5bbedfef3ce043fddc41ab6a3a20c22738fc12",
+        "start": 0,
+        "end": 373.270125,
+        "duration": 373.27113378684805,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/bfd6d642640298ca7482f5415f5bbedfef3ce043fddc41ab6a3a20c22738fc12.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test6-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Volunteer work application form: Grace Brown"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Mobile phone number: 021 636 7189"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Email address: graceb@",
+                  {
+                    "number": 1
+                  },
+                  ".co.nz"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Qualification"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "a diploma in ",
+                  {
+                    "number": 2
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Agreed work hours"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "from ",
+                  {
+                    "number": 3
+                  },
+                  " am to 2 pm Monday to Friday"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Volunteer work experience"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "a volunteer city ",
+                  {
+                    "number": 4
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "a volunteer netball team ",
+                  {
+                    "number": 5
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "at Rugby World Cup"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Hobbies"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "likes to work in her ",
+                  {
+                    "number": 6
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "enjoys flower arranging"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "plays the ",
+                  {
+                    "number": 7
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Type of work offered"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "working on a ",
+                  {
+                    "number": 8
+                  },
+                  " for a month"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "working in a community centre with elderly people"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Why is she interested in volunteering?"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "wants to have more ",
+                  {
+                    "number": 9
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "wants to help others"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Where did she hear about the agency?"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "saw an advertisement at the ",
+                  {
+                    "number": 10
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-f873924120ccfeafaf743d6a.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test6-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 6/P2.mp3",
+        "sourceSha256": "d9e9d84c3f10d7c74d2674ec9e450d00762d9d84226918f84764567a582a040c",
+        "sha256": "d9e9d84c3f10d7c74d2674ec9e450d00762d9d84226918f84764567a582a040c",
+        "start": 0,
+        "end": 384.6128000283447,
+        "duration": 384.6128000283447,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/d9e9d84c3f10d7c74d2674ec9e450d00762d9d84226918f84764567a582a040c.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test6-p2-printed-11",
+          "heading": "Questions 11–14",
+          "body": "",
+          "instructions": "Choose\nthe correct letter, A, B or C.\nTalk to new employees at a strawberry farm\n14 What should employeesb ‘ing to work?\ncape\nvatel.\na\nx ployees can'tcome fo work one day, they should\nhi’\nfartact the cuty manager.\nN\neave a phone message at the farm office.\nustomers\nthat may occurmowisthat.\nFk\nj\n2 they som 2\nSS\n4\nA\nI in be unsure about\nprices.\nmi\niy!\nvorking atthe\nstrawberry\nfarmisthat\nk\n1 S' fri\nd to a smallee\nfes\ncan have a quantity\nof fresh fruiterfree.\nk\ndon't pay\nthe\nfull price\nfor gift items inthe\nsho\n• ~ceene\n7 ir\na\n7 s a CJ a bela g\nee",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Question 11"
+            },
+            {
+              "number": 12,
+              "text": "Question 12"
+            },
+            {
+              "number": 13,
+              "text": "Question 13"
+            },
+            {
+              "number": 14,
+              "text": "Question 14"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-fa1aad909aae63ac5dc41143.webp",
+              "page": 2
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 11,
+                "text": "Question 11"
+              },
+              {
+                "number": 12,
+                "text": "Question 12"
+              },
+              {
+                "number": 13,
+                "text": "Question 13"
+              },
+              {
+                "number": 14,
+                "text": "Question 14"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vol5-listening-test6-p2-printed-15",
+          "heading": "Questions 15–20",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–J.",
+          "questions": [
+            {
+              "number": 15,
+              "text": "Staff room"
+            },
+            {
+              "number": 16,
+              "text": "Administration"
+            },
+            {
+              "number": 17,
+              "text": "Packing shed"
+            },
+            {
+              "number": 18,
+              "text": "Staff car park"
+            },
+            {
+              "number": 19,
+              "text": "Ripe strawberries"
+            },
+            {
+              "number": 20,
+              "text": "Unripe strawberries"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-ec872f4791916ff1fda58d21.webp",
+            "top": 20,
+            "bottom": 59
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            },
+            {
+              "value": "I",
+              "label": "I"
+            },
+            {
+              "value": "J",
+              "label": "J"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 15,
+                "text": "Staff room"
+              },
+              {
+                "number": 16,
+                "text": "Administration"
+              },
+              {
+                "number": 17,
+                "text": "Packing shed"
+              },
+              {
+                "number": 18,
+                "text": "Staff car park"
+              },
+              {
+                "number": 19,
+                "text": "Ripe strawberries"
+              },
+              {
+                "number": 20,
+                "text": "Unripe strawberries"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ec872f4791916ff1fda58d21.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test6-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 6/P3.MP3",
+        "sourceSha256": "a5dec8aece10b841990af9da9356012d436141efec89c4e7d76da836ebc50c12",
+        "sha256": "a5dec8aece10b841990af9da9356012d436141efec89c4e7d76da836ebc50c12",
+        "start": 0,
+        "end": 442.905125,
+        "duration": 442.9060625,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/a5dec8aece10b841990af9da9356012d436141efec89c4e7d76da836ebc50c12.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test6-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letter A, B or C.\nKathy's dissertation on water pumps",
+          "questions": [
+            {
+              "number": 21,
+              "text": "What part of Kathy's dissertation has the tutor just read?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "her results section"
+                },
+                {
+                  "value": "B",
+                  "label": "her introductory chapter"
+                },
+                {
+                  "value": "C",
+                  "label": "her review ofthe literature"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "~~ What did the tutor like about Kathy's work?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the organisation"
+                },
+                {
+                  "value": "B",
+                  "label": "the style ofwriting"
+                },
+                {
+                  "value": "C",
+                  "label": "the use ofresources"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Kathy and the tutor agree that she needs to\nA do some more library research.\nB record more data\nae\nnarrow down her topic.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Why does the tutor give an cxample from his own experience?\nA to show how successful he has become\nB to illustrate how times have changed\niC\nto encourage Kathy to do something similar",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "‘Kathy would like the tutor to advise her on her\nA layout.\nB \nbibliography.\nec\nappendices.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "What is Kathy going to do next?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "try out some software"
+                },
+                {
+                  "value": "B",
+                  "label": "go to a seminar"
+                },
+                {
+                  "value": "C",
+                  "label": "designanew type ofpump"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d3679704efbadba56f9cbec9.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test6-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "— 30\nHow will Kathy benefit from doing each of the following activities?\nChoose FOUR answers from the box and write the correct letter, A-F, next to questions 27-30.\nBenefits\nA broadens practical experience of the field\nB chance to publicise own work\neffective way ofkeeping up-to-date\nD looks good on\na CV\nE provides useful access to resources\nF way to make useful contacts\nActivities\n27 going\nto Mechanical Engincers* Society meetings\nonsexceassam\n29 getting some work experience\nabroad\nFacer",
+          "questions": [
+            {
+              "number": 27,
+              "text": "Question 27"
+            },
+            {
+              "number": 28,
+              "text": "Question 28"
+            },
+            {
+              "number": 29,
+              "text": "Question 29"
+            },
+            {
+              "number": 30,
+              "text": "Question 30"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-b8ff336407e941a9dbff62ed.webp",
+              "page": 5
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 27,
+                "text": "Question 27"
+              },
+              {
+                "number": 28,
+                "text": "Question 28"
+              },
+              {
+                "number": 29,
+                "text": "Question 29"
+              },
+              {
+                "number": 30,
+                "text": "Question 30"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol5-listening-test6-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 5/listening/Test 6/P4.mp3",
+        "sourceSha256": "9dc694b25918f951cc9f437fdf84928aab8e3fc0664b3c501974deb39132637d",
+        "sha256": "9dc694b25918f951cc9f437fdf84928aab8e3fc0664b3c501974deb39132637d",
+        "start": 0,
+        "end": 474.9998125,
+        "duration": 475.00081632653064,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/9dc694b25918f951cc9f437fdf84928aab8e3fc0664b3c501974deb39132637d.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol5-listening-test6-p4-printed-31",
+          "heading": "Questions 31–34",
+          "body": "",
+          "instructions": "Complete the sentences below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "American Salt Marshes"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 31
+                  },
+                  " The salt content in marshes can be as high as that of the.................."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 32
+                  },
+                  " At different times of the day, there are changes in salinity and in"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "ThE —...rserseeene and warmth of the water"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 33
+                  },
+                  " Animals such as worms and shrimps feed on the................0.lthat growin the marsh."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 34
+                  },
+                  " Marshiandin the US has been used in the past for... Cultivation."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2b56abf79c1ed47fa83acaa4.webp",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test6-p4-printed-35",
+          "heading": "Questions 35–38",
+          "body": "",
+          "instructions": "Choose the correct letter,\nA, BorC",
+          "questions": [
+            {
+              "number": 35,
+              "text": "The speaker says that one result of erecting artificial walls in salt marshesis that",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "water levels can get too high."
+                },
+                {
+                  "value": "B",
+                  "label": "wildlife has less space."
+                },
+                {
+                  "value": "C",
+                  "label": "water quality is difficult to control."
+                }
+              ]
+            },
+            {
+              "number": 36,
+              "text": "Some people have complained aboutthe building of dikes because\nA access forwalkers is reduced\n8 the insect population has increased.\nC the natural beauty of the area is affected",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 37,
+              "text": "In the 208 century, a large proportion of marshes in America became",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "salt. extraction sites."
+                },
+                {
+                  "value": "B",
+                  "label": "residential areas."
+                },
+                {
+                  "value": "C",
+                  "label": "protected insect reserves."
+                }
+              ]
+            },
+            {
+              "number": 38,
+              "text": "There are now jaws which help to prevent",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the'erasion of soil"
+                },
+                {
+                  "value": "B",
+                  "label": "the building of more walls,"
+                },
+                {
+                  "value": "C",
+                  "label": "the extinction of sealife."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2b56abf79c1ed47fa83acaa4.webp",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "id": "vol5-listening-test6-p4-printed-39",
+          "heading": "Questions 39–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "The Horseshoe Crab"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Related to: spider"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Most common food: ",
+                  {
+                    "number": 39
+                  },
+                  " 0.0.0..."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Time of year when female lays EGQS: ",
+                  {
+                    "number": 40
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-2b56abf79c1ed47fa83acaa4.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

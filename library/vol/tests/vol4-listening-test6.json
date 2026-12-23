@@ -1,0 +1,903 @@
+{
+  "id": "vol4-listening-test6",
+  "book": 4,
+  "test": 6,
+  "title": "VOL 4 · Test 6",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 4/Test 6/test 6.pdf",
+  "parts": [
+    {
+      "id": "vol4-listening-test6-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 6/01.mp3",
+        "sourceSha256": "d736f62a48eef5773a7c4fb5ab5033ef55dbe2178025176b09994660e8ad9f4e",
+        "sha256": "d736f62a48eef5773a7c4fb5ab5033ef55dbe2178025176b09994660e8ad9f4e",
+        "start": 0,
+        "end": 330.935,
+        "duration": 330.9413333333333,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/d736f62a48eef5773a7c4fb5ab5033ef55dbe2178025176b09994660e8ad9f4e.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test6-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Renting an apartment"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Location"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "in central Sydney"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Description"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "a ",
+                  {
+                    "number": 1
+                  },
+                  " apartment (for one or two people)"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "approximately 34 square meters"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "a shared ",
+                  {
+                    "number": 2
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "on the fourteenth floor"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "views of the ",
+                  {
+                    "number": 3
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "outdoor area: a ",
+                  {
+                    "number": 4
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Tenants have"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "a ",
+                  {
+                    "number": 5
+                  },
+                  " (no charge for residents)"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "an indoor pool"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "two ",
+                  {
+                    "number": 6
+                  },
+                  " (reduced charge for residents)"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "underground ",
+                  {
+                    "number": 7
+                  }
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "easy access to transport in the area"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Rent"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "$ ",
+                  {
+                    "number": 8
+                  },
+                  " per month"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "includes ",
+                  {
+                    "number": 9
+                  }
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Other details"
+                ]
+              },
+              {
+                "tag": "li",
+                "role": "body",
+                "content": [
+                  "available from ",
+                  {
+                    "number": 10
+                  },
+                  " August"
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-1f439350c218dd6989f6ca3c.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test6-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 6/02.mp3",
+        "sourceSha256": "f260a6010ce2c490708f264d713d3393660251995eb7d65114707bb7c6a69cee",
+        "sha256": "f260a6010ce2c490708f264d713d3393660251995eb7d65114707bb7c6a69cee",
+        "start": 0,
+        "end": 429.8568125,
+        "duration": 429.8568125,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/f260a6010ce2c490708f264d713d3393660251995eb7d65114707bb7c6a69cee.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test6-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Driving lessons\nTheory course\nPractical course\nLessons(classroom\nTraining and\nor online)\nassessment\nieee\nTraining and\n(classroom)\nassessment\n12... Rage >\n(on the highways)\nRoad Traffic\nTrial test\nDepartment(RTD)\ntestiste\nD3 sssssscecsscacoose\nFull\ndriving\nlicence",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Question 11"
+            },
+            {
+              "number": 12,
+              "text": "Question 12"
+            },
+            {
+              "number": 13,
+              "text": "Question 13"
+            },
+            {
+              "number": 14,
+              "text": "Question 14"
+            },
+            {
+              "number": 15,
+              "text": "Question 15"
+            },
+            {
+              "number": 16,
+              "text": "Question 16"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "12 months'probation"
+            },
+            {
+              "value": "B",
+              "label": "Circuit-based"
+            },
+            {
+              "value": "C",
+              "label": "Provisional licence"
+            },
+            {
+              "value": "D",
+              "label": "Renewable after one year"
+            },
+            {
+              "value": "E",
+              "label": "Revision"
+            },
+            {
+              "value": "F",
+              "label": "— Road-based"
+            },
+            {
+              "value": "G",
+              "label": "Road safety check"
+            },
+            {
+              "value": "H",
+              "label": "RTD test"
+            },
+            {
+              "value": "I",
+              "label": "Trial test"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-57c8471de0913d36363a41ae.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test6-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            {
+              "number": 17,
+              "text": "If you want to do the theory course, you\nA shave to reserve a place.\nBs\ncan get details on the internet.\nC must pay the whole cost in advance.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "What does the woman say about the theory classes?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They are available in more than one language"
+                },
+                {
+                  "value": "B",
+                  "label": "All the necessary materials are provided."
+                },
+                {
+                  "value": "C",
+                  "label": "Trainees stay together for the whole course."
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "What does the woman say about the practical course?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "You must attend a session every day."
+                },
+                {
+                  "value": "B",
+                  "label": "You are allowed to drive your own car"
+                },
+                {
+                  "value": "C",
+                  "label": "You can book at certain shops."
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "There is no charge for a cancelled practical session if",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the instructor agrees to reschedule it."
+                },
+                {
+                  "value": "B",
+                  "label": "the required amount of notice is given."
+                },
+                {
+                  "value": "C",
+                  "label": "amedical certificate is produced"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-31c395d892419c7b491bcff3.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test6-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 6/03.mp3",
+        "sourceSha256": "32c23ba250bd1a36cc1b9d816b527f9b6cd8b65528ad7f6e5373fa95aa73b62d",
+        "sha256": "32c23ba250bd1a36cc1b9d816b527f9b6cd8b65528ad7f6e5373fa95aa73b62d",
+        "start": 0,
+        "end": 437.9361875,
+        "duration": 437.9361875,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/32c23ba250bd1a36cc1b9d816b527f9b6cd8b65528ad7f6e5373fa95aa73b62d.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test6-p3-printed-21",
+          "heading": "Questions 21–25",
+          "body": "",
+          "instructions": "Choose the correct letter, A,B or C.\nProduct development presentation:\nmosquito net",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Edward heard about a type of mosquito net from\nA an administrator.\nBa doctor.\nCa\nfriend.",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Edward believes that mosquito nets were first used in",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "China."
+                },
+                {
+                  "value": "B",
+                  "label": "Japan."
+                },
+                {
+                  "value": "C",
+                  "label": "Egypt."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Chemical treatment of mosquito nets in the mid-twentieth century",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "was first developed bya soldier."
+                },
+                {
+                  "value": "B",
+                  "label": "made them potentially dangerous to users."
+                },
+                {
+                  "value": "C",
+                  "label": "was made possible by modern textiles."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "The owners of present-day nets",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "are likely to find they have an unpleasant smell."
+                },
+                {
+                  "value": "B",
+                  "label": "should avoid using them every night."
+                },
+                {
+                  "value": "C",
+                  "label": "may have difficulty obtaining the necessary chemical."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "According to Edward, Olyset nets are better than other nets because they\nA remain effective for longer.\nBuse a greater number of chemicals\nC give protection against more types of insects.\nQuestions26-30\nComplete the flow-chart below.\nChoose FIVE answers from the box and write the correct letter, A-G, next to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4dcd2b357632ace7d5053db8.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-d250f0d50cb6c171f315901e.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test6-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "A \nworkforce\nB \nsources of funding\nC investment opportunities\nD unique features of the product\nE future developments\nF production figures national economies\nSeminar presentation\nContext: need for anti-malarial products\nFigures relating to:\n• global incidence of the disease\nimpact On 26 1...\nB... reece\nMosquito nets\n• History\nProduction\ninformation about 28uu...eee\n• profile of manufacturer with\ndescription Of 29 ou...\n• BO... eee (CCOrding to website)",
+          "questions": [
+            {
+              "number": 26,
+              "text": "Question 26"
+            },
+            {
+              "number": 27,
+              "text": "Question 27"
+            },
+            {
+              "number": 28,
+              "text": "Question 28"
+            },
+            {
+              "number": 29,
+              "text": "Question 29"
+            },
+            {
+              "number": 30,
+              "text": "Question 30"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d250f0d50cb6c171f315901e.webp",
+              "page": 5
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 26,
+                "text": "Question 26"
+              },
+              {
+                "number": 27,
+                "text": "Question 27"
+              },
+              {
+                "number": 28,
+                "text": "Question 28"
+              },
+              {
+                "number": 29,
+                "text": "Question 29"
+              },
+              {
+                "number": 30,
+                "text": "Question 30"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test6-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 6/04.mp3",
+        "sourceSha256": "20410a2b8639eef2466c336c12f0aad209567ebe8ed807e87b30938529903c03",
+        "sha256": "20410a2b8639eef2466c336c12f0aad209567ebe8ed807e87b30938529903c03",
+        "start": 0,
+        "end": 391.9401875,
+        "duration": 391.94125,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/20410a2b8639eef2466c336c12f0aad209567ebe8ed807e87b30938529903c03.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test6-p4-printed-31",
+          "heading": "Questions 31–36",
+          "body": "",
+          "instructions": "Complete the sentences below.\nWrite NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Earth-sheltered Housing"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Advantages:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "thas a ",
+                  {
+                    "number": 31
+                  },
+                  " sere ON the environment"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "increased use of energy-efficient ",
+                  {
+                    "number": 32
+                  },
+                  " technologies"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "> can have a very long ",
+                  {
+                    "number": 33
+                  },
+                  " cssceseeeee"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "easy to maintain"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "no noise from the ",
+                  {
+                    "number": 34
+                  },
+                  " Outside (big problem in many conventional homes)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "health benefits from advanced methods of ",
+                  {
+                    "number": 35
+                  },
+                  " s:cseees"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Earth-sheltered housing in the UK:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "no longer difficult to get planning permission"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "more likely to get approval for development in ",
+                  {
+                    "number": 36
+                  },
+                  " ee0 AFEAS"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "may replace mobile homes on the coast"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d544a1c78a0f537c0069869b.webp",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test6-p4-printed-37",
+          "heading": "Questions 37–40",
+          "body": "",
+          "instructions": "Which UK projects have the following features?Choose the correct answer.",
+          "questions": [
+            {
+              "number": 37,
+              "text": "favourable reaction 00"
+            },
+            {
+              "number": 38,
+              "text": "self-sufficiency in energy c00"
+            },
+            {
+              "number": 39,
+              "text": "low building costs 0"
+            },
+            {
+              "number": 40,
+              "text": "luxurious accommodation 0"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "Mole Manor"
+            },
+            {
+              "value": "B",
+              "label": "the Hockerton Project"
+            },
+            {
+              "value": "C",
+              "label": "both Mole Manor and the Hockerton Project"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d544a1c78a0f537c0069869b.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,942 @@
+{
+  "id": "vol4-listening-test8",
+  "book": 4,
+  "test": 8,
+  "title": "VOL 4 · Test 8",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 4/Test 8/test 8.pdf",
+  "parts": [
+    {
+      "id": "vol4-listening-test8-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 8/01.mp3",
+        "sourceSha256": "8d78b39fffc86e0a1c69da109042bd35d27bd21176007bcd22d0849762d7c7a7",
+        "sha256": "8d78b39fffc86e0a1c69da109042bd35d27bd21176007bcd22d0849762d7c7a7",
+        "start": 0,
+        "end": 338.9508125,
+        "duration": 338.9508125,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/8d78b39fffc86e0a1c69da109042bd35d27bd21176007bcd22d0849762d7c7a7.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test8-p1-printed-1",
+          "heading": "Questions 1–8",
+          "body": "",
+          "instructions": "Complete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "role": "title",
+                "content": [
+                  "Post Office – Package Delivery Form"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Country of destination: USA"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Package to reach destination by: ",
+                  {
+                    "number": 1
+                  },
+                  " at latest"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Service selected: ",
+                  {
+                    "number": 2
+                  },
+                  " Express"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Sender"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Name: Peter White"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Address: ",
+                  {
+                    "number": 3
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Suburb: Lakeview"
+                ]
+              },
+              {
+                "tag": "h3",
+                "role": "section",
+                "content": [
+                  "Delivery to"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Name: Anna ",
+                  {
+                    "number": 4
+                  }
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Address: Apartment 228, ",
+                  {
+                    "number": 5
+                  },
+                  ", Upper ",
+                  {
+                    "number": 6
+                  },
+                  ", New York"
+                ]
+              },
+              {
+                "tag": "p",
+                "role": "body",
+                "content": [
+                  "Contents: ",
+                  {
+                    "number": 7
+                  },
+                  " and ",
+                  {
+                    "number": 8
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-faa6c3a0c6ac45ee5d6c8636.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test8-p1-printed-9",
+          "heading": "Questions 9–10",
+          "body": "",
+          "instructions": "Answer the,questions below.\nWrite'NO MORE THAN THREE WORDSAND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 9
+                  },
+                  " What is the total cost of sending the package?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 10
+                  },
+                  " What is required in order to find a lost package?"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-faa6c3a0c6ac45ee5d6c8636.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test8-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 8/02.mp3",
+        "sourceSha256": "cdea03cc8e46e57ebf8db0969ec41331f8c83635f7a8c7b01d7083ad0057ccce",
+        "sha256": "cdea03cc8e46e57ebf8db0969ec41331f8c83635f7a8c7b01d7083ad0057ccce",
+        "start": 0,
+        "end": 372.0501875,
+        "duration": 372.0501875,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/cdea03cc8e46e57ebf8db0969ec41331f8c83635f7a8c7b01d7083ad0057ccce.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test8-p2-printed-11",
+          "heading": "Questions 11–15",
+          "body": "",
+          "instructions": "Choose the correct letter, A, Bor C.\nThe Montana Resort Hotel",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Rob says the hotel is exceptional because of",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "its easy access to the airport."
+                },
+                {
+                  "value": "B",
+                  "label": "its unpolluted setting."
+                },
+                {
+                  "value": "C",
+                  "label": "its quiet location."
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What is the price range for a standard room?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "$80-$145"
+                },
+                {
+                  "value": "B",
+                  "label": "$145-$210"
+                },
+                {
+                  "value": "C",
+                  "label": "$210-$285"
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "All the bedrooms in the deluxe suites have",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "windows on two sides:"
+                },
+                {
+                  "value": "B",
+                  "label": "mountain views."
+                },
+                {
+                  "value": "C",
+                  "label": "a balcony."
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "The hotel encourages families to stay by offering",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "rooms with connecting doors"
+                },
+                {
+                  "value": "B",
+                  "label": "childcare facilities."
+                },
+                {
+                  "value": "C",
+                  "label": "discounts at certain times of the year"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "What does Rob say visitors can do in the Grill Room? 6 ARE se",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "listen to live music"
+                },
+                {
+                  "value": "B",
+                  "label": "havea full meal or a snack"
+                },
+                {
+                  "value": "C",
+                  "label": "see their food being cooked"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ecd8e971ed241fc07b016e44.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-b89c6af98fcf7b16d548b835.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test8-p2-printed-16",
+          "heading": "Questions 16–20",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–H.",
+          "questions": [
+            {
+              "number": 16,
+              "text": "Barn for horses"
+            },
+            {
+              "number": 17,
+              "text": "Tennis courts"
+            },
+            {
+              "number": 18,
+              "text": "Swimming pool"
+            },
+            {
+              "number": 19,
+              "text": "Golf course"
+            },
+            {
+              "number": 20,
+              "text": "Outdoor Facilities Manager’s office"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-b89c6af98fcf7b16d548b835.webp",
+            "top": 20,
+            "bottom": 58
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 16,
+                "text": "Barn for horses"
+              },
+              {
+                "number": 17,
+                "text": "Tennis courts"
+              },
+              {
+                "number": 18,
+                "text": "Swimming pool"
+              },
+              {
+                "number": 19,
+                "text": "Golf course"
+              },
+              {
+                "number": 20,
+                "text": "Outdoor Facilities Manager’s office"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-b89c6af98fcf7b16d548b835.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test8-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 8/03.mp3",
+        "sourceSha256": "dc3e8453d6aa6ca1f71d91c08e645a1d04ab90878efd101c768043d19dfe96e5",
+        "sha256": "dc3e8453d6aa6ca1f71d91c08e645a1d04ab90878efd101c768043d19dfe96e5",
+        "start": 0,
+        "end": 420.2136875,
+        "duration": 420.2136875,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/dc3e8453d6aa6ca1f71d91c08e645a1d04ab90878efd101c768043d19dfe96e5.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test8-p3-printed-21",
+          "heading": "Questions 21–25",
+          "body": "",
+          "instructions": "Choose the correct letter, A, Bor C.\nOral History",
+          "questions": [
+            {
+              "number": 21,
+              "text": "What source did Mike use for his definition?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "ahistory textbook"
+                },
+                {
+                  "value": "B",
+                  "label": "anacademic article"
+                },
+                {
+                  "value": "C",
+                  "label": "a lecture handout"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "According to Mike and his tutor, what is the most important contribution of the intern to oral history?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the permanent preservation of recordings"
+                },
+                {
+                  "value": "B",
+                  "label": "anincrease in student interest"
+                },
+                {
+                  "value": "C",
+                  "label": "wide access to the interviews bythe public"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Mike says he chose his particular topic because",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "heisa football fan."
+                },
+                {
+                  "value": "B",
+                  "label": "shis father loves football."
+                },
+                {
+                  "value": "C",
+                  "label": "his friends encouraged him"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What does Mike say was his best source of information about the team?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "doing tesearch in the local newspaper archives"
+                },
+                {
+                  "value": "B",
+                  "label": "‘Speaking to the team manager"
+                },
+                {
+                  "value": "C",
+                  "label": "looking at materials in the local library"
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "How did Mike find the former players he has arranged to interview? Questions 26-30 What problems with the following aspects of the proposed interviews do the speakers identify? Choose FIVE answers from the box and write the correct letter, A-H, next to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "on the internet"
+                },
+                {
+                  "value": "B",
+                  "label": "in the team records"
+                },
+                {
+                  "value": "C",
+                  "label": "in the phone book"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5b8f42e965ba621bc6c16619.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-ac23c6530237ef8617735b6b.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol4-listening-test8-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "Problems\nAspects oftthe proposed interviews",
+          "questions": [
+            {
+              "number": 26,
+              "text": "Questions drafted oe"
+            },
+            {
+              "number": 27,
+              "text": "Time allotted Hope"
+            },
+            {
+              "number": 28,
+              "text": "Recording equipment used eee"
+            },
+            {
+              "number": 29,
+              "text": "Subjects chosen sissies"
+            },
+            {
+              "number": 30,
+              "text": "Proposed report seseeeeees"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "too unreliable"
+            },
+            {
+              "value": "B",
+              "label": "too short"
+            },
+            {
+              "value": "C",
+              "label": "too noisy"
+            },
+            {
+              "value": "D",
+              "label": "too long"
+            },
+            {
+              "value": "E",
+              "label": "too formal"
+            },
+            {
+              "value": "F",
+              "label": "too factual"
+            },
+            {
+              "value": "G",
+              "label": "too complicated"
+            },
+            {
+              "value": "H",
+              "label": "too vague"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-ac23c6530237ef8617735b6b.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol4-listening-test8-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 4/Test 8/04.mp3",
+        "sourceSha256": "12d61341d5e680e8ceb518d7ba504f291472de9a7e916d8a5f10660b689973db",
+        "sha256": "12d61341d5e680e8ceb518d7ba504f291472de9a7e916d8a5f10660b689973db",
+        "start": 0,
+        "end": 465.5,
+        "duration": 1082.54,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/12d61341d5e680e8ceb518d7ba504f291472de9a7e916d8a5f10660b689973db.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol4-listening-test8-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY\nfor each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Plant Behaviour"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Changing ideas"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Scientists once thought of plants as being ",
+                  {
+                    "number": 31
+                  },
+                  " organisms"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Now there is evidence that this is not true"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Recent studies"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Great Lakes sea rocket"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Found ON ",
+                  {
+                    "number": 32
+                  },
+                  " wees"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "When near other plants, it normally produces extfa) ",
+                  {
+                    "number": 33
+                  },
+                  " \\..........00. tO compete for nutrients."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "However, it behaves differently if it is related to the other plants"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Sagebrush and thomapple"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Recognise surrounding plants-by, the type of ",
+                  {
+                    "number": 34
+                  },
+                  " that they reflect"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Identification is possible because all plants have a particular ",
+                  {
+                    "number": 35
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Dodder plant"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Is unable to produce ",
+                  {
+                    "number": 36
+                  },
+                  " eee"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Needs to feed off another plant to survive"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Affects farmers’crops, e.g.alfalfa,"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 37
+                  },
+                  " and citrus"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Identifies suitable \"hosts' by detecting the ",
+                  {
+                    "number": 38
+                  },
+                  " they give off e@"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Moves ina ",
+                  {
+                    "number": 39
+                  },
+                  " 44....... to check the environment, then grows towards the most suitable host"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Plant science"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Use of modern ",
+                  {
+                    "number": 40
+                  },
+                  " provides evidence of plant behaviour"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-283494fc61002c7102211b3b.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

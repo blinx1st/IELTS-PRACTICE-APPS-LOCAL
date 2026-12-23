@@ -1,0 +1,1119 @@
+{
+  "id": "vol9-listening-test9",
+  "book": 9,
+  "test": 9,
+  "title": "VOL 9 · Test 9",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 9/LIS VOL 9/VOL 9 TEST 9.docx",
+  "parts": [
+    {
+      "id": "vol9-listening-test9-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 9.mp4",
+        "sourceSha256": "418461d12dda04050ff3b75a08217c67bf5cb6353a0bc122ca4464991bc122f6",
+        "sha256": "3070762d0655cb2b79b9cc080406a78a5e316339a385ae9a03da483bf62485a1",
+        "start": 0,
+        "end": 474.02666666666664,
+        "duration": 474.02666666666664,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 474,
+        "url": "/library-audio/3070762d0655cb2b79b9cc080406a78a5e316339a385ae9a03da483bf62485a1.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test9-p1-printed-1",
+          "heading": "Questions 1–7",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite NO MORE THAN TWO WORDS for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Renfrew Activity Centre"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Activity"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Location"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Basic skill"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "learned"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Price"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "per person"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Price includes"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Example"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Rock"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "climbing......"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Centre grounds"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "using the ",
+                  {
+                    "number": 1
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "£60 for a twelve)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Mountain"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "biking in the mountains doing"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 3
+                  },
+                  " checks"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "£70 services of a ",
+                  {
+                    "number": 4
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Wild camping"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "in the ",
+                  {
+                    "number": 5
+                  },
+                  " finding out about plants"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "£50"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Accommodation in"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "tents"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Hill walking"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "in the National"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Park"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 6
+                  },
+                  " skills"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "£90"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 7
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-3684da9a5270262317bcfbe7.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol9-listening-test9-p1-printed-8",
+          "heading": "Questions 8–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for\neach answer",
+          "questions": [
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Deposit for group booking: ",
+                  {
+                    "number": 8
+                  },
+                  " of full amount"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Must bring suitable ",
+                  {
+                    "number": 9
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Name of contact: Gordon ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-3684da9a5270262317bcfbe7.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol9-listening-test9-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 9.mp4",
+        "sourceSha256": "418461d12dda04050ff3b75a08217c67bf5cb6353a0bc122ca4464991bc122f6",
+        "sha256": "6f7964e8e1367314c004c12410f723894ff002b82df2f39dd40f107ebd83c544",
+        "start": 0,
+        "end": 410.00533333333334,
+        "duration": 410.00533333333334,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 474,
+        "originalEnd": 884,
+        "url": "/library-audio/6f7964e8e1367314c004c12410f723894ff002b82df2f39dd40f107ebd83c544.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test9-p2-printed-11",
+          "heading": "Questions 11–15",
+          "body": "",
+          "instructions": "Choose the correct answer.\nBeach Clean-up Day",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Quinlan Beach was chosen for the clean-up day because",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "litter there is a danger to wildlife."
+                },
+                {
+                  "value": "B",
+                  "label": "visitors have complained about litter there."
+                },
+                {
+                  "value": "C",
+                  "label": "the local council requested help with litter collection there."
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "What does Brenda say about the groups for the clean-up day?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Groups will stay the same all day."
+                },
+                {
+                  "value": "B",
+                  "label": "Everyone should choose their group in advance."
+                },
+                {
+                  "value": "C",
+                  "label": "Group members can decide on their roles."
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "What equipment does Brenda say that people may want to bring?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "bags"
+                },
+                {
+                  "value": "B",
+                  "label": "a whistle"
+                },
+                {
+                  "value": "C",
+                  "label": "a litter-picking tool"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "What does Brenda say about clothing for the day?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Hats are optional."
+                },
+                {
+                  "value": "B",
+                  "label": "Footwear should be waterproof."
+                },
+                {
+                  "value": "C",
+                  "label": "Gloves are provided in a range of sizes."
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "Why does Brenda want each group to fill in a survey?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to collect information about the types of litter they pick up"
+                },
+                {
+                  "value": "B",
+                  "label": "to indicate the location of the litter they pick up"
+                },
+                {
+                  "value": "C",
+                  "label": "to measure how much litter they pick up"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-acac16d863c37d10191e1690.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol9-listening-test9-p2-printed-16",
+          "heading": "Questions 16–20",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–I.",
+          "questions": [
+            {
+              "number": 16,
+              "text": "First aid station"
+            },
+            {
+              "number": 17,
+              "text": "Equipment pick-up"
+            },
+            {
+              "number": 18,
+              "text": "Toilets"
+            },
+            {
+              "number": 19,
+              "text": "Meeting point"
+            },
+            {
+              "number": 20,
+              "text": "Location for lunch"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-7ef832eec98cc0b0adbf83b6.webp",
+            "top": 16,
+            "bottom": 64
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            },
+            {
+              "value": "I",
+              "label": "I"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 16,
+                "text": "First aid station"
+              },
+              {
+                "number": 17,
+                "text": "Equipment pick-up"
+              },
+              {
+                "number": 18,
+                "text": "Toilets"
+              },
+              {
+                "number": 19,
+                "text": "Meeting point"
+              },
+              {
+                "number": 20,
+                "text": "Location for lunch"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-7ef832eec98cc0b0adbf83b6.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol9-listening-test9-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 9.mp4",
+        "sourceSha256": "418461d12dda04050ff3b75a08217c67bf5cb6353a0bc122ca4464991bc122f6",
+        "sha256": "3db7186a5be7f44a8e7da105eafc9951fc11fb0ff52aa3ed0849247bc2615adb",
+        "start": 0,
+        "end": 441.00266666666664,
+        "duration": 441.00266666666664,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 884,
+        "originalEnd": 1325,
+        "url": "/library-audio/3db7186a5be7f44a8e7da105eafc9951fc11fb0ff52aa3ed0849247bc2615adb.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test9-p3-g21",
+          "heading": "Questions 21–23",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d8cc737c366aa3424fc2401d.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-d56294a1ee166c5b257efb7d.webp",
+              "page": 5
+            }
+          ],
+          "questions": [
+            {
+              "number": 21,
+              "text": "Aya chose interviewing as her main research method because",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "it was easier to use than other methods."
+                },
+                {
+                  "value": "B",
+                  "label": "it enabled her to explore points of interest in detail."
+                },
+                {
+                  "value": "C",
+                  "label": "it was different from methods used by other research groups."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "On what basis did Aya choose her research participants?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "They were available in large numbers."
+                },
+                {
+                  "value": "B",
+                  "label": "They had asked to be involved in the project."
+                },
+                {
+                  "value": "C",
+                  "label": "They all had very similar attitudes to maths."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What surprised Aya most about her findings?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "that so few people had thought about their maths ability before"
+                },
+                {
+                  "value": "B",
+                  "label": "that there were such distinct differences between the genders"
+                },
+                {
+                  "value": "C",
+                  "label": "that people had such strong feelings about the subject"
+                }
+              ]
+            }
+          ],
+          "instructions": "Choose the correct answer.\nResearch Project on Maths Ability",
+          "type": "choice"
+        },
+        {
+          "id": "vol9-listening-test9-p3-g24",
+          "heading": "Questions 24–30",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d8cc737c366aa3424fc2401d.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-d56294a1ee166c5b257efb7d.webp",
+              "page": 5
+            }
+          ],
+          "questions": [
+            {
+              "number": 24,
+              "text": ""
+            },
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            },
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "instructions": "",
+          "wordLimit": 1,
+          "allowNumber": false,
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "frame": "none",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Complete the tables below. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Write ONE WORD ONLY for each answer. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Why do people have a negative attitude to maths? "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Research method: interview "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Females "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Males "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "First- level importance "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Poor ",
+                  {
+                    "number": 24
+                  },
+                  " Fear of",
+                  {
+                    "number": 25
+                  },
+                  " Second- level importance"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "No obvious ",
+                  {
+                    "number": 26
+                  },
+                  " Belief that you need a",
+                  {
+                    "number": 27
+                  },
+                  " for maths"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Third- level importance "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Low awareness of alternative strategies to solve maths problems "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "How do people solve maths questions? "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Research method: ",
+                  {
+                    "number": 28
+                  },
+                  " of people’s strategies"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "successful "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "unsuccessful "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Understanding the question as a ",
+                  {
+                    "number": 29
+                  },
+                  " Applying a solution learned previously"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Second most common strategy "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Using visualisation "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Giving up after first ",
+                  {
+                    "number": 30
+                  },
+                  " of the problem"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol9-listening-test9-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 9.mp4",
+        "sourceSha256": "418461d12dda04050ff3b75a08217c67bf5cb6353a0bc122ca4464991bc122f6",
+        "sha256": "494dab5e1f43dda8c8d8b67ac2818c3ea12fb10bc993ba9184b271679a251bd9",
+        "start": 0,
+        "end": 436.28766666666667,
+        "duration": 436.28766666666667,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1325,
+        "originalEnd": 1761.3,
+        "url": "/library-audio/494dab5e1f43dda8c8d8b67ac2818c3ea12fb10bc993ba9184b271679a251bd9.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test9-p4-g31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c8a50a5a2f333eebc2185946.webp",
+              "page": 6
+            }
+          ],
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "instructions": "",
+          "wordLimit": 3,
+          "allowNumber": true,
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "frame": "none",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Complete the notes below. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The Red Sea Urchin "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "BackgroundThe red sea urchin: "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• feeds on ",
+                  {
+                    "number": 31
+                  },
+                  " is covered in",
+                  {
+                    "number": 32
+                  },
+                  " that protect it. used to be regarded as a",
+                  {
+                    "number": 33
+                  },
+                  " From 1970s onwards:it became clear that",
+                  {
+                    "number": 34
+                  },
+                  " was an important market for red sea urchins"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• scientific interest increased because of a ",
+                  {
+                    "number": 35
+                  },
+                  " in red sea urchin population"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Research findingsStudy based on biochemical techniques "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Red sea urchins: "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• grow very slowly "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• live a very long time (maximum life span: up to ",
+                  {
+                    "number": 36
+                  },
+                  " )"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• can be harvested only after 6-7 years "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• after 22 years, only grow ",
+                  {
+                    "number": 37
+                  },
+                  " per yearStudy measuring radio carbon"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• no evidence of ",
+                  {
+                    "number": 38
+                  },
+                  " when sea urchins die"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• they can still ",
+                  {
+                    "number": 39
+                  },
+                  " and grow when very old"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• growth not connected to ",
+                  {
+                    "number": 40
+                  },
+                  " or other external factors"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

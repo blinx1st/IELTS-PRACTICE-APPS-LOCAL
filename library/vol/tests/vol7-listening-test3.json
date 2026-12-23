@@ -1,0 +1,1030 @@
+{
+  "id": "vol7-listening-test3",
+  "book": 7,
+  "test": 3,
+  "title": "VOL 7 · Test 3",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 7/vol 7/lis vol 7/7-3 Lis.docx",
+  "parts": [
+    {
+      "id": "vol7-listening-test3-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 3 audio.m4a",
+        "sourceSha256": "6db4f8d1ae1ec2be893747e934ef9bd95bb048d2c07d3404ae03ab48d2cda43a",
+        "sha256": "89f616383002f9adfdddfab15005951c8e9f35a77ae14285f30c4ddf8d28e94c",
+        "start": 0,
+        "end": 546.0266666666666,
+        "duration": 546.0266666666666,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 546,
+        "url": "/library-audio/89f616383002f9adfdddfab15005951c8e9f35a77ae14285f30c4ddf8d28e94c.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test3-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the notes below\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Planning a party"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Example"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Reason for event: wife’s promotion"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "EVENT DETAILS"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Event option: large surprise party"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Number of people: ",
+                  {
+                    "number": 1
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Date: ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Day of week: Friday"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Time: 6 – 10 p.m."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Location: the ",
+                  {
+                    "number": 3
+                  },
+                  " Room"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Type of music ",
+                  {
+                    "number": 4
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "FOOD"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Service option ",
+                  {
+                    "number": 5
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Flavour of cake: ",
+                  {
+                    "number": 6
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Message on cake: ",
+                  {
+                    "number": 7
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "PAYMENT"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Reservation fee paid: $100"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Credit card type: Mastercard"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Credit card number: ",
+                  {
+                    "number": 8
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Name: Brian ",
+                  {
+                    "number": 9
+                  },
+                  " Troy"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Additional fees: extra charge for ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8d3c18082092b42e27040d20.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test3-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 3 audio.m4a",
+        "sourceSha256": "6db4f8d1ae1ec2be893747e934ef9bd95bb048d2c07d3404ae03ab48d2cda43a",
+        "sha256": "272398f707d8bc39b6bfa0497030c460f817aef74fe7e3225097abca5497c1b3",
+        "start": 0,
+        "end": 390.99733333333336,
+        "duration": 390.99733333333336,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 546,
+        "originalEnd": 937,
+        "url": "/library-audio/272398f707d8bc39b6bfa0497030c460f817aef74fe7e3225097abca5497c1b3.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test3-p2-printed-11",
+          "heading": "Questions 11–12",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Joan normally gets up at",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "5.30 a.m"
+                },
+                {
+                  "value": "B",
+                  "label": "6.30 a.m"
+                },
+                {
+                  "value": "C",
+                  "label": "7.30 a.m"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "Joan’s first task of the day is to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "clean the horses."
+                },
+                {
+                  "value": "B",
+                  "label": "organise her son."
+                },
+                {
+                  "value": "C",
+                  "label": "do farm work."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-b60110470877a7481c6a80dc.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test3-p2-printed-13",
+          "heading": "Questions 13–14",
+          "body": "",
+          "instructions": "Complete the summary below\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "summary",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Joan’s official title in Riding for the Disabled (RDA) is chairperson. In her local district there are at present twenty-two riders and ",
+                  {
+                    "number": 13
+                  },
+                  " helpers on the volunteer list, out of whom ",
+                  {
+                    "number": 14
+                  },
+                  " come regularly."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-b60110470877a7481c6a80dc.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test3-p2-printed-15",
+          "heading": "Questions 15–18",
+          "body": "",
+          "instructions": "How much does Joan like doing each of the following activities?\nChoose the correct letter, A, B or C, next to questions 15 – 18.\nActivities",
+          "questions": [
+            {
+              "number": 15,
+              "text": "correspondence"
+            },
+            {
+              "number": 16,
+              "text": "fund-raising"
+            },
+            {
+              "number": 17,
+              "text": "calling riders"
+            },
+            {
+              "number": 18,
+              "text": "organising accounts Questions 19,20"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "She really likes it."
+            },
+            {
+              "value": "B",
+              "label": "She doesn’t mind it."
+            },
+            {
+              "value": "C",
+              "label": "She hates it."
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-916af8551e42a94d9d30f30a.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test3-p2-printed-19",
+          "heading": "Questions 19–20",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n19-20 Joan says the TWO ways the RDA needs to improve are by",
+          "questions": [
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "giving special training."
+            },
+            {
+              "value": "B",
+              "label": "making fund-raising more effective."
+            },
+            {
+              "value": "C",
+              "label": "opening more RDA centres."
+            },
+            {
+              "value": "D",
+              "label": "providing more helpers."
+            },
+            {
+              "value": "E",
+              "label": "recognising difficulties of disabled riders"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-916af8551e42a94d9d30f30a.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test3-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 3 audio.m4a",
+        "sourceSha256": "6db4f8d1ae1ec2be893747e934ef9bd95bb048d2c07d3404ae03ab48d2cda43a",
+        "sha256": "20f58c8852b823300fc0c11f2a17304503a5d66a6484939cce30d49a77e70a07",
+        "start": 0,
+        "end": 406.016,
+        "duration": 406.016,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 937,
+        "originalEnd": 1343,
+        "url": "/library-audio/20f58c8852b823300fc0c11f2a17304503a5d66a6484939cce30d49a77e70a07.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test3-p3-printed-21",
+          "heading": "Questions 21–22",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n21-22 Which TWO topics were the aims of the geography lesson\nrelated to?",
+          "questions": [
+            {
+              "number": 21,
+              "text": ""
+            },
+            {
+              "number": 22,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "global interdependency"
+            },
+            {
+              "value": "B",
+              "label": "manufacturing method"
+            },
+            {
+              "value": "C",
+              "label": "the environmental impact of trade"
+            },
+            {
+              "value": "D",
+              "label": "transport systems"
+            },
+            {
+              "value": "E",
+              "label": "the development of writing tools"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-f39b91881a33dfef1cd69621.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test3-p3-printed-23",
+          "heading": "Questions 23–24",
+          "body": "",
+          "instructions": "Choose TWO correct answers.\n23-24 Which TWO problems do Dean and Hannah identify in their\nlesson?",
+          "questions": [
+            {
+              "number": 23,
+              "text": ""
+            },
+            {
+              "number": 24,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 2,
+          "options": [
+            {
+              "value": "A",
+              "label": "the materials"
+            },
+            {
+              "value": "B",
+              "label": "the student grouping"
+            },
+            {
+              "value": "C",
+              "label": "the lesson structure"
+            },
+            {
+              "value": "D",
+              "label": "the teacher coordination"
+            },
+            {
+              "value": "E",
+              "label": "the timing"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-f39b91881a33dfef1cd69621.webp",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test3-p3-printed-25",
+          "heading": "Questions 25–30",
+          "body": "",
+          "instructions": "Complete the flow - chart below.\nChoose SIX correct answers, A-H, next to questions 25–30.",
+          "questions": [
+            {
+              "number": 25,
+              "text": ""
+            },
+            {
+              "number": 26,
+              "text": ""
+            },
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "export routes"
+            },
+            {
+              "value": "B",
+              "label": "future"
+            },
+            {
+              "value": "C",
+              "label": "talk"
+            },
+            {
+              "value": "D",
+              "label": "homework"
+            },
+            {
+              "value": "E",
+              "label": "worksheet"
+            },
+            {
+              "value": "F",
+              "label": "history"
+            },
+            {
+              "value": "G",
+              "label": "producers"
+            },
+            {
+              "value": "H",
+              "label": "methods of transport"
+            }
+          ],
+          "type": "matching",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Geography lesson plan: student activities"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Examine a pencil and discuss where the component materials come from Locate the top ",
+                  {
+                    "number": 25
+                  },
+                  " on a world map"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Discuss the pros and cons of different ",
+                  {
+                    "number": 26
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "In groups, discuss countries' possible ",
+                  {
+                    "number": 27
+                  },
+                  " to the USA"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Complete a ",
+                  {
+                    "number": 28
+                  },
+                  " about pencil distribute a within the USA."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Share ideas about the ",
+                  {
+                    "number": 29
+                  },
+                  " of pencils."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Prepare a ",
+                  {
+                    "number": 30
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-3e78b744bf2d5380f5d41e86.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test3-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 3 audio.m4a",
+        "sourceSha256": "6db4f8d1ae1ec2be893747e934ef9bd95bb048d2c07d3404ae03ab48d2cda43a",
+        "sha256": "66432dcfeb9567242bb47e61358fecde563133ffb0241af500d17030d378b0bc",
+        "start": 0,
+        "end": 385.96233333333333,
+        "duration": 385.96233333333333,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1343,
+        "originalEnd": 1728.98,
+        "url": "/library-audio/66432dcfeb9567242bb47e61358fecde563133ffb0241af500d17030d378b0bc.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test3-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "The world’s oldest mechanical computer:"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "the Antikythera mechanism"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Discovery"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "It was part of a ship’s ",
+                  {
+                    "number": 31
+                  },
+                  " , found in the sea near Antikythera, in"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Greece."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "It was wrongly thought to be a piece of ",
+                  {
+                    "number": 32
+                  },
+                  " ."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "It was later found to be a mechanism that had broken into pieces."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Equipment used for analysis of the mechanism"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "“Dome” - produces photographs which make the ",
+                  {
+                    "number": 33
+                  },
+                  " clearer"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "“BladeRunner” - produces X-prays"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "originally used to identify ",
+                  {
+                    "number": 34
+                  },
+                  " in engines"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Description"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The mechanism consisted of:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "30 or more gear wheels made of ",
+                  {
+                    "number": 35
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "models of the sun, moon and planets"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "a framework made of ",
+                  {
+                    "number": 36
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "How the mechanism was used"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The operator turned a ",
+                  {
+                    "number": 37
+                  },
+                  " to move the gear wheels."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The sun, moon and planets could be moved into their correct positions for any date."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Most surprisingly, the mechanism could calculate when an ",
+                  {
+                    "number": 38
+                  },
+                  " would occur."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "It may have been used as a ",
+                  {
+                    "number": 39
+                  },
+                  " when planning festivals."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Later use of similar technology"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "13th – 14th centuries: used for making ",
+                  {
+                    "number": 40
+                  },
+                  " in Western Europe."
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4b9968637ff66b71c2632a1b.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

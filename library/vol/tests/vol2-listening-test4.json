@@ -1,0 +1,957 @@
+{
+  "id": "vol2-listening-test4",
+  "book": 2,
+  "test": 4,
+  "title": "VOL 2 · Test 4",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 2/Test 4/Listening.pdf",
+  "parts": [
+    {
+      "id": "vol2-listening-test4-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/4/Part 1.mp3",
+        "sourceSha256": "48a22bdae495c1b730c04fc2c0baf02bf45030c06aeadc2e49373e56a6c5e040",
+        "sha256": "48a22bdae495c1b730c04fc2c0baf02bf45030c06aeadc2e49373e56a6c5e040",
+        "start": 0,
+        "end": 434.801625,
+        "duration": 434.8026077097506,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/48a22bdae495c1b730c04fc2c0baf02bf45030c06aeadc2e49373e56a6c5e040.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test4-p1-printed-1",
+          "heading": "Questions 1–4",
+          "body": "",
+          "instructions": "Apartments in Arillas. Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "table",
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "header": true,
+                    "content": [
+                      "Apartments"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Parking"
+                    ]
+                  },
+                  {
+                    "header": true,
+                    "content": [
+                      "Additional information"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Rose Garden Apartments"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "Example: free parking lot"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "a large ",
+                      {
+                        "number": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Blue Bay"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "no parking lot"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "man-made lake, no ",
+                      {
+                        "number": 2
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Sunshade Apartments"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "huge parking lot"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "No ",
+                      {
+                        "number": 3
+                      },
+                      " in the room"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "header": false,
+                    "content": [
+                      "Grand Apartments"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "no charge on street"
+                    ]
+                  },
+                  {
+                    "header": false,
+                    "content": [
+                      "most guests are ",
+                      {
+                        "number": 4
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-7add1a792120555bab9fbf99.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test4-p1-printed-5",
+          "heading": "Questions 5–7",
+          "body": "",
+          "instructions": "Complete the table below. Write NO MORE THAN THREE WORDS AND for each",
+          "questions": [
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "answer."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 5
+                  },
+                  " What colour is the bus that the woman should take?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 6
+                  },
+                  " How long is the ferry boat trip?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 7
+                  },
+                  " Where is the Bike Hire?"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-7add1a792120555bab9fbf99.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test4-p1-printed-8",
+          "heading": "Questions 8–10",
+          "body": "",
+          "instructions": "What is the theme of each of the following museums?",
+          "questions": [
+            {
+              "number": 8,
+              "text": "Museum1 Seema uaiEte"
+            },
+            {
+              "number": 9,
+              "text": "Museum2 PEL ONENS"
+            },
+            {
+              "number": 10,
+              "text": "Museum3 este varmaicttaaure"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "Earth science"
+            },
+            {
+              "value": "B",
+              "label": "Astronomy science"
+            },
+            {
+              "value": "C",
+              "label": "Modern industrial histoty"
+            },
+            {
+              "value": "D",
+              "label": "Decoration and art"
+            },
+            {
+              "value": "E",
+              "label": "Soft drink manufacturing"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-7add1a792120555bab9fbf99.webp",
+              "page": 1
+            },
+            {
+              "url": "/library-assets/vol-029846266824063e4c32b5c4.webp",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test4-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/4/Part 2.mp3",
+        "sourceSha256": "9e5cc4a0b3b805168d1a7dd92229a4c16e5062e2447a04caeadb15f70cddbeb0",
+        "sha256": "9e5cc4a0b3b805168d1a7dd92229a4c16e5062e2447a04caeadb15f70cddbeb0",
+        "start": 0,
+        "end": 432.5676875,
+        "duration": 432.56868480725626,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/9e5cc4a0b3b805168d1a7dd92229a4c16e5062e2447a04caeadb15f70cddbeb0.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test4-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Choose the correct letter, A,\nB or C.",
+          "questions": [
+            {
+              "number": 11,
+              "text": "What is the speaker's profession?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "atravel agent"
+                },
+                {
+                  "value": "B",
+                  "label": "an actor"
+                },
+                {
+                  "value": "C",
+                  "label": "a journalist"
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "Why does he love travelling?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "He watched documentaries as a child."
+                },
+                {
+                  "value": "B",
+                  "label": "He is influenced by his parents’ passion."
+                },
+                {
+                  "value": "C",
+                  "label": "His parents are geographers."
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "When was the first British ski resort established?\nA 1920s\nB 1930s\nCc 1960s",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "Which activity is offered by a school in the other town?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "skydiving"
+                },
+                {
+                  "value": "B",
+                  "label": "playing golf"
+                },
+                {
+                  "value": "C",
+                  "label": "visiting a brewery"
+                }
+              ]
+            },
+            {
+              "number": 15,
+              "text": "What does the speaker recommend in Edimore region?\nAa\nhot spring\nBa museum\nCa\nlocal market",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 16,
+              "text": "What program will be available soon?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Landscape of UK"
+                },
+                {
+                  "value": "B",
+                  "label": "Mountain Walking in Europe"
+                },
+                {
+                  "value": "C",
+                  "label": "Wildlife around the World"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-029846266824063e4c32b5c4.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-f90e5234809a0e787e436f6e.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test4-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Which feature does each of the following skiing locations have?\nFeatures\nLocations\n17. Lakeside\nPe.eee\n18 PeterSburg | ...f4....herrre4.\n9 Winterton\ncee eeeeeeeeeeeeeeeeeeee\n20 Alslops\nsce einepnccsntinn\neen",
+          "questions": [
+            {
+              "number": 17,
+              "text": "Question 17"
+            },
+            {
+              "number": 18,
+              "text": "Question 18"
+            },
+            {
+              "number": 19,
+              "text": "Question 19"
+            },
+            {
+              "number": 20,
+              "text": "Question 20"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "Awell- known ski school"
+            },
+            {
+              "value": "B",
+              "label": "Suitable for beginners"
+            },
+            {
+              "value": "C",
+              "label": "Olympics champion training location"
+            },
+            {
+              "value": "D",
+              "label": "Would- be olympics Rink"
+            },
+            {
+              "value": "E",
+              "label": "Good ski facilities"
+            },
+            {
+              "value": "F",
+              "label": "Popular for many years"
+            },
+            {
+              "value": "G",
+              "label": "Childcare provided"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d95e045e4e421ab1fd37f7e4.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test4-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/4/Part 3.mp3",
+        "sourceSha256": "4becd4d2c5eb821b88f032c59f2e8220ce5bb50b472806e1db53ee1829054d30",
+        "sha256": "4becd4d2c5eb821b88f032c59f2e8220ce5bb50b472806e1db53ee1829054d30",
+        "start": 0,
+        "end": 432.865375,
+        "duration": 432.8663945578231,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/4becd4d2c5eb821b88f032c59f2e8220ce5bb50b472806e1db53ee1829054d30.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test4-p3-printed-21",
+          "heading": "Questions 21–24",
+          "body": "",
+          "instructions": "Choose the correct letter A,B orC",
+          "questions": [
+            {
+              "number": 21,
+              "text": "how old are the students of the nursing program?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "they are teenagers."
+                },
+                {
+                  "value": "B",
+                  "label": "they are in their twenties"
+                },
+                {
+                  "value": "C",
+                  "label": "they belong to different age group"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "what do the speaker say about the group project?\nAit helps to improve relationship among different classmates\nB it helps to develop problem solvings skills’\nC it provides supportive learning enviroment",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "which part of the program surprised Paul",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "There’s a number of essay to write"
+                },
+                {
+                  "value": "B",
+                  "label": "there’s a lot of practical work"
+                },
+                {
+                  "value": "C",
+                  "label": "there’s internship provided"
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "what do they feel about learning law?\nAit is essential training\nB it is too theoretical\nC it takes up took much time",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "A"
+                },
+                {
+                  "value": "B",
+                  "label": "B"
+                },
+                {
+                  "value": "C",
+                  "label": "C"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-d95e045e4e421ab1fd37f7e4.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-0248750ab95bccb6fad73562.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test4-p3-printed-25",
+          "heading": "Questions 25–30",
+          "body": "",
+          "instructions": "What are the suggestions offered by the speaker?\nChoose SIX answers from the box and write the correct letter, A-H next to Question 25-",
+          "questions": [
+            {
+              "number": 25,
+              "text": "Essays aces secisncaneinadbicintas"
+            },
+            {
+              "number": 26,
+              "text": "Lectures Seiees"
+            },
+            {
+              "number": 27,
+              "text": "Research Te ees"
+            },
+            {
+              "number": 28,
+              "text": "Online forum eee esere"
+            },
+            {
+              "number": 29,
+              "text": "placementtests — scseseeseeeseeres 30 freshmen reer aaean"
+            },
+            {
+              "number": 30,
+              "text": "A get feedback from teaching staff B do more reading C get help from school supporting staff D get help for nursing problem E manage time properly F be well prepared G review the notes regularly H don't set unrealistic goals"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            },
+            {
+              "value": "H",
+              "label": "H"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-0248750ab95bccb6fad73562.webp",
+              "page": 5
+            },
+            {
+              "url": "/library-assets/vol-bd5b694b4f760bb543ba8639.webp",
+              "page": 6
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 25,
+                "text": "Essays aces secisncaneinadbicintas"
+              },
+              {
+                "number": 26,
+                "text": "Lectures Seiees"
+              },
+              {
+                "number": 27,
+                "text": "Research Te ees"
+              },
+              {
+                "number": 28,
+                "text": "Online forum eee esere"
+              },
+              {
+                "number": 29,
+                "text": "placementtests — scseseeseeeseeres 30 freshmen reer aaean"
+              },
+              {
+                "number": 30,
+                "text": "A get feedback from teaching staff B do more reading C get help from school supporting staff D get help for nursing problem E manage time properly F be well prepared G review the notes regularly H don't set unrealistic goals"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test4-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/4/Part 4.mp3",
+        "sourceSha256": "4ad594ebe56d7a21a9ffd09a21d0eaf612ac85b006a641566fecf78cdfd7c184",
+        "sha256": "4ad594ebe56d7a21a9ffd09a21d0eaf612ac85b006a641566fecf78cdfd7c184",
+        "start": 0,
+        "end": 390.4445625,
+        "duration": 390.4456009070295,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/4ad594ebe56d7a21a9ffd09a21d0eaf612ac85b006a641566fecf78cdfd7c184.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test4-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Dinner Affects the Environment"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Food industry"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The amount of CO2 from producing our daily meals is the same as that from ",
+                  {
+                    "number": 31
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The process of making 100g ",
+                  {
+                    "number": 32
+                  },
+                  " beans can result in 140g CO2."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The ",
+                  {
+                    "number": 33
+                  },
+                  " production process contributes to climate & warming emissions."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Scientists are working on reducing the impact of ",
+                  {
+                    "number": 34
+                  },
+                  " process."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Packaging needs ",
+                  {
+                    "number": 35
+                  },
+                  " as well as water and other resources for production."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Long distance ",
+                  {
+                    "number": 36
+                  },
+                  " leads to more pollution."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Due to the damage of ",
+                  {
+                    "number": 37
+                  },
+                  " the total amount of CO2 increases greatly"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Agriculture"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Livestock are either kept on farms or on a ",
+                  {
+                    "number": 38
+                  },
+                  " in different parts of the world."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Inanimal agriculture, ",
+                  {
+                    "number": 39
+                  },
+                  " required constantly"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Some agricultural activities like ",
+                  {
+                    "number": 40
+                  },
+                  " are unlikely to be changed"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-bd5b694b4f760bb543ba8639.webp",
+              "page": 6
+            },
+            {
+              "url": "/library-assets/vol-3913652d36a5c852d7452800.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1159 @@
+{
+  "id": "vol7-listening-test8",
+  "book": 7,
+  "test": 8,
+  "title": "VOL 7 · Test 8",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 7/vol 7/lis vol 7/7-8 Lis.docx",
+  "parts": [
+    {
+      "id": "vol7-listening-test8-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 LIS TEST 8.mp4",
+        "sourceSha256": "5668bb3ec93496437e07dd2b08683cf0c836a29065962c0d9f77b88f6f4ccae7",
+        "sha256": "8fb02e4a8a7528b49991695589868431dac97800b4b4419ffc1405713111231e",
+        "start": 0,
+        "end": 580.032,
+        "duration": 580.032,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 580,
+        "url": "/library-audio/8fb02e4a8a7528b49991695589868431dac97800b4b4419ffc1405713111231e.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test8-p1-printed-1",
+          "heading": "Questions 1–8",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": "The centre has enough accommodation for",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "18 people."
+                },
+                {
+                  "value": "B",
+                  "label": "20 people."
+                },
+                {
+                  "value": "C",
+                  "label": "38 people."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "text": "The meeting room is currently",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "unavailable."
+                },
+                {
+                  "value": "B",
+                  "label": "flooded."
+                },
+                {
+                  "value": "C",
+                  "label": "booked."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "text": "Visitors must tell the centre in advance if they want to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "use the centre’s kitchen."
+                },
+                {
+                  "value": "B",
+                  "label": "have meals cooked for them."
+                },
+                {
+                  "value": "C",
+                  "label": "eat at restaurants outside."
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "text": "All visitors on the farm can",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "get information about organic farming."
+                },
+                {
+                  "value": "B",
+                  "label": "help to feed the animals."
+                },
+                {
+                  "value": "C",
+                  "label": "watch a tractor demonstration."
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "text": "On the survival course people have to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "learn to use map."
+                },
+                {
+                  "value": "B",
+                  "label": "find their own food."
+                },
+                {
+                  "value": "C",
+                  "label": "run through woodland."
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "text": "From the centre it is easy to walk to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Exmoor National Park."
+                },
+                {
+                  "value": "B",
+                  "label": "the beach."
+                },
+                {
+                  "value": "C",
+                  "label": "a cycling route."
+                }
+              ]
+            },
+            {
+              "number": 7,
+              "text": "If the weather is bad visitors can go to a",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "cinema."
+                },
+                {
+                  "value": "B",
+                  "label": "theatre."
+                },
+                {
+                  "value": "C",
+                  "label": "museum."
+                }
+              ]
+            },
+            {
+              "number": 8,
+              "text": "Group who wish to stay at the centre must pay",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "part of the cost in advance."
+                },
+                {
+                  "value": "B",
+                  "label": "all the cost in advance."
+                },
+                {
+                  "value": "C",
+                  "label": "all of the cost on arrival."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-f6bb5bf46ad592e74873aa72.webp",
+              "page": 1
+            },
+            {
+              "url": "/library-assets/vol-dddc35fde11ec5af5c1f42ae.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test8-p1-printed-9",
+          "heading": "Questions 9–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR NUMBERS for each answer.",
+          "questions": [
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Address: Winsham Farm"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 9
+                  },
+                  " Road"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Near Sherbone"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-dddc35fde11ec5af5c1f42ae.webp",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test8-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 LIS TEST 8.mp4",
+        "sourceSha256": "5668bb3ec93496437e07dd2b08683cf0c836a29065962c0d9f77b88f6f4ccae7",
+        "sha256": "66847f91502f328ee58b12cc8ad2a8a00fa97129f4c7b5c8006d2b628e3c6c89",
+        "start": 0,
+        "end": 337.00266666666664,
+        "duration": 337.00266666666664,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 580,
+        "originalEnd": 917,
+        "url": "/library-audio/66847f91502f328ee58b12cc8ad2a8a00fa97129f4c7b5c8006d2b628e3c6c89.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test8-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Complete the table below\nWrite NO MORE THAN THREE WORDS AND/OR A\nNUMBER for each answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Vacation"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "job"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Main"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "advantage"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Main"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "disadvantage Recommondation"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Stocktaking ",
+                  {
+                    "number": 11
+                  },
+                  " tiring"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 12
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Office"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "work air conditioning ",
+                  {
+                    "number": 13
+                  },
+                  " choose a ",
+                  {
+                    "number": 14
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Theme"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "park attendant"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 15
+                  },
+                  " rude customers"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 16
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5385dc3772265b87ef63a1ea.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test8-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 17,
+              "text": "Peter learned about the job",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "from a collenge friend."
+                },
+                {
+                  "value": "B",
+                  "label": "on the computer."
+                },
+                {
+                  "value": "C",
+                  "label": "from a student job centre."
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "Peter mainly enjoyed the job because it was",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "easy."
+                },
+                {
+                  "value": "B",
+                  "label": "challenging."
+                },
+                {
+                  "value": "C",
+                  "label": "unusual."
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "The job’s most interesting aspect was",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "learning about the environment."
+                },
+                {
+                  "value": "B",
+                  "label": "working with children."
+                },
+                {
+                  "value": "C",
+                  "label": "caring for the animals."
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "Peter has decided that next vacation he",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "won’t take a job."
+                },
+                {
+                  "value": "B",
+                  "label": "will work at the zoo."
+                },
+                {
+                  "value": "C",
+                  "label": "will work elsewhere."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-fc807ca53153edbed133a4ea.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test8-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 LIS TEST 8.mp4",
+        "sourceSha256": "5668bb3ec93496437e07dd2b08683cf0c836a29065962c0d9f77b88f6f4ccae7",
+        "sha256": "f7507d5a11e9cb8a1fe7d9c6e57522d7c97743b91aa3db9a7f7bf4916f54a97f",
+        "start": 0,
+        "end": 337.00266666666664,
+        "duration": 337.00266666666664,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 917,
+        "originalEnd": 1254,
+        "url": "/library-audio/f7507d5a11e9cb8a1fe7d9c6e57522d7c97743b91aa3db9a7f7bf4916f54a97f.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test8-p3-printed-21",
+          "heading": "Questions 21–22",
+          "body": "",
+          "instructions": "Complete the notes below\nWrite NO MORE THAN THREE WORDS for each answer.",
+          "questions": [
+            {
+              "number": 21,
+              "text": ""
+            },
+            {
+              "number": 22,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Reasons for having study Syndicates:"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Teaching one another is a good way to learn"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "It gives the opportunity to ",
+                  {
+                    "number": 21
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Shared reading means fuller notes"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "You can do ",
+                  {
+                    "number": 22
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-0579d11f91b6a1886b27d1a4.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test8-p3-printed-23",
+          "heading": "Questions 23–25",
+          "body": "",
+          "instructions": "Complete the table below\nWrite NO MORE THAN THREE WORDS AND/OR A\nNUMBER for each answer.",
+          "questions": [
+            {
+              "number": 23,
+              "text": ""
+            },
+            {
+              "number": 24,
+              "text": ""
+            },
+            {
+              "number": 25,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "PLAN FOR STUDY SYNDICATE"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Date"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Geology Topic"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Name of Presenter"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "9th May"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 23
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Bob"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 24
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Glaciated areas"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Andy"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "23rd May"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Rock information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Helen and John"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 25
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Volcanoes"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "John"
+                ],
+                "role": "section"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-0579d11f91b6a1886b27d1a4.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test8-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "Complete the notes below\nWrite NO MORE THAN THREE WORDS AND/OR A\nNUMBER for each answer.",
+          "questions": [
+            {
+              "number": 26,
+              "text": ""
+            },
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "li",
+                "content": [
+                  "Presentation should last for ",
+                  {
+                    "number": 26
+                  },
+                  " (plan time for ",
+                  {
+                    "number": 27
+                  },
+                  " )"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "Sources of information"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Bibliography"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Library books"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 28
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 29
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "For the presentations, use:"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Overahead projector"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Whiteboard"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 30
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-99742c2f7251e84b597a4f60.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test8-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/VOL 7 LIS TEST 8.mp4",
+        "sourceSha256": "5668bb3ec93496437e07dd2b08683cf0c836a29065962c0d9f77b88f6f4ccae7",
+        "sha256": "30f51496dfb92c774478fbd9e7fc7daaab694533403de915a29783caa3154dd1",
+        "start": 0,
+        "end": 454.442,
+        "duration": 454.442,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1254,
+        "originalEnd": 1708.457,
+        "url": "/library-audio/30f51496dfb92c774478fbd9e7fc7daaab694533403de915a29783caa3154dd1.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test8-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "The Africa clawed frog (Xenopus laevis)"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Description"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Skin is ",
+                  {
+                    "number": 31
+                  },
+                  " and can vary in colour"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Skin is coated with a slippery film for ",
+                  {
+                    "number": 32
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Males are ",
+                  {
+                    "number": 33
+                  },
+                  " the size of females"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Habitats"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Native to Africa"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Live in fresh water – prefered water that is ",
+                  {
+                    "number": 34
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Can survive high levels of ",
+                  {
+                    "number": 35
+                  },
+                  " in water"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Cannot survive if there is any metal in water"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ In drought conditions, may live in ",
+                  {
+                    "number": 36
+                  },
+                  " for up to a year"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Diet"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Eat living or dead water creatures"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Find food using their sense of ",
+                  {
+                    "number": 37
+                  },
+                  " , their fingers, and their lateral lines"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Take food into their mouths using from legs and a ",
+                  {
+                    "number": 38
+                  },
+                  " system"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Other information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Now popular as a pet in the US"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ In some US states they are identified as a ",
+                  {
+                    "number": 39
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Used in laboratories for developmental research"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ Mucus from the skin was ",
+                  {
+                    "number": 40
+                  },
+                  " properties"
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-cf575f54bfb3662557fbc951.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

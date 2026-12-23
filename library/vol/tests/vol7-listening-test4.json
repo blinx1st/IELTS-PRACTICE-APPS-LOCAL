@@ -1,0 +1,1047 @@
+{
+  "id": "vol7-listening-test4",
+  "book": 7,
+  "test": 4,
+  "title": "VOL 7 · Test 4",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 7/vol 7/lis vol 7/7-4 Lis.docx",
+  "parts": [
+    {
+      "id": "vol7-listening-test4-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 lis test 4.mp4",
+        "sourceSha256": "f22c4960b7fcd669ab3a65c2600e50a000f091b12cfc6ff3967d5e2dd0a1cbb8",
+        "sha256": "c60e3ba22c2072b62133fcd84dd0c040bb4dc00371858c4dfec6715138d9b91b",
+        "start": 0,
+        "end": 492.032,
+        "duration": 492.032,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 492,
+        "url": "/library-audio/c60e3ba22c2072b62133fcd84dd0c040bb4dc00371858c4dfec6715138d9b91b.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test4-p1-printed-1",
+          "heading": "Questions 1–10",
+          "body": "",
+          "instructions": "Complete the form below.\nWrite ONE WORD AND/OR NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            },
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            },
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Superior Home Appliances – Customer Complaint Form"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Example"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Type of appliance: fridge"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Name: Jessica Brown"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Tel: 5823 2210"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Under warranty: yes"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Model type: a ",
+                  {
+                    "number": 1
+                  },
+                  " mount"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Model number: S 654 391 X"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Colour: ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Date of purchase: ",
+                  {
+                    "number": 3
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Problems: ∙ the ",
+                  {
+                    "number": 4
+                  },
+                  " in the fridge sounded"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ freezer temperature is ",
+                  {
+                    "number": 5
+                  },
+                  " degrees"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ main fridge not working."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Nearest service centre: Ken’s Appliances (near the ",
+                  {
+                    "number": 6
+                  },
+                  " )"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Comments:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ customer needs the fridge to store food for her"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 7
+                  },
+                  " shop"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ value of food in fridge……………: $ ",
+                  {
+                    "number": 8
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "To do: ∙ get the ",
+                  {
+                    "number": 9
+                  },
+                  " to call her today"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "∙ replace damaged ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-5659e2f5c5ceae86999685ed.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test4-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 lis test 4.mp4",
+        "sourceSha256": "f22c4960b7fcd669ab3a65c2600e50a000f091b12cfc6ff3967d5e2dd0a1cbb8",
+        "sha256": "8e822d5782938fdb4a64e9cd65d217a096a79fad3f688e3fc1cdea13eb59a045",
+        "start": 0,
+        "end": 421.99466666666666,
+        "duration": 421.99466666666666,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 492,
+        "originalEnd": 914,
+        "url": "/library-audio/8e822d5782938fdb4a64e9cd65d217a096a79fad3f688e3fc1cdea13eb59a045.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test4-p2-g11",
+          "heading": "Questions 11–14",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a6cb1b7a673e1e0c53cba8b1.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-636c0b4f64dbc2df99c0f75f.webp",
+              "page": 3
+            }
+          ],
+          "questions": [
+            {
+              "number": 11,
+              "text": "People who act as hosts for Connections",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "are given a litte money."
+                },
+                {
+                  "value": "B",
+                  "label": "do not receive payment."
+                },
+                {
+                  "value": "C",
+                  "label": "can apply for expenses."
+                }
+              ]
+            },
+            {
+              "number": 12,
+              "text": "Connections is for people from other countries who",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "have difficulty making friends."
+                },
+                {
+                  "value": "B",
+                  "label": "are looking for temporary work."
+                },
+                {
+                  "value": "C",
+                  "label": "can offer language support."
+                }
+              ]
+            },
+            {
+              "number": 13,
+              "text": "According to the speaker, what can a guest expect to do during their stay?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "cook food for their host family"
+                },
+                {
+                  "value": "B",
+                  "label": "explain their own family traditions."
+                },
+                {
+                  "value": "C",
+                  "label": "discuss matters of personal interest."
+                }
+              ]
+            },
+            {
+              "number": 14,
+              "text": "According to the speaker, a long-term benefit of the Connections scheme could be",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "an increased understanding between cultures."
+                },
+                {
+                  "value": "B",
+                  "label": "a programme of weekly visits."
+                },
+                {
+                  "value": "C",
+                  "label": "more involvement from people of different communities."
+                }
+              ]
+            }
+          ],
+          "instructions": "Choose the correct answer.",
+          "type": "choice"
+        },
+        {
+          "id": "vol7-listening-test4-p2-g15",
+          "heading": "Questions 15–20",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a6cb1b7a673e1e0c53cba8b1.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-636c0b4f64dbc2df99c0f75f.webp",
+              "page": 3
+            }
+          ],
+          "questions": [
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            },
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            },
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "instructions": "",
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "frame": "none",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Complete the fow – chart below. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "hoose SIX correct answers, A – H, next to questions 15 – 20. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "A. Acknowledgement "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "B. Decision "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "C. Identity "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "D. An interview "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "E. Legal status "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "F. Records "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "G. Rejection "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "H. Vetting "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "To apply to Connections as a guest "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The applicant makes an initial phone call to the ",
+                  {
+                    "number": 15
+                  },
+                  " department."
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "↓ "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The applicant sends in a reference to confirm his/her ",
+                  {
+                    "number": 16
+                  },
+                  " ↓"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Following approval, an application form is emailed to the applicant. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "↓ "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The applicant returns the completed form with two photographs (one for ",
+                  {
+                    "number": 17
+                  },
+                  " and one for the family)."
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "↓ "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The applicant receives ",
+                  {
+                    "number": 18
+                  },
+                  " within seven days."
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "↓ "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The applicant has ",
+                  {
+                    "number": 19
+                  },
+                  " with a staff member."
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "↓ "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The applicant receives a final ",
+                  {
+                    "number": 20
+                  },
+                  " in writing."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test4-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 lis test 4.mp4",
+        "sourceSha256": "f22c4960b7fcd669ab3a65c2600e50a000f091b12cfc6ff3967d5e2dd0a1cbb8",
+        "sha256": "e0cbbd47b4141b1b93050a0f3feba3c2f2f4dae72fa5863710144b3c7c40fb23",
+        "start": 0,
+        "end": 441.00266666666664,
+        "duration": 441.00266666666664,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 914,
+        "originalEnd": 1355,
+        "url": "/library-audio/e0cbbd47b4141b1b93050a0f3feba3c2f2f4dae72fa5863710144b3c7c40fb23.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test4-p3-printed-21",
+          "heading": "Questions 21–25",
+          "body": "",
+          "instructions": "Choose the correct answer.\nClimate change and allergies",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Why is Beth unconvinced that allergies are linked to vitamin D deficiency?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "because people’s diets have improved since the 1950s"
+                },
+                {
+                  "value": "B",
+                  "label": "because most people get enough vitamin D"
+                },
+                {
+                  "value": "C",
+                  "label": "because the evidence only applies in Britain"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "Eliot explains that rising CO2 levels",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "will mean distribution of pollen over a wider area."
+                },
+                {
+                  "value": "B",
+                  "label": "are having less impact on pollen than milder winters."
+                },
+                {
+                  "value": "C",
+                  "label": "are responsible for higher quantities of pollen."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "What does Beth say about seasonal changes?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "There is no clear short-term trend for the arrival of spring."
+                },
+                {
+                  "value": "B",
+                  "label": "In general, spring is likely to continue arriving early."
+                },
+                {
+                  "value": "C",
+                  "label": "Springs are becoming milder and longer."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "What point is made about the plant ragweed?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "it is spreading to more countries."
+                },
+                {
+                  "value": "B",
+                  "label": "it is the most widespread cause of allergies globally."
+                },
+                {
+                  "value": "C",
+                  "label": "it causes the most severe type of allergy."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "Why is tree pollen a more serious problem in cities?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Trees produce more pollen there."
+                },
+                {
+                  "value": "B",
+                  "label": "There is less to absorb the tree pollen."
+                },
+                {
+                  "value": "C",
+                  "label": "There is not enough control over tree-planting."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-dd31bfbdc22a5d66311aec7c.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-4ebf081c67485ded21e38fb6.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol7-listening-test4-p3-printed-26",
+          "heading": "Questions 26–30",
+          "body": "",
+          "instructions": "What comment is made about the seasonal changes in pollen in each\nof the following European countries?\nChoose FIVE correct answers, A – G, next to question 26 – 30.\nSeasonal changes in pollen.\nEuropean countries",
+          "questions": [
+            {
+              "number": 26,
+              "text": "Australia"
+            },
+            {
+              "number": 27,
+              "text": "France"
+            },
+            {
+              "number": 28,
+              "text": "The Netherlands"
+            },
+            {
+              "number": 29,
+              "text": "Switzerland"
+            },
+            {
+              "number": 30,
+              "text": "UK"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "greatest change recorded for oak pollen"
+            },
+            {
+              "value": "B",
+              "label": "changes identified for two pollen types only"
+            },
+            {
+              "value": "C",
+              "label": "a longer season for grass pollen"
+            },
+            {
+              "value": "D",
+              "label": "earlier start dates for all pollen types"
+            },
+            {
+              "value": "E",
+              "label": "significant change in start date of birch pollen"
+            },
+            {
+              "value": "F",
+              "label": "little difference in start dates"
+            },
+            {
+              "value": "G",
+              "label": "information only available for birch pollen"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4ebf081c67485ded21e38fb6.webp",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol7-listening-test4-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 7/vol 7/lis vol 7/vol 7 audio/vol 7 lis test 4.mp4",
+        "sourceSha256": "f22c4960b7fcd669ab3a65c2600e50a000f091b12cfc6ff3967d5e2dd0a1cbb8",
+        "sha256": "e7856db8e9d89a29c344cd83428920a8f99afee961c8dab4e8d8428285ce4495",
+        "start": 0,
+        "end": 357.332,
+        "duration": 357.332,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1355,
+        "originalEnd": 1712.339,
+        "url": "/library-audio/e7856db8e9d89a29c344cd83428920a8f99afee961c8dab4e8d8428285ce4495.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol7-listening-test4-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Saffron"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Saffron: a spice which comes from the crocus flower"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Cultivation and production"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Harvested in October"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Number of stigmas needed for 50 grams: ",
+                  {
+                    "number": 31
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Method of preservation: ",
+                  {
+                    "number": 32
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Taste and aroma: like honey"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Forms in which sold: as whole stigmas and as a ",
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Uses of saffron today"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "To colour and flavour food in many countries especially for making"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 34
+                  },
+                  " dishes"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "In medicine"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "as a drug in treatment of problems affecting the ",
+                  {
+                    "number": 35
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "experiments with rats as protection from exposure to some types of ",
+                  {
+                    "number": 36
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "History of saffron use"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Ancient Crete as a dye for ",
+                  {
+                    "number": 37
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Roman Empire"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "in oil used for the production of ",
+                  {
+                    "number": 38
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "as a ",
+                  {
+                    "number": 39
+                  },
+                  " in public baths"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Persia (Iran) as a dye used in the making of ",
+                  {
+                    "number": 40
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-bcd60adf782356ee6c21e303.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

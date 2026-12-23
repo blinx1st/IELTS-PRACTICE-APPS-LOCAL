@@ -1,0 +1,1082 @@
+{
+  "id": "vol9-listening-test3",
+  "book": 9,
+  "test": 3,
+  "title": "VOL 9 · Test 3",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 9/LIS VOL 9/VOL 9 TEST 3.docx",
+  "parts": [
+    {
+      "id": "vol9-listening-test3-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 3.mp4",
+        "sourceSha256": "32db3d6ca70994d7b2fca167750b759cc0513a7bffc721fef554775ccedad2c7",
+        "sha256": "3d29942e38d1136cc7372057021e78fb658c3221ef3a68a7121a3ce271243b6f",
+        "start": 0,
+        "end": 578.5386666666667,
+        "duration": 578.5386666666667,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 578.5,
+        "url": "/library-audio/3d29942e38d1136cc7372057021e78fb658c3221ef3a68a7121a3ce271243b6f.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test3-p1-printed-1",
+          "heading": "Questions 1–8",
+          "body": "",
+          "instructions": "Choose the correct answer.\nExample\nThe man wants to visit the centre with\nA. a friends\nB. relative\nC. colleagues",
+          "questions": [
+            {
+              "number": 1,
+              "text": "The centre has enough accommodation for",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "18 people."
+                },
+                {
+                  "value": "B",
+                  "label": "20 people."
+                },
+                {
+                  "value": "C",
+                  "label": "38 people."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "text": "The meeting room is currently",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "unavailable."
+                },
+                {
+                  "value": "B",
+                  "label": "flooded."
+                },
+                {
+                  "value": "C",
+                  "label": "booked."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "text": "Visitors must tell the centre in advance if they want to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "use the centre’s kitchen."
+                },
+                {
+                  "value": "B",
+                  "label": "have meals cooked for them."
+                },
+                {
+                  "value": "C",
+                  "label": "eat at restaurants outside."
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "text": "All visitors on the of the farm can",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "get information about organic farming."
+                },
+                {
+                  "value": "B",
+                  "label": "help to feed the animals."
+                },
+                {
+                  "value": "C",
+                  "label": "watch a tractor demonstration."
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "text": "On the survival course, people have to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "learn to use map."
+                },
+                {
+                  "value": "B",
+                  "label": "find their own food."
+                },
+                {
+                  "value": "C",
+                  "label": "run through woodland."
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "text": "From the centre, it is easy to walk to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Exmoor National Park."
+                },
+                {
+                  "value": "B",
+                  "label": "the beach."
+                },
+                {
+                  "value": "C",
+                  "label": "a cycling rout."
+                }
+              ]
+            },
+            {
+              "number": 7,
+              "text": "If the weather is bad visitors can go to a",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "cinema."
+                },
+                {
+                  "value": "B",
+                  "label": "theatre."
+                },
+                {
+                  "value": "C",
+                  "label": "museum."
+                }
+              ]
+            },
+            {
+              "number": 8,
+              "text": "Groups who wish to stay at the centre must pay",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "part of the cost in advance."
+                },
+                {
+                  "value": "B",
+                  "label": "all of the cost in advance."
+                },
+                {
+                  "value": "C",
+                  "label": "all of the cost on arrival."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-269999554afe311c31533e58.webp",
+              "page": 1
+            },
+            {
+              "url": "/library-assets/vol-09362f312a6f8b16f0870499.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol9-listening-test3-p1-printed-9",
+          "heading": "Questions 9–10",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/ OR NUMBERS for each answer.",
+          "questions": [
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Address: Winsham Farm"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Rd ",
+                  {
+                    "number": 9
+                  },
+                  " near Sherbone ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-09362f312a6f8b16f0870499.webp",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol9-listening-test3-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 3.mp4",
+        "sourceSha256": "32db3d6ca70994d7b2fca167750b759cc0513a7bffc721fef554775ccedad2c7",
+        "sha256": "7c66c6e7cb22b7087ade1005c87d00e5111d48d1d117b2989f1011bb33245900",
+        "start": 0,
+        "end": 337.49333333333334,
+        "duration": 337.49333333333334,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 578.5,
+        "originalEnd": 916,
+        "url": "/library-audio/7c66c6e7cb22b7087ade1005c87d00e5111d48d1d117b2989f1011bb33245900.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test3-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite NO MORE THAN THREE WORDS AND/ OR A NUMBER for each",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "answer."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Vacation Job"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Main Advantage"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Main"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Disadvantage"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Recommendation"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Stocktaking"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 11
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "_ tiring"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 12
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Office work"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "air-conditioning"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 13
+                  },
+                  " choose a ",
+                  {
+                    "number": 14
+                  },
+                  " theme park attendant"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 15
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "_ rude customers"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 16
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-29c1b81e3873dce33c867c91.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol9-listening-test3-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 17,
+              "text": "Peter learned about the job",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "from a college friend."
+                },
+                {
+                  "value": "B",
+                  "label": "on the computer."
+                },
+                {
+                  "value": "C",
+                  "label": "from a student job centre."
+                }
+              ]
+            },
+            {
+              "number": 18,
+              "text": "Peter mainly enjoyed the job because it was",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "easy."
+                },
+                {
+                  "value": "B",
+                  "label": "challenging."
+                },
+                {
+                  "value": "C",
+                  "label": "unusual."
+                }
+              ]
+            },
+            {
+              "number": 19,
+              "text": "The job’s most interesting aspect was",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "learning about the environment."
+                },
+                {
+                  "value": "B",
+                  "label": "working with children."
+                },
+                {
+                  "value": "C",
+                  "label": "caring for the animals."
+                }
+              ]
+            },
+            {
+              "number": 20,
+              "text": "Peter has decided that next vacation he",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "won’t take a job."
+                },
+                {
+                  "value": "B",
+                  "label": "will work at the zoo."
+                },
+                {
+                  "value": "C",
+                  "label": "will work elsewhere."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-aa01e78144d245d6d922926f.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol9-listening-test3-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 3.mp4",
+        "sourceSha256": "32db3d6ca70994d7b2fca167750b759cc0513a7bffc721fef554775ccedad2c7",
+        "sha256": "23493deeed8171b6551a264b35c0a5f00f500599751363b117aa7ef21cd51143",
+        "start": 0,
+        "end": 436.992,
+        "duration": 436.992,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 916,
+        "originalEnd": 1353,
+        "url": "/library-audio/23493deeed8171b6551a264b35c0a5f00f500599751363b117aa7ef21cd51143.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test3-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct answer.\nVoice training for drama students",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Ed is giving the voice coaching workshop in order to get",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "a new job."
+                },
+                {
+                  "value": "B",
+                  "label": "a qualification."
+                },
+                {
+                  "value": "C",
+                  "label": "a promotion."
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "According to Fiona, the seating pattern that Ed chooses",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "should be illustrated visually."
+                },
+                {
+                  "value": "B",
+                  "label": "has to be explained in detail."
+                },
+                {
+                  "value": "C",
+                  "label": "is not particularly important."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Fiona and Ed agree that in the first activity, the students",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "may feel uncomfortable."
+                },
+                {
+                  "value": "B",
+                  "label": "like to make group contact."
+                },
+                {
+                  "value": "C",
+                  "label": "must focus on themselves."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Fiona and Ed agree that in the second activity, Ed should",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "insist which students work together."
+                },
+                {
+                  "value": "B",
+                  "label": "tell students to prepare a speech."
+                },
+                {
+                  "value": "C",
+                  "label": "include a focus on breath control."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "What does Fiona suggest about working in a big space?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It could be outside or inside."
+                },
+                {
+                  "value": "B",
+                  "label": "It is best to go to somewhere like a park."
+                },
+                {
+                  "value": "C",
+                  "label": "It is useful for getting actors to shout."
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "What does Fiona think of Ed's selection of texts?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It should include more classical texts."
+                },
+                {
+                  "value": "B",
+                  "label": "It needs to focus on a single emotion."
+                },
+                {
+                  "value": "C",
+                  "label": "It has to cover a wider range."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-8577197092ba103feeb40035.webp",
+              "page": 5
+            },
+            {
+              "url": "/library-assets/vol-88d8dfc3d4d3a57a5e802978.webp",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "id": "vol9-listening-test3-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "",
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "options": [
+            {
+              "value": "A",
+              "label": "too expensive"
+            },
+            {
+              "value": "B",
+              "label": "too limited"
+            },
+            {
+              "value": "C",
+              "label": "prejudiced"
+            },
+            {
+              "value": "D",
+              "label": "unrealistic"
+            },
+            {
+              "value": "E",
+              "label": "out of date"
+            },
+            {
+              "value": "F",
+              "label": "too detailed"
+            },
+            {
+              "value": "G",
+              "label": "unavailable"
+            }
+          ],
+          "type": "matching",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "What disadvantage do the speakers identify for each of the following textbooks?"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Choose FOUR correct answers, A-G, next to questions 27-30."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Disadvantages"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Textbooks"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Vocal Instruction ",
+                  {
+                    "number": 27
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Improve Your Accent ",
+                  {
+                    "number": 28
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Actors' Handbook ",
+                  {
+                    "number": 29
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Confident Voice Delivery ",
+                  {
+                    "number": 30
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-88d8dfc3d4d3a57a5e802978.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol9-listening-test3-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 9/LIS VOL 9/AUDIO/AUDIO TEST 3.mp4",
+        "sourceSha256": "32db3d6ca70994d7b2fca167750b759cc0513a7bffc721fef554775ccedad2c7",
+        "sha256": "25d55e3f833e8cbcf0a3c18ee622c9aae34de8566e7e138d17316e6160394f3e",
+        "start": 0,
+        "end": 352.61833333333334,
+        "duration": 352.61833333333334,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1353,
+        "originalEnd": 1705.62,
+        "url": "/library-audio/25d55e3f833e8cbcf0a3c18ee622c9aae34de8566e7e138d17316e6160394f3e.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol9-listening-test3-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Food Safety Standards"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Risk assessment"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Scientists have to consider potential problems with:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "the product's ",
+                  {
+                    "number": 31
+                  },
+                  " (could they attract harmful bacteria?)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "method of preparation (will it eliminate harmful micro-organisms?)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "how products are ",
+                  {
+                    "number": 32
+                  },
+                  " and distributed"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "supermarkets (e.g. changes in ",
+                  {
+                    "number": 33
+                  },
+                  " affecting the condition of frozen food"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "end-users (how is food usually handled in the home?)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Factors affecting food consumption"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Legislation"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Consumer attitudes"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "e.g. dislike of additives → growth of the ",
+                  {
+                    "number": 34
+                  },
+                  " food market in"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Australia"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The food industry"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "supermarkets may use price or ",
+                  {
+                    "number": 35
+                  },
+                  " as their selling strategy (but the main concern is profitability)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "The mass media"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "now the main source of ",
+                  {
+                    "number": 36
+                  },
+                  " for many"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "negative effect because not objective: concern for ",
+                  {
+                    "number": 37
+                  },
+                  " news is now a form of ",
+                  {
+                    "number": 38
+                  },
+                  " which can mislead the public"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "li",
+                "content": [
+                  "few programmes deal with food safety or ",
+                  {
+                    "number": 39
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Personal opinion"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Importance of education: as with benefits of exercise, many children can influence their ",
+                  {
+                    "number": 40
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-f1a077ef52a764ecad07aef9.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -18,10 +18,10 @@ export function InteractiveTable(props:LayoutProps){
   const {rows,caption,columnWidths,variant='grid',minWidthCh}=g.layout;
   const counts:Record<number,number>={};
   rows.forEach(r=>r.cells.forEach(c=>c.content.forEach(item=>{if(typeof item!=='string')counts[item.number]=Math.max(counts[item.number]||0,(item.part||0)+1);})));
-  const columns=Math.max(...rows.map(r=>r.cells.reduce((sum,c)=>sum+(c.colSpan||1),0)));
-  const widths=columnWidths||Array(columns).fill(100/columns);
-  return <div className="table-scroll book-table-scroll" tabIndex={0} aria-label={'Answer table for '+g.heading}><table className={'completion-table book-table '+variant} style={{minWidth:minWidthCh?minWidthCh+'ch':undefined}}>
-    {caption&&<caption>{caption}</caption>}<colgroup>{widths.map((w,i)=><col key={i} style={{width:w+'%'}}/>)}</colgroup>
+  // Without measured source widths, size each column to fit its controls.
+  // Wide tables scroll within their wrapper instead of overlapping neighbours.
+  return <div className="table-scroll book-table-scroll" tabIndex={0} aria-label={'Answer table for '+g.heading}><table className={'completion-table book-table '+variant} style={{minWidth:minWidthCh?minWidthCh+'ch':undefined,tableLayout:columnWidths?'fixed':'auto'}}>
+    {caption&&<caption>{caption}</caption>}{columnWidths&&<colgroup>{columnWidths.map((w,i)=><col key={i} style={{width:w+'%'}}/>)}</colgroup>}
     <tbody>{rows.map((row,ri)=><tr key={ri}>{row.cells.map((cell,ci)=>{
       const Cell=cell.header?'th':'td';
       return <Cell key={ci} rowSpan={cell.rowSpan} colSpan={cell.colSpan} scope={cell.header?(cell.scope||'col'):undefined} style={{textAlign:cell.align}}>

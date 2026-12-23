@@ -1,0 +1,1059 @@
+{
+  "id": "vol8-listening-test7",
+  "book": 8,
+  "test": 7,
+  "title": "VOL 8 · Test 7",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 8/LIS VOL 8/VOL 8 TEST 7 LIS.docx",
+  "parts": [
+    {
+      "id": "vol8-listening-test7-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 7 VOL 8.mp4",
+        "sourceSha256": "ed32d0dde0d6d6c573361c2b4be0143e53e106d412a1dcc34701fe1e5b81412c",
+        "sha256": "6cbe28541cdd785a6fce0f5478045ecbfc2078f5153b694b92b0b758daa4f243",
+        "start": 0,
+        "end": 406.0373333333333,
+        "duration": 406.0373333333333,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 0,
+        "originalEnd": 406,
+        "url": "/library-audio/6cbe28541cdd785a6fce0f5478045ecbfc2078f5153b694b92b0b758daa4f243.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test7-p1-printed-1",
+          "heading": "Questions 1–4",
+          "body": "",
+          "instructions": "Complete the form below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each",
+          "questions": [
+            {
+              "number": 1,
+              "text": ""
+            },
+            {
+              "number": 2,
+              "text": ""
+            },
+            {
+              "number": 3,
+              "text": ""
+            },
+            {
+              "number": 4,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "answer."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Travel Agency"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Client Quotation Form"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Country of destination: Australia"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Surname: ",
+                  {
+                    "number": 1
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Month of travel: July"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Length of stay: ",
+                  {
+                    "number": 2
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Possible dates of travel: within first fortnight"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Airport: Brisbane"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Area of destination: the ",
+                  {
+                    "number": 3
+                  },
+                  " (near Brisbane)"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Type of accommodation ",
+                  {
+                    "number": 4
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c82c8f5d14250a83550bee27.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol8-listening-test7-p1-printed-5",
+          "heading": "Questions 5–7",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 5,
+              "text": "According to the client, the children's favourite theme park will be",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Movieworld."
+                },
+                {
+                  "value": "B",
+                  "label": "Dreamworld."
+                },
+                {
+                  "value": "C",
+                  "label": "Waterworld."
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "text": "At the wildlife sanctuary they will be able to take close-up photographs of",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "the crocodiles."
+                },
+                {
+                  "value": "B",
+                  "label": "the kangaroos."
+                },
+                {
+                  "value": "C",
+                  "label": "the koalas."
+                }
+              ]
+            },
+            {
+              "number": 7,
+              "text": "The client wants the accommodation to be near the",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "beach."
+                },
+                {
+                  "value": "B",
+                  "label": "nightclubs."
+                },
+                {
+                  "value": "C",
+                  "label": "shopping facilities."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c82c8f5d14250a83550bee27.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol8-listening-test7-p1-printed-8",
+          "heading": "Questions 8–10",
+          "body": "",
+          "instructions": "Choose THREE correct answers.\n8-10 Which THREE facilities does the client want at her accommodation?",
+          "questions": [
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "multi",
+          "choose": 3,
+          "options": [
+            {
+              "value": "A",
+              "label": "childcare"
+            },
+            {
+              "value": "B",
+              "label": "playroom"
+            },
+            {
+              "value": "C",
+              "label": "parking"
+            },
+            {
+              "value": "D",
+              "label": "gym"
+            },
+            {
+              "value": "E",
+              "label": "laundry"
+            },
+            {
+              "value": "F",
+              "label": "cleaning"
+            },
+            {
+              "value": "G",
+              "label": "sauna/spa"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-c82c8f5d14250a83550bee27.webp",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol8-listening-test7-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 7 VOL 8.mp4",
+        "sourceSha256": "ed32d0dde0d6d6c573361c2b4be0143e53e106d412a1dcc34701fe1e5b81412c",
+        "sha256": "32a4b5c35f960e8f003ecef1dd497e4226ee7c0ee110b8148885ff75855793b0",
+        "start": 0,
+        "end": 385.984,
+        "duration": 385.984,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 406,
+        "originalEnd": 792,
+        "url": "/library-audio/32a4b5c35f960e8f003ecef1dd497e4226ee7c0ee110b8148885ff75855793b0.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test7-p2-printed-11",
+          "heading": "Questions 11–16",
+          "body": "",
+          "instructions": "Complete the sentences below.\nWrite ONE WORD AND/ OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 11,
+              "text": ""
+            },
+            {
+              "number": 12,
+              "text": ""
+            },
+            {
+              "number": 13,
+              "text": ""
+            },
+            {
+              "number": 14,
+              "text": ""
+            },
+            {
+              "number": 15,
+              "text": ""
+            },
+            {
+              "number": 16,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Reynolds Electrical"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Tony Reynolds' first business produced ",
+                  {
+                    "number": 11
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Reynolds Electrical was started in the year ",
+                  {
+                    "number": 12
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "There was previously a ",
+                  {
+                    "number": 13
+                  },
+                  " where the company is now based."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The ",
+                  {
+                    "number": 14
+                  },
+                  " of the products is an important factor for customers."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The company is building a new ",
+                  {
+                    "number": 15
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The company recently won an award for its success in reducing ",
+                  {
+                    "number": 16
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-6b575167ea00b5b6041f7303.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol8-listening-test7-p2-printed-17",
+          "heading": "Questions 17–20",
+          "body": "",
+          "instructions": "Complete the table below.\nWrite ONE WORD ONLY for each answer.",
+          "questions": [
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            },
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Meetings"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Day"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Topic"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Monday"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "possible improvements in ",
+                  {
+                    "number": 17
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Tuesday"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  {
+                    "number": 18
+                  },
+                  " development"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Wednesday"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "communication with ",
+                  {
+                    "number": 19
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Thursday"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "getting the right staff"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Friday"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "making sure the company has enough ",
+                  {
+                    "number": 20
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-6b575167ea00b5b6041f7303.webp",
+              "page": 2
+            },
+            {
+              "url": "/library-assets/vol-a436475c4d1b4045b27adfa3.webp",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol8-listening-test7-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 7 VOL 8.mp4",
+        "sourceSha256": "ed32d0dde0d6d6c573361c2b4be0143e53e106d412a1dcc34701fe1e5b81412c",
+        "sha256": "e5fb3684a5b74d910306ad9ff6210af2e4ed392e40f5b3464a490d3179ffdf5f",
+        "start": 0,
+        "end": 414.016,
+        "duration": 414.016,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 792,
+        "originalEnd": 1206,
+        "url": "/library-audio/e5fb3684a5b74d910306ad9ff6210af2e4ed392e40f5b3464a490d3179ffdf5f.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test7-p3-g21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a436475c4d1b4045b27adfa3.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-d9c957c4ac3ba1f07d33de8e.webp",
+              "page": 4
+            }
+          ],
+          "questions": [
+            {
+              "number": 21,
+              "text": "According to Sandra, what is the most important thing to demonstrate in the portfolio?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "creativity"
+                },
+                {
+                  "value": "B",
+                  "label": "development"
+                },
+                {
+                  "value": "C",
+                  "label": "quality"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "What is Charlie going to include to show his understanding of design?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "some photos"
+                },
+                {
+                  "value": "B",
+                  "label": "a poster"
+                },
+                {
+                  "value": "C",
+                  "label": "a publicity flyer"
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "Charlie and Sandra choose drawings of the human body to show their ability to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "provide realistic detail."
+                },
+                {
+                  "value": "B",
+                  "label": "portray everyday situations."
+                },
+                {
+                  "value": "C",
+                  "label": "represent movement."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Why does Charlie advise Sandra not to include her work on deserts?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It needs explanation."
+                },
+                {
+                  "value": "B",
+                  "label": "It will take up too much space."
+                },
+                {
+                  "value": "C",
+                  "label": "It doesn't fit in with the rest of her work."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "What did Sandra think was the best advice from their tutor?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "Save the best for the end."
+                },
+                {
+                  "value": "B",
+                  "label": "Make a strong first impression."
+                },
+                {
+                  "value": "C",
+                  "label": "Organise work in groups."
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "Who is Sandra going to ask to look at her portfolio before she submits it?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "her parents"
+                },
+                {
+                  "value": "B",
+                  "label": "an art critic"
+                },
+                {
+                  "value": "C",
+                  "label": "an artist"
+                }
+              ]
+            }
+          ],
+          "instructions": "Choose the correct answer.",
+          "type": "choice"
+        },
+        {
+          "id": "vol8-listening-test7-p3-g27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-a436475c4d1b4045b27adfa3.webp",
+              "page": 3
+            },
+            {
+              "url": "/library-assets/vol-d9c957c4ac3ba1f07d33de8e.webp",
+              "page": 4
+            }
+          ],
+          "questions": [
+            {
+              "number": 27,
+              "text": ""
+            },
+            {
+              "number": 28,
+              "text": ""
+            },
+            {
+              "number": 29,
+              "text": ""
+            },
+            {
+              "number": 30,
+              "text": ""
+            }
+          ],
+          "instructions": "",
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "frame": "none",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Which reason is given for the inclusion in Charlie's portfolio of each of the following pieces? "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Choose FOUR correct answers, A-F, next to questions 27-30. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Reason for inclusion in Charlie's Portfolio "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Piecesa design fora book cover ",
+                  {
+                    "number": 27
+                  },
+                  " designs for jewellery",
+                  {
+                    "number": 28
+                  },
+                  " a wood carving",
+                  {
+                    "number": 29
+                  },
+                  " an advertisement",
+                  {
+                    "number": 30
+                  },
+                  " A  explanation of a personal relationship"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "B  communication of a mood "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "C  high degree of accuracy "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "D  evidence of originality "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "E  use of lettering "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "F  combination of different materials "
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vol8-listening-test7-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 8/LIS VOL 8/AUDIO/TEST 7 VOL 8.mp4",
+        "sourceSha256": "ed32d0dde0d6d6c573361c2b4be0143e53e106d412a1dcc34701fe1e5b81412c",
+        "sha256": "a3cb5618a5e0538fa84987e77df4ab3e8fccb7dfea833e5202690893620cc197",
+        "start": 0,
+        "end": 349.482,
+        "duration": 349.482,
+        "verification": {
+          "status": "imported"
+        },
+        "originalStart": 1206,
+        "originalEnd": 1555.497,
+        "url": "/library-audio/a3cb5618a5e0538fa84987e77df4ab3e8fccb7dfea833e5202690893620cc197.m4a"
+      },
+      "groups": [
+        {
+          "id": "vol8-listening-test7-p4-g31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-1d602350d3e3b72eb3dee67d.webp",
+              "page": 5
+            }
+          ],
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "instructions": "",
+          "wordLimit": 1,
+          "allowNumber": false,
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "frame": "none",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "Complete the notes below. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Write ONE WORD ONLY for each answer. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Hospital gardens "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "A recent survey found that gardens are important in the design of hospitals. "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "1984 Schwartz study found that "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• looking at gardens may speed recovery from surgery and from ",
+                  {
+                    "number": 31
+                  },
+                  " "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• patients with views of nature recovered much faster than patients with views of a ",
+                  {
+                    "number": 32
+                  },
+                  " European studies"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• hospitals were a source of ",
+                  {
+                    "number": 33
+                  },
+                  " Looking at nature"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• can affect electrical activity in the body, especially the ",
+                  {
+                    "number": 34
+                  },
+                  " "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• can be beneficial to the ",
+                  {
+                    "number": 35
+                  },
+                  " system"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "1995 Cooper and Bennett study "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• research methods included analysis, observation and ",
+                  {
+                    "number": 36
+                  },
+                  " "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• gardens with a ",
+                  {
+                    "number": 37
+                  },
+                  " were particularly popular"
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "'Behavioural maps' studies "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• showed gardens need - areas for private conversation and flat paths- easily moved ",
+                  {
+                    "number": 38
+                  },
+                  " - landscaping that attracts",
+                  {
+                    "number": 39
+                  },
+                  " "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• middle-aged patients prefer peace and quiet "
+                ]
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "• elderly patients want to feel a part of ",
+                  {
+                    "number": 40
+                  },
+                  " "
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

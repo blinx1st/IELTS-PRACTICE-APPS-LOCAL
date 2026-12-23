@@ -1,0 +1,950 @@
+{
+  "id": "vol2-listening-test6",
+  "book": 2,
+  "test": 6,
+  "title": "VOL 2 · Test 6",
+  "skill": "listening",
+  "version": "2",
+  "verification": {
+    "status": "imported"
+  },
+  "source": "VOL 2/Test 6/Listening.pdf",
+  "parts": [
+    {
+      "id": "vol2-listening-test6-p1",
+      "number": 1,
+      "title": "Part 1",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/6/ part 1.mp3",
+        "sourceSha256": "7bd2f60ef23921b5c97ddeed79b93d4262a0ba53118540cbb212cf588c5b9daf",
+        "sha256": "7bd2f60ef23921b5c97ddeed79b93d4262a0ba53118540cbb212cf588c5b9daf",
+        "start": 0,
+        "end": 289.01475,
+        "duration": 289.0157823129252,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/7bd2f60ef23921b5c97ddeed79b93d4262a0ba53118540cbb212cf588c5b9daf.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test6-p1-printed-1",
+          "heading": "Questions 1–4",
+          "body": "",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "number": 1,
+              "text": "Why does she call this doctor?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "He is popular among oversea students."
+                },
+                {
+                  "value": "B",
+                  "label": "The advertisement says he is excellent."
+                },
+                {
+                  "value": "C",
+                  "label": "She heard that he was a good doctor."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "text": "How does the sickness affect the woman?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "It interrupts work."
+                },
+                {
+                  "value": "B",
+                  "label": "It keeps her awake at night."
+                },
+                {
+                  "value": "C",
+                  "label": "It makes her feel anxious."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "text": "What does the doctor want to know?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "how long she has suffered from the problem"
+                },
+                {
+                  "value": "B",
+                  "label": "whether she has suffered headaches before"
+                },
+                {
+                  "value": "C",
+                  "label": "what caused the headache"
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "text": "What does the doctor suggest doing first?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "taking some medicine"
+                },
+                {
+                  "value": "B",
+                  "label": "having an optic examination"
+                },
+                {
+                  "value": "C",
+                  "label": "wearing glasses when using a computer"
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-4e9f98d5422d63ef21cd18b4.webp",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test6-p1-printed-5",
+          "heading": "Questions 5–6",
+          "body": "",
+          "instructions": "Complete the sentences below. Write NO MORE THAN THREE WORDS for each",
+          "questions": [
+            {
+              "number": 5,
+              "text": ""
+            },
+            {
+              "number": 6,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "p",
+                "content": [
+                  "answer."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "In order to get to the optic examination centre, she should"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Take a turn at the ",
+                  {
+                    "number": 5
+                  },
+                  " crossroad."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Then turn left at the ",
+                  {
+                    "number": 6
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-72230daa6628e93a35b9b96c.webp",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test6-p1-printed-7",
+          "heading": "Questions 7–10",
+          "body": "",
+          "instructions": "Complete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER\nfor each answer.",
+          "questions": [
+            {
+              "number": 7,
+              "text": ""
+            },
+            {
+              "number": 8,
+              "text": ""
+            },
+            {
+              "number": 9,
+              "text": ""
+            },
+            {
+              "number": 10,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "Personal information"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Name: Anu Bhatt"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Address: ",
+                  {
+                    "number": 7
+                  },
+                  " Road"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Postcode: ",
+                  {
+                    "number": 8
+                  },
+                  " 2.0"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Family medical history"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Both of her parents have ",
+                  {
+                    "number": 9
+                  },
+                  " 26"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Other information"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Medicine Allergy: ",
+                  {
+                    "number": 10
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-72230daa6628e93a35b9b96c.webp",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test6-p2",
+      "number": 2,
+      "title": "Part 2",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/6/ part 2.mp3",
+        "sourceSha256": "79fc7380522587d5bab6b8c326c4362066df399c6051e62db5561738ba803820",
+        "sha256": "79fc7380522587d5bab6b8c326c4362066df399c6051e62db5561738ba803820",
+        "start": 0,
+        "end": 378.3538125,
+        "duration": 378.3548299319728,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/79fc7380522587d5bab6b8c326c4362066df399c6051e62db5561738ba803820.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test6-p2-printed-11",
+          "heading": "Questions 11–15",
+          "body": "",
+          "instructions": "Study the plan and choose the correct letter, A–G.",
+          "questions": [
+            {
+              "number": 11,
+              "text": "Student service office"
+            },
+            {
+              "number": 12,
+              "text": "Stadium"
+            },
+            {
+              "number": 13,
+              "text": "Health centre"
+            },
+            {
+              "number": 14,
+              "text": "International student office"
+            },
+            {
+              "number": 15,
+              "text": "Accommodation office"
+            }
+          ],
+          "type": "matching",
+          "figure": {
+            "url": "/library-assets/vol-25b8f9d4050298a15a8b734d.webp",
+            "top": 23,
+            "bottom": 54
+          },
+          "options": [
+            {
+              "value": "A",
+              "label": "A"
+            },
+            {
+              "value": "B",
+              "label": "B"
+            },
+            {
+              "value": "C",
+              "label": "C"
+            },
+            {
+              "value": "D",
+              "label": "D"
+            },
+            {
+              "value": "E",
+              "label": "E"
+            },
+            {
+              "value": "F",
+              "label": "F"
+            },
+            {
+              "value": "G",
+              "label": "G"
+            }
+          ],
+          "layout": {
+            "kind": "matrix",
+            "matchingKind": "paragraphs",
+            "rows": [
+              {
+                "number": 11,
+                "text": "Student service office"
+              },
+              {
+                "number": 12,
+                "text": "Stadium"
+              },
+              {
+                "number": 13,
+                "text": "Health centre"
+              },
+              {
+                "number": 14,
+                "text": "International student office"
+              },
+              {
+                "number": 15,
+                "text": "Accommodation office"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-25b8f9d4050298a15a8b734d.webp",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test6-p2-printed-16",
+          "heading": "Questions 16–20",
+          "body": "",
+          "instructions": "Complete the sentences below. Write ONO MORE THAN TWO WORDS AND/OR A\nNUMBER for each answer.",
+          "questions": [
+            {
+              "number": 16,
+              "text": ""
+            },
+            {
+              "number": 17,
+              "text": ""
+            },
+            {
+              "number": 18,
+              "text": ""
+            },
+            {
+              "number": 19,
+              "text": ""
+            },
+            {
+              "number": 20,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "On-campus Accommodation"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Each student has his or her own ",
+                  {
+                    "number": 16
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Laundry facilities situate in the ",
+                  {
+                    "number": 17
+                  },
+                  " of each dormitory."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Most ",
+                  {
+                    "number": 18
+                  },
+                  " are named."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "An ",
+                  {
+                    "number": 19
+                  },
+                  " is needed to go into the dormitory."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Electric appliances should be turned off after ",
+                  {
+                    "number": 20
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-86c96995331bd8816f8a02c6.webp",
+              "page": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test6-p3",
+      "number": 3,
+      "title": "Part 3",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/6/ part 3.mp3",
+        "sourceSha256": "f6aa4fae24f1b315fc275c59ca0e30e9790f6dd55f7789a8df9e74a6a23f52c5",
+        "sha256": "f6aa4fae24f1b315fc275c59ca0e30e9790f6dd55f7789a8df9e74a6a23f52c5",
+        "start": 0,
+        "end": 409.8791875,
+        "duration": 409.8802267573696,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/f6aa4fae24f1b315fc275c59ca0e30e9790f6dd55f7789a8df9e74a6a23f52c5.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test6-p3-printed-21",
+          "heading": "Questions 21–26",
+          "body": "",
+          "instructions": "Choose the correct letter, A. B or C.",
+          "questions": [
+            {
+              "number": 21,
+              "text": "Why did Natasha decide to write the report?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to get extra credits"
+                },
+                {
+                  "value": "B",
+                  "label": "to help her decide on a course"
+                },
+                {
+                  "value": "C",
+                  "label": "to practice report-writing"
+                }
+              ]
+            },
+            {
+              "number": 22,
+              "text": "How does Mr. White advise Natasha to improve her report?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "She should include some more details."
+                },
+                {
+                  "value": "B",
+                  "label": "She should take advantage of report templates."
+                },
+                {
+                  "value": "C",
+                  "label": "She should revise the introduction."
+                }
+              ]
+            },
+            {
+              "number": 23,
+              "text": "How did Natasha choose the field trip site?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "She chosea difficult place to get to."
+                },
+                {
+                  "value": "B",
+                  "label": "She selected one that was recommended."
+                },
+                {
+                  "value": "C",
+                  "label": "She chose one at random."
+                }
+              ]
+            },
+            {
+              "number": 24,
+              "text": "Natasha's main aim in going on the field trip was to",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "apply some of the techniques she learned in class."
+                },
+                {
+                  "value": "B",
+                  "label": "measure the density of grasses in the area."
+                },
+                {
+                  "value": "C",
+                  "label": "analyse the soil content of sand dunes."
+                }
+              ]
+            },
+            {
+              "number": 25,
+              "text": "Why did Natasha include data from other students?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "to make her result more reliable"
+                },
+                {
+                  "value": "B",
+                  "label": "to compare her data with other data"
+                },
+                {
+                  "value": "C",
+                  "label": "to make her report more complete"
+                }
+              ]
+            },
+            {
+              "number": 26,
+              "text": "How did Natasha produce sucha detailed map?",
+              "options": [
+                {
+                  "value": "A",
+                  "label": "She made careful observations."
+                },
+                {
+                  "value": "B",
+                  "label": "She took some photographs first."
+                },
+                {
+                  "value": "C",
+                  "label": "She copied relevant material."
+                }
+              ]
+            }
+          ],
+          "type": "choice",
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-86c96995331bd8816f8a02c6.webp",
+              "page": 4
+            },
+            {
+              "url": "/library-assets/vol-82b3f23aaf66a829497c0f99.webp",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "id": "vol2-listening-test6-p3-printed-27",
+          "heading": "Questions 27–30",
+          "body": "",
+          "instructions": "What problem does each of the following part of data collecting have?\nChoosose FIVE answers from th box and write the correct letter, A-E next to Question\n27-30\nData collection issues",
+          "questions": [
+            {
+              "number": 27,
+              "text": "The test kit peep e te eeeaawaa ata eee denen"
+            },
+            {
+              "number": 28,
+              "text": "Data collecting sheet beet eeeeeeeeeeeeeeeeeeeeeee"
+            },
+            {
+              "number": 29,
+              "text": "Literature Review eave sede sanen eens Os autae"
+            },
+            {
+              "number": 30,
+              "text": "Interviews bec eeeeeeseeeeeeeeeeeeeeeees"
+            }
+          ],
+          "type": "matching",
+          "options": [
+            {
+              "value": "A",
+              "label": "inadequately developed"
+            },
+            {
+              "value": "B",
+              "label": "time-consuming"
+            },
+            {
+              "value": "C",
+              "label": "redundant"
+            },
+            {
+              "value": "D",
+              "label": "poorly organised"
+            },
+            {
+              "value": "E",
+              "label": "too complicated"
+            }
+          ],
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-82b3f23aaf66a829497c0f99.webp",
+              "page": 5
+            },
+            {
+              "url": "/library-assets/vol-31622b2ce1340388b903de93.webp",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vol2-listening-test6-p4",
+      "number": 4,
+      "title": "Part 4",
+      "paragraphs": [],
+      "audio": {
+        "source": "VOL 2/KEY - TRANS - AUDIO/6/part 4.mp3",
+        "sourceSha256": "434e4d66fe7ae23eb67da1c8d0f747f318d5680013be9129e6f6dab094a89b12",
+        "sha256": "434e4d66fe7ae23eb67da1c8d0f747f318d5680013be9129e6f6dab094a89b12",
+        "start": 0,
+        "end": 353.871125,
+        "duration": 353.87210884353743,
+        "verification": {
+          "status": "imported"
+        },
+        "url": "/library-audio/434e4d66fe7ae23eb67da1c8d0f747f318d5680013be9129e6f6dab094a89b12.mp3"
+      },
+      "groups": [
+        {
+          "id": "vol2-listening-test6-p4-printed-31",
+          "heading": "Questions 31–40",
+          "body": "",
+          "instructions": "Complete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.",
+          "questions": [
+            {
+              "number": 31,
+              "text": ""
+            },
+            {
+              "number": 32,
+              "text": ""
+            },
+            {
+              "number": 33,
+              "text": ""
+            },
+            {
+              "number": 34,
+              "text": ""
+            },
+            {
+              "number": 35,
+              "text": ""
+            },
+            {
+              "number": 36,
+              "text": ""
+            },
+            {
+              "number": 37,
+              "text": ""
+            },
+            {
+              "number": 38,
+              "text": ""
+            },
+            {
+              "number": 39,
+              "text": ""
+            },
+            {
+              "number": 40,
+              "text": ""
+            }
+          ],
+          "type": "completion",
+          "layout": {
+            "kind": "flow",
+            "variant": "notes",
+            "blocks": [
+              {
+                "tag": "h3",
+                "content": [
+                  "How surtsey was formed"
+                ],
+                "role": "title"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "In 1963 the activity from an underwater ",
+                  {
+                    "number": 31
+                  },
+                  " Started to form an island."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Fishermen saw ",
+                  {
+                    "number": 32
+                  },
+                  " coming up out of the sea"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "What scientists found in the early days"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The first plant life was a type ",
+                  {
+                    "number": 33
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The first sign of the life found by scientist was a fly."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Scientists were surprised by the widespread growth of ",
+                  {
+                    "number": 34
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Later findings"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "In the 1960s, birds bought seed to the island"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "In the 1970s, ",
+                  {
+                    "number": 35
+                  },
+                  " were probaly carried to the island."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The first green vegetation- marchantia formeda thick ",
+                  {
+                    "number": 36
+                  },
+                  " in surtsey"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Contrast:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "Surtsey- an island only 39 years old. The ",
+                  {
+                    "number": 37
+                  },
+                  " where obtained as early as"
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "5 years after the eruption! However, ",
+                  {
+                    "number": 38
+                  },
+                  " observation suggest that volcano is very energetic."
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "h3",
+                "content": [
+                  "Climate and future:"
+                ],
+                "role": "section"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "The enormous waves of winter ",
+                  {
+                    "number": 39
+                  }
+                ],
+                "role": "body"
+              },
+              {
+                "tag": "p",
+                "content": [
+                  "An assessment assuming that the island will survive for many ",
+                  {
+                    "number": 40
+                  }
+                ],
+                "role": "body"
+              }
+            ]
+          },
+          "sourceImages": [
+            {
+              "url": "/library-assets/vol-de918af329ace999086bef70.webp",
+              "page": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
